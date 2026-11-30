@@ -1,0 +1,222 @@
+{
+ "title": "No compres una Banzai si…",
+ "post": [
+  "¿Cuál de las 4 te frenó? 😅\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #mamas #papas #banzai"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "h": 1000,
+     "cy": 900,
+     "from": "zoom"
+    },
+    {
+     "type": "stamp",
+     "text": "NO LA COMPRES",
+     "y": 900,
+     "at": "pileta"
+    },
+    {
+     "type": "text",
+     "text": "No compres una",
+     "y": 250,
+     "size": 84
+    },
+    {
+     "type": "text",
+     "text": "Banzai si…",
+     "y": 370,
+     "size": 100,
+     "color": "navy",
+     "box": true
+    }
+   ]
+  },
+  {
+   "at": "Uno",
+   "bg": "cover:soak_life.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 690,
+     "h": 480
+    },
+    {
+     "type": "text",
+     "text": "querés",
+     "y": 1290,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "text": "NADAR",
+     "y": 1395,
+     "size": 96,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "emoji",
+     "char": "❌",
+     "x": 110,
+     "y": 1395,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "at": "Dos",
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2
+    },
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 720,
+     "h": 840
+    },
+    {
+     "type": "text",
+     "text": "pensabas meterte",
+     "y": 1290,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "text": "VOS",
+     "y": 1395,
+     "size": 96,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "emoji",
+     "char": "❌",
+     "x": 110,
+     "y": 1395,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "at": "Tres",
+   "bg": "cover:bal_box.jpg",
+   "crop": [
+    190,
+    128,
+    628,
+    370
+   ],
+   "items": [
+    {
+     "type": "badge",
+     "n": 3
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 690,
+     "h": 480
+    },
+    {
+     "type": "text",
+     "text": "no te bancás",
+     "y": 1290,
+     "size": 64
+    },
+    {
+     "type": "text",
+     "text": "INFLAR",
+     "y": 1395,
+     "size": 96,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "emoji",
+     "char": "❌",
+     "x": 110,
+     "y": 1395,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "at": "cuatro",
+   "bg": "cover:rip_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "4 · la peor",
+     "y": 270,
+     "size": 60
+    },
+    {
+     "type": "photo",
+     "img": "rip_life.jpg",
+     "cy": 760,
+     "h": 900
+    },
+    {
+     "type": "emoji",
+     "char": "❌",
+     "y": 1300,
+     "size": 150,
+     "until": "salir"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1300,
+     "size": 150,
+     "at": "salir"
+    }
+   ]
+  },
+  {
+   "at": "¿Seguís",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Seguís acá?",
+     "y": 760,
+     "size": 130
+    },
+    {
+     "type": "pill",
+     "text": "ninguna te frenó",
+     "y": 960,
+     "size": 70,
+     "icon": "✅",
+     "at": "Entonces"
+    }
+   ]
+  },
+  {
+   "at": "tuya",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ]
+  }
+ ],
+ "id": "2026-11-30-t2",
+ "voice_text": "No compres una pileta Banzai si te pasa alguna de estas cuatro cosas. Uno: querés nadar. Son para jugar, no para hacer largos. Dos: pensabas meterte vos. Son para los chicos, aceptalo. Tres: no te bancás inflar un rato. Y cuatro, la peor: no estás listo para que tus hijos no quieran salir del agua en todo el verano. ¿Seguís acá? Entonces ninguna te frenó. La tuya está en Mercado Libre, como Marea, o en nuestra web."
+}

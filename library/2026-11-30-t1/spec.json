@@ -1,0 +1,241 @@
+{
+ "title": "Le escribí a 3.000 negocios",
+ "post": [
+  "Le escribí a 3.000 negocios para venderles estas piletas… y pasó esto 😅\n\nBuscá MAREA en Mercado Libre o entrá a la web desde el link del perfil.\n#pileta #verano #emprendimiento #mamas #papas"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le escribí a",
+     "y": 300,
+     "size": 96
+    },
+    {
+     "type": "text",
+     "text": "3.000 negocios",
+     "y": 425,
+     "size": 96,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "counter",
+     "to": 3000,
+     "y": 930,
+     "dur": 2.8
+    },
+    {
+     "type": "text",
+     "text": "negocios",
+     "y": 1100,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "at": "todos",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "a TODOS",
+     "y": 380,
+     "size": 64,
+     "icon": "📤"
+    },
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "h": 700,
+     "cy": 900,
+     "from": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "el catálogo",
+     "y": 1340,
+     "size": 80,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "at": "¿Sabés",
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Cuántos",
+     "y": 790,
+     "size": 130
+    },
+    {
+     "type": "text",
+     "text": "compraron?",
+     "y": 940,
+     "size": 130,
+     "color": "navy",
+     "box": true
+    }
+   ]
+  },
+  {
+   "at": "Antes",
+   "bg": "cover:soak_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Lo que les ofrecía",
+     "y": 880,
+     "size": 92
+    },
+    {
+     "type": "emoji",
+     "char": "👇",
+     "y": 1050,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "at": "Jirafa",
+   "bg": "cover:soak_life.jpg",
+   "items": [
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 860,
+     "h": 560
+    },
+    {
+     "type": "pill",
+     "text": "Jirafa · tobogán + rociador",
+     "y": 1360,
+     "size": 56
+    },
+    {
+     "type": "pill",
+     "text": "¿Cuántos compraron?",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": "black",
+     "keep": true,
+     "until": "Cero"
+    }
+   ]
+  },
+  {
+   "at": "Ballena",
+   "bg": "cover:bal_box.jpg",
+   "crop": [
+    190,
+    128,
+    628,
+    370
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ],
+     "h": 760,
+     "cy": 820
+    },
+    {
+     "type": "pill",
+     "text": "Ballena · túnel de agua",
+     "y": 1360,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "at": "Parque",
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "h": 900,
+     "cy": 840
+    },
+    {
+     "type": "pill",
+     "text": "Parque · arco que tira agua",
+     "y": 1400,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "at": "¿Cuántos",
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Cuántos",
+     "y": 790,
+     "size": 130,
+     "pulse": true
+    },
+    {
+     "type": "text",
+     "text": "compraron?",
+     "y": 940,
+     "size": 130,
+     "color": "navy",
+     "box": true,
+     "pulse": true
+    }
+   ]
+  },
+  {
+   "at": "Cero",
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "0",
+     "size": 600,
+     "y": 820,
+     "sub": "compras"
+    }
+   ]
+  },
+  {
+   "at": "Así",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Directo a vos",
+     "y": 330,
+     "size": 84,
+     "at": "ahora"
+    }
+   ]
+  },
+  {
+   "at": "Buscá",
+   "bg": "photo:rip_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ]
+  }
+ ],
+ "id": "2026-11-30-t1",
+ "voice_text": "Hace tres meses le escribí a unos tres mil negocios de todo el país para venderles estas piletas. Tres mil. A todos les mandé el catálogo. ¿Sabés cuántos compraron? Antes, mirá lo que les estaba ofreciendo: la Jirafa con tobogán y rociador, la Ballena con su túnel de agua, el Parque con el arco que tira agua. ¿Cuántos compraron? Cero. Así que cambié de plan: ahora te las vendo directo a vos. Buscá Marea en Mercado Libre o entrá a la web desde el perfil."
+}

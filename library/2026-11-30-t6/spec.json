@@ -1,0 +1,202 @@
+{
+ "title": "Dos verdades y una mentira",
+ "end": {
+  "sub": "Piletas Banzai originales"
+ },
+ "post": [
+  "¿Le pegaste o te engañé? 👀 Contame en comentarios.\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #juego #banzai"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "2 verdades",
+     "y": 330,
+     "size": 120
+    },
+    {
+     "type": "text",
+     "text": "y 1 mentira",
+     "y": 470,
+     "size": 120,
+     "color": "navy",
+     "box": true,
+     "at": "mentira"
+    }
+   ]
+  },
+  {
+   "at": "Una",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1
+    },
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "crop": [
+      225,
+      120,
+      630,
+      330
+     ],
+     "cy": 820,
+     "h": 760
+    },
+    {
+     "type": "pill",
+     "text": "trae aro de básquet",
+     "y": 1350,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "at": "Dos",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ],
+     "cy": 820,
+     "h": 760
+    },
+    {
+     "type": "pill",
+     "text": "tiene túnel de agua",
+     "y": 1350,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "at": "Tres",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3
+    },
+    {
+     "type": "emoji",
+     "char": "🔒",
+     "y": 800,
+     "size": 260
+    },
+    {
+     "type": "pill",
+     "text": "inflador \"especial\" de la marca",
+     "y": 1150,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "at": "Pensalo",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Cuál es la mentira?",
+     "y": 600,
+     "size": 86,
+     "color": "yellow",
+     "pulse": true
+    },
+    {
+     "type": "ring",
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "at": "mentira",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MENTIRA: LA 3",
+     "y": 700,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "at": "Sirve",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "Sirve cualquier inflador",
+     "y": 560,
+     "size": 74
+    },
+    {
+     "type": "pill",
+     "text": "manual",
+     "y": 820,
+     "icon": "✅",
+     "at": "manual"
+    },
+    {
+     "type": "pill",
+     "text": "eléctrico",
+     "y": 960,
+     "icon": "✅",
+     "at": "eléctrico"
+    },
+    {
+     "type": "pill",
+     "text": "a pulmón",
+     "y": 1100,
+     "icon": "✅",
+     "at": "pulmón"
+    }
+   ]
+  },
+  {
+   "at": "otras",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "1 y 2: VERDAD",
+     "y": 700,
+     "size": 100,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "at": "¿Le",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿Le pegaste?",
+     "y": 900,
+     "size": 80,
+     "icon": "💬",
+     "pulse": true
+    }
+   ]
+  }
+ ],
+ "id": "2026-11-30-t6",
+ "voice_text": "Dos verdades y una mentira sobre estas piletas. Una: el Parque Acuático trae aro de básquet. Dos: la Ballena tiene un túnel de agua. Tres: para inflarlas necesitás un inflador especial de la marca. Pensalo antes de que te lo diga. ¿Ya elegiste? La mentira es la tres. Sirve cualquier inflador, manual o eléctrico, y muchos directamente las inflan a pulmón. Las otras dos son verdad. ¿Le pegaste o te engañé? Decímelo en los comentarios."
+}

@@ -1,0 +1,40 @@
+name: publicar-reel
+on:
+  schedule:
+    # 08:00–22:30 hora Argentina (UTC-3), cada 30 min
+    - cron: '2,32 11-23 * * *'
+    - cron: '2,32 0-1 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: 'Solo renderizar, no publicar', default: '0'}
+concurrency: {group: marea-state, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - id: chk
+        run: python3 engine/publish.py check | tee -a "$GITHUB_OUTPUT"
+      - if: steps.chk.outputs.due == '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
+      - if: steps.chk.outputs.due == '1'
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - if: steps.chk.outputs.due == '1'
+        run: pip install -q -r requirements.txt
+      - if: steps.chk.outputs.due == '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python engine/publish.py run
+      - if: steps.chk.outputs.due == '1' && github.event.inputs.dry_run == '1'
+        uses: actions/upload-artifact@v4
+        with: {name: prueba, path: out/*.mp4, retention-days: 3}
+      - name: guardar estado
+        if: always()
+        run: |
+          git config user.name marea-bot && git config user.email bot@users.noreply.github.com
+          git add state && (git diff --cached --quiet || (git commit -qm "estado $(date -u +%FT%H%M)" && git pull -q --rebase && git push -q))

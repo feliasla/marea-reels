@@ -1,0 +1,19 @@
+name: metricas
+on:
+  schedule:
+    - cron: '0 7 * * *'   # 04:00 hora Argentina, antes del plan
+  workflow_dispatch:
+concurrency: {group: marea-state, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 engine/metrics.py
+      - run: |
+          git config user.name marea-bot && git config user.email bot@users.noreply.github.com
+          git add state && (git diff --cached --quiet || (git commit -qm "metricas $(date -u +%F)" && git pull -q --rebase && git push -q))

@@ -1,0 +1,58 @@
+"""Publish the next due reel of today's queue. Run every 30 min (cron at slot times).
+
+`python engine/publish.py check`  -> prints due=1/0 (no heavy deps), for the workflow to decide
+`python engine/publish.py run`    -> render + publish one item (DRY_RUN=1: render only)
+"""
+import os, sys, json, subprocess, datetime as dt
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'engine'))
+ART = dt.timezone(dt.timedelta(hours=-3))
+LATE_SKIP_MIN = 75   # if a slot is more than this late, skip it (keeps spacing)
+
+def now(): return dt.datetime.now(ART)
+
+def load():
+    d = now().date().isoformat(); p = f'{ROOT}/state/queue/{d}.json'
+    return p, (json.load(open(p)) if os.path.exists(p) else None)
+
+def due_item(Q):
+    t = now(); hm = t.strftime('%H:%M')
+    pend = [x for x in Q['items'] if x['status'] in ('pending', 'retry') and x['time'] <= hm]
+    for x in pend[:-1]:
+        late = (t - t.replace(hour=int(x['time'][:2]), minute=int(x['time'][3:]), second=0)).total_seconds() / 60
+        if late > LATE_SKIP_MIN: x['status'] = 'skipped'
+    pend = [x for x in pend if x['status'] in ('pending', 'retry')]
+    return pend[0] if pend else None
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else 'run'
+    p, Q = load()
+    if not Q:
+        print('due=0'); return
+    it = due_item(Q)
+    if mode == 'check':
+        json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
+        print(f'due={1 if it else 0}'); return
+    if not it:
+        print('nada para publicar'); json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1); return
+    d = f'{ROOT}/library/{it["id"]}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
+    out = f'{ROOT}/out/{it["id"]}_{it["time"].replace(":", "")}.mp4'
+    r = subprocess.run([sys.executable, f'{ROOT}/engine/render.py', f'{d}/spec.json', out, '--variant', json.dumps(it.get('variant', {}))], cwd=ROOT)
+    if r.returncode != 0:
+        it['status'] = 'error'; it['error'] = 'render'
+    elif os.environ.get('DRY_RUN') == '1' or not os.environ.get('IG_TOKEN'):
+        it['status'] = 'rendered'; print('DRY RUN:', out)
+    else:
+        from ig import publish_reel
+        try:
+            it['media_id'] = publish_reel(out, it['caption'][:2150]); it['status'] = 'posted'
+            it['posted_at'] = now().isoformat(timespec='minutes')
+            up = f'{ROOT}/state/usage.json'; u = json.load(open(up)) if os.path.exists(up) else {}
+            u[it['id']] = u.get(it['id'], 0) + 1; json.dump(u, open(up, 'w'), indent=1)
+        except Exception as e:
+            it['status'] = 'error' if it['status'] == 'retry' else 'retry'; it['error'] = str(e)[:400]; print('ERROR', e)
+    json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
+    print(it['id'], it['status'])
+
+if __name__ == '__main__':
+    main()

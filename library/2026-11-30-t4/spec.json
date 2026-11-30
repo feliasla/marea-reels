@@ -1,0 +1,186 @@
+{
+ "title": "¿Qué significa Banzai?",
+ "end": {
+  "sub": "Piletas Banzai originales"
+ },
+ "post": [
+  "¿Sabías qué significa Banzai? 🇯🇵 Contame si lo sabías.\n\nPiletas Banzai originales · Mercado Libre: buscá MAREA · Web: link en el perfil\n#banzai #datoscuriosos #pileta #verano"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "cover:par_box.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "h": 680,
+     "cy": 900,
+     "from": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "¿Qué significa",
+     "y": 300,
+     "size": 96
+    },
+    {
+     "type": "text",
+     "text": "BANZAI?",
+     "y": 430,
+     "size": 130,
+     "color": "navy",
+     "box": true
+    }
+   ]
+  },
+  {
+   "at": "Banzai.",
+   "bg": "cover:par_box.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "crop": [
+      5,
+      25,
+      235,
+      100
+     ],
+     "h": 294,
+     "cy": 900,
+     "from": "zoom"
+    },
+    {
+     "type": "pill",
+     "text": "palabra japonesa",
+     "y": 1350,
+     "size": 60,
+     "fg": "white",
+     "bg": "red",
+     "icon": "🇯🇵",
+     "at": "Es"
+    },
+    {
+     "type": "text",
+     "text": "casi nadie lo sabe",
+     "y": 330,
+     "size": 64,
+     "color": "yellow",
+     "at": "nadie"
+    }
+   ]
+  },
+  {
+   "at": "pista",
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "万歳",
+     "y": 650,
+     "size": 330
+    },
+    {
+     "type": "pill",
+     "text": "pista",
+     "y": 330,
+     "size": 54,
+     "icon": "🔍"
+    },
+    {
+     "type": "text",
+     "text": "no se decía:",
+     "y": 1000,
+     "size": 70,
+     "at": "gritaba"
+    },
+    {
+     "type": "text",
+     "text": "SE GRITABA",
+     "y": 1118,
+     "size": 90,
+     "color": "red",
+     "box": true,
+     "at": "gritaba"
+    },
+    {
+     "type": "emoji",
+     "char": "🙌",
+     "y": 1300,
+     "size": 170,
+     "bounce": true,
+     "at": "brazos"
+    },
+    {
+     "type": "confetti",
+     "at": "festejos"
+    },
+    {
+     "type": "text",
+     "text": "¿Se te ocurre?",
+     "y": 1400,
+     "size": 80,
+     "color": "yellow",
+     "at": "¿Se"
+    }
+   ]
+  },
+  {
+   "at": "Banzai",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "万歳",
+     "y": 420,
+     "size": 200
+    },
+    {
+     "type": "big_reveal",
+     "text": "10.000",
+     "size": 230,
+     "y": 820,
+     "at": "diez"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS",
+     "y": 1000,
+     "size": 130,
+     "at": "diez"
+    },
+    {
+     "type": "pill",
+     "text": "= que vivas muchísimo",
+     "y": 1220,
+     "size": 56,
+     "at": "vida"
+    }
+   ]
+  },
+  {
+   "at": "Así",
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "10.000 veranos",
+     "y": 640,
+     "size": 112,
+     "color": "yellow",
+     "at": "diez"
+    },
+    {
+     "type": "text",
+     "text": "como este",
+     "y": 780,
+     "size": 112,
+     "at": "como"
+    }
+   ]
+  }
+ ],
+ "id": "2026-11-30-t4",
+ "voice_text": "¿Sabés qué significa el nombre de estas piletas? Banzai. Es una palabra japonesa, y casi nadie conoce su significado. Te doy una pista: en Japón no se decía, se gritaba, con los brazos arriba y en los festejos más importantes. ¿Se te ocurre? Banzai significa, literalmente, diez mil años. Era la forma de desearle a alguien una vida larguísima. Así que cada vez que inflás una de estas en el patio, sin saberlo le estás deseando a tu familia diez mil veranos como este."
+}

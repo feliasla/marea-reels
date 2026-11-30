@@ -1,0 +1,51 @@
+# Cómo escribir un guion nuevo (spec)
+
+Cada video nuevo es una carpeta `specs/AAAA-MM-DD/<id>/spec.json`. El plan de las 05:00 (hora Argentina) genera la voz con ElevenLabs, lo pasa a `library/<id>/` y lo pone en la cola del día. Máximo 6 por día.
+
+```json
+{
+  "id": "2026-12-01-1",
+  "title": "Nombre corto",
+  "voice_text": "Guion completo para la voz, 65–80 palabras, voseo.",
+  "post": ["Texto de la publicación (puede haber varios: los reciclados rotan)"],
+  "end": {"sub": "Buscá MAREA en Mercado Libre"},
+  "scenes": [
+    {"at": 0, "bg": "navy", "items": [ ... ]},
+    {"at": "Jirafa", "bg": "cover:par_life.jpg", "items": [ ... ]}
+  ]
+}
+```
+
+- `end: false` = sin placa final (para videos en loop).
+- `scenes[].at`: palabra del guion donde arranca la escena (primera aparición después de la escena anterior). La primera es `0`.
+- `bg`: `navy` (cambia de color en los reciclados), `dark`, `red`, `yellow`, `cover:<img>` (foto desenfocada), `photo:<img>` (foto nítida con viñeta). `crop: [x0,y0,x1,y1]` opcional.
+- Cada item puede tener `at` (palabra donde aparece), `until` (palabra donde se va) o `keep: true` (queda hasta el final).
+
+## Items
+
+| type | campos |
+|---|---|
+| `photo` | `img`, `crop`, `h` (900), `w` (940), `cy` (820), `from` (`right`/`zoom`) |
+| `cutout` | `img` (png recortado), `h` (520), `cy` (820) — sobre panel celeste |
+| `text` | `text`, `y`, `size`, `color` (white/yellow/navy/red/green), `box` (fondo amarillo), `pulse` |
+| `pill` | `text`, `y`, `size`, `fg`, `bg`, `icon` (emoji), `pulse` |
+| `stamp` | `text`, `color` (red/green), `y`, `size`, `rot` — sello + temblor |
+| `counter` | `to`, `from`, `y`, `size`, `dur`, `suffix` |
+| `big_reveal` | `text`, `size`, `y`, `sub` — número/palabra gigante con explosión |
+| `emoji` | `char`, `x`, `y`, `size`, `bounce` |
+| `badge` | `n` — número en círculo amarillo arriba a la izquierda |
+| `mlweb` | — carteles "Mercado Libre → buscá MAREA" y "Web → link en el perfil" (aparecen con las palabras "Mercado" y "web") |
+| `slot` | `imgs`, `labels`, `y` — tarjetas que cambian rápido |
+| `confetti`, `ring` | — |
+
+Los subtítulos karaoke salen solos (zona y≈1500–1650: no poner nada ahí).
+
+## Fotos disponibles (`assets/`)
+`jir.png`, `jir_top.png` (Jirafa recortada) · `bal.png`, `bal2.png` (Ballena recortada) · `bal_box.jpg` (usar `crop: [190,128,628,370]`) · `par_front.png` (Parque recortado) · `par_life.jpg` (Parque con chicos) · `par_box.jpg` (caja; aro y arco: `crop: [225,120,630,330]`; logo Banzai: `crop: [5,25,235,100]`) · `rip_life.jpg`, `rip_box.jpg` (Rip Curve) · `soak_life.jpg`, `soak_cut.png` (Soak N Splash).
+Para sumar fotos o clips reales: agregarlos a `assets/`.
+
+## Reglas de contenido
+- 25–30 s de voz (≈65–80 palabras). Si pasa de 31 s se acelera sola.
+- Nada de datos inventados (durabilidad, tiempos de inflado, ventas). Si se sugiere comprar: Mercado Libre (buscá MAREA) o la web (link en el perfil).
+- No repetir ganchos: ver `HOOKS.md`.
+- Probar en local: `python engine/render.py specs/<fecha>/<id>/spec.json /tmp/x.jpg --stills 0.5,5,10,15,20` (requiere voice.mp3 + words.json).

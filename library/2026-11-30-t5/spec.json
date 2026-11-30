@@ -1,0 +1,154 @@
+{
+ "title": "Hacé esta cuenta",
+ "post": [
+  "Hacé la cuenta con tu hijo y contame cuántos te dieron ☀️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#mamas #papas #verano #infancia #pileta"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "Hacé esta cuenta",
+     "y": 300,
+     "size": 96
+    },
+    {
+     "type": "text",
+     "text": "¿edad?",
+     "y": 700,
+     "size": 130
+    }
+   ]
+  },
+  {
+   "at": "restáselos",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "12 − edad",
+     "y": 700,
+     "size": 130,
+     "color": "yellow"
+    },
+    {
+     "type": "pill",
+     "text": "= veranos que le quedan de nene",
+     "y": 980,
+     "size": 52,
+     "at": "Ese"
+    }
+   ]
+  },
+  {
+   "at": "Si",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "12 − 4 = 8",
+     "y": 700,
+     "size": 130,
+     "color": "yellow",
+     "at": "ocho."
+    }
+   ]
+  },
+  {
+   "at": "Ocho",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "8 veranos",
+     "y": 600,
+     "size": 150,
+     "color": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 200,
+     "y": 900
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 427,
+     "y": 900
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 654,
+     "y": 900
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 881,
+     "y": 900
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 200,
+     "y": 1100
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 427,
+     "y": 1100
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 654,
+     "y": 1100
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "size": 120,
+     "x": 881,
+     "y": 1100
+    },
+    {
+     "type": "pill",
+     "text": "y este ya empezó",
+     "y": 1320,
+     "size": 60,
+     "at": "este"
+    }
+   ]
+  },
+  {
+   "at": "Que",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Que no se pase adentro",
+     "y": 360,
+     "size": 66
+    },
+    {
+     "type": "mlweb",
+     "y": 620
+    }
+   ]
+  }
+ ],
+ "id": "2026-11-30-t5",
+ "voice_text": "Hacé esta cuenta con tu hijo, en serio. ¿Cuántos años tiene? Ahora restáselos a doce. Ese número es la cantidad de veranos que le quedan de nene: de los que todavía se tira al agua gritando y quiere que lo mires. Si tiene cuatro, le quedan ocho. Ocho veranos, nada más. Y este ya empezó. Que no se te pase adentro, con el aire prendido. Las piletas están en Mercado Libre, buscando Marea, y en la web del perfil."
+}
