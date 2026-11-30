@@ -12,8 +12,20 @@ def _req(url, data=None, headers=None, method=None, raw=None):
     except urllib.error.HTTPError as e:
         raise RuntimeError(f'{e.code} {url.split("?")[0]}: {e.read().decode()[:500]}')
 
+def find_ig_id(token):
+    """Instagram business account linked to the token's Pages (prefers a Page named Marea)."""
+    d = _req(f'{G}/me/accounts?fields=name,instagram_business_account{{id,username}}&limit=100&access_token={token}')
+    cands = [(p.get('name', ''), p['instagram_business_account']) for p in d.get('data', []) if p.get('instagram_business_account')]
+    if not cands: raise RuntimeError('el token no ve ninguna página con Instagram conectado')
+    for name, ig in cands:
+        if 'marea' in name.lower() or 'marea' in ig.get('username', '').lower(): return ig['id']
+    return cands[0][1]['id']
+
+def ig_user_id(token):
+    return os.environ.get('IG_USER_ID') or find_ig_id(token)
+
 def publish_reel(path, caption, ig_id=None, token=None, thumb_ms=None):
-    ig_id = ig_id or os.environ['IG_USER_ID']; token = token or os.environ['IG_TOKEN']
+    token = token or os.environ['IG_TOKEN']; ig_id = ig_id or ig_user_id(token)
     params = {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true', 'access_token': token}
     if thumb_ms is not None: params['thumb_offset'] = str(int(thumb_ms))
     cid = _req(f'{G}/{ig_id}/media', params)['id']
@@ -32,7 +44,7 @@ def publish_reel(path, caption, ig_id=None, token=None, thumb_ms=None):
     return mid
 
 def quota(ig_id=None, token=None):
-    ig_id = ig_id or os.environ['IG_USER_ID']; token = token or os.environ['IG_TOKEN']
+    token = token or os.environ['IG_TOKEN']; ig_id = ig_id or ig_user_id(token)
     return _req(f'{G}/{ig_id}/content_publishing_limit?fields=quota_usage,config&access_token={token}')
 
 def insights(media_id, token=None):
