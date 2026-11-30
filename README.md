@@ -21,6 +21,7 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 | `IG_USER_ID` | ID de la cuenta de Instagram (no el @) |
 | `ELEVEN_API_KEY` | ElevenLabs → Developers → API Keys |
 | `ELEVEN_VOICE_ID` | ElevenLabs → Voces → Sofía (Argentino) → Copiar ID de voz |
+| `STATE_KEY` | Cualquier contraseña larga inventada: encripta las métricas (el repo es público) |
 
 Cuando una cuenta de ElevenLabs se queda sin créditos: cambiar `ELEVEN_API_KEY` (y `ELEVEN_VOICE_ID` si la voz tiene otro ID en esa cuenta). Mientras tanto siguen saliendo los reciclados; el aviso queda en `alerts` de la cola del día.
 

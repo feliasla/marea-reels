@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: python3 engine/vault.py unlock
+        env: {STATE_KEY: ${{ secrets.STATE_KEY }}}
       - id: chk
         run: python3 engine/publish.py check | tee -a "$GITHUB_OUTPUT"
       - if: steps.chk.outputs.due == '1'
@@ -36,5 +38,6 @@ jobs:
       - name: guardar estado
         if: always()
         run: |
+          STATE_KEY="${{ secrets.STATE_KEY }}" python3 engine/vault.py lock
           git config user.name marea-bot && git config user.email bot@users.noreply.github.com
           git add state && (git diff --cached --quiet || (git commit -qm "estado $(date -u +%FT%H%M)" && git pull -q --rebase && git push -q))

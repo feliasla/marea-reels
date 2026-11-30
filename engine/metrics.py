@@ -12,7 +12,7 @@ def main():
         Q = json.load(open(p))
         for it in Q['items']:
             if it.get('media_id'):
-                m = insights(it['media_id']); it['insights'] = m
+                m = insights(it['media_id'])
                 posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **m})
                 if isinstance(m.get('views'), (int, float)): per.setdefault(it['id'], []).append(m['views'])
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
