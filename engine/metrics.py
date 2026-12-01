@@ -19,6 +19,16 @@ def main():
     out = {k: {'avg_views': sum(v) / len(v), 'n': len(v), 'max': max(v)} for k, v in per.items()}
     json.dump(out, open(f'{ROOT}/state/metrics.json', 'w'), indent=1)
     json.dump(posts, open(f'{ROOT}/state/posts_last10d.json', 'w'), ensure_ascii=False, indent=1)
+    # ranking público SIN números (para que el guionista aprenda qué funciona): tercios por promedio de vistas
+    ids = sorted(out, key=lambda k: -out[k]['avg_views']); n = len(ids)
+    def info(k):
+        sp = {}
+        try: sp = json.load(open(f'{ROOT}/library/{k}/spec.json'))
+        except Exception: pass
+        return {'id': k, 'title': sp.get('title'), 'hook': (sp.get('voice_text') or '').split('.')[0][:120], 'hipotesis': sp.get('hipotesis')}
+    rk = {'actualizado': dt.date.today().isoformat(), 'nota': 'ordenado de mejor a peor por vistas promedio; sin números',
+          'arriba': [info(k) for k in ids[:max(1, n // 3)]], 'medio': [info(k) for k in ids[n // 3: 2 * n // 3]], 'abajo': [info(k) for k in ids[2 * n // 3:]] if n > 2 else []}
+    json.dump(rk, open(f'{ROOT}/state/ranking.json', 'w'), ensure_ascii=False, indent=1)
     print(len(posts), 'posts medidos')
 
 if __name__ == '__main__':

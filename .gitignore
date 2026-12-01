@@ -3,3 +3,4 @@ __pycache__/
 *.part.mp4
 state/*.json
 !state/queue/
+!state/ranking.json

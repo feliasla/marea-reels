@@ -17,6 +17,8 @@ Cada video nuevo es una carpeta `specs/AAAA-MM-DD/<id>/spec.json`. El plan de la
 ```
 
 - `end: false` = sin placa final (para videos en loop).
+- `hipotesis`: una línea con qué se prueba y por qué (se usa para aprender del ranking).
+- `cta`: `ml` (buscá MAREA en Mercado Libre), `web` o `comentario` (pide comentar una palabra = lead caliente).
 - `scenes[].at`: palabra del guion donde arranca la escena (primera aparición después de la escena anterior). La primera es `0`.
 - `bg`: `navy` (cambia de color en los reciclados), `dark`, `red`, `yellow`, `cover:<img>` (foto desenfocada), `photo:<img>` (foto nítida con viñeta). `crop: [x0,y0,x1,y1]` opcional.
 - Cada item puede tener `at` (palabra donde aparece), `until` (palabra donde se va) o `keep: true` (queda hasta el final).
