@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 engine/vault.py unlock
-        env: {STATE_KEY: ${{ secrets.STATE_KEY }}}
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python3 engine/metrics.py
