@@ -18,7 +18,7 @@
     "cap_y": 1590
    },
    "caption": "☀️ Le escribí a 3.000 negocios para venderles estas piletas… y pasó esto 😅\n\nBuscá MAREA en Mercado Libre o entrá a la web desde el link del perfil.\n#pileta #verano #emprendimiento #mamas #papas",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "08:30",
@@ -34,7 +34,7 @@
     "hook_icon": "📌"
    },
    "caption": "👀 ¿Cuál de las 4 te frenó? 😅\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #mamas #papas #banzai",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "09:30",
@@ -48,7 +48,7 @@
     "cap_y": 1590
    },
    "caption": "💦 Le escribí a 3.000 negocios para venderles estas piletas… y pasó esto 😅\n\nBuscá MAREA en Mercado Libre o entrá a la web desde el link del perfil.\n#pileta #verano #emprendimiento #mamas #papas",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "10:30",
@@ -68,7 +68,7 @@
     "hook_icon": "👀"
    },
    "caption": "👀 ¿Sabías qué significa Banzai? 🇯🇵 Contame si lo sabías.\n\nPiletas Banzai originales · Mercado Libre: buscá MAREA · Web: link en el perfil\n#banzai #datoscuriosos #pileta #verano",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "11:00",
@@ -84,7 +84,9 @@
     "hook_icon": "⏳"
    },
    "caption": "💦 Pausá y contame cuál te tocó 👇⏸️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #juego #mamas #papas",
-   "status": "pending"
+   "status": "posted",
+   "media_id": "18113064347190279",
+   "posted_at": "2026-12-01T12:09-03:00"
   },
   {
    "time": "12:00",
