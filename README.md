@@ -19,7 +19,7 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 |---|---|
 | `IG_TOKEN` | Token de un usuario del sistema del Business Manager con acceso a la cuenta de Instagram de Marea y permisos `instagram_basic`, `instagram_content_publish`, `pages_read_engagement`, `pages_show_list`, `instagram_manage_insights` |
 | `IG_USER_ID` | ID de la cuenta de Instagram (no el @) |
-| `ELEVEN_API_KEY` | ElevenLabs → Developers → API Keys |
+| `ELEVEN_API_KEY` | ElevenLabs → Developers → API Keys. Podés poner varias separadas por coma (una por cuenta): usa la primera que tenga créditos. En cada cuenta, agregá a Sofía (Argentino) a "Mis voces". |
 | `ELEVEN_VOICE_ID` | ElevenLabs → Voces → Sofía (Argentino) → Copiar ID de voz |
 | `STATE_KEY` | Cualquier contraseña larga inventada: encripta las métricas (el repo es público) |
 

@@ -33,12 +33,19 @@ def credits_left(key):
 
 def main(d):
     spec = json.load(open(os.path.join(d, 'spec.json')))
-    key = os.environ['ELEVEN_API_KEY']; vid = os.environ['ELEVEN_VOICE_ID']
-    text = spec['voice_text']
-    left = credits_left(key)
-    if left < len(text):
-        raise SystemExit(f'SIN_CREDITOS: quedan {left} y el guion necesita {len(text)}')
-    r = tts(text, vid, key)
+    # ELEVEN_API_KEY puede tener varias claves separadas por coma (una por cuenta): usa la primera con créditos
+    keys = [k.strip() for k in os.environ['ELEVEN_API_KEY'].replace('\n', ',').split(',') if k.strip()]
+    vid = os.environ['ELEVEN_VOICE_ID']; text = spec['voice_text']
+    r, fails = None, []
+    for i, key in enumerate(keys, 1):
+        try:
+            left = credits_left(key)
+            if left < len(text): fails.append(f'cuenta {i}: quedan {left}'); continue
+            r = tts(text, vid, key); print(f'voz con la cuenta {i} (quedaban {left})'); break
+        except Exception as e:
+            fails.append(f'cuenta {i}: {str(e)[:120]}')
+    if r is None:
+        raise SystemExit('SIN_CREDITOS: ' + '; '.join(fails))
     open(os.path.join(d, 'voice.mp3'), 'wb').write(base64.b64decode(r['audio_base64']))
     w = words_from_alignment(r.get('alignment') or r['normalized_alignment'])
     json.dump(w, open(os.path.join(d, 'words.json'), 'w'), ensure_ascii=False)
