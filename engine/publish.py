@@ -37,7 +37,12 @@ def main():
         print('nada para publicar'); json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1); return
     d = f'{ROOT}/library/{it["id"]}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
     out = f'{ROOT}/out/{it["id"]}_{it["time"].replace(":", "")}.mp4'
-    r = subprocess.run([sys.executable, f'{ROOT}/engine/render.py', f'{d}/spec.json', out, '--variant', json.dumps(it.get('variant', {}))], cwd=ROOT)
+    spec_path = f'{d}/spec.json'; V = it.get('variant', {})
+    if it.get('kind') == 'remix' and V.get('remix_style'):
+        spec_path = f'{d}/_remix_{it["time"].replace(":", "")}.json'
+        subprocess.run([sys.executable, f'{ROOT}/engine/remix.py', f'{d}/spec.json', spec_path, '--style', V['remix_style'], '--seed', str(V.get('remix_seed', 1))], check=True, cwd=ROOT)
+    r = subprocess.run([sys.executable, f'{ROOT}/engine/render.py', spec_path, out, '--variant', json.dumps(V)], cwd=ROOT)
+    if spec_path.endswith('.json') and '/_remix_' in spec_path and os.path.exists(spec_path): os.remove(spec_path)
     if r.returncode != 0:
         it['status'] = 'error'; it['error'] = 'render'
     elif os.environ.get('DRY_RUN') == '1' or not os.environ.get('IG_TOKEN'):

@@ -10,8 +10,8 @@ ART = dt.timezone(dt.timedelta(hours=-3))
 SLOTS = [f'{h:02d}:{m:02d}' for h in range(8, 23) for m in (0, 30)]           # 30 slots 08:00–22:30
 NEW_SLOTS = ['09:00', '11:00', '13:00', '16:00', '19:00', '21:00']
 TOTAL = int(os.environ.get('REELS_PER_DAY', 30))
-CAP_PER_SOURCE = int(os.environ.get('REMIX_CAP', 1))
-COOLDOWN_DAYS = int(os.environ.get('REMIX_COOLDOWN_DAYS', 5))   # días mínimos entre que un video se publica y su primer reciclado
+CAP_PER_SOURCE = int(os.environ.get('REMIX_CAP', 2))
+COOLDOWN_DAYS = int(os.environ.get('REMIX_COOLDOWN_DAYS', 2))   # días mínimos entre que un video se publica y su primer reciclado
 MAX_DUR = 31.0
 
 HOOKS = [('Mirá hasta el final', '👀'), ('Guardalo para el verano', '📌'), ('Mandáselo a alguien', '📲'),
@@ -59,7 +59,7 @@ def variant(rnd, d):
     h, ic = rnd.choice(HOOKS)
     vl = voice_len(d); sp = rnd.choice([1.0, 1.04, 1.08])
     if vl / sp > MAX_DUR: sp = round(min(1.15, vl / MAX_DUR + .01), 2)
-    v = {'palette': rnd.choice(['navy', 'teal', 'plum', 'night', 'navy']), 'cap_color': rnd.choice(['green', 'yellow', [0, 200, 255]]),
+    v = {'remix_style': rnd.choice(['animado', 'real', 'mixto']), 'remix_seed': rnd.randrange(10**6), 'palette': rnd.choice(['navy', 'teal', 'plum', 'night', 'navy']), 'cap_color': rnd.choice(['green', 'yellow', [0, 200, 255]]),
          'speed': sp, 'music_gain': rnd.choice([.1, .14, .18]), 'cap_y': rnd.choice([1540, 1560, 1590])}
     if h: v['hook_tag'] = h; v['hook_icon'] = ic
     return v
