@@ -42,6 +42,12 @@ def main():
         it['status'] = 'error'; it['error'] = 'render'
     elif os.environ.get('DRY_RUN') == '1' or not os.environ.get('IG_TOKEN'):
         it['status'] = 'rendered'; print('DRY RUN:', out)
+        if os.environ.get('IG_TOKEN'):
+            from ig import ig_user_id, quota
+            try:
+                tok = os.environ['IG_TOKEN']; print('TOKEN OK · cuenta IG', ig_user_id(tok), '· cupo', quota(token=tok))
+            except Exception as e:
+                print('TOKEN ERROR', e)
     else:
         from ig import publish_reel
         try:
