@@ -10,7 +10,7 @@ Publica solo ~30 reels por día en el Instagram de Marea: 6 nuevos (guiones de C
 | 05:00 | Genera las voces y arma la cola de 30 con horarios | `plan-diario` → `state/queue/<fecha>.json` |
 | 08:00–22:30 | Cada 30 min: arma el video y lo publica | `publicar-reel` |
 
-Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los videos con más vistas y cada video se recicla como máximo 3 veces por día (con pocos videos en la biblioteca salen menos de 30; sube solo a medida que crece).
+Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los videos con más vistas y cada video se recicla como máximo 1 vez por día y recién 5 días después de publicado (con pocos videos en la biblioteca salen menos de 30; sube solo a medida que crece).
 
 ## Configuración (una sola vez)
 En el repo: **Settings → Secrets and variables → Actions → New repository secret**:

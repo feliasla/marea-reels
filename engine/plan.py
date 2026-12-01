@@ -10,7 +10,7 @@ ART = dt.timezone(dt.timedelta(hours=-3))
 SLOTS = [f'{h:02d}:{m:02d}' for h in range(8, 23) for m in (0, 30)]           # 30 slots 08:00–22:30
 NEW_SLOTS = ['09:00', '11:00', '13:00', '16:00', '19:00', '21:00']
 TOTAL = int(os.environ.get('REELS_PER_DAY', 30))
-CAP_PER_SOURCE = int(os.environ.get('REMIX_CAP', 3))
+CAP_PER_SOURCE = int(os.environ.get('REMIX_CAP', 1))
 COOLDOWN_DAYS = int(os.environ.get('REMIX_COOLDOWN_DAYS', 5))   # días mínimos entre que un video se publica y su primer reciclado
 MAX_DUR = 31.0
 
