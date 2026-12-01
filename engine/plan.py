@@ -66,6 +66,19 @@ def variant(rnd, d):
 def main():
     date = sys.argv[1] if len(sys.argv) > 1 else today()
     qpath = f'{ROOT}/state/queue/{date}.json'
+    if os.path.exists(qpath) and '--add' in sys.argv:
+        # suma guiones nuevos que llegaron tarde: reemplaza reciclados pendientes en los horarios de nuevos que quedan
+        Q = J(qpath); have = {x['id'] for x in Q['items']}
+        new, alerts = ingest_new(date); new = [s for s in new if s not in have]
+        now = dt.datetime.now(ART).strftime('%H:%M')
+        slots = [s for s in NEW_SLOTS if s > now] + [x['time'] for x in Q['items'] if x['status'] == 'pending' and x['kind'] == 'remix' and x['time'] > now and x['time'] not in NEW_SLOTS]
+        for sid, slot in zip(new, slots):
+            spec = J(f'{ROOT}/library/{sid}/spec.json'); d = f'{ROOT}/library/{sid}'; sp = 1.0
+            if voice_len(d) > MAX_DUR: sp = round(min(1.15, voice_len(d) / MAX_DUR + .01), 2)
+            Q['items'] = [x for x in Q['items'] if not (x['time'] == slot and x['status'] == 'pending')]
+            Q['items'].append({'time': slot, 'id': sid, 'kind': 'new', 'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'})
+        Q['items'].sort(key=lambda x: x['time']); Q['alerts'] = Q.get('alerts', []) + alerts
+        json.dump(Q, open(qpath, 'w'), ensure_ascii=False, indent=1); print('agregados', new, alerts); return
     if os.path.exists(qpath) and '--force' not in sys.argv:
         print('ya hay plan para', date); return
     new, alerts = ingest_new(date)

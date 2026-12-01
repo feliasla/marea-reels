@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       force: {description: 'Rehacer el plan de hoy', default: '0'}
+      add: {description: 'Sumar guiones nuevos que llegaron tarde a la cola de hoy', default: '0'}
 concurrency: {group: marea-state, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -22,7 +23,11 @@ jobs:
       - env:
           ELEVEN_API_KEY: ${{ secrets.ELEVEN_API_KEY }}
           ELEVEN_VOICE_ID: ${{ secrets.ELEVEN_VOICE_ID }}
-        run: python engine/plan.py $([ "${{ github.event.inputs.force }}" = "1" ] && echo "$(TZ=America/Argentina/Buenos_Aires date +%F) --force")
+        run: |
+          D=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          if [ "${{ github.event.inputs.add }}" = "1" ]; then python engine/plan.py $D --add
+          elif [ "${{ github.event.inputs.force }}" = "1" ]; then python engine/plan.py $D --force
+          else python engine/plan.py; fi
       - run: |
           STATE_KEY="${{ secrets.STATE_KEY }}" python3 engine/vault.py lock
           git config user.name marea-bot && git config user.email bot@users.noreply.github.com
