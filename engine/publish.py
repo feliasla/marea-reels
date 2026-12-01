@@ -55,6 +55,8 @@ def main():
             it['posted_at'] = now().isoformat(timespec='minutes')
             up = f'{ROOT}/state/usage.json'; u = json.load(open(up)) if os.path.exists(up) else {}
             u[it['id']] = u.get(it['id'], 0) + 1; json.dump(u, open(up, 'w'), indent=1)
+            lp = f'{ROOT}/state/last_posted.json'; L = json.load(open(lp)) if os.path.exists(lp) else {}
+            L[it['id']] = now().date().isoformat(); json.dump(L, open(lp, 'w'), indent=1)
         except Exception as e:
             it['status'] = 'error' if it['status'] == 'retry' else 'retry'; it['error'] = str(e)[:400]; print('ERROR', e)
     json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)

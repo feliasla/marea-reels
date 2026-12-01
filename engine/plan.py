@@ -11,6 +11,7 @@ SLOTS = [f'{h:02d}:{m:02d}' for h in range(8, 23) for m in (0, 30)]           # 
 NEW_SLOTS = ['09:00', '11:00', '13:00', '16:00', '19:00', '21:00']
 TOTAL = int(os.environ.get('REELS_PER_DAY', 30))
 CAP_PER_SOURCE = int(os.environ.get('REMIX_CAP', 3))
+COOLDOWN_DAYS = int(os.environ.get('REMIX_COOLDOWN_DAYS', 5))   # días mínimos entre que un video se publica y su primer reciclado
 MAX_DUR = 31.0
 
 HOOKS = [('Mirá hasta el final', '👀'), ('Guardalo para el verano', '📌'), ('Mandáselo a alguien', '📲'),
@@ -84,7 +85,10 @@ def main():
     new, alerts = ingest_new(date)
     metrics = J(f'{ROOT}/state/metrics.json', {}); usage = J(f'{ROOT}/state/usage.json', {})
     lib = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob(f'{ROOT}/library/*/spec.json') if os.path.exists(os.path.join(os.path.dirname(p), 'voice.mp3')))
-    olds = [s for s in lib if s not in new]
+    last = J(f'{ROOT}/state/last_posted.json', {})
+    cutoff = (dt.date.fromisoformat(date) - dt.timedelta(days=COOLDOWN_DAYS)).isoformat()
+    olds = [s for s in lib if s not in new and last.get(s, '0000') <= cutoff]
+    print('en espera (publicados hace menos de', COOLDOWN_DAYS, 'días):', [s for s in lib if s not in new and s not in olds])
     rnd = random.Random(date)
     q = []
     for sid, slot in zip(new, NEW_SLOTS):

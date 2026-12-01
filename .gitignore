@@ -4,3 +4,4 @@ __pycache__/
 state/*.json
 !state/queue/
 !state/ranking.json
+!state/last_posted.json
