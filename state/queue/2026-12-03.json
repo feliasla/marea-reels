@@ -16,7 +16,7 @@
     "cap_y": 1560
    },
    "caption": "☀️ ¿Cuál de las 4 te frenó? 😅\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #mamas #papas #banzai",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "09:00",
@@ -38,7 +38,8 @@
     "hook_icon": "☀️"
    },
    "caption": "Hacé la cuenta con tu hijo y contame cuántos te dieron ☀️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#mamas #papas #verano #infancia #pileta",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://graph.facebook.com/v25.0/me/accounts: {\"error\":{\"message\":\"API access blocked.\",\"type\":\"OAuthException\",\"code\":200,\"error_subcode\":5258005,\"fbtrace_id\":\"AIG1MKq_NNAHjKE4-bgNcTW\"}}"
   },
   {
    "time": "10:30",
