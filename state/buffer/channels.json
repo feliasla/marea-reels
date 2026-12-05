@@ -1,0 +1,23 @@
+{
+ "tiktok": {
+  "id": "6b1349868541f09ecb4beb6f",
+  "name": "mareaarg_",
+  "displayName": "mareaarg_",
+  "service": "tiktok",
+  "type": "account",
+  "isQueuePaused": false,
+  "isDisconnected": false,
+  "externalLink": "https://tiktok.com/@mareaarg_"
+ },
+ "org": "6b134762970f3852eada3623",
+ "youtube": {
+  "id": "6b1347af8541f09ecb4bb284",
+  "name": "Marea",
+  "displayName": "Marea",
+  "service": "youtube",
+  "type": "channel",
+  "isQueuePaused": false,
+  "isDisconnected": false,
+  "externalLink": "https://www.youtube.com/channel/UCaTx9ADgBVee29YvDmugQEw"
+ }
+}

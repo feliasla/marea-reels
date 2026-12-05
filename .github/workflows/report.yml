@@ -1,0 +1,40 @@
+name: reporte-viernes
+# Métricas de Buffer (TikTok, Shorts) y Meta (Instagram) cruzadas con ventas de Mercado Libre y la web.
+on:
+  schedule:
+    - cron: '40 11 * * 5'   # viernes 08:40 hora Argentina (después de las métricas de las 04:00)
+  workflow_dispatch:
+    inputs:
+      end: {description: 'Día del reporte AAAA-MM-DD (cubre los 7 días anteriores). Vacío = hoy', default: ''}
+concurrency: {group: marea-report, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  reporte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 engine/vault.py unlock
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+      - env:
+          REPORT_END: ${{ github.event.inputs.end }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_REFRESH_TOKEN: ${{ secrets.ML_REFRESH_TOKEN }}
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_TOKEN: ${{ secrets.SHOPIFY_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPORT_EMAIL_USER: ${{ secrets.REPORT_EMAIL_USER }}
+          REPORT_EMAIL_PASS: ${{ secrets.REPORT_EMAIL_PASS }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        # el reporte con ventas NO va al log del workflow (el repo es público): solo un resumen sin montos
+        run: python3 engine/report.py > /tmp/reporte.txt 2>&1; s=$?; grep -E '^(enviado|no se pudo|Traceback|  File|[A-Za-z]+Error)' /tmp/reporte.txt; exit $s
+      - name: guardar (encriptado)
+        if: always()
+        run: |
+          STATE_KEY="${{ secrets.STATE_KEY }}" python3 engine/vault.py lock
+          git config user.name marea-bot && git config user.email bot@users.noreply.github.com
+          git add state reports && (git diff --cached --quiet || (git commit -qm "reporte $(date -u +%F)" && git pull -q --rebase && git push -q))

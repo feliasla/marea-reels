@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-06-5",
+ "title": "Los Reyes llegan en enero",
+ "rol": "conversion",
+ "cta": "ml",
+ "guion": "Lote 1 #8",
+ "valid_until": "2027-01-05",
+ "hipotesis": "Segunda ventana de regalo (Reyes) con el verano ya en marcha.",
+ "voice_text": "Los Reyes Magos llegan en enero. Y en enero, ¿qué hace todo el mundo? Busca una pileta. Este año los Reyes pueden dejar algo que no se queda en el zapato: una pileta inflable con tobogán, para estrenar en pleno verano. Jirafa, Ballena, Parque, Rip Curve o Soak N Splash. Y si los Reyes vienen con poco tiempo, con Flex de Mercado Libre puede llegar en el día. Buscá Marea en Mercado Libre.",
+ "post": [
+  "Los Reyes llegan en enero… y la pileta también 👑☀️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#reyesmagos #regalo #pileta #verano"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "👑",
+     "y": 380,
+     "size": 200,
+     "bounce": true
+    },
+    {
+     "type": "text",
+     "text": "Los Reyes",
+     "y": 600,
+     "size": 120,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "llegan en enero",
+     "y": 750,
+     "size": 90,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "at": "¿qué",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "en enero todos",
+     "y": 500,
+     "size": 90,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BUSCAN PILETA",
+     "y": 660,
+     "size": 110,
+     "color": "navy",
+     "box": true,
+     "at": "Busca"
+    }
+   ]
+  },
+  {
+   "at": "zapato:",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "👞",
+     "y": 600,
+     "size": 220
+    },
+    {
+     "type": "stamp",
+     "text": "NO ENTRA",
+     "y": 600,
+     "size": 110,
+     "color": "red",
+     "at": "zapato:"
+    },
+    {
+     "type": "text",
+     "text": "para pleno verano",
+     "y": 1000,
+     "size": 80,
+     "color": "yellow",
+     "at": "pleno"
+    }
+   ]
+  },
+  {
+   "at": "Jirafa,",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "slot",
+     "imgs": [
+      "jir.png",
+      "bal.png",
+      "par_front.png",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Ballena",
+      "Parque",
+      "Soak N Splash"
+     ],
+     "y": 820
+    }
+   ]
+  },
+  {
+   "at": "poco",
+   "bg": "cover:rip_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Flex · Mercado Libre",
+     "y": 330,
+     "size": 58,
+     "icon": "🛵",
+     "fg": "navy",
+     "bg": "ml"
+    },
+    {
+     "type": "text",
+     "text": "puede llegar",
+     "y": 760,
+     "size": 100,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EN EL DÍA",
+     "y": 910,
+     "size": 110,
+     "color": "navy",
+     "box": true,
+     "at": "día"
+    }
+   ]
+  },
+  {
+   "at": "Buscá",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 800
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ }
+}

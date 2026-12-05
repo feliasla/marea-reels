@@ -1,6 +1,6 @@
 # Marea · Reels automáticos
 
-Publica solo ~30 reels por día en el Instagram de Marea: 6 nuevos (guiones de Claude, voz de ElevenLabs) + reciclados (versiones nuevas de videos anteriores: otro color, otro ritmo, otro gancho y otro texto).
+Instagram (directo) + TikTok y YouTube Shorts (por Buffer) + reporte de los viernes. Publica solo ~30 reels por día en el Instagram de Marea: 6 nuevos (guiones de Claude, voz de ElevenLabs) + reciclados (versiones nuevas de videos anteriores: otro color, otro ritmo, otro gancho y otro texto).
 
 ## Qué pasa cada día (hora Argentina)
 | hora | qué | archivo |
@@ -12,6 +12,24 @@ Publica solo ~30 reels por día en el Instagram de Marea: 6 nuevos (guiones de C
 
 Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los videos con más vistas y cada video se recicla como máximo 1 vez por día y recién 5 días después de publicado (con pocos videos en la biblioteca salen menos de 30; sube solo a medida que crece).
 
+## TikTok y YouTube Shorts (por Buffer)
+`buffer-tiktok-shorts` corre a las 06:10, 13:10 y 19:40 y completa la cola de cada canal hasta **10 posts programados** (`engine/buffer_feed.py`).
+- Topes por día: TikTok 5 (10:00 · 12:30 · 15:00 · 18:30 · 21:00), YouTube Shorts 3 (lo que permite Buffer: 12:30 · 17:30 · 20:30). Desde enero, 2 por día.
+- Qué sale: reparte por rol (alcance / confianza / conversión, 30/30/40 en diciembre). Primero los videos que nunca salieron en ese canal; después reciclados (otro gancho, color y ritmo) de los que mejor rinden, con 4 días de espacio. El mismo video sin cambios no vuelve al canal antes de 14 días.
+- Texto: el del guion, y siempre **Mercado Libre primero** ("Buscá MAREA en Mercado Libre…"), la web como segunda opción. Shorts lleva título propio.
+- Se marcan como contenido hecho con IA (la voz es sintética). Para no marcarlo: variable `BUFFER_AI_LABEL=0`.
+- Registro de lo programado: `state/buffer/log.json`. Errores: `state/buffer/alerts.json`.
+- Probar sin programar: Actions → buffer-tiktok-shorts → Run workflow → `dry_run = 1`.
+
+## Reporte de los viernes
+`reporte-viernes` corre los viernes 08:40 y cubre viernes a jueves (`engine/report.py`): ventas de Mercado Libre y la web por día y producto, métricas de Instagram (Meta) y de TikTok/Shorts (Buffer), y el cruce: qué videos mostraron cada producto antes de cada venta. Clasifica cada video en ganador / neutro / flojo y propone qué pautar, repetir y cortar.
+- Llega por Telegram y/o mail (secretos abajo). En el repo queda **encriptado** en `reports/<fecha>.md.enc` (el repo es público). Para leerlo en tu compu: `STATE_KEY=... python3 engine/vault.py unlock` y abrir `reports/<fecha>.md`.
+- Sin los secretos de ventas, el reporte sale igual y dice qué falta: no inventa números.
+- `state/ranking_semana.json` (sin números) sirve para escribir el próximo lote de guiones.
+
+## Guiones nuevos
+Van en `specs/<fecha>/<id>/spec.json` (ver `SPEC.md`). El lote 1 de Navidad/Año Nuevo/Reyes está en `content/lote1_specs.py`; los guiones que necesitan clips reales o datos de ML están en `content/EDITOR.md`.
+
 ## Configuración (una sola vez)
 En el repo: **Settings → Secrets and variables → Actions → New repository secret**:
 
@@ -22,6 +40,12 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 | `ELEVEN_API_KEY` | ElevenLabs → Developers → API Keys. Podés poner varias separadas por coma (una por cuenta): usa la primera que tenga créditos. En cada cuenta, agregá a Sofía (Argentino) a "Mis voces". |
 | `ELEVEN_VOICE_ID` | ElevenLabs → Voces → Sofía (Argentino) → Copiar ID de voz |
 | `STATE_KEY` | Cualquier contraseña larga inventada: encripta las métricas (el repo es público) |
+| `BUFFER_API_KEY` | Buffer → Settings → API → clave personal con permisos de assets (lectura y escritura) |
+| `ML_CLIENT_ID`, `ML_CLIENT_SECRET` | Mercado Libre Developers → tu aplicación |
+| `ML_REFRESH_TOKEN` | El refresh token de la autorización de tu cuenta vendedora (una sola vez: después se renueva solo, encriptado en el repo) |
+| `SHOPIFY_STORE`, `SHOPIFY_TOKEN` | `tutienda.myshopify.com` y un token de Admin API con `read_orders` (app personalizada) |
+| `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Opcional: para recibir el reporte por Telegram |
+| `REPORT_EMAIL_USER`, `REPORT_EMAIL_PASS`, `REPORT_EMAIL_TO` | Opcional: Gmail + contraseña de aplicación, para recibirlo por mail |
 
 Cuando una cuenta de ElevenLabs se queda sin créditos: cambiar `ELEVEN_API_KEY` (y `ELEVEN_VOICE_ID` si la voz tiene otro ID en esa cuenta). Mientras tanto siguen saliendo los reciclados; el aviso queda en `alerts` de la cola del día.
 

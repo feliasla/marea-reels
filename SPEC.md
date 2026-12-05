@@ -19,6 +19,9 @@ Cada video nuevo es una carpeta `specs/AAAA-MM-DD/<id>/spec.json`. El plan de la
 - `end: false` = sin placa final (para videos en loop).
 - `hipotesis`: una línea con qué se prueba y por qué (se usa para aprender del ranking).
 - `cta`: `ml` (buscá MAREA en Mercado Libre), `web` o `comentario` (pide comentar una palabra = lead caliente).
+- `rol`: `alcance`, `confianza` o `conversion` (rol en el funnel; TikTok/Shorts reparten la cola por rol: 30/30/40 en diciembre, 50/30/20 desde enero).
+- `valid_from` / `valid_until`: `AAAA-MM-DD`. Fuera de esas fechas no se programa en TikTok/Shorts (ej.: Navidad hasta el 24, Reyes hasta el 5/1).
+- `post_tiktok`, `post_youtube`, `yt_title`: textos propios por plataforma (opcionales; si no están, se arman del primer `post` con Mercado Libre primero).
 - `scenes[].at`: palabra del guion donde arranca la escena (primera aparición después de la escena anterior). La primera es `0`.
 - `bg`: `navy` (cambia de color en los reciclados), `dark`, `red`, `yellow`, `cover:<img>` (foto desenfocada), `photo:<img>` (foto nítida con viñeta). `crop: [x0,y0,x1,y1]` opcional.
 - Cada item puede tener `at` (palabra donde aparece), `until` (palabra donde se va) o `keep: true` (queda hasta el final).

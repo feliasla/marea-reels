@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-05-6",
+ "title": "Regalo a último momento",
+ "rol": "conversion",
+ "cta": "ml",
+ "guion": "Lote 1 #20 (adaptado a Flex)",
+ "valid_until": "2026-12-24",
+ "hipotesis": "Urgencia real (envío Flex en el día) en vez de escasez falsa.",
+ "voice_text": "¿Todavía no compraste el regalo de Navidad? Tranqui, no sos el único. Tengo una solución que no es un par de medias. Si vivís en zona Flex de Mercado Libre, la pileta te llega el mismo día que la comprás. Hoy la pedís, hoy la tenés. Y el veinticuatro a la noche, cuando todos abren regalos, los chicos ya saben qué van a hacer el veinticinco. Buscá Marea en Mercado Libre y fijate si te llega hoy.",
+ "post": [
+  "¿Sin regalo todavía? Con Flex te llega en el día 🛵🎁\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#regalo #navidad #ultimomomento #mercadolibre #pileta"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Todavía",
+     "y": 400,
+     "size": 100,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIN REGALO?",
+     "y": 560,
+     "size": 120,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "emoji",
+     "char": "😱",
+     "y": 900,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "at": "Tranqui,",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "tranqui",
+     "y": 520,
+     "size": 120,
+     "color": "yellow"
+    },
+    {
+     "type": "pill",
+     "text": "no sos el único",
+     "y": 720,
+     "size": 56,
+     "at": "único"
+    }
+   ]
+  },
+  {
+   "at": "solución",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "🧦",
+     "y": 600,
+     "size": 220
+    },
+    {
+     "type": "stamp",
+     "text": "NO",
+     "y": 600,
+     "size": 150,
+     "color": "red",
+     "at": "medias"
+    },
+    {
+     "type": "text",
+     "text": "no son medias",
+     "y": 900,
+     "size": 90,
+     "color": "white",
+     "at": "medias"
+    }
+   ]
+  },
+  {
+   "at": "Flex",
+   "bg": "cover:rip_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "zona Flex · Mercado Libre",
+     "y": 330,
+     "size": 54,
+     "icon": "🛵",
+     "fg": "navy",
+     "bg": "ml"
+    },
+    {
+     "type": "text",
+     "text": "te llega",
+     "y": 700,
+     "size": 110,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL MISMO DÍA",
+     "y": 860,
+     "size": 110,
+     "color": "navy",
+     "box": true,
+     "at": "mismo"
+    }
+   ]
+  },
+  {
+   "at": "Hoy",
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "hoy la pedís",
+     "y": 360,
+     "size": 90,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "hoy la tenés",
+     "y": 500,
+     "size": 90,
+     "color": "white",
+     "at": "tenés"
+    }
+   ]
+  },
+  {
+   "at": "veinticuatro",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "🎄",
+     "y": 520,
+     "size": 200,
+     "bounce": true
+    },
+    {
+     "type": "text",
+     "text": "el 25 ya saben",
+     "y": 820,
+     "size": 90,
+     "color": "yellow",
+     "at": "veinticinco"
+    },
+    {
+     "type": "text",
+     "text": "qué hacer",
+     "y": 950,
+     "size": 90,
+     "color": "white",
+     "at": "hacer"
+    }
+   ]
+  },
+  {
+   "at": "Buscá",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 700
+    },
+    {
+     "type": "pill",
+     "text": "fijate si te llega hoy",
+     "y": 1150,
+     "size": 56,
+     "icon": "📍",
+     "bg": "red",
+     "fg": "white",
+     "at": "hoy"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ }
+}

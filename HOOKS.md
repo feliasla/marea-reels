@@ -9,3 +9,5 @@
 - 29/11: 36° en AMBA: lo que dice Pediatría · Dejá de ponerle cloro · El error del protector solar · Golpe de calor: 5 señales · ¿Está tibia por el pis? · Pileta tibia vs mar helado
 - 30/11 mañana: No está pinchada: es física · 500 litros = media tonelada · Se quemó con 23 grados · En el agua también te quemás · Esta pileta te está mintiendo · ¿Por qué se arrugan los dedos?
 - 30/11 tarde: Le escribí a 3.000 negocios · No compres una Banzai si… · Pausá el video · ¿Qué significa Banzai? · Hacé esta cuenta con tu hijo · Dos verdades y una mentira
+- 5/12: POV: Navidad con 35 grados · Cinco minutitos más · ¿Comprar una pileta por internet? · ¿Es una Banzai original? · El regalo que se usa todo el verano · ¿Todavía sin regalo? (Flex)
+- 6/12: Papá inflando la pileta · Los veranos de cuando éramos chicos · Mamás y papás, esto es para ustedes · Este tobogán dobla · Los Reyes llegan en enero · Tres preguntas y te digo cuál

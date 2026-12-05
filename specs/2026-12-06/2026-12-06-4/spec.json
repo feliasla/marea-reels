@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-06-4",
+ "title": "Este tobogán dobla",
+ "rol": "confianza",
+ "cta": "ml",
+ "guion": "Matriz: producto Rip Curve",
+ "hipotesis": "Video de un solo producto (Rip Curve) para ver si el foco en uno convierte mejor.",
+ "voice_text": "Este tobogán no es como los demás: dobla. Se llama Rip Curve. Los chicos se tiran de panza, toman la curva y terminan en el agua. ¿Por qué con curva? Porque una bajada recta se termina enseguida, y la curva la hace más larga y más divertida. Es una Banzai original, y la tenemos en Mercado Libre. Si tu hijo es de los que se tiran de cabeza a todo, es esta. Buscá Marea en Mercado Libre.",
+ "post": [
+  "El tobogán que dobla 🌀 Rip Curve de Banzai\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#banzai #tobogan #pileta #verano"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "cover:rip_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Este tobogán",
+     "y": 400,
+     "size": 110,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DOBLA",
+     "y": 560,
+     "size": 150,
+     "color": "navy",
+     "box": true,
+     "at": "dobla"
+    },
+    {
+     "type": "emoji",
+     "char": "🌀",
+     "y": 900,
+     "size": 220,
+     "bounce": true,
+     "at": "dobla"
+    }
+   ]
+  },
+  {
+   "at": "Rip",
+   "bg": "photo:rip_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Rip Curve",
+     "y": 330,
+     "size": 70,
+     "icon": "🌊"
+    }
+   ]
+  },
+  {
+   "at": "panza,",
+   "bg": "photo:rip_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "de panza",
+     "y": 1320,
+     "size": 100,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "pill",
+     "text": "curva",
+     "y": 330,
+     "size": 64,
+     "icon": "↪️",
+     "at": "curva"
+    }
+   ]
+  },
+  {
+   "at": "¿Por",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿por qué curva?",
+     "y": 420,
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "recta = corta",
+     "y": 700,
+     "size": 90,
+     "color": "white",
+     "at": "recta"
+    },
+    {
+     "type": "text",
+     "text": "curva = más larga",
+     "y": 860,
+     "size": 90,
+     "color": "yellow",
+     "at": "larga"
+    }
+   ]
+  },
+  {
+   "at": "Banzai",
+   "bg": "cover:rip_box.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "rip_box.jpg",
+     "h": 760,
+     "cy": 860,
+     "from": "zoom"
+    },
+    {
+     "type": "text",
+     "text": "Banzai original",
+     "y": 300,
+     "size": 90,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "at": "cabeza",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿se tira a todo?",
+     "y": 400,
+     "size": 96,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "es esta",
+     "y": 540,
+     "size": 110,
+     "color": "white",
+     "at": "esta"
+    },
+    {
+     "type": "mlweb",
+     "y": 1000
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ }
+}
