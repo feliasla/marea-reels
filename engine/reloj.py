@@ -36,6 +36,16 @@ def ultima_corrida(wf):
     return dt.datetime.fromisoformat(runs[0]['createdAt'].replace('Z', '+00:00'))
 
 
+FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes')   # grupo marea-state
+
+
+def fila_ocupada():
+    """¿Hay algún workflow del grupo marea-state corriendo o esperando? GitHub deja UN solo run en espera por
+    grupo y cancela el anterior si llega otro: por eso el reloj los manda de a uno."""
+    runs = json.loads(gh('run', 'list', '--limit', '20', '--json', 'workflowName,status') or '[]')
+    return next((r['workflowName'] for r in runs if r['workflowName'] in FILA and r['status'] != 'completed'), None)
+
+
 def disparar(wf, motivo):
     if DRY: print('[dry]', wf, motivo, flush=True); return
     gh('workflow', 'run', wf, '--ref', os.environ.get('RELOJ_REF', 'main'))
@@ -44,24 +54,30 @@ def disparar(wf, motivo):
 
 def main():
     fin = time.time() + 60 * int(os.environ.get('RELOJ_MINUTOS', 350))
-    hechos = set()
+    hechos = set(); esperando = None
     while time.time() < fin:
         now = dt.datetime.now(ART)
+        pendientes = []
         for day in (now.date() - dt.timedelta(days=1), now.date()):
             for wf, hm, win in agenda(day):
                 h, m = map(int, hm.split(':'))
                 due = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=ART)
-                key = (wf, due.isoformat())
-                if key in hechos or not (due <= now < due + dt.timedelta(minutes=win)): continue
-                hechos.add(key)
-                try:
-                    last = ultima_corrida(wf)
-                    if last and last.astimezone(ART) >= due - dt.timedelta(minutes=5):
-                        print(now.strftime('%H:%M:%S'), 'ya corrió', wf, 'a las', last.astimezone(ART).strftime('%H:%M'), flush=True); continue
-                    disparar(wf, f'(tocaba {hm})')
-                except Exception as e:
-                    hechos.discard(key)   # reintenta en la próxima vuelta mientras siga dentro de la ventana
-                    print(now.strftime('%H:%M:%S'), 'ERROR', wf, e, flush=True)
+                if (wf, due.isoformat()) not in hechos and due <= now < due + dt.timedelta(minutes=win):
+                    pendientes.append((due, wf, hm))
+        # de a uno: el que tocaba antes primero (a igual hora, el orden de la agenda: métricas, plan, buffer, publicar)
+        for due, wf, hm in sorted(pendientes, key=lambda x: x[0])[:1]:
+            key = (wf, due.isoformat())
+            try:
+                last = ultima_corrida(wf)
+                if last and last.astimezone(ART) >= due - dt.timedelta(minutes=5):
+                    hechos.add(key); print(now.strftime('%H:%M:%S'), 'ya corrió', wf, 'a las', last.astimezone(ART).strftime('%H:%M'), flush=True); continue
+                ocupado = fila_ocupada()
+                if ocupado:
+                    if esperando != (key, ocupado): print(now.strftime('%H:%M:%S'), 'espera', wf, f'({ocupado} en curso)', flush=True)
+                    esperando = (key, ocupado); continue
+                disparar(wf, f'(tocaba {hm})'); hechos.add(key); esperando = None
+            except Exception as e:
+                print(now.strftime('%H:%M:%S'), 'ERROR', wf, e, flush=True)   # reintenta en la próxima vuelta
         time.sleep(20)
     print('fin del turno', flush=True)
 

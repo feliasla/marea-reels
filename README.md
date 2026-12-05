@@ -23,6 +23,8 @@ El cron de GitHub se atrasa o no corre (el 5/12 no corrieron ni el plan ni Buffe
 | 08:01 a 22:31, cada 30 min | publicar-reel |
 | viernes 08:40 | reporte-viernes |
 
+- **De a uno:** todos los workflows que escriben `state/` están en el mismo grupo de concurrencia (`marea-state`). GitHub deja un solo run en espera por grupo, así que el reloj no dispara mientras otro esté corriendo o en cola: espera y lo manda apenas se libera.
+- **Guardado sin choques** (`engine/guardar.py`): cada workflow trae lo último de main, aplica encima solo lo que cambió él y pushea. Si otro guardó en el medio, reintenta (hasta 6 veces). `vault.py` vuelve a cifrar solo los archivos que cambiaron, así los `.enc` que nadie tocó no generan conflictos.
 - Cada turno del reloj dura ~5 h 50 min y al terminar se relanza solo. Si la cadena se corta, la revive su cron de respaldo (cada hora). Antes de disparar mira la última corrida: no duplica.
 - **Para arrancarlo (una vez):** Actions → reloj → Run workflow.
 - Respaldo externo opcional (recomendado): un cron en [cron-job.org](https://cron-job.org) cada hora que haga `POST https://api.github.com/repos/feliasla/marea-reels/actions/workflows/reloj.yml/dispatches` con el cuerpo `{"ref":"main"}` y los encabezados `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`. El token: GitHub → Settings → Developer settings → Fine-grained token, solo este repo, permiso **Actions: Read and write**. Si el reloj ya está corriendo, el pedido queda en espera y no duplica nada.

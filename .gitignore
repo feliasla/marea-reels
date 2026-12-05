@@ -9,3 +9,4 @@ _*.json
 # privados en claro (se suben solo encriptados, ver engine/vault.py)
 state/buffer/metrics.json
 reports/*.md
+.vault_base.json

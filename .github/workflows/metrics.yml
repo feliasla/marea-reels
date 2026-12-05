@@ -2,7 +2,7 @@ name: metricas
 on:
   # lo dispara el workflow `reloj` por API (workflow_dispatch) a su hora: el cron de GitHub no era confiable
   workflow_dispatch:
-concurrency: {group: marea-state, cancel-in-progress: false}
+concurrency: {group: marea-state, cancel-in-progress: false}   # todos los que escriben state/ van en fila
 permissions: {contents: write}
 jobs:
   metricas:
@@ -10,13 +10,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}   # lo último de main, no el commit del momento del disparo
       - run: python3 engine/vault.py unlock
         env:
           STATE_KEY: ${{ secrets.STATE_KEY }}
       - env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python3 engine/metrics.py
-      - run: |
-          STATE_KEY="${{ secrets.STATE_KEY }}" python3 engine/vault.py lock
-          git config user.name marea-bot && git config user.email bot@users.noreply.github.com
-          git add state && (git diff --cached --quiet || (git commit -qm "metricas $(date -u +%F)" && git pull -q --rebase && git push -q))
+      - name: guardar estado (con reintentos)
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python3 engine/guardar.py "metricas $(date -u +%F)" state
