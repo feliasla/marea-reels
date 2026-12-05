@@ -69,7 +69,7 @@
     "hook_icon": "👀"
    },
    "caption": "🔥 Le escribí a 3.000 negocios para venderles estas piletas… y pasó esto 😅\n\nBuscá MAREA en Mercado Libre o entrá a la web desde el link del perfil.\n#pileta #verano #emprendimiento #mamas #papas",
-   "status": "retry",
+   "status": "skipped",
    "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18129987349920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
@@ -92,7 +92,8 @@
     "hook_icon": "📌"
    },
    "caption": "💦 Pausá y contame cuál te tocó 👇⏸️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #juego #mamas #papas",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18129992653920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "15:30",
