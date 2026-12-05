@@ -12,8 +12,24 @@ Instagram (directo) + TikTok y YouTube Shorts (por Buffer) + reporte de los vier
 
 Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los videos con más vistas y cada video se recicla como máximo 1 vez por día y recién 5 días después de publicado (con pocos videos en la biblioteca salen menos de 30; sube solo a medida que crece).
 
+## Quién dispara todo: el reloj
+El cron de GitHub se atrasa o no corre (el 5/12 no corrieron ni el plan ni Buffer). Por eso ningún workflow tiene cron: los dispara **`reloj`** por API (`workflow_dispatch`) a su hora (`engine/reloj.py`):
+
+| hora (Argentina) | workflow |
+|---|---|
+| 04:00 | metricas |
+| 05:00 | plan-diario (si no corrió, lo recupera hasta las 22:00) |
+| 06:10 · 13:10 · 19:40 | buffer-tiktok-shorts |
+| 08:01 a 22:31, cada 30 min | publicar-reel |
+| viernes 08:40 | reporte-viernes |
+
+- Cada turno del reloj dura ~5 h 50 min y al terminar se relanza solo. Si la cadena se corta, la revive su cron de respaldo (cada hora). Antes de disparar mira la última corrida: no duplica.
+- **Para arrancarlo (una vez):** Actions → reloj → Run workflow.
+- Respaldo externo opcional (recomendado): un cron en [cron-job.org](https://cron-job.org) cada hora que haga `POST https://api.github.com/repos/feliasla/marea-reels/actions/workflows/reloj.yml/dispatches` con el cuerpo `{"ref":"main"}` y los encabezados `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`. El token: GitHub → Settings → Developer settings → Fine-grained token, solo este repo, permiso **Actions: Read and write**. Si el reloj ya está corriendo, el pedido queda en espera y no duplica nada.
+- Pausar todo: Actions → reloj → ⋯ → Disable workflow (y cancelar el turno en curso).
+
 ## TikTok y YouTube Shorts (por Buffer)
-`buffer-tiktok-shorts` corre a las 06:10, 13:10 y 19:40 y completa la cola de cada canal hasta **10 posts programados** (`engine/buffer_feed.py`).
+`buffer-tiktok-shorts` corre a las 06:10, 13:10 y 19:40 (lo dispara el reloj) y completa la cola de cada canal hasta **10 posts programados** (`engine/buffer_feed.py`).
 - Topes por día: TikTok 5 (10:00 · 12:30 · 15:00 · 18:30 · 21:00), YouTube Shorts 3 (lo que permite Buffer: 12:30 · 17:30 · 20:30). Desde enero, 2 por día.
 - Qué sale: reparte por rol (alcance / confianza / conversión, 30/30/40 en diciembre). Primero los videos que nunca salieron en ese canal; después reciclados (otro gancho, color y ritmo) de los que mejor rinden, con 4 días de espacio. El mismo video sin cambios no vuelve al canal antes de 14 días.
 - Texto: el del guion, y siempre **Mercado Libre primero** ("Buscá MAREA en Mercado Libre…"), la web como segunda opción. Shorts lleva título propio.
@@ -22,7 +38,7 @@ Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los vi
 - Probar sin programar: Actions → buffer-tiktok-shorts → Run workflow → `dry_run = 1`.
 
 ## Reporte de los viernes
-`reporte-viernes` corre los viernes 08:40 y cubre viernes a jueves (`engine/report.py`): ventas de Mercado Libre y la web por día y producto, métricas de Instagram (Meta) y de TikTok/Shorts (Buffer), y el cruce: qué videos mostraron cada producto antes de cada venta. Clasifica cada video en ganador / neutro / flojo y propone qué pautar, repetir y cortar.
+`reporte-viernes` corre los viernes 08:40 (lo dispara el reloj; si ya salió, no se repite) y cubre viernes a jueves (`engine/report.py`): ventas de Mercado Libre y la web por día y producto, métricas de Instagram (Meta) y de TikTok/Shorts (Buffer), y el cruce: qué videos mostraron cada producto antes de cada venta. Clasifica cada video en ganador / neutro / flojo y propone qué pautar, repetir y cortar.
 - Llega por Telegram y/o mail (secretos abajo). En el repo queda **encriptado** en `reports/<fecha>.md.enc` (el repo es público). Para leerlo en tu compu: `STATE_KEY=... python3 engine/vault.py unlock` y abrir `reports/<fecha>.md`.
 - Sin los secretos de ventas, el reporte sale igual y dice qué falta: no inventa números.
 - `state/ranking_semana.json` (sin números) sirve para escribir el próximo lote de guiones.
@@ -53,4 +69,4 @@ Cuando una cuenta de ElevenLabs se queda sin créditos: cambiar `ELEVEN_API_KEY`
 Actions → **publicar-reel** → Run workflow → `dry_run = 1`: arma el próximo video y lo deja para descargar en la ejecución.
 
 ## Pausar todo
-Actions → cada workflow → **⋯ → Disable workflow**.
+Actions → **reloj** → **⋯ → Disable workflow** y cancelá el turno que esté corriendo: sin reloj no se dispara nada.

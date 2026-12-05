@@ -1,0 +1,29 @@
+name: reloj
+# Disparador confiable: dispara por API (workflow_dispatch) metricas, plan-diario, publicar-reel,
+# buffer-tiktok-shorts y reporte-viernes a su hora (engine/reloj.py). Cada turno dura ~5 h 50 min y al final
+# se relanza solo. El cron de cada hora es solo de respaldo: si la cadena se corta, la revive
+# (con el grupo de concurrencia, un turno nuevo espera a que termine el que está corriendo).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+concurrency: {group: reloj, cancel-in-progress: false}
+permissions: {actions: write, contents: read}
+jobs:
+  turno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: engine/reloj.py, sparse-checkout-cone-mode: false}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELOJ_REF: ${{ github.event.repository.default_branch }}
+        run: python3 engine/reloj.py
+      - name: relanzar el próximo turno
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run reloj.yml --ref "${{ github.event.repository.default_branch }}" || echo "no se pudo relanzar; lo revive el cron de respaldo"

@@ -1,7 +1,6 @@
 name: metricas
 on:
-  schedule:
-    - cron: '0 7 * * *'   # 04:00 hora Argentina, antes del plan
+  # lo dispara el workflow `reloj` por API (workflow_dispatch) a su hora: el cron de GitHub no era confiable
   workflow_dispatch:
 concurrency: {group: marea-state, cancel-in-progress: false}
 permissions: {contents: write}

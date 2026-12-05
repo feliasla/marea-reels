@@ -284,6 +284,8 @@ def deliver(md, subject):
 def main():
     end_day = dt.date.fromisoformat(os.environ['REPORT_END']) if os.environ.get('REPORT_END') else dt.datetime.now(ART).date()
     start, end = end_day - dt.timedelta(days=7), end_day - dt.timedelta(days=1)
+    if os.path.exists(f'{ROOT}/reports/{end_day.isoformat()}.md') and os.environ.get('REPORT_FORCE') != '1':
+        print('el reporte de', end_day, 'ya estaba hecho: no se repite (REPORT_FORCE=1 para rehacerlo)'); return
     hp = f'{ROOT}/state/report_history.json'; hist = J(hp, {}) or {}
     R = build(start, end)
     md = render_md(R, hist.get('ultima', {}))

@@ -1,9 +1,6 @@
 name: publicar-reel
 on:
-  schedule:
-    # 08:00–22:30 hora Argentina (UTC-3), cada 30 min
-    - cron: '2,32 11-23 * * *'
-    - cron: '2,32 0-1 * * *'
+  # lo dispara el workflow `reloj` por API (workflow_dispatch) a su hora: el cron de GitHub no era confiable
   workflow_dispatch:
     inputs:
       dry_run: {description: 'Solo renderizar, no publicar', default: '0'}

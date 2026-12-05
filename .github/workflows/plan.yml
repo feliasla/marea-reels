@@ -1,7 +1,6 @@
 name: plan-diario
 on:
-  schedule:
-    - cron: '0 8 * * *'   # 05:00 hora Argentina
+  # lo dispara el workflow `reloj` por API (workflow_dispatch) a su hora: el cron de GitHub no era confiable
   workflow_dispatch:
     inputs:
       force: {description: 'Rehacer el plan de hoy', default: '0'}
