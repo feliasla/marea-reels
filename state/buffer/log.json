@@ -172,5 +172,28 @@
   "due": "2026-12-09T17:30:00-03:00",
   "asset": "6b1589224f929fa41acfab3e",
   "created": "2026-12-06T13:11-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b15e496e154bdb5d4272689",
+  "src": "2026-11-30-t6",
+  "rol": "confianza",
+  "remix": true,
+  "variant": {
+   "remix_style": "mixto",
+   "remix_seed": 110579,
+   "palette": "plum",
+   "cap_color": [
+    0,
+    200,
+    255
+   ],
+   "speed": 1.08,
+   "music_gain": 0.14,
+   "cap_y": 1590
+  },
+  "due": "2026-12-09T20:30:00-03:00",
+  "asset": "6b15e494374529190f5442e8",
+  "created": "2026-12-06T19:41-03:00"
  }
 ]
