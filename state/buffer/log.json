@@ -130,5 +130,26 @@
   "due": "2026-12-06T20:30:00-03:00",
   "asset": "6b138809733dbef634638b57",
   "created": "2026-12-05T00:42-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b1526ab917a597feba6aca9",
+  "src": "2026-11-30-t3",
+  "rol": "conversion",
+  "remix": true,
+  "variant": {
+   "remix_style": "mixto",
+   "remix_seed": 586196,
+   "palette": "navy",
+   "cap_color": "yellow",
+   "speed": 1.0,
+   "music_gain": 0.1,
+   "cap_y": 1590,
+   "hook_tag": "Para mamás y papás",
+   "hook_icon": "☀️"
+  },
+  "due": "2026-12-09T12:30:00-03:00",
+  "asset": "6b1526aa0add0412bdb3a8dd",
+  "created": "2026-12-06T06:11-03:00"
  }
 ]
