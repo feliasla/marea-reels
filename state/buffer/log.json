@@ -151,5 +151,26 @@
   "due": "2026-12-09T12:30:00-03:00",
   "asset": "6b1526aa0add0412bdb3a8dd",
   "created": "2026-12-06T06:11-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b1589240b3f568c37b83c51",
+  "src": "2026-11-30-t5",
+  "rol": "alcance",
+  "remix": true,
+  "variant": {
+   "remix_style": "mixto",
+   "remix_seed": 968889,
+   "palette": "night",
+   "cap_color": "green",
+   "speed": 1.04,
+   "music_gain": 0.14,
+   "cap_y": 1560,
+   "hook_tag": "Mandáselo a alguien",
+   "hook_icon": "📲"
+  },
+  "due": "2026-12-09T17:30:00-03:00",
+  "asset": "6b1589224f929fa41acfab3e",
+  "created": "2026-12-06T13:11-03:00"
  }
 ]
