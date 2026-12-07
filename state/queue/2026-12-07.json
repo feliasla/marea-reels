@@ -370,8 +370,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "3 preguntas y te digo cuál llevar 👇 ¿Cuál te salió?\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#pileta #verano #regalo #mamas #papas",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130354621920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130354621920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18127605391932803",
+   "posted_at": "2026-12-07T20:22-03:00"
   },
   {
    "time": "20:40",
