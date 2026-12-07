@@ -16,9 +16,10 @@ DRY = os.environ.get('RELOJ_DRY') == '1'
 def agenda(day):
     """[(workflow, hora ART, ventana en min)] del día. Si se pasó la hora (reloj caído o cambio de turno), se dispara
     igual mientras siga dentro de la ventana. Si ese workflow ya corrió desde 5 min antes de la hora, no se repite."""
-    a = [('metrics.yml', '04:00', 50), ('plan.yml', '05:00', 17 * 60)]     # sin plan no sale nada en el día: se recupera hasta las 22
-    a += [('buffer.yml', h, 120) for h in ('06:10', '13:10', '19:40')]
-    a += [('publish.yml', f'{h:02d}:{m:02d}', 25) for h in range(8, 23) for m in (1, 31)]
+    a = [('voces.yml', '00:40', 4 * 60),                                  # voces de los 30 guiones del día (Chatterbox, en paralelo)
+         ('metrics.yml', '04:00', 50), ('plan.yml', '05:10', 17 * 60)]     # sin plan no sale nada en el día: se recupera hasta las 22
+    a += [('buffer.yml', h, 120) for h in ('06:10', '09:40', '13:10', '16:40', '19:40')]
+    a += [('publish.yml', f'{h:02d}:{m:02d}', 15) for h in range(7, 24) for m in (1, 21, 41)]
     if day.weekday() == 4: a.append(('report.yml', '08:40', 12 * 60))   # viernes
     return a
 
@@ -36,7 +37,7 @@ def ultima_corrida(wf):
     return dt.datetime.fromisoformat(runs[0]['createdAt'].replace('Z', '+00:00'))
 
 
-FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes')   # grupo marea-state
+FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes')   # `voces` no: corre aparte y guarda al final   # grupo marea-state
 
 
 def fila_ocupada():

@@ -1,6 +1,16 @@
 # Cómo escribir un guion nuevo (spec)
 
-Cada video nuevo es una carpeta `specs/AAAA-MM-DD/<id>/spec.json`. El plan de las 05:00 (hora Argentina) genera la voz con ElevenLabs, lo pasa a `library/<id>/` y lo pone en la cola del día. Máximo 6 por día.
+Cada video nuevo es una carpeta `specs/AAAA-MM-DD/<id>/spec.json` (30 por día). El workflow `voces` (00:40) le genera la voz con Chatterbox y el plan de las 05:10 lo pasa a `library/<id>/` y lo pone en la cola. **Cómo escribir los guiones: `GUIONES.md`.**
+
+## Forma corta (recomendada): formato + guion, sin escenas
+Si el spec no trae `scenes`, `engine/compose.py` las arma solas según el `formato` (ver la lista en `GUIONES.md`):
+```json
+{"id": "2026-12-08-3", "title": "…", "formato": "mito", "producto": "ballena", "gancho": "¿MITO O VERDAD?",
+ "rol": "confianza", "cta": "ml", "hipotesis": "…", "voice_text": "…", "post": ["…"]}
+```
+Opcionales: `pantalla` ({"palabra del guion": "texto que aparece"}), `vs` + `vs_labels`, `chat_nombres` + `chat_grupo`, `voz` (`mujer`, `mujer-E`, `hombre-A`, `hombre-C`; si no está, rota sola), `valid_until`.
+
+## Forma larga: escenas a mano
 
 ```json
 {
@@ -50,7 +60,8 @@ Los subtítulos karaoke salen solos (zona y≈1500–1650: no poner nada ahí).
 Para sumar fotos o clips reales: agregarlos a `assets/`.
 
 ## Reglas de contenido
-- 25–30 s de voz (≈65–80 palabras). Si pasa de 31 s se acelera sola.
+- 50–70 palabras (Chatterbox habla ~2,7 palabras/s: ≈20–27 s). Si pasa de 31 s se acelera sola.
+- Bg extra: `clip:<archivo>@<seg>` (toma real de `assets/clips/`). Items extra: `bubble` (chat), `ticker` (zócalo), `headline`, `check`, `vs`, `bars` (franjas de cine).
 - Nada de datos inventados (durabilidad, tiempos de inflado, ventas). Si se sugiere comprar: Mercado Libre (buscá MAREA) o la web (link en el perfil).
 - No repetir ganchos: ver `HOOKS.md`.
 - Probar en local: `python engine/render.py specs/<fecha>/<id>/spec.json /tmp/x.jpg --stills 0.5,5,10,15,20` (requiere voice.mp3 + words.json).

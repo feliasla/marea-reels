@@ -23,11 +23,12 @@ LOG = f'{SB}/log.json'
 QUEUE_MAX = int(os.environ.get('BUFFER_QUEUE_MAX', 10))
 MAX_RENDERS = int(os.environ.get('BUFFER_MAX_RENDERS', 8))
 LEAD_MIN = 40                      # no programar nada a menos de 40 min
-GAP_MIN = 75                       # un horario está ocupado si hay un post del canal a menos de 75 min
+GAP_MIN = 45                       # un horario está ocupado si hay un post del canal a menos de 45 min
 FRESH_DAYS = 14                    # el mismo video (sin variar) no vuelve al mismo canal antes de 14 días
 REMIX_DAYS = 4                     # un reciclado (otro gancho/color/ritmo) puede salir 4 días después
-SLOTS = {'tiktok': os.environ.get('BUFFER_SLOTS_TIKTOK', '10:00,12:30,15:00,18:30,21:00').split(','),
-         'youtube': os.environ.get('BUFFER_SLOTS_YOUTUBE', '12:30,17:30,20:30,10:00,22:00').split(',')}   # en orden de prioridad: YouTube deja 3 por día
+# en orden de prioridad: a medida que sube el tope diario (ramp.py) se van usando los siguientes
+SLOTS = {'tiktok': os.environ.get('BUFFER_SLOTS_TIKTOK', '10:00,12:30,15:00,18:30,21:00,19:30,13:30,22:00,11:00,17:00,20:15,09:00,16:00,23:00,14:15,08:00').split(','),
+         'youtube': os.environ.get('BUFFER_SLOTS_YOUTUBE', '12:30,17:30,20:30,10:00,22:00,15:00').split(',')}
 DEC_MIX = {'alcance': .30, 'confianza': .30, 'conversion': .40}
 NORMAL_MIX = {'alcance': .50, 'confianza': .30, 'conversion': .20}
 TAGS = {'tiktok': '#pileta #piletainflable #verano #mercadolibre #regalo #parati',
@@ -43,10 +44,15 @@ def J(p, d=None):
 def now(): return dt.datetime.now(ART)
 
 
+SERVICE = {'tiktok': 'tiktok', 'youtube': 'youtube'}
+_CUR = {'s': 'tiktok'}
+
+
 def per_day(day):
     v = os.environ.get('BUFFER_PER_DAY')
     if v: return int(v)
-    return 5 if day <= dt.date(2026, 12, 31) else 2
+    import ramp
+    return ramp.cap(_CUR['s'], day)       # sube de a escalones (engine/ramp.py); en enero, 2 por día
 
 
 def mix_for(day):
@@ -123,6 +129,7 @@ def parse_iso(s):
 
 def free_slots(service, taken, need, horizon_days=6, net_cap=None):
     """Próximos `need` horarios libres de la plataforma, respetando el tope diario (el nuestro y el de la red)."""
+    _CUR['s'] = service
     t0 = now() + dt.timedelta(minutes=LEAD_MIN); out = []
     for k in range(horizon_days + 1):
         day = (t0 + dt.timedelta(days=k)).date()
@@ -144,6 +151,7 @@ def free_slots(service, taken, need, horizon_days=6, net_cap=None):
 def pick(service, slots, lib, log, sc, extra_hist):
     """Elige (sid, remix) por horario: rol con más déficit, después lo nuevo en el canal, después el mejor puntaje."""
     hist = [x for x in log if x['service'] == service] + extra_hist
+    vals = sorted(sc.values()); win = {s for s, v in sc.items() if len(vals) >= 5 and v >= max(400, 1.4 * vals[len(vals) // 2], vals[int(len(vals) * .8)])}
     week = [x for x in hist if x['due'][:10] >= (now().date() - dt.timedelta(days=7)).isoformat()]
     plan = []
     for t in slots:
@@ -159,7 +167,7 @@ def pick(service, slots, lib, log, sc, extra_hist):
         for rol in order:
             cands = [s for s, sp in lib.items() if sp['_rol'] == rol and valid_on(sp, day)]
             fresh = [s for s in cands if s not in last or last[s] <= (day - dt.timedelta(days=FRESH_DAYS)).isoformat()]
-            remix = [s for s in cands if s in last and s not in fresh and last[s] <= (day - dt.timedelta(days=REMIX_DAYS)).isoformat()]
+            remix = [s for s in cands if s in last and s not in fresh and s in win and last[s] <= (day - dt.timedelta(days=REMIX_DAYS)).isoformat()]
             # lo nuevo primero (lo más reciente de la biblioteca antes), después reciclados por puntaje
             if fresh: choice = (sorted(fresh, key=lambda s: (s not in last, sc.get(s, 0), s))[-1], False)
             elif remix: choice = (max(remix, key=lambda s: (sc.get(s, 0), s)), True)
@@ -173,13 +181,10 @@ def pick(service, slots, lib, log, sc, extra_hist):
 # ---------- render ----------
 
 def render(sid, is_remix, seed):
-    from plan import variant
+    from plan import speed_for
     d = f'{ROOT}/library/{sid}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
-    V = variant(random.Random(seed), d) if is_remix else {}
-    if not is_remix:
-        from plan import voice_len, MAX_DUR
-        vl = voice_len(d)
-        if vl > MAX_DUR: V['speed'] = round(min(1.15, vl / MAX_DUR + .01), 2)
+    V = {}; sp = speed_for(d)
+    if sp != 1.0: V['speed'] = sp
     out = f'{ROOT}/out/bf_{sid}_{seed}.mp4'; spec_path = f'{d}/spec.json'
     if V.get('remix_style'):
         spec_path = f'{d}/_remix_bf{seed}.json'

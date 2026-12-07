@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-07-22",
+ "title": "¿Tobogán recto o que dobla?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿RECTO O QUE DOBLA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Comparación de toboganes: empuja los modelos de menor ticket.",
+ "voice_text": "¿Tobogán recto o tobogán que dobla? El Soak es recto: se tiran de panza y salen disparados. El Rip Curve tiene la pista con curva, para los que ya se aburrieron de ir derecho. Los dos se conectan a la manguera. ¿Vos cuál elegís? Los dos están en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Recto o que dobla? 🛝 Comentá cuál\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "vs": [
+  "soak",
+  "rip"
+ ],
+ "vs_labels": [
+  "Soak",
+  "Rip Curve"
+ ]
+}

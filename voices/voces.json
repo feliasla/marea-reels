@@ -1,0 +1,31 @@
+{
+  "modelo": "chatterbox-tts (ChatterboxMultilingualTTS), language_id es, CPU",
+  "origen_referencias": "Grabaciones abiertas de hablantes argentinos (Google, OpenSLR 61, mirror HF ylacombe/google-argentinian-spanish)",
+  "voces": {
+    "mujer": {
+      "ref": "mujer.wav",
+      "hablante": "female 295",
+      "exaggeration": 0.6,
+      "cfg_weight": 0.4
+    },
+    "hombre-A": {
+      "ref": "hombre-A.wav",
+      "hablante": "male 3397",
+      "exaggeration": 0.5,
+      "cfg_weight": 0.7
+    },
+    "hombre-C": {
+      "ref": "hombre-C.wav",
+      "hablante": "male 8421",
+      "exaggeration": 0.5,
+      "cfg_weight": 0.7
+    },
+    "mujer-E": {
+      "ref": "mujer-E.wav",
+      "hablante": "female 4766",
+      "exaggeration": 0.6,
+      "cfg_weight": 0.4
+    }
+  },
+  "notas": "Generar por frases cortas (1-2 oraciones) y unir con 0.25 s de silencio. Aprox 3 min de CPU por 20 s de audio."
+}

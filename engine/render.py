@@ -132,6 +132,43 @@ def draw_item(fr, t, it, V):
     elif ty == 'ring':
         frac = prog(t, st, max(.1, en - st))
         ring(fr, W / 2, it.get('y', 1300), 110, 16, YEL, frac=1 - frac, rot=-90)
+    elif ty == 'bubble':   # mensaje tipo chat
+        right = it.get('side') == 'right'
+        im = bubble_img(it['text'], right, it.get('name', ''))
+        x = W - 70 - im.width / 2 if right else 70 + im.width / 2
+        paste(fr, im, x, it.get('y', 600), scale=lerp(.6, 1, back(prog(t, st, .28))), alpha=clamp(p * 4) * q)
+    elif ty == 'ticker':   # zócalo de noticiero
+        y = it.get('y', 300); paste(fr, rrect(W, 120, 0, RED, 0), W / 2, y, alpha=q)
+        lab = pill(it.get('label', 'ÚLTIMO MOMENTO'), 44, WHITE, (20, 20, 20), padx=24, pady=14)
+        tx = text_img(it.get('text', '').upper(), 54, 'Black', WHITE)
+        off = (t - st) * 260 % (tx.width + W)
+        paste(fr, tx, W + tx.width / 2 - off, y, alpha=q)
+        paste(fr, lab, lab.width / 2 + 6, y, alpha=q)
+    elif ty == 'headline':   # titular blanco tipo diario
+        im = txt_img(it['text'], it.get('size', 78), INK)
+        paste(fr, rrect(im.width + 70, im.height + 40, 14, WHITE, 18), W / 2, it.get('y', 700), scale=lerp(.85, 1, eo(p)), alpha=clamp(p * 4) * q)
+        paste(fr, im, W / 2, it.get('y', 700), scale=lerp(.85, 1, eo(p)), alpha=clamp(p * 4) * q)
+    elif ty == 'check':   # renglón de checklist que se tilda
+        y = it.get('y', 700); pk = prog(t, st + .35, .2)
+        box = rrect(84, 84, 18, WHITE, 0, border=NAVY, bw=6) if pk <= 0 else rrect(84, 84, 18, GRN, 0)
+        tx = text_img(it['text'], it.get('size', 66), 'Black', WHITE)
+        x0 = W / 2 - (tx.width + 110) / 2
+        paste(fr, box, x0 + 42, y, scale=lerp(.4, 1, back(p)), alpha=q)
+        if pk > 0: paste(fr, tick_img(), x0 + 42, y, scale=lerp(1.8, 1, eo(pk)), alpha=q)
+        paste(fr, tx, x0 + 110 + tx.width / 2, y, alpha=clamp(p * 3) * q)
+    elif ty == 'vs':   # dos opciones lado a lado
+        a, b = it['imgs']; la, lb = (it.get('labels') or ['', ''])[:2]
+        for k, (nm, lb_) in enumerate(((a, la), (b, lb))):
+            cx = W * (.27 if k == 0 else .73); dx = (-1 if k == 0 else 1) * 700 * (1 - eo(prog(t, st + .12 * k, .35)))
+            paste(fr, vs_card(nm, lb_), cx + dx, it.get('y', 820), alpha=q)
+        pv = prog(t, st + .3, .25)
+        if pv > 0:
+            paste(fr, rrect(190, 190, 95, YEL, 12), W / 2, it.get('y', 820), scale=lerp(2, 1, eo(pv)), alpha=q)
+            paste(fr, text_img('VS', 92, 'Black', NAVY), W / 2, it.get('y', 820) - 4, scale=lerp(2, 1, eo(pv)), alpha=q)
+    elif ty == 'bars':   # franjas de cine
+        hb = int(170 * eo(prog(t, st, .4)))
+        if hb > 0:
+            fr.alpha_composite(Image.new('RGBA', (W, hb), (0, 0, 0, 255)), (0, 0)); fr.alpha_composite(Image.new('RGBA', (W, hb), (0, 0, 0, 255)), (0, H - hb))
     elif ty == 'slot':  # fast cycling product cards (top)
         imgs = it.get('imgs', ['jir.png', 'bal.png', 'par_front.png', 'soak_cut.png'])
         k = int(t / it.get('every', .14)) % len(imgs)
@@ -150,8 +187,67 @@ def slot_card(nm, lb):
         tl = text_img(lb, 64, 'Black', NAVY); im.alpha_composite(tl, (int(o + 410 - tl.width / 2), o + 520))
     return im
 
-def bg_for(sc, V):
+@functools.lru_cache(1)
+def tick_img():
+    im = Image.new('RGBA', (84, 84), (0, 0, 0, 0)); ImageDraw.Draw(im).line([(18, 44), (36, 62), (68, 24)], fill=WHITE, width=11, joint='curve')
+    return im
+
+@functools.lru_cache(64)
+def bubble_img(txt, right, name):
+    import textwrap
+    lines = textwrap.wrap(txt, 24)[:4]; f = 54
+    ims = [text_img(l, f, 'ExtraBold', INK) for l in lines]
+    nm = text_img(name, 36, 'Black', (0, 128, 105) if not right else (7, 94, 84)) if name else None
+    w = max([i.width for i in ims] + [nm.width if nm else 0]) + 70; h = sum(i.height for i in ims) + 50 + (nm.height + 6 if nm else 0)
+    im = rrect(w, h, 34, (217, 253, 211) if right else WHITE, 16).copy(); pad = 32; y = pad + 25
+    if nm: im.alpha_composite(nm, (pad + 35, y)); y += nm.height + 6
+    for i in ims: im.alpha_composite(i, (pad + 35, y)); y += i.height
+    return im
+
+@functools.lru_cache(16)
+def vs_card(nm, lb):
+    im = rrect(470, 620, 40, WHITE, 22).copy(); o = 44
+    if nm.endswith('.jpg'):
+        ph = card_img(nm, 420, 440, None, r=30, border=0); im.alpha_composite(ph, (int(o + 235 - ph.width / 2), o - 30))
+    else:
+        pr = asset(nm, h=380)
+        if pr.width > 420: pr = pr.resize((420, int(pr.height * 420 / pr.width)))
+        im.alpha_composite(pr, (int(o + 235 - pr.width / 2), o + 40))
+    if lb:
+        tl = text_img(lb, 54 if len(lb) < 11 else 42, 'Black', NAVY); im.alpha_composite(tl, (int(o + 235 - tl.width / 2), o + 520))
+    return im
+
+class Clip:
+    """Toma real (assets/clips/*.mp4) como fondo: se lee de corrido con ffmpeg, recortada a 9:16."""
+    _open = {}
+    def __init__(s, name, off):
+        s.path = os.path.join(ROOT, 'assets', 'clips', name); s.off = off; s.p = None; s.k = -1; s.last = None
+    def _start(s, k):
+        if s.p: s.p.kill()
+        s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-stream_loop', '-1', '-ss', f'{s.off + k / FPS:.3f}', '-i', s.path, '-vf',
+                                f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                               stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.k = k - 1
+    def frame(s, k):
+        if s.p is None or k < s.k or k > s.k + 90: s._start(k)
+        while s.k < k:
+            buf = s.p.stdout.read(W * H * 3)
+            if len(buf) < W * H * 3: break
+            s.last = buf; s.k += 1
+        if s.last is None: return Image.new('RGBA', (W, H), rr.DARK + (255,))
+        return Image.frombuffer('RGB', (W, H), s.last, 'raw', 'RGB', 0, 1).convert('RGBA')
+    @classmethod
+    def get(c, key, name, off):
+        if key not in c._open: c._open[key] = Clip(name, off)
+        return c._open[key]
+
+def bg_for(sc, V, t=0.0):
     b = sc.get('bg', 'navy'); swap = V.get('swap', {})
+    if b.startswith('clip:'):
+        nm, _, off = b[5:].partition('@')
+        fr = Clip.get((nm, sc['_st']), nm, float(off or 0)).frame(int(round((t - sc['_st']) * FPS)))
+        dim = sc.get('dim', .25)
+        if dim: fr.alpha_composite(Image.new('RGBA', (W, H), rr.DARK + (int(255 * dim),)))
+        return fr
     if b.startswith('cover:'):
         img = swap.get(b[6:], b[6:]); crop = tuple(sc['crop']) if sc.get('crop') and img == b[6:] else (tuple(V['crops'][img]) if img in V.get('crops', {}) else None)
         return cover(img, crop).copy()
@@ -173,8 +269,8 @@ def build(spec, words, V):
     hook_tag = V.get('hook_tag')
     def frame(t):
         sc = next((s for s in scenes if s['_st'] <= t < s['_en']), scenes[-1])
-        fr = bg_for(sc, V)
-        if sc.get('vignette') or sc.get('bg', '').startswith('photo:'): vignette_top_bottom(fr)
+        fr = bg_for(sc, V, t)
+        if sc.get('vignette') or sc.get('bg', '').startswith(('photo:', 'clip:')): vignette_top_bottom(fr)
         for s in scenes:
             if s['_st'] - .1 <= t <= s['_en'] + .4:
                 for it in s.get('items', []): draw_item(fr, t, it, V)

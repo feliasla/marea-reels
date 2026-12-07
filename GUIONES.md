@@ -1,0 +1,40 @@
+# Cómo escribir los 30 guiones del día (para la tarea programada de Claude)
+
+Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre todo en **Mercado Libre (buscá MAREA)**; la web es la segunda opción (link en el perfil). Público: mamás y papás de AMBA/Argentina con chicos de 2 a 10 años, en pleno verano.
+
+## Antes de escribir (en este orden, leyendo poco)
+1. `state/ranking.json` (arriba/medio/abajo, sin números): copiá el **mecanismo** de lo que está arriba (tipo de gancho, formato, tema), nunca el texto.
+2. `HOOKS.md`: ganchos ya usados. No repetir gancho, ángulo ni cierre de los últimos 14 días.
+3. `content/EDITOR.md`: lo que no se puede afirmar sin material real.
+
+## Reparto de los 30
+- Formatos: usar **los 12** (`lista`, `mito`, `vs`, `pov`, `noticia`, `quiz`, `dato`, `chat`, `checklist`, `historia`, `ranking`, `cartel`), 2–3 de cada uno; más del formato que esté arriba en el ranking.
+- Rol: ~10 alcance (humor, identificación, nostalgia, compartible) · ~10 confianza (seguridad, cuidado, dudas de compra) · ~10 conversión (qué modelo elegir, regalo, envío Flex, cuotas en la web).
+- Productos: rotar Jirafa, Ballena, Parque acuático (aro de básquet y arco), Rip Curve (tobogán con curva), Soak N Splash (tobogán recto, de panza), combos.
+- Fechas: Navidad hasta el 24/12 (`valid_until`), Año Nuevo hasta el 31/12, Reyes hasta el 5/1.
+- Al menos 4 de los 30 con una idea **totalmente nueva** (formato o tema que nunca se probó): es la apuesta del día.
+
+## Reglas del guion
+- `voice_text`: 50–70 palabras, voseo argentino, frases cortas. La primera frase es el gancho: tiene que frenar el scroll en 2 segundos (pregunta incómoda, afirmación rara, número, "POV", conflicto). Nada de "Hola" ni presentaciones.
+- Cierre con CTA: "buscá Marea en Mercado Libre" (y a veces "o en la web, link en el perfil"). Variar la forma del cierre.
+- Prohibido inventar: medidas, litros, tiempos de inflado, ventas, stock, testimonios o reseñas. Datos de seguridad solo los conocidos y generales. Edad recomendada: desde 2 años, siempre con un adulto. Infla con cualquier inflador (válvulas comunes). Nada de "quedan pocas" (hay stock de sobra).
+- `historia`/`pov`: en segunda persona o como "imaginate"; nunca presentado como caso real de un cliente.
+- Formato y guion tienen que coincidir (ver `engine/compose.py`):
+  - `lista`: frases que empiezan con "Uno:", "Dos:"… (o "Primero", "Último").
+  - `mito`: frases que empiezan con "Mito:" o "Verdad:" (o "Verdad, a medias:").
+  - `quiz`: una frase con opciones "A) …, B) …, C) …" y otra con "La respuesta correcta es…".
+  - `dato`: el número va en la primera frase (en cifras, ej. "5 centímetros").
+  - `vs`: `"vs": ["jirafa","parque"]`, `"vs_labels": ["Jirafa","Parque"]`.
+  - `chat`: cada oración es un mensaje, alternando; `"chat_nombres": ["Mamá","Yo"]`, `"chat_grupo": "Familia"`.
+  - `checklist`: oraciones cortas de 2–5 palabras, una por renglón.
+- `gancho`: texto de pantalla del principio, ≤6 palabras, en mayúsculas.
+- `post`: 1 línea con gancho o pregunta para comentar + "🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil" + 4–5 hashtags.
+- `hipotesis`: una línea con qué se prueba.
+
+## Formato del archivo
+`specs/<fecha de mañana>/<fecha>-<n>/spec.json`, n de 1 a 30:
+```json
+{"id": "2026-12-08-1", "title": "…", "formato": "quiz", "producto": "jirafa", "gancho": "¿DESDE QUÉ EDAD?",
+ "rol": "confianza", "cta": "ml", "hipotesis": "…", "voice_text": "…", "post": ["…"]}
+```
+Después: sumar una línea a `HOOKS.md` con los 30 ganchos del día y commitear/pushear a `main` antes de las 00:30 (a las 00:40 se generan las voces).

@@ -1,16 +1,23 @@
 # Marea · Reels automáticos
 
-Instagram (directo) + TikTok y YouTube Shorts (por Buffer) + reporte de los viernes. Publica solo ~30 reels por día en el Instagram de Marea: 6 nuevos (guiones de Claude, voz de ElevenLabs) + reciclados (versiones nuevas de videos anteriores: otro color, otro ritmo, otro gancho y otro texto).
+Instagram (directo) + TikTok y YouTube Shorts (por Buffer) + reporte de los viernes. **30 videos nuevos por día**, sin reciclar: guiones de Claude (formatos distintos, `GUIONES.md`), voces gratis clonadas con Chatterbox (2 mujeres y 2 hombres, `voices/`) generadas de madrugada en GitHub. Lo único que se repite es lo que tuvo buen indicio de vistas, y con otra voz. El tope de publicación de cada red sube de a escalones (`engine/ramp.py`).
 
 ## Qué pasa cada día (hora Argentina)
 | hora | qué | archivo |
 |---|---|---|
+| día anterior, ~19:40 | Claude escribe los 30 guiones de mañana en `specs/<fecha>/` | tarea programada de Claude |
+| 00:40 | Voces de los 30 guiones + repeticiones de ganadores (10 máquinas en paralelo, ~30–45 min) | `voces` |
 | 04:00 | Trae las vistas de los últimos 10 días | `metricas` → `state/metrics.json` |
-| ~04:40 | Claude escribe los 6 guiones del día en `specs/<fecha>/` | tarea programada de Claude |
-| 05:00 | Genera las voces y arma la cola de 30 con horarios | `plan-diario` → `state/queue/<fecha>.json` |
-| 08:00–22:30 | Cada 30 min: arma el video y lo publica | `publicar-reel` |
+| 05:10 | Sube/baja el tope de cada red y arma la cola con horarios | `plan-diario` → `state/queue/<fecha>.json`, `state/ramp.json` |
+| 07:00–23:40 | Cada 20 min: arma el video que toca y lo publica | `publicar-reel` |
 
-Los nuevos salen a las 9, 11, 13, 16, 19 y 21 h. Los reciclados priorizan los videos con más vistas y cada video se recicla como máximo 1 vez por día y recién 5 días después de publicado (con pocos videos en la biblioteca salen menos de 30; sube solo a medida que crece).
+Los videos se reparten parejo entre 07:00 y 23:40, intercalando voz y formato (nunca dos seguidos con la misma voz). Los ganadores repetidos van a los horarios fuertes (12–13 y 19–22).
+
+## Tope por red (de a escalones)
+`engine/ramp.py`, una vez por día. Arranca en Instagram 30 · TikTok 6 · Shorts 3. Cada 3 días sube un escalón (IG +5 hasta 50 o el cupo de la API, TikTok +2 hasta 16, Shorts +1 hasta 6) **solo si** no hubo errores de límite y las vistas no se desplomaron. Si la red rechaza por límite/spam o la mediana de vistas cae a menos de la mitad, baja un escalón y se queda quieto 7 días. Historial en `state/ramp.json`. Para cambiar los números sin tocar código: variables de Actions `RAMP_IG="30,5,50"` (inicio,escalón,máximo), `RAMP_TIKTOK`, `RAMP_YOUTUBE`. En enero TikTok/Shorts bajan a 2 por día (`RAMP_ENERO=0` para que no).
+
+## Banco de tomas reales
+`python engine/clips.py <carpeta>` corta los videos del editor y las filmaciones crudas en tomas de 1,5–6 s (720x1280, sin audio) a `assets/clips/` y las etiqueta por el nombre del archivo (`jirafa`, `ballena`, `parque`, `rip`, `soak`, `combo`, `chicos`, `caja`, `inflado`). Desde ahí las escenas "reales" de cada formato usan esas tomas de fondo en lugar de fotos. Mejor sin subtítulos quemados.
 
 ## Quién dispara todo: el reloj
 El cron de GitHub se atrasa o no corre (el 5/12 no corrieron ni el plan ni Buffer). Por eso ningún workflow tiene cron: los dispara **`reloj`** por API (`workflow_dispatch`) a su hora (`engine/reloj.py`):
@@ -32,8 +39,8 @@ El cron de GitHub se atrasa o no corre (el 5/12 no corrieron ni el plan ni Buffe
 
 ## TikTok y YouTube Shorts (por Buffer)
 `buffer-tiktok-shorts` corre a las 06:10, 13:10 y 19:40 (lo dispara el reloj) y completa la cola de cada canal hasta **10 posts programados** (`engine/buffer_feed.py`).
-- Topes por día: TikTok 5 (10:00 · 12:30 · 15:00 · 18:30 · 21:00), YouTube Shorts 3 (lo que permite Buffer: 12:30 · 17:30 · 20:30). Desde enero, 2 por día.
-- Qué sale: reparte por rol (alcance / confianza / conversión, 30/30/40 en diciembre). Primero los videos que nunca salieron en ese canal; después reciclados (otro gancho, color y ritmo) de los que mejor rinden, con 4 días de espacio. El mismo video sin cambios no vuelve al canal antes de 14 días.
+- Topes por día: los de `state/ramp.json` (suben de a escalones; Buffer además respeta el tope de cada red). Corre 5 veces por día (06:10 · 09:40 · 13:10 · 16:40 · 19:40) para mantener la cola llena.
+- Qué sale: reparte por rol (alcance / confianza / conversión, 30/30/40 en diciembre). Solo videos que nunca salieron en ese canal; se repite únicamente un ganador (buen indicio de vistas), con 4 días de espacio.
 - Texto: el del guion, y siempre **Mercado Libre primero** ("Buscá MAREA en Mercado Libre…"), la web como segunda opción. Shorts lleva título propio.
 - Se marcan como contenido hecho con IA (la voz es sintética). Para no marcarlo: variable `BUFFER_AI_LABEL=0`.
 - Registro de lo programado: `state/buffer/log.json`. Errores: `state/buffer/alerts.json`.
@@ -55,8 +62,6 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 |---|---|
 | `IG_TOKEN` | Token de un usuario del sistema del Business Manager con acceso a la cuenta de Instagram de Marea y permisos `instagram_basic`, `instagram_content_publish`, `pages_read_engagement`, `pages_show_list`, `instagram_manage_insights` |
 | `IG_USER_ID` | ID de la cuenta de Instagram (no el @) |
-| `ELEVEN_API_KEY` | ElevenLabs → Developers → API Keys. Podés poner varias separadas por coma (una por cuenta): usa la primera que tenga créditos. En cada cuenta, agregá a Sofía (Argentino) a "Mis voces". |
-| `ELEVEN_VOICE_ID` | ElevenLabs → Voces → Sofía (Argentino) → Copiar ID de voz |
 | `STATE_KEY` | Cualquier contraseña larga inventada: encripta las métricas (el repo es público) |
 | `BUFFER_API_KEY` | Buffer → Settings → API → clave personal con permisos de assets (lectura y escritura) |
 | `ML_CLIENT_ID`, `ML_CLIENT_SECRET` | Mercado Libre Developers → tu aplicación |
@@ -65,7 +70,6 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Opcional: para recibir el reporte por Telegram |
 | `REPORT_EMAIL_USER`, `REPORT_EMAIL_PASS`, `REPORT_EMAIL_TO` | Opcional: Gmail + contraseña de aplicación, para recibirlo por mail |
 
-Cuando una cuenta de ElevenLabs se queda sin créditos: cambiar `ELEVEN_API_KEY` (y `ELEVEN_VOICE_ID` si la voz tiene otro ID en esa cuenta). Mientras tanto siguen saliendo los reciclados; el aviso queda en `alerts` de la cola del día.
 
 ## Probar sin publicar
 Actions → **publicar-reel** → Run workflow → `dry_run = 1`: arma el próximo video y lo deja para descargar en la ejecución.

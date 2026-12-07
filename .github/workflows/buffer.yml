@@ -24,6 +24,8 @@ jobs:
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           BUFFER_DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          RAMP_TIKTOK: ${{ vars.RAMP_TIKTOK }}
+          RAMP_YOUTUBE: ${{ vars.RAMP_YOUTUBE }}
         run: python engine/buffer_feed.py
       - name: guardar estado (con reintentos)
         if: always()

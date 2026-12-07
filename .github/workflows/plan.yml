@@ -21,8 +21,11 @@ jobs:
         with: {python-version: '3.12', cache: pip}
       - run: pip install -q -r requirements.txt
       - env:
-          ELEVEN_API_KEY: ${{ secrets.ELEVEN_API_KEY }}
-          ELEVEN_VOICE_ID: ${{ secrets.ELEVEN_VOICE_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          RAMP_IG: ${{ vars.RAMP_IG }}
+          RAMP_TIKTOK: ${{ vars.RAMP_TIKTOK }}
+          RAMP_YOUTUBE: ${{ vars.RAMP_YOUTUBE }}
         run: |
           D=$(TZ=America/Argentina/Buenos_Aires date +%F)
           if [ "${{ github.event.inputs.add }}" = "1" ]; then python engine/plan.py $D --add

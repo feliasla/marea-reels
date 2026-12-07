@@ -1,0 +1,40 @@
+name: banco-de-tomas
+# Baja de Google Drive (carpetas o archivos compartidos "cualquiera con el link") los videos del editor y las
+# filmaciones crudas, los corta en tomas cortas (engine/clips.py) y los suma a assets/clips/.
+on:
+  workflow_dispatch:
+    inputs:
+      links: {description: 'Links de Drive separados por espacio', required: true}
+      tags: {description: 'Etiquetas extra para todas las tomas (ej. editor)', default: ''}
+permissions: {contents: write}
+jobs:
+  tomas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency: {group: marea-state, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q gdown
+      - name: bajar de Drive
+        run: |
+          mkdir -p /tmp/drive && cd /tmp/drive
+          for L in ${{ github.event.inputs.links }}; do
+            ID=$(echo "$L" | sed -E 's#.*(folders/|id=|/d/)([A-Za-z0-9_-]+).*#\2#')
+            if echo "$L" | grep -q folders; then gdown -q --folder "https://drive.google.com/drive/folders/$ID" --remaining-ok || echo "NO SE PUDO: $L"
+            else gdown -q --fuzzy "https://drive.google.com/open?id=$ID" || gdown -q --folder "https://drive.google.com/drive/folders/$ID" --remaining-ok || echo "NO SE PUDO: $L"; fi
+          done
+          find /tmp/drive -type f | head -200
+      - name: cortar en tomas
+        run: |
+          find /tmp/drive -type f \( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.m4v' -o -iname '*.webm' \) -print0 | while IFS= read -r -d '' f; do
+            rel="${f#/tmp/drive/}"; dir=$(dirname "$rel" | tr '/ ' '__')
+            python3 engine/clips.py "$f" --tags "${{ github.event.inputs.tags }}" --prefix "$dir"
+          done
+          du -sh assets/clips; python3 -c "import json;print(len(json.load(open('assets/clips/index.json'))),'tomas')"
+      - name: guardar
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python3 engine/vault.py unlock && python3 engine/guardar.py "banco de tomas" assets/clips

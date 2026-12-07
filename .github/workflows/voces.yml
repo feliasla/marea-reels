@@ -1,0 +1,111 @@
+name: voces
+# Voces gratis de los guiones del día con Chatterbox (clonadas de voices/*.wav), de madrugada y en paralelo.
+# Lo dispara el reloj a las 00:40 (hora Argentina). A mano: Actions → voces → Run workflow (fecha vacía = hoy).
+on:
+  workflow_dispatch:
+    inputs:
+      date: {description: 'Fecha AAAA-MM-DD (vacío = hoy en Argentina)', default: ''}
+      shards: {description: 'Máquinas en paralelo', default: '10'}
+concurrency: {group: voces, cancel-in-progress: false}
+permissions: {contents: write, actions: write}
+env:
+  TQDM_DISABLE: '1'
+  HF_HUB_DISABLE_PROGRESS_BARS: '1'
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      date: ${{ steps.p.outputs.date }}
+      matrix: ${{ steps.p.outputs.matrix }}
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}
+      - run: python3 engine/vault.py unlock
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+      - id: p
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          D="${{ github.event.inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          mkdir -p specs/$D
+          python3 engine/voices.py prep $D --shards ${{ github.event.inputs.shards || '10' }} | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: guiones, path: 'specs/${{ steps.p.outputs.date }}/', retention-days: 2, if-no-files-found: ignore}
+
+  gen:
+    needs: prep
+    if: needs.prep.outputs.matrix != '[]' && needs.prep.outputs.matrix != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.prep.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}', sparse-checkout: |
+            engine
+            voices
+          }
+      - uses: actions/download-artifact@v4
+        with: {name: guiones, path: 'specs/${{ needs.prep.outputs.date }}/'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: chatterbox-v1
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts num2words "setuptools<81"
+      - run: python engine/voices.py gen ${{ needs.prep.outputs.date }} --shard ${{ matrix.shard }} --of ${{ needs.prep.outputs.shards }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voces-${{ matrix.shard }}
+          path: |
+            specs/${{ needs.prep.outputs.date }}/*/voice.mp3
+            specs/${{ needs.prep.outputs.date }}/*/words.json
+            specs/${{ needs.prep.outputs.date }}/*/spec.json
+          retention-days: 2
+          if-no-files-found: ignore
+
+  guardar:
+    needs: [prep, gen]
+    if: always() && needs.prep.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: {group: marea-state, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}
+      - run: python3 engine/vault.py unlock
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+      - uses: actions/download-artifact@v4
+        with: {name: guiones, path: 'specs/${{ needs.prep.outputs.date }}/'}
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'voces-*', merge-multiple: true, path: 'specs/${{ needs.prep.outputs.date }}/'}
+        continue-on-error: true
+      - run: |
+          D=${{ needs.prep.outputs.date }}
+          echo "con voz: $(ls specs/$D/*/voice.mp3 2>/dev/null | wc -l) de $(ls specs/$D/*/spec.json 2>/dev/null | wc -l)"
+      - name: guardar (con reintentos)
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python3 engine/guardar.py "voces ${{ needs.prep.outputs.date }}" specs/${{ needs.prep.outputs.date }}
+      - name: si el plan del día ya estaba hecho, sumar lo nuevo a la cola
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=${{ needs.prep.outputs.date }}
+          if [ -f state/queue/$D.json ]; then gh workflow run plan.yml --ref main -f add=1 || true; fi
