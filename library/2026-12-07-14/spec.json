@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-07-14",
+ "title": "El grupo de mamás del jardín",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "EL GRUPO DEL JARDÍN",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Humor de chat: identificación + mención del canal de compra.",
+ "voice_text": "Chicas, ¿alguien sabe qué hacer con estos chicos con este calor? Yo los metí en la pileta y no salen más. ¿Qué pileta? La Jirafa, la del tobogán. ¿Y dónde la compraste? En Mercado Libre, busqué Marea y me llegó rapidísimo. Pasame el link porfa. Te lo paso, y mañana los traés a casa.",
+ "post": [
+  "El grupo del jardín en diciembre 😂 Etiquetá a tu grupo\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "chat_nombres": [
+  "Caro (mamá de Juli)",
+  "Yo"
+ ],
+ "chat_grupo": "Mamás Sala Verde",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamás Sala Verde",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EL GRUPO DEL",
+     "y": 291,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JARDÍN",
+     "y": 428,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Chicas, ¿alguien sabe qué hacer con estos chicos con este calor?",
+     "side": "left",
+     "name": "Caro (mamá de Juli)",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Yo los metí en la pileta y no salen más.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.45
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué pileta?",
+     "side": "left",
+     "name": "Caro (mamá de Juli)",
+     "y": 1090,
+     "at": 5.82
+    },
+    {
+     "type": "bubble",
+     "text": "La Jirafa, la del tobogán.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 7.08
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y dónde la compraste?",
+     "side": "left",
+     "name": "Caro (mamá de Juli)",
+     "y": 600,
+     "at": 10.47
+    }
+   ],
+   "at": 10.47
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.59",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Pasame el link porfa.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.07
+    },
+    {
+     "type": "bubble",
+     "text": "Te lo paso, y mañana los traés a casa.",
+     "side": "left",
+     "name": "Caro (mamá de Juli)",
+     "y": 980,
+     "at": 16.56
+    }
+   ],
+   "at": 11.9
+  }
+ ]
+}

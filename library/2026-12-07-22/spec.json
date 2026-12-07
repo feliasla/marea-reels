@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-07-22",
+ "title": "¿Tobogán recto o que dobla?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿RECTO O QUE DOBLA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Comparación de toboganes: empuja los modelos de menor ticket.",
+ "voice_text": "¿Tobogán recto o tobogán que dobla? El Soak es recto: se tiran de panza y salen disparados. El Rip Curve tiene la pista con curva, para los que ya se aburrieron de ir derecho. Los dos se conectan a la manguera. ¿Vos cuál elegís? Los dos están en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Recto o que dobla? 🛝 Comentá cuál\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "vs": [
+  "soak",
+  "rip"
+ ],
+ "vs_labels": [
+  "Soak",
+  "Rip Curve"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿RECTO O QUE DOBLA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Soak",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El soak es recto: se tiran…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 3.65
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL RIP CURVE",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIENE LA",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PISTA CON…",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.9
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.61",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Para los que ya se aburrieron…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DOS SE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CONECTAN A LA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MANGUERA.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.39
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.78",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿vos cuál elegís?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 18.8
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.49",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.07
+  }
+ ]
+}

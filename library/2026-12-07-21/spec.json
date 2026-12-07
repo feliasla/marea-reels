@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-07-21",
+ "title": "POV: dijiste que este año no comprábamos nada",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "\"ESTE AÑO NO COMPRAMOS NADA\"",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Humor de pareja: compartidos.",
+ "voice_text": "POV: sos el que dijo que este año no se compraba nada. Pasaron tres días de calor. Los chicos están insoportables. Tu pareja te mira sin decir nada. Y a las once de la noche estás buscando Marea en Mercado Libre. Al día siguiente sos el héroe de la casa. Pasa en las mejores familias.",
+ "post": [
+  "Etiquetá al que dijo \"este año no compramos nada\" 😂\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.46",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ESTE AÑO NO",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPRAMOS",
+     "y": 520,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADA",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.27",
+   "items": [
+    {
+     "type": "text",
+     "text": "PASARON TRES DÍAS DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CALOR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 3.15
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.77",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS CHICOS ESTÁN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "INSOPORTABLES.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.84
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.63",
+   "items": [
+    {
+     "type": "text",
+     "text": "TU PAREJA TE MIRA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIN DECIR NADA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.85
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.56",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 8.98
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL DÍA SIGUIENTE SOS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL HÉROE DE LA CASA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.17
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.41",
+   "items": [
+    {
+     "type": "text",
+     "text": "PASA EN LAS MEJORES",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FAMILIAS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.14
+  }
+ ]
+}

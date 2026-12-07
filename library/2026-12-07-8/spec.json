@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-07-8",
+ "title": "Mito o verdad: piletas inflables",
+ "formato": "mito",
+ "producto": "ballena",
+ "gancho": "¿MITO O VERDAD?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Derribar objeciones (pinchaduras, inflador) con formato de sellos.",
+ "voice_text": "Mito o verdad sobre las piletas inflables. Verdad, a medias: se pinchan si las armás sobre piedras o ramitas. Sobre pasto limpio y bien cuidada, te acompaña todo el verano. Mito: necesitás un inflador especial. Tiene válvulas comunes, sirve cualquier inflador, manual o eléctrico. Verdad: a un chico en el agua no se lo deja solo ni un minuto. Las Banzai están en Mercado Libre: buscá Marea.",
+ "post": [
+  "Mito o verdad 🤔 ¿Cuál te sorprendió?\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿MITO O",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VERDAD?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: SE",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PINCHAN SI",
+     "y": 1101,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.51
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SOBRE PASTO",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LIMPIO Y BIEN",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUIDADA, TE…",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.5
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO:",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NECESITÁS UN",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "INFLADOR",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 11.17
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "TIENE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VÁLVULAS",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "COMUNES,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 14.0
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: A UN",
+     "y": 813,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHICO EN EL",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA…",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 19.09
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.26
+  }
+ ]
+}

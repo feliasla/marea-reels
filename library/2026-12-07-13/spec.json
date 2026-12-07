@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-07-13",
+ "title": "Bastan 5 centímetros",
+ "formato": "dato",
+ "producto": "todos",
+ "gancho": "SOLO 5 CM",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Dato de seguridad sorprendente: compartidos.",
+ "voice_text": "Un chico chiquito se puede ahogar en apenas 5 centímetros de agua. Y pasa en silencio, sin gritos ni chapoteo. Por eso la pileta se usa siempre con un adulto mirando, y cuando terminan, se vacía o se tapa. No es para asustarte: es para que el verano sea solo diversión. Mandáselo a alguien con hijos chicos. Las piletas, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Pocos lo saben ⚠️ Mandáselo a alguien con hijos chicos\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "5",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "SOLO 5 CM",
+     "y": 1120,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.39",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Pasa en silencio, sin gritos ni…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.71
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "POR ESO LA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PILETA SE USA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE…",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.18
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cuando terminan,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 10.37
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE VACÍA O SE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TAPA.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 11.75
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.21",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No es para asustarte: es para…",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 15.0
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "MANDÁSELO A",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ALGUIEN CON",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HIJOS CHICOS.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 18.55
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.54",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.9
+  }
+ ]
+}

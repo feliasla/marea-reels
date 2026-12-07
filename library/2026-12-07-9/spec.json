@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-07-9",
+ "title": "Jirafa o Parque: según tu hijo",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿CUÁL VA EN TU PATIO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Elección guiada entre dos modelos: baja la duda de compra.",
+ "voice_text": "¿Jirafa o Parque acuático? Depende de tu hijo. Si es chiquito y lo que quiere es chapotear y tirarse por el tobogán, la Jirafa. Si es más grande y no se queda quieto ni un segundo, el Parque, que trae aro de básquet y arco. ¿Cuál te llevás? Las dos están en Mercado Libre: buscá Marea. Y en la web, link en el perfil.",
+ "post": [
+  "¿Jirafa o Parque? Contame cuál va en tu patio 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL VA EN TU PATIO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.59",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Depende de tu hijo.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 1.61
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHIQUITO Y LO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE QUIERE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 3.02
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.54",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es más grande y no…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 7.79
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.93
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.62",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Trae aro de básquet y arco…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 11.94
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL TE",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LLEVÁS?",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.01
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.38",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.69
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.1",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.56
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-05-2",
+ "title": "Cinco minutitos más",
+ "rol": "alcance",
+ "cta": "ml",
+ "guion": "Lote 1 #15",
+ "hipotesis": "Humor de situación reconocible para padres: compartidos y etiquetas.",
+ "voice_text": "Cuando les decís a los chicos que salgan de la pileta en cinco minutitos. Minuto uno: no escucharon. Minuto cinco: \"un ratito más\". Minuto veinte: ya negociaste la merienda adentro del agua. Hora dos: tienen los dedos como pasas y vos ya te pusiste la malla. Hora tres: el que no quiere salir sos vos. Etiquetá a quien le pasa esto todos los días. Las piletas, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Cinco minutitos… que duran tres horas 😅 Etiquetá a quien le pasa\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#mamas #papas #humor #verano #pileta"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "\"5 minutitos\"",
+     "y": 420,
+     "size": 120,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "más y salen",
+     "y": 570,
+     "size": 90,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "⏱️",
+     "y": 900,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "at": "uno:",
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "minuto 1",
+     "y": 330,
+     "size": 60,
+     "icon": "⏱️"
+    },
+    {
+     "type": "text",
+     "text": "no escucharon",
+     "y": 900,
+     "size": 100,
+     "color": "white",
+     "box": false,
+     "at": "escucharon"
+    },
+    {
+     "type": "emoji",
+     "char": "🙉",
+     "y": 1150,
+     "size": 160,
+     "at": "escucharon"
+    }
+   ]
+  },
+  {
+   "at": "cinco:",
+   "bg": "cover:soak_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "minuto 5",
+     "y": 330,
+     "size": 60,
+     "icon": "⏱️"
+    },
+    {
+     "type": "text",
+     "text": "\"un ratito más\"",
+     "y": 900,
+     "size": 100,
+     "color": "yellow",
+     "at": "ratito"
+    }
+   ]
+  },
+  {
+   "at": "veinte:",
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "minuto 20",
+     "y": 330,
+     "size": 60,
+     "icon": "⏱️"
+    },
+    {
+     "type": "text",
+     "text": "merienda en el agua",
+     "y": 880,
+     "size": 86,
+     "color": "white",
+     "at": "merienda"
+    },
+    {
+     "type": "emoji",
+     "char": "🍪",
+     "y": 1100,
+     "size": 160,
+     "bounce": true,
+     "at": "merienda"
+    }
+   ]
+  },
+  {
+   "at": "dos:",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "hora 2",
+     "y": 330,
+     "size": 60,
+     "icon": "🕑",
+     "bg": "red",
+     "fg": "white"
+    },
+    {
+     "type": "text",
+     "text": "dedos como pasas",
+     "y": 1300,
+     "size": 80,
+     "color": "navy",
+     "box": true,
+     "at": "pasas"
+    },
+    {
+     "type": "emoji",
+     "char": "🩱",
+     "y": 1100,
+     "size": 150,
+     "at": "malla"
+    }
+   ]
+  },
+  {
+   "at": "tres:",
+   "bg": "red",
+   "items": [
+    {
+     "type": "pill",
+     "text": "hora 3",
+     "y": 330,
+     "size": 60,
+     "icon": "🕒"
+    },
+    {
+     "type": "text",
+     "text": "el que no quiere",
+     "y": 760,
+     "size": 90,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "salir sos vos",
+     "y": 900,
+     "size": 120,
+     "color": "yellow",
+     "at": "vos"
+    }
+   ]
+  },
+  {
+   "at": "Etiquetá",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "📲",
+     "y": 420,
+     "size": 170,
+     "bounce": true
+    },
+    {
+     "type": "text",
+     "text": "etiquetá a quien",
+     "y": 640,
+     "size": 88,
+     "color": "white"
+    },
+    {
+     "type": "mlweb",
+     "y": 1000
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ },
+ "voz": "hombre-A",
+ "estilo": "clasico"
+}

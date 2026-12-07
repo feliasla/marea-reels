@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-07-16",
+ "title": "Antes de inflarla, chequeá esto",
+ "formato": "checklist",
+ "producto": "ballena",
+ "gancho": "ANTES DE INFLARLA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist práctico: guardados y confianza.",
+ "voice_text": "Antes de inflar la pileta, chequeá esto. Un lugar plano. Sin piedras ni ramitas. Con sombra en algún momento del día. Cerca de la canilla. Y a la vista desde la casa. Si cumple todo, inflala y a disfrutar. Guardalo para cuando llegue la tuya. La Ballena y las demás, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Checklist antes de inflarla ✅ Guardalo 📌\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLARLA",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE INFLARLA",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Un lugar plano.",
+     "y": 580,
+     "keep": true,
+     "at": 3.67
+    },
+    {
+     "type": "check",
+     "text": "Sin piedras ni ramitas",
+     "y": 740,
+     "keep": true,
+     "at": 4.66
+    },
+    {
+     "type": "check",
+     "text": "Con sombra en algún…",
+     "y": 900,
+     "keep": true,
+     "at": 6.4
+    },
+    {
+     "type": "check",
+     "text": "Cerca de la canilla.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.85
+    },
+    {
+     "type": "check",
+     "text": "A la vista desde…",
+     "y": 1220,
+     "keep": true,
+     "at": 11.68
+    },
+    {
+     "type": "check",
+     "text": "Si cumple todo, inflal",
+     "y": 1380,
+     "keep": true,
+     "at": 13.45
+    },
+    {
+     "type": "check",
+     "text": "Guardalo para cuando l",
+     "y": 580,
+     "keep": true,
+     "at": 17.08
+    }
+   ],
+   "at": 3.67
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.4",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.77
+  }
+ ]
+}

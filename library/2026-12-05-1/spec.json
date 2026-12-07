@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-05-1",
+ "title": "POV: Navidad con 35 grados",
+ "rol": "alcance",
+ "cta": "ml",
+ "guion": "Lote 1 #3",
+ "hipotesis": "Humor costumbrista de Navidad con calor: ¿retiene más que el dato útil?",
+ "voice_text": "Navidad en Argentina. Treinta y cinco grados a la sombra. Los grandes, transpirando con el vitel toné. Los chicos, con el gorrito de Papá Noel, pero adentro de la pileta. Los primos se pelean por el tobogán, y el abuelo pregunta por qué en las películas siempre hay nieve. Nadie le contesta: están todos en el agua. Así es la Navidad acá, y está perfecta. Si querés esa foto en tu patio, buscá Marea en Mercado Libre.",
+ "post": [
+  "POV: Navidad argentina con 35° 🎅☀️ ¿Así es en tu casa?\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#navidad #pileta #verano #humor #familia"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "POV:",
+     "y": 330,
+     "size": 110,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "text",
+     "text": "Navidad",
+     "y": 500,
+     "size": 140,
+     "color": "white"
+    },
+    {
+     "type": "counter",
+     "to": 35,
+     "suffix": "°",
+     "y": 900,
+     "size": 260,
+     "at": "Treinta"
+    },
+    {
+     "type": "emoji",
+     "char": "🥵",
+     "y": 1220,
+     "size": 170,
+     "bounce": true,
+     "at": "sombra"
+    }
+   ]
+  },
+  {
+   "at": "grandes",
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "los grandes:",
+     "y": 360,
+     "size": 90,
+     "color": "white"
+    },
+    {
+     "type": "pill",
+     "text": "transpirando con el vitel toné",
+     "y": 520,
+     "size": 52,
+     "icon": "🍽️",
+     "at": "transpirando"
+    }
+   ]
+  },
+  {
+   "at": "chicos,",
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "🎅",
+     "y": 380,
+     "size": 190,
+     "bounce": true
+    },
+    {
+     "type": "text",
+     "text": "los chicos:",
+     "y": 600,
+     "size": 96,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADENTRO DEL AGUA",
+     "y": 1320,
+     "size": 96,
+     "color": "navy",
+     "box": true,
+     "at": "adentro"
+    }
+   ]
+  },
+  {
+   "at": "primos",
+   "bg": "cover:rip_life.jpg",
+   "items": [
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "h": 560,
+     "cy": 900
+    },
+    {
+     "type": "text",
+     "text": "pelea por el tobogán",
+     "y": 260,
+     "size": 80,
+     "color": "yellow",
+     "at": "tobogán"
+    }
+   ]
+  },
+  {
+   "at": "abuelo",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "👴",
+     "y": 700,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "\"¿y la nieve?\"",
+     "y": 820,
+     "size": 100,
+     "color": "white",
+     "at": "nieve"
+    },
+    {
+     "type": "emoji",
+     "char": "❄️",
+     "y": 1080,
+     "size": 150,
+     "at": "nieve"
+    }
+   ]
+  },
+  {
+   "at": "Nadie",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "TODOS AL AGUA",
+     "y": 900,
+     "size": 110,
+     "color": "green",
+     "at": "agua"
+    }
+   ]
+  },
+  {
+   "at": "Así",
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Navidad argentina",
+     "y": 300,
+     "size": 96,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "perfecta",
+     "y": 440,
+     "size": 110,
+     "color": "white",
+     "at": "perfecta"
+    },
+    {
+     "type": "mlweb",
+     "y": 1000
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ },
+ "voz": "mujer",
+ "estilo": "clasico"
+}

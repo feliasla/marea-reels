@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-07-10",
+ "title": "POV: llegó la pileta",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "POV: LLEGÓ LA CAJA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "POV emocional del momento de la entrega: identificación de padres.",
+ "voice_text": "POV: tu hijo ve la caja en la puerta. Primero no entiende nada. Después ve el dibujo y empieza a gritar. Diez minutos después ya tiene la malla puesta y te apura con el inflador. Y vos, que pensabas descansar este finde, terminás adentro del agua con él. Valió la pena. El Parque acuático, en Mercado Libre: buscá Marea.",
+ "post": [
+  "POV: llegó la caja 📦💦 ¿Te pasó?\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: LLEGÓ LA",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CAJA",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "PRIMERO NO ENTIENDE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 2.23
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS VE EL DIBUJO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y EMPIEZA A GRITAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 3.78
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "DIEZ MINUTOS DESPUÉS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "YA TIENE LA MALLA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PUESTA Y TE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.45
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, QUE PENSABAS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DESCANSAR ESTE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FINDE, TERMINÁS",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.02
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "VALIÓ LA PENA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 16.31
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.14
+  }
+ ]
+}

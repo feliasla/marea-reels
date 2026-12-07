@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-07-24",
+ "title": "Mandáselo a quien dice que no hace falta",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "MANDÁSELO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Pieza para compartir: alcance por envíos.",
+ "voice_text": "Mandale esto a quien todavía dice que no hace falta una pileta. Que no se usa. Que es un gasto. Después mostrale a los chicos un sábado a la tarde, mojados, cansados, felices. Y preguntale de nuevo. Las piletas están en Mercado Libre: buscá Marea. Y en la web, link en el perfil.",
+ "post": [
+  "Mandáselo 📲 Vos sabés a quién\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "MANDÁSELO",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO SE USA.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.47
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "ES UN GASTO.",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 5.5
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOSTRALE A",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS CHICOS UN",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.81
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PREGUNTALE DE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NUEVO.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 12.74
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.56",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.99
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.24",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.88
+  }
+ ]
+}

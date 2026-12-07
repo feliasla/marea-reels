@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-05-5",
+ "title": "El regalo que se usa todo el verano",
+ "rol": "conversion",
+ "cta": "ml",
+ "guion": "Lote 1 #5 (adaptado)",
+ "valid_until": "2026-12-24",
+ "hipotesis": "Regalo de Navidad con ángulo de uso largo (todo el verano) y ML como cierre.",
+ "voice_text": "¿Qué le regalás a un chico que ya tiene todo? Algo que no se guarda en un cajón el veinticinco a la tarde. Un regalo que se estrena en Navidad y se usa todo el verano: enero, febrero, cada tarde de calor. Jirafa con tobogán y rociador. Ballena con túnel de agua. Parque con arco que tira agua y aro de básquet. Elegí la suya en Mercado Libre, buscando Marea. Y con Flex, puede llegar a tiempo.",
+ "post": [
+  "El regalo que no queda en un cajón el 25 a la tarde 🎁☀️\n\nMercado Libre: buscá MAREA · Web: link en el perfil\n#regalo #navidad #pileta #verano #niños"
+ ],
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿Qué le regalás",
+     "y": 400,
+     "size": 96,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "a un chico que",
+     "y": 530,
+     "size": 86,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "YA TIENE TODO?",
+     "y": 680,
+     "size": 110,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "emoji",
+     "char": "🎁",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "at": "cajón",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "emoji",
+     "char": "🗄️",
+     "y": 640,
+     "size": 200
+    },
+    {
+     "type": "text",
+     "text": "25 a la tarde",
+     "y": 900,
+     "size": 100,
+     "color": "yellow",
+     "at": "veinticinco"
+    },
+    {
+     "type": "stamp",
+     "text": "AL CAJÓN",
+     "y": 1150,
+     "size": 100,
+     "color": "red",
+     "at": "tarde"
+    }
+   ]
+  },
+  {
+   "at": "estrena",
+   "bg": "photo:soak_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "se estrena en Navidad",
+     "y": 330,
+     "size": 56,
+     "icon": "🎄"
+    },
+    {
+     "type": "text",
+     "text": "se usa todo el verano",
+     "y": 1320,
+     "size": 76,
+     "color": "navy",
+     "box": true,
+     "at": "verano"
+    }
+   ]
+  },
+  {
+   "at": "Jirafa",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "h": 560,
+     "cy": 820
+    },
+    {
+     "type": "pill",
+     "text": "tobogán + rociador",
+     "y": 1360,
+     "size": 56,
+     "at": "tobogán"
+    }
+   ]
+  },
+  {
+   "at": "Ballena",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "h": 520,
+     "cy": 820
+    },
+    {
+     "type": "pill",
+     "text": "túnel de agua",
+     "y": 1360,
+     "size": 56,
+     "at": "túnel"
+    }
+   ]
+  },
+  {
+   "at": "Parque",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "h": 540,
+     "cy": 820
+    },
+    {
+     "type": "pill",
+     "text": "arco de agua + aro de básquet",
+     "y": 1360,
+     "size": 50,
+     "at": "aro"
+    }
+   ]
+  },
+  {
+   "at": "Elegí",
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "elegí la suya",
+     "y": 380,
+     "size": 100,
+     "color": "yellow"
+    },
+    {
+     "type": "mlweb",
+     "y": 760
+    },
+    {
+     "type": "pill",
+     "text": "con Flex puede llegar a tiempo",
+     "y": 1200,
+     "size": 50,
+     "icon": "🛵",
+     "bg": "red",
+     "fg": "white",
+     "at": "Flex"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "sub": "Buscá MAREA en Mercado Libre"
+ },
+ "voz": "mujer",
+ "estilo": "clasico"
+}

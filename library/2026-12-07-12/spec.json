@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-07-12",
+ "title": "Quiz: ¿a qué distancia?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿SABÉS LA RESPUESTA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad: comentarios con la respuesta + autoridad de marca.",
+ "voice_text": "Pregunta para mamás y papás. ¿A qué distancia tenés que estar de un chico chiquito que está en el agua? A) a un brazo, B) desde la ventana, C) desde la reposera. Comentá tu respuesta antes de seguir. La respuesta correcta es la A: siempre a un brazo de distancia, aunque el agua sea poquita. Compartilo con quien lo necesite. Y las piletas, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿A, B o C? Comentá antes de ver la respuesta 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SABÉS LA",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RESPUESTA?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.02",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿a qué distancia tenés que estar…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 2.31
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) a un brazo",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "a"
+    },
+    {
+     "type": "pill",
+     "text": "B) desde la ventana",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "desde"
+    },
+    {
+     "type": "pill",
+     "text": "C) desde la reposera",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "desde"
+    }
+   ],
+   "at": 5.58
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.59
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.92
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.05",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre a un brazo de distancia,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.64
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "AUNQUE EL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA SEA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POQUITA.",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 19.36
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.42",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Compartilo con quien lo necesite.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 21.15
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.24",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.08
+  }
+ ]
+}
