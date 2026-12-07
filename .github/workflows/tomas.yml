@@ -23,8 +23,8 @@ jobs:
           mkdir -p /tmp/drive && cd /tmp/drive
           for L in ${{ github.event.inputs.links }}; do
             ID=$(echo "$L" | sed -E 's#.*(folders/|id=|/d/)([A-Za-z0-9_-]+).*#\2#')
-            if echo "$L" | grep -q folders; then gdown -q --folder "https://drive.google.com/drive/folders/$ID" --remaining-ok || echo "NO SE PUDO: $L"
-            else gdown -q --fuzzy "https://drive.google.com/open?id=$ID" || gdown -q --folder "https://drive.google.com/drive/folders/$ID" --remaining-ok || echo "NO SE PUDO: $L"; fi
+            if echo "$L" | grep -q folders; then gdown -q --folder "https://drive.google.com/drive/folders/$ID" || echo "NO SE PUDO: $L"
+            else gdown -q --fuzzy "https://drive.google.com/open?id=$ID" || gdown -q --folder "https://drive.google.com/drive/folders/$ID" || echo "NO SE PUDO: $L"; fi
           done
           find /tmp/drive -type f | head -200
       - name: cortar en tomas
