@@ -18,8 +18,24 @@ def dur(p):
     return float(r.stdout.strip() or 0)
 
 def cuts(p, thr=.32):
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', p, '-vf', f"select='gt(scene,{thr})',showinfo", '-f', 'null', '-'], capture_output=True, text=True)
+    r = subprocess.run(['ffmpeg', '-nostdin', '-hide_banner', '-i', p, '-vf', f"select='gt(scene,{thr})',showinfo", '-f', 'null', '-'], capture_output=True, text=True)
     return [float(m) for m in re.findall(r'pts_time:([\d.]+)', r.stderr)]
+
+def cara(path):
+    """¿Hay una persona hablando a cámara? (cara grande). Esas tomas no sirven de fondo: no coincide con nuestra voz."""
+    try:
+        import cv2
+    except Exception:
+        return None
+    casc = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    cap = cv2.VideoCapture(path); n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 1); hits = 0
+    for k in (.2, .5, .8):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * k)); ok, fr = cap.read()
+        if not ok: continue
+        g = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)
+        fs = casc.detectMultiScale(g, 1.1, 6, minSize=(int(g.shape[1] * .16), int(g.shape[1] * .16)))
+        hits += len(fs) > 0
+    return hits >= 2
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('src', nargs='+'); ap.add_argument('--tags', default=''); ap.add_argument('--prefix', default='')
@@ -29,7 +45,8 @@ def main():
     files = [f for s in a.src for f in (sorted(glob.glob(os.path.join(s, '*'))) if os.path.isdir(s) else [s]) if f.lower().endswith(('.mp4', '.mov', '.m4v', '.webm'))]
     for f in files:
         name = (a.prefix + '_' + os.path.basename(f)).lower().strip('_.'); D = dur(f)
-        tags = sorted({k for k, ws in TAGS.items() if any(w in name for w in ws)} | {t for t in a.tags.split(',') if t})
+        tags = sorted({k for k, ws in TAGS.items() if any(w in name for w in ws)} | {t for t in a.tags.split(',') if t}
+                      | ({'editor'} if re.search(r'(^|[_/ -])ad\d', name) else set()))
         pts = [0.0] + [t for t in cuts(f) if 0 < t < D] + [D]
         segs = []
         for s, e in zip(pts, pts[1:]):
@@ -41,13 +58,19 @@ def main():
         for k, (s, e) in enumerate(segs):
             fn = f'{re.sub(r"[^a-z0-9]+", "-", os.path.splitext(os.path.basename(f).lower())[0])[:30]}-{h}-{k:02d}.mp4'
             if fn in have: continue
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{s + .08:.2f}', '-i', f, '-t', f'{e - s - .16:.2f}', '-an', '-vf',
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{s + .08:.2f}', '-i', f, '-t', f'{e - s - .16:.2f}', '-an', '-vf',
                             'scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30', '-c:v', 'libx264', '-crf', '27', '-preset', 'veryfast',
                             '-pix_fmt', 'yuv420p', f'{OUT}/{fn}'], check=True)
-            idx.append({'file': fn, 'dur': round(e - s - .16, 2), 'src': os.path.basename(f), 'tags': tags}); have.add(fn)
+            c = cara(f'{OUT}/{fn}')
+            idx.append({'file': fn, 'dur': round(e - s - .16, 2), 'src': os.path.basename(f), 'tags': tags + (['cara'] if c else [])}); have.add(fn)
         print(os.path.basename(f), len(segs), 'tomas', tags)
+    for c in idx:                                   # tomas viejas: revisar caras y etiqueta del editor una vez
+        if c.get('revisada'): continue
+        if re.search(r'(^|[_/ -])ad\d', c['src'].lower()) and 'editor' not in c['tags']: c['tags'].append('editor')
+        if cara(f'{OUT}/{c["file"]}') and 'cara' not in c['tags']: c['tags'].append('cara')
+        c['revisada'] = True
     json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1)
-    print(len(idx), 'tomas en el banco')
+    print(len(idx), 'tomas en el banco,', sum('cara' in c['tags'] for c in idx), 'con persona hablando (no se usan de fondo)')
 
 if __name__ == '__main__':
     main()

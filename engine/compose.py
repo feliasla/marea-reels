@@ -36,7 +36,7 @@ STRONG = ['navy', 'red', 'yellow', 'dark', 'teal', 'plum']
 
 
 def clips():
-    try: return json.load(open(f'{ROOT}/assets/clips/index.json'))
+    try: return [c for c in json.load(open(f'{ROOT}/assets/clips/index.json')) if 'cara' not in c.get('tags', [])]
     except Exception: return []
 
 
