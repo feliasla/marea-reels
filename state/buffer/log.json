@@ -382,5 +382,49 @@
   "due": "2026-12-08T18:30:00-03:00",
   "asset": "6b16a984dcb024734d947804",
   "created": "2026-12-07T09:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b171347bd1ba5eea6f4c352",
+  "src": "2026-12-06-6",
+  "rol": "conversion",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-08T19:30:00-03:00",
+  "asset": "6b171345641b18527b61fb2e",
+  "created": "2026-12-07T17:12-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b171359bd1ba5eea6f4d290",
+  "src": "2026-12-07-20",
+  "rol": "alcance",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-08T21:00:00-03:00",
+  "asset": "6b171358641b18527b61fc2d",
+  "created": "2026-12-07T17:13-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b17137c481f4fcfe5b59c1e",
+  "src": "2026-12-07-13",
+  "rol": "confianza",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-09T10:00:00-03:00",
+  "asset": "6b17137b098e5ef203a45723",
+  "created": "2026-12-07T17:13-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b1713998fa1139c5ddd1ee9",
+  "src": "2026-12-07-18",
+  "rol": "conversion",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-10T17:30:00-03:00",
+  "asset": "6b171398122688f524e53f47",
+  "created": "2026-12-07T17:14-03:00"
  }
 ]
