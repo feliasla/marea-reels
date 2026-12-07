@@ -61,7 +61,7 @@ def meta_posts(start, end):
         out.append({'service': 'ig', 'src': p['id'], 'date': p['date'], 'kind': p.get('kind'),
                     'views': p.get('views') or 0, 'intent': sum(p.get(k) or 0 for k in ('saved', 'shares', 'comments')),
                     'likes': p.get('likes') or 0, 'shares': p.get('shares') or 0, 'saves': p.get('saved') or 0, 'comments': p.get('comments') or 0,
-                    **{k: p.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'retencion', 'follows', 'profile_visits')}})
+                    **{k: p.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'apertura', 'ritmo', 'retencion', 'follows', 'profile_visits')}})
     return out
 
 
@@ -76,7 +76,7 @@ def pruebas_md(posts):
          'Clics: Instagram no da clics por reel; "visitas al perfil" es lo más cercano (el link de la web y Mercado Libre están ahí). '
          'Peso = qué parte de los videos le toca la próxima semana (~70% a lo que gana, ~30% parejo para seguir probando).', '']
     hay = False
-    for dim, nombre in (('estilo', 'Estilo'), ('voz', 'Voz'), ('formato', 'Formato'), ('producto', 'Producto')):
+    for dim, nombre in (('estilo', 'Estilo'), ('apertura', 'Apertura (primer segundo)'), ('ritmo', 'Ritmo'), ('voz', 'Voz'), ('formato', 'Formato'), ('producto', 'Producto')):
         G = defaultdict(list)
         for p in ig:
             if p.get(dim): G[p[dim]].append(p)

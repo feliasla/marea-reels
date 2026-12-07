@@ -38,7 +38,10 @@ def ingest_new(date):
     import compose, estilos, mix
     new, alerts = [], []
     files = sorted(glob.glob(f'{ROOT}/specs/{date}/*/spec.json'))
-    est = mix.asignar('estilo', len(files), date) if estilos.encendido() else ['clasico'] * len(files)
+    on = estilos.encendido()
+    est = mix.asignar('estilo', len(files), date) if on else ['clasico'] * len(files)
+    aps = mix.asignar('apertura', len(files), date + 'a') if on else [None] * len(files)
+    rts = mix.asignar('ritmo', len(files), date + 'r') if on else [None] * len(files)
     for k, f in enumerate(files):
         src = os.path.dirname(f); spec = J(f)
         if not spec: continue
@@ -49,9 +52,12 @@ def ingest_new(date):
         for nm in ('voice.mp3', 'words.json'): shutil.copy(f'{src}/{nm}', f'{d}/{nm}')
         spec['id'] = sid
         if not spec.get('estilo'): spec['estilo'] = est[k]
+        if on: spec.setdefault('apertura', aps[k]); spec.setdefault('ritmo', rts[k])
         if spec.get('scenes') and estilos.get(spec['estilo']):     # guion con escenas a mano: igual se le aplica el estilo
             import random as _r
-            spec['scenes'] = estilos.skin(spec, spec['scenes'], _r.Random(sid + spec['estilo']), compose.assets_for(spec, _r.Random(sid))[3])
+            cl_ = compose.assets_for(spec, _r.Random(sid))[3]
+            spec['scenes'] = estilos.skin(spec, spec['scenes'], _r.Random(sid + spec['estilo']), cl_)
+            import puesta; spec['scenes'] = puesta.arrange(spec, spec['scenes'], _r.Random(sid + 'puesta'), cl_)
         if not spec.get('scenes'):
             try: spec['scenes'] = compose.build(spec, J(f'{d}/words.json'))
             except Exception as e:
@@ -72,6 +78,7 @@ def item(sid, slot):
     d = f'{ROOT}/library/{sid}'; spec = J(f'{d}/spec.json', {}); sp = speed_for(d)
     return {'time': slot, 'id': sid, 'kind': 'repeat' if spec.get('repite_de') else 'new', 'voz': spec.get('voz'),
             'estilo': spec.get('estilo'), 'formato': spec.get('formato'), 'producto': spec.get('producto'),
+            'apertura': spec.get('apertura'), 'ritmo': spec.get('ritmo'),
             'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'}
 
 

@@ -21,7 +21,7 @@ def main():
                 sp = J(f'{ROOT}/library/{it["id"]}/spec.json', {}); w = J(f'{ROOT}/library/{it["id"]}/words.json', [])
                 dur = (w[-1][2] if w else 25) / float((it.get('variant') or {}).get('speed', 1)) + 1.5
                 if isinstance(m.get('ig_reels_avg_watch_time'), (int, float)): m['retencion'] = round(min(1.0, m['ig_reels_avg_watch_time'] / 1000 / dur), 3)
-                tags = {k: sp.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'rol')}
+                tags = {k: sp.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'rol', 'apertura', 'ritmo')}
                 posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **tags, **m})
                 if isinstance(m.get('views'), (int, float)): per.setdefault(it['id'], []).append(m['views'])
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)

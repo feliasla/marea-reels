@@ -26,7 +26,11 @@ def opciones(dim=None):
         import voices; return list(voices.ORDER)
     def fmt():
         import compose; return list(compose.FORMATOS)
-    f = {'estilo': est, 'voz': voz, 'formato': fmt}
+    def ap():
+        import puesta; return list(puesta.APERTURAS)
+    def rt():
+        import puesta; return list(puesta.RITMOS)
+    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt}
     return f[dim]() if dim else {k: v() for k, v in f.items()}
 
 

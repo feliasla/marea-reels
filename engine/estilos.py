@@ -117,6 +117,7 @@ def skin(spec, scenes, rnd, clips=()):
             if S['foto'] == 'none' and it['type'] in ('cutout', 'photo') and i not in (0, len(scenes) - 1): continue
             if it['type'] == 'cutout': it['frame'] = 'sticker'
             if it['type'] == 'photo': it['frame'] = S['foto']
+            if it['type'] == 'check' and k in ('premium', 'pantalla', 'collage', 'bauhaus', 'minimal'): it['tcolor'] = 'navy'
             if it['type'] == 'text' and S['txt'] in ('huge',):
                 it['scolor'] = 'dark' if _solid_color((pal + i) // 100, 'minimal') == CREAM else 'light'
             out.append(it)
@@ -125,7 +126,7 @@ def skin(spec, scenes, rnd, clips=()):
         if S.get('personajes') and pers and i % 2 == 0:
             sc['items'].append({'type': 'personaje', 'img': f'bg/{pers[(i // 2) % len(pers)]}', 'side': 'left' if (i // 2) % 2 else 'right'})
         if S.get('deco') == 'collage':
-            sc['items'] += [{'type': 'deco', 'kind': rnd.choice(['tape', 'star', 'scribble', 'circle']), 'x': rnd.randint(120, W - 120), 'y': rnd.choice([rnd.randint(180, 380), rnd.randint(1300, 1450)]), 'rot': rnd.randint(-30, 30)} for _ in range(2)]
+            sc['items'] += [{'type': 'deco', 'kind': rnd.choice(['tape', 'star', 'scribble', 'circle']), 'x': rnd.choice([rnd.randint(90, 220), rnd.randint(860, 990)]), 'y': rnd.randint(170, 420), 'rot': rnd.randint(-30, 30)} for _ in range(2)]
     if k == 'pantalla' and scenes:   # el gancho escrito en un buscador
         g = (spec.get('gancho') or spec.get('title') or '').capitalize()
         scenes[0]['items'] = [x for x in scenes[0]['items'] if x['type'] not in ('text',)] + [{'type': 'search', 'text': g, 'y': 520}]
@@ -290,7 +291,9 @@ def draw_photo(fr, t, it, S):
 def draw_sticker(fr, t, it, S):
     st, en = it['_st'], it['_en']; p = prog(t, st, .35); q = prog(t, en, .25)
     im = sticker(it['img'], it.get('h', 460))
-    paste(fr, im, W / 2 + 900 * (1 - eo(p)), it.get('cy', 1100) - 1500 * eio(q) + math.sin(t * 2.3) * 12, scale=lerp(.6, 1, back(p)), rot=math.sin(t * 1.3) * 3)
+    sc = lerp(2.4, 1, eo(prog(t, st, .22))) if it.get('slam') else lerp(.6, 1, back(p))
+    dx = 0 if it.get('slam') else 900 * (1 - eo(p))
+    paste(fr, im, it.get('cx', W / 2) + dx, it.get('cy', 1100) - 1500 * eio(q) + math.sin(t * 2.3) * 12, scale=sc, rot=math.sin(t * 1.3) * 3)
 
 
 # ---------------------------------------------------------------- render: fondos

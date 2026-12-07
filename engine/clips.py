@@ -89,6 +89,11 @@ def main():
         if c.get('revisada2'): continue
         if sin_producto(f'{OUT}/{c["file"]}') and 'sinproducto' not in c['tags']: c['tags'].append('sinproducto')
         c['revisada2'] = True
+    os.makedirs(f'{OUT}/fotos', exist_ok=True)
+    for c in idx:                                   # una foto fija de cada toma (para grillas, tarjetas, recuadros)
+        jp = f'{OUT}/fotos/{c["file"][:-4]}.jpg'
+        if not os.path.exists(jp):
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{c["dur"] / 2:.2f}', '-i', f'{OUT}/{c["file"]}', '-frames:v', '1', '-vf', 'crop=iw:ih*0.46:0:ih*0.12' if 'editor' in c['tags'] else 'crop=iw:ih*0.8:0:ih*0.2', '-q:v', '4', jp])   # sin títulos quemados (arriba) ni subtítulos del editor (abajo)
     json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1)
     print(len(idx), 'tomas en el banco,', sum('cara' in c['tags'] for c in idx), 'con persona hablando (no se usan de fondo)')
 

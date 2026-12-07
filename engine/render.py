@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from lib import (W, H, FPS, NAVY, YEL, WHITE, INK, GRN, RED, ROOT, text_img, emoji, paste, rrect, pill, prog, eo, eio, back, lerp, clamp, asset, confetti)
 from motion import slam, burst, ring, end_logo, music
-import rr, estilos
+import rr, estilos, puesta
 from rr import cover, card_img, captions, chunks, shake, flash, vignette_top_bottom
 
 COL = {'white': WHITE, 'yellow': YEL, 'navy': NAVY, 'red': RED, 'green': GRN, 'ink': INK, 'ml': (255, 230, 0), 'black': (0, 0, 0)}
@@ -79,6 +79,11 @@ def draw_item(fr, t, it, V):
     ty = it['type']
     swap = V.get('swap', {})
     S = V.get('_S')
+    if ty in ('kinetic', 'anotar', 'mitad', 'grilla', 'pip', 'tarjetas', 'pausa', 'flashin', 'escrito', 'barra', 'loop', 'resena'): return puesta.draw(fr, t, it, V)
+    if ty == 'cutout' and it.get('frame') == 'sticker': return estilos.draw_sticker(fr, t, it, S or {})
+    if ty == 'text' and it.get('align') == 'left':
+        im = estilos.text_img(it['text'], it.get('size', 80), V['_sn'], it.get('scolor'), 0) if S else txt_img(it['text'], it.get('size', 80), col(it.get('color', 'white')))
+        paste(fr, im, it.get('x', 70) + im.width / 2 + 120 * (1 - eo(prog(t, st, .3))), it.get('y', 400), alpha=clamp(p * 4) * q); return
     if S:
         if ty == 'emoji' and S.get('no_emoji'): return
         if ty == 'photo' and it.get('frame') and it['frame'] != 'full': return estilos.draw_photo(fr, t, it, S)
@@ -101,6 +106,7 @@ def draw_item(fr, t, it, V):
         paste(fr, im, W / 2 + dx, yy + 40 + math.sin(t * 2.4) * 10, scale=1 + .05 * prog(t, st, max(.1, en - st)))
     elif ty == 'text':
         im = txt_img(it['text'], it.get('size', 96), col(it.get('color', 'white')))
+        if im.width > W - 60: im = im.resize((W - 60, int(im.height * (W - 60) / im.width)), Image.LANCZOS)
         x = it.get('x', W / 2); y = it.get('y', 400)
         sc = lerp(1.6, 1, eo(prog(t, st, .22)))
         if it.get('pulse'): sc *= 1 + .05 * math.sin(t * 9)
@@ -161,7 +167,7 @@ def draw_item(fr, t, it, V):
     elif ty == 'check':   # renglón de checklist que se tilda
         y = it.get('y', 700); pk = prog(t, st + .35, .2)
         box = rrect(84, 84, 18, WHITE, 0, border=NAVY, bw=6) if pk <= 0 else rrect(84, 84, 18, GRN, 0)
-        tx = text_img(it['text'], it.get('size', 66), 'Black', WHITE)
+        tx = text_img(it['text'], it.get('size', 66), 'Black', col(it.get('tcolor', 'white')))
         x0 = W / 2 - (tx.width + 110) / 2
         paste(fr, box, x0 + 42, y, scale=lerp(.4, 1, back(p)), alpha=q)
         if pk > 0: paste(fr, tick_img(), x0 + 42, y, scale=lerp(1.8, 1, eo(pk)), alpha=q)
@@ -235,7 +241,7 @@ class Clip:
     def _start(s, k):
         if s.p: s.p.kill()
         s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-stream_loop', '-1', '-ss', f'{s.off + k / FPS:.3f}', '-i', s.path, '-vf',
-                                f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                                f'crop=iw:ih*0.8:0:ih*0.2,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); s.k = k - 1
     def frame(s, k):
         if s.p is None or k < s.k or k > s.k + 90: s._start(k)
@@ -280,7 +286,8 @@ def build(spec, words, V):
     if capcol: rr.GRN = col(capcol)
     shakes = [it['_st'] for sc in scenes for it in sc.get('items', []) if it.get('shake') or it['type'] in ('stamp', 'big_reveal')]
     hook_tag = V.get('hook_tag')
-    S = estilos.get(spec.get('estilo')); V['_S'] = S; V['_sn'] = spec.get('estilo')
+    S = estilos.get(spec.get('estilo')); V['_S'] = S; V['_sn'] = spec.get('estilo'); V['_words'] = words; V['_D'] = D
+    CAPY = {'abajo': 1560, 'centro': 1240, 'arriba': 300}.get(spec.get('capas'), V.get('cap_y', 1560))
     cuts = [s['_st'] for s in scenes[1:]]
     def frame(t):
         sc = next((s for s in scenes if s['_st'] <= t < s['_en']), scenes[-1])
@@ -288,13 +295,19 @@ def build(spec, words, V):
         if sc.get('vignette') or sc.get('bg', '').startswith(('photo:', 'clip:')): vignette_top_bottom(fr)
         for s in scenes:
             if s['_st'] - .1 <= t <= s['_en'] + .4:
-                for it in s.get('items', []): draw_item(fr, t, it, V)
+                for it in s.get('items', []):
+                    if it['type'] not in ('barra', 'loop', 'pausa', 'escrito', 'flashin'): draw_item(fr, t, it, V)
+        if sc.get('cam') or sc.get('blur_in'): fr = puesta.camera(fr, t, sc, V)
+        for s in scenes:
+            if s['_st'] - .1 <= t <= s['_en'] + .4:
+                for it in s.get('items', []):
+                    if it['type'] in ('barra', 'loop', 'pausa', 'escrito', 'flashin'): draw_item(fr, t, it, V)
         if hook_tag and t < 2.6:
             paste(fr, pill(hook_tag, 46, NAVY, YEL, icon=V.get('hook_icon')), W / 2, 150, scale=lerp(.5, 1, back(prog(t, .1, .3))), alpha=1 - prog(t, 2.4, .2))
         if S:
             estilos.transition(fr, t, S, cuts); estilos.overlay(fr, t, S, V['_sn'], D)
-            if t < D + .05: estilos.captions(fr, t, CH, S, y=V.get('cap_y', 1560), bgcol=fr.getpixel((W // 2, 1700))[:3])
-        elif t < D + .05: captions(fr, t, CH, y=V.get('cap_y', 1560))
+            if t < D + .05: estilos.captions(fr, t, CH, S, y=sc.get('cap_y', CAPY), bgcol=fr.getpixel((W // 2, 1700))[:3])
+        elif t < D + .05: captions(fr, t, CH, y=sc.get('cap_y', CAPY))
         if spec.get('end', True) is not False:
             end_logo(fr, t, D + .05, sub=(spec.get('end') or {}).get('sub', 'Buscá MAREA en Mercado Libre') if isinstance(spec.get('end'), dict) else 'Buscá MAREA en Mercado Libre')
         for s0 in shakes: fr = shake(fr, t, s0, 22, .35)
