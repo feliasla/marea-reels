@@ -157,14 +157,6 @@
  },
  {
   "grupo": "personajes",
-  "file": "personajes/personajes-02-0.png"
- },
- {
-  "grupo": "personajes",
-  "file": "personajes/personajes-02-1.png"
- },
- {
-  "grupo": "personajes",
   "file": "personajes/personajes-03-0.png"
  },
  {
@@ -194,10 +186,6 @@
  {
   "grupo": "personajes",
   "file": "personajes/personajes-07-0.png"
- },
- {
-  "grupo": "personajes",
-  "file": "personajes/personajes-07-1.png"
  },
  {
   "grupo": "personajes",

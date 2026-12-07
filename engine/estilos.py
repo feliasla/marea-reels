@@ -303,7 +303,8 @@ def _solid_color(n, S_name):
 
 @functools.lru_cache(16)
 def _img_cover(path):
-    im = Image.open(f'{A}/{path}').convert('RGB'); s = max(W / im.width, H / im.height) * 1.1
+    im = Image.open(f'{A}/{path}').convert('RGB'); im = im.crop((0, 0, im.width, int(im.height * .95)))   # fuera la marca de agua de abajo
+    s = max(W / im.width, H / im.height) * 1.1
     im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
     return im
 

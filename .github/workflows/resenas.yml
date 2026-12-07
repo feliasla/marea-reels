@@ -1,0 +1,26 @@
+name: resenas
+# Baja las reseñas reales de las publicaciones de Mercado Libre (4-5 estrellas, con texto) a state/resenas.json.
+on:
+  workflow_dispatch:
+  schedule: [{cron: '17 13 * * 1'}]
+permissions: {contents: write}
+concurrency: {group: marea-state, cancel-in-progress: false}
+jobs:
+  resenas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}
+      - run: python3 engine/vault.py unlock
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+      - env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_REFRESH_TOKEN: ${{ secrets.ML_REFRESH_TOKEN }}
+        run: python3 engine/resenas.py
+      - name: guardar
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python3 engine/guardar.py "reseñas $(date -u +%F)" state
