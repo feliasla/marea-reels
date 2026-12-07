@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-09-6",
+ "title": "¿Baja sentado o de panza?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿SENTADO O DE PANZA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS como encuesta de hábitos para comentar.",
+ "voice_text": "Pregunta seria para los que tienen chicos: ¿el tuyo baja sentado o de panza? Si es de los que bajan sentados y miran todo con cara de aventura, la Jirafa. Si es de los que se tiran de panza como si fuera una competencia olímpica, la Soak N Splash, con su tobogán recto. Comentá: sentado o panza. Y las dos te esperan en Mercado Libre, buscando Marea.",
+ "post": [
+  "¿Sentado o de panza? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #pileta #humor #verano #mamas"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ]
+}

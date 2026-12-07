@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-09-5",
+ "title": "Parque o Rip Curve: pelota o curva",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿PELOTA O CURVA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo entre Parque y Rip Curve.",
+ "voice_text": "¿Tu hijo es de pelota o de tobogán? Si vive pateando todo lo que encuentra, Parque acuático: trae aro de básquet y arco. Si lo que quiere es tirarse una y otra vez, y que el tobogán doble, Rip Curve. Elegí con el corazón de tu hijo, no con el tuyo. Las dos, en Mercado Libre: buscá Marea, o en la web.",
+ "post": [
+  "¿Pelota o curva? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #parqueacuatico #ripcurve #papas"
+ ],
+ "vs": [
+  "parque",
+  "rip"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Rip Curve"
+ ]
+}

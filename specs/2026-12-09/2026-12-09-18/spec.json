@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-09-18",
+ "title": "¿La pagaste en cuotas?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿LA PAGASTE EN CUOTAS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuotas en la web y Mercado Libre como objeción resuelta en chat.",
+ "voice_text": "Vi la pileta en tus historias. ¿Cuál es? La Soak N Splash, la del tobogán de panza. ¿Y la pagaste en cuotas? Sí, en la web, el link está en su perfil. ¿Y en Mercado Libre está? También, buscás Marea. ¿Te llegó rápido? Con Flex, sí. Ok, pásame el link. Te lo mando. Y el sábado venís con los chicos.",
+ "post": [
+  "Mandáselo a esa amiga que te pregunta todo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuotas #pileta #verano #amigas #mercadolibre"
+ ],
+ "chat_nombres": [
+  "Amiga",
+  "Yo"
+ ],
+ "chat_grupo": "Amigas 💬"
+}

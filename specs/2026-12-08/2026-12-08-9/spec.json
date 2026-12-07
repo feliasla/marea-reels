@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-08-9",
+ "title": "Equipo panza o equipo chapuzón",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿EQUIPO PANZA O CHAPUZÓN?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS como votación por equipos para generar comentarios.",
+ "voice_text": "En tu casa, ¿son equipo panza o equipo chapuzón? Equipo panza: se tiran de panza por el tobogán recto de la Soak N Splash y vuelven a la fila sin secarse. Equipo chapuzón: se sientan en la Ballena, salpican a todos y no salen ni para la merienda. Votá tu equipo en los comentarios. Y para sumarte, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Equipo panza o equipo chapuzón? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #humor #mamas #papas"
+ ],
+ "vs": [
+  "soak",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Ballena"
+ ]
+}
