@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: '${{ github.event.repository.default_branch }}'}   # lo último de main, no el commit del momento del disparo
+      - run: pip install -q -r requirements.txt
       - run: python3 engine/vault.py unlock
         env:
           STATE_KEY: ${{ secrets.STATE_KEY }}

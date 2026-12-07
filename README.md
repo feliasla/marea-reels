@@ -16,6 +16,11 @@ Los videos se reparten parejo entre 07:00 y 23:40, intercalando voz y formato (n
 ## Tope por red (de a escalones)
 `engine/ramp.py`, una vez por día. Arranca en Instagram 30 · TikTok 6 · Shorts 3. Cada 3 días sube un escalón (IG +5 hasta 50 o el cupo de la API, TikTok +2 hasta 16, Shorts +1 hasta 6) **solo si** no hubo errores de límite y las vistas no se desplomaron. Si la red rechaza por límite/spam o la mediana de vistas cae a menos de la mitad, baja un escalón y se queda quieto 7 días. Historial en `state/ramp.json`. Para cambiar los números sin tocar código: variables de Actions `RAMP_IG="30,5,50"` (inicio,escalón,máximo), `RAMP_TIKTOK`, `RAMP_YOUTUBE`.
 
+## Estilos visuales y medición
+Cada video sale con un **estilo** (`engine/estilos.py`): clásico, IA surrealista, real/UGC, animado 3D infantil, collage/glitch, premium de marca, recortes reales, todo circular, bauhaus, minimalista tipográfico, noticiero/TV, captura de pantalla, retro VHS, álbum de fotos y neón. **La pileta es siempre la foto o el video real**; lo hecho con IA (fondos y personajes de `assets/bg/`, workflow `fondos` con Pollinations, gratis) va solo de fondo o personaje. Se prenden con `config/estilos.json` → `"activo": true`.
+
+Cada video queda etiquetado con estilo + voz + formato + producto. `engine/mix.py` (corre con las métricas a las 04:00) reparte el lugar: parejo hasta que cada opción tenga 6 publicaciones con 2+ días; después ~70% a lo que gana (vistas, con retención y seguidores como ajuste) y ~30% parejo para seguir probando. El reporte de los viernes trae el ranking por estilo, voz, formato y producto.
+
 ## Banco de tomas reales
 `python engine/clips.py <carpeta>` corta los videos del editor y las filmaciones crudas en tomas de 1,5–6 s (720x1280, sin audio) a `assets/clips/` y las etiqueta por el nombre del archivo (`jirafa`, `ballena`, `parque`, `rip`, `soak`, `combo`, `chicos`, `caja`, `inflado`). Desde ahí las escenas "reales" de cada formato usan esas tomas de fondo en lugar de fotos. Mejor sin subtítulos quemados.
 

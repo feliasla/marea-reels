@@ -35,9 +35,11 @@ def speed_for(d):
 
 def ingest_new(date):
     """specs/<date>/<id>/ (con voice.mp3 + words.json del workflow `voces`) -> library/<id>/. Sin escenas: las arma compose.py."""
-    import compose
+    import compose, estilos, mix
     new, alerts = [], []
-    for f in sorted(glob.glob(f'{ROOT}/specs/{date}/*/spec.json')):
+    files = sorted(glob.glob(f'{ROOT}/specs/{date}/*/spec.json'))
+    est = mix.asignar('estilo', len(files), date) if estilos.encendido() else ['clasico'] * len(files)
+    for k, f in enumerate(files):
         src = os.path.dirname(f); spec = J(f)
         if not spec: continue
         sid = spec.get('id') or os.path.basename(src)
@@ -46,6 +48,10 @@ def ingest_new(date):
         d = f'{ROOT}/library/{sid}'; os.makedirs(d, exist_ok=True)
         for nm in ('voice.mp3', 'words.json'): shutil.copy(f'{src}/{nm}', f'{d}/{nm}')
         spec['id'] = sid
+        if not spec.get('estilo'): spec['estilo'] = est[k]
+        if spec.get('scenes') and estilos.get(spec['estilo']):     # guion con escenas a mano: igual se le aplica el estilo
+            import random as _r
+            spec['scenes'] = estilos.skin(spec, spec['scenes'], _r.Random(sid + spec['estilo']), compose.assets_for(spec, _r.Random(sid))[3])
         if not spec.get('scenes'):
             try: spec['scenes'] = compose.build(spec, J(f'{d}/words.json'))
             except Exception as e:
@@ -65,6 +71,7 @@ def spread(n, grid):
 def item(sid, slot):
     d = f'{ROOT}/library/{sid}'; spec = J(f'{d}/spec.json', {}); sp = speed_for(d)
     return {'time': slot, 'id': sid, 'kind': 'repeat' if spec.get('repite_de') else 'new', 'voz': spec.get('voz'),
+            'estilo': spec.get('estilo'), 'formato': spec.get('formato'), 'producto': spec.get('producto'),
             'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'}
 
 
@@ -74,7 +81,8 @@ def order(ids):
     left = list(ids); out = []
     while left:
         prev = specs[out[-1]] if out else {}
-        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato')), None)
+        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato') and specs[s].get('estilo') != prev.get('estilo')), None)
+        if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz')), 0)
         out.append(left.pop(k))
     return out

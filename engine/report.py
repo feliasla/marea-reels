@@ -60,8 +60,41 @@ def meta_posts(start, end):
         if p.get('error'): continue
         out.append({'service': 'ig', 'src': p['id'], 'date': p['date'], 'kind': p.get('kind'),
                     'views': p.get('views') or 0, 'intent': sum(p.get(k) or 0 for k in ('saved', 'shares', 'comments')),
-                    'likes': p.get('likes') or 0, 'shares': p.get('shares') or 0, 'saves': p.get('saved') or 0, 'comments': p.get('comments') or 0})
+                    'likes': p.get('likes') or 0, 'shares': p.get('shares') or 0, 'saves': p.get('saved') or 0, 'comments': p.get('comments') or 0,
+                    **{k: p.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'retencion', 'follows', 'profile_visits')}})
     return out
+
+
+def pruebas_md(posts):
+    """Ranking por estilo, voz, formato y producto (Instagram), y cuánto lugar le da el sistema la semana que viene."""
+    ig = [p for p in posts if p['service'] == 'ig']
+    mix = J(f'{ROOT}/state/mix.json', {}) or {}
+    def med(v):
+        v = sorted(v); return v[len(v) // 2] if v else None
+    L = ['## Pruebas: qué estilo, voz y formato rinde', '',
+         'Solo Instagram (es donde la API da retención y seguidores). Vistas = mediana por publicación. Retención = tiempo promedio mirado / duración. '
+         'Clics: Instagram no da clics por reel; "visitas al perfil" es lo más cercano (el link de la web y Mercado Libre están ahí). '
+         'Peso = qué parte de los videos le toca la próxima semana (~70% a lo que gana, ~30% parejo para seguir probando).', '']
+    hay = False
+    for dim, nombre in (('estilo', 'Estilo'), ('voz', 'Voz'), ('formato', 'Formato'), ('producto', 'Producto')):
+        G = defaultdict(list)
+        for p in ig:
+            if p.get(dim): G[p[dim]].append(p)
+        if not G: continue
+        hay = True; pesos = (mix.get(dim) or {}).get('pesos', {})
+        rows = []
+        for k, P in G.items():
+            ret = [x['retencion'] for x in P if isinstance(x.get('retencion'), (int, float))]
+            fol = [x['follows'] for x in P if isinstance(x.get('follows'), (int, float))]
+            pv = [x['profile_visits'] for x in P if isinstance(x.get('profile_visits'), (int, float))]
+            vw = sum(x['views'] for x in P); it = sum(x['intent'] for x in P)
+            rows.append((med([x['views'] for x in P]) or 0, [k, n(len(P)), n(med([x['views'] for x in P])), f'{100 * sum(ret) / len(ret):.0f}%' if ret else '–',
+                         n(sum(fol)) if fol else '–', n(sum(pv)) if pv else '–', f'{1000 * it / vw:.1f}' if vw else '–',
+                         f'{100 * pesos[k]:.0f}%' if k in pesos else '–']))
+        rows.sort(key=lambda r: -r[0])
+        L += [f'**{nombre}**', '', table([nombre, 'Posts', 'Vistas (mediana)', 'Retención', 'Seguidores', 'Visitas al perfil', 'Int./1000', 'Peso próx.'], [r[1] for r in rows]), '']
+    if not hay: L += ['Todavía no hay publicaciones con etiquetas medidas (empiezan a contarse desde que arrancan los estilos).', '']
+    return L
 
 
 def buffer_posts(start, end, notes):
@@ -225,6 +258,7 @@ def render_md(R, hist):
                      f'{R["attr"].get(v, {}).get("ML", 0):.1f}', f'{R["attr"].get(v, {}).get("Web", 0):.1f}', c['clase'] + (' · explotó' if c['exploto'] else '')])
     L += [table(['Video', 'Rol', 'Dónde', 'Posts', 'Vistas', 'Int./1000', 'ML atrib.', 'Web atrib.', 'Clase'], rows) if rows else 'Sin videos medidos.', '']
     if sold: L += [f'Unidades sin video que las explique (ningún video mostró ese producto en los {ATTR_DAYS + 1} días previos): ML {n(R["unattr"]["ML"])}, web {n(R["unattr"]["Web"])}.', '']
+    L += pruebas_md(R['posts'])
     # roles
     L += ['## Funnel: cómo rindió cada rol', '']
     rows = []

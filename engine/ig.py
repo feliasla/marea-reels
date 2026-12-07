@@ -47,12 +47,23 @@ def quota(ig_id=None, token=None):
     token = token or os.environ['IG_TOKEN']; ig_id = ig_id or ig_user_id(token)
     return _req(f'{G}/{ig_id}/content_publishing_limit?fields=quota_usage,config&access_token={token}')
 
+BASE = ['views', 'reach', 'likes', 'comments', 'shares', 'saved']
+EXTRA = ['ig_reels_avg_watch_time', 'follows', 'profile_visits']   # retención y seguidores/visitas al perfil (si la API los da para reels)
+_NO = set()
+
 def insights(media_id, token=None):
     token = token or os.environ['IG_TOKEN']
     out = {}
-    try:
-        d = _req(f'{G}/{media_id}/insights?metric=views,reach,likes,comments,shares,saved&access_token={token}')
-        for m in d.get('data', []): out[m['name']] = (m.get('values') or [{}])[0].get('value', m.get('total_value', {}).get('value'))
-    except RuntimeError as e:
-        out['error'] = str(e)[:200]
+    for grupo in (BASE, [m for m in EXTRA if m not in _NO]):
+        while grupo:
+            try:
+                d = _req(f'{G}/{media_id}/insights?metric={",".join(grupo)}&access_token={token}')
+                for m in d.get('data', []): out[m['name']] = (m.get('values') or [{}])[0].get('value', m.get('total_value', {}).get('value'))
+                break
+            except RuntimeError as e:
+                msg = str(e); bad = [m for m in grupo if m in msg]
+                if grupo is BASE or not bad:
+                    if grupo is BASE: out['error'] = msg[:200]
+                    break
+                _NO.update(bad); grupo = [m for m in grupo if m not in bad]     # métrica no soportada: se saca y se reintenta
     return out

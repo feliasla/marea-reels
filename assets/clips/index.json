@@ -6,7 +6,8 @@
   "tags": [
    "editor"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad11-495ed2-01.mp4",
@@ -15,7 +16,8 @@
   "tags": [
    "editor"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad11-495ed2-02.mp4",
@@ -24,7 +26,8 @@
   "tags": [
    "editor"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad11-495ed2-03.mp4",
@@ -33,7 +36,8 @@
   "tags": [
    "editor"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad11-495ed2-04.mp4",
@@ -42,7 +46,8 @@
   "tags": [
    "editor"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-00.mp4",
@@ -52,7 +57,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-01.mp4",
@@ -62,7 +68,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-02.mp4",
@@ -72,7 +79,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-03.mp4",
@@ -82,7 +90,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-04.mp4",
@@ -92,7 +101,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-05.mp4",
@@ -102,7 +112,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9cor-17368c-06.mp4",
@@ -113,7 +124,8 @@
    "cara",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad1-298038-00.mp4",
@@ -122,9 +134,11 @@
   "tags": [
    "editor",
    "cara",
-   "jirafa"
+   "jirafa",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad1-298038-01.mp4",
@@ -134,7 +148,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad1-298038-02.mp4",
@@ -144,7 +159,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad1-298038-03.mp4",
@@ -155,7 +171,8 @@
    "cara",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad1-298038-04.mp4",
@@ -164,9 +181,11 @@
   "tags": [
    "editor",
    "cara",
-   "jirafa"
+   "jirafa",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10cor-497b71-00.mp4",
@@ -174,9 +193,11 @@
   "src": "ad10cor.mp4",
   "tags": [
    "editor",
-   "soak"
+   "soak",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10cor-497b71-01.mp4",
@@ -186,7 +207,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10cor-497b71-02.mp4",
@@ -196,7 +218,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10cor-497b71-03.mp4",
@@ -204,9 +227,11 @@
   "src": "ad10cor.mp4",
   "tags": [
    "editor",
-   "soak"
+   "soak",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10cor-497b71-04.mp4",
@@ -216,7 +241,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-00.mp4",
@@ -226,7 +252,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-01.mp4",
@@ -236,7 +263,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-02.mp4",
@@ -246,7 +274,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-03.mp4",
@@ -256,7 +285,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-04.mp4",
@@ -266,7 +296,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4cor-b16e85-05.mp4",
@@ -276,7 +307,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad2-b9fc1a-00.mp4",
@@ -287,7 +319,8 @@
    "cara",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad2-b9fc1a-01.mp4",
@@ -297,7 +330,8 @@
    "editor",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad2-b9fc1a-02.mp4",
@@ -308,7 +342,8 @@
    "cara",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad2-b9fc1a-03.mp4",
@@ -318,7 +353,8 @@
    "editor",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad2-b9fc1a-04.mp4",
@@ -329,7 +365,8 @@
    "cara",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad6-1881b1-00.mp4",
@@ -337,9 +374,11 @@
   "src": "AD6.mp4",
   "tags": [
    "editor",
-   "jirafa"
+   "jirafa",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad6-1881b1-01.mp4",
@@ -349,7 +388,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad6-1881b1-02.mp4",
@@ -359,7 +399,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad6-1881b1-03.mp4",
@@ -369,7 +410,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad6-1881b1-04.mp4",
@@ -379,7 +421,8 @@
    "editor",
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad7-e4e441-00.mp4",
@@ -390,7 +433,8 @@
    "cara",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad7-e4e441-01.mp4",
@@ -400,7 +444,8 @@
    "editor",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad7-e4e441-02.mp4",
@@ -409,9 +454,11 @@
   "tags": [
    "editor",
    "cara",
-   "ballena"
+   "ballena",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad7-e4e441-03.mp4",
@@ -421,7 +468,8 @@
    "editor",
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad7-e4e441-04.mp4",
@@ -430,9 +478,11 @@
   "tags": [
    "editor",
    "cara",
-   "ballena"
+   "ballena",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "1-jirafa-f206c3-00.mp4",
@@ -441,7 +491,8 @@
   "tags": [
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "1-jirafa-f206c3-01.mp4",
@@ -450,7 +501,8 @@
   "tags": [
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "1-jirafa-f206c3-02.mp4",
@@ -459,7 +511,8 @@
   "tags": [
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "1-jirafa-f206c3-03.mp4",
@@ -468,7 +521,8 @@
   "tags": [
    "jirafa"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "2-ballena-ff6d62-00.mp4",
@@ -477,7 +531,8 @@
   "tags": [
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "2-ballena-ff6d62-01.mp4",
@@ -486,7 +541,8 @@
   "tags": [
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "2-ballena-ff6d62-02.mp4",
@@ -495,7 +551,8 @@
   "tags": [
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "2-ballena-ff6d62-03.mp4",
@@ -504,7 +561,8 @@
   "tags": [
    "ballena"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "5-combo-jirafa-soak-2eb5ac-00.mp4",
@@ -515,7 +573,8 @@
    "jirafa",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "5-combo-jirafa-soak-2eb5ac-01.mp4",
@@ -526,7 +585,8 @@
    "jirafa",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "5-combo-jirafa-soak-2eb5ac-02.mp4",
@@ -537,7 +597,8 @@
    "jirafa",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "5-combo-jirafa-soak-2eb5ac-03.mp4",
@@ -548,7 +609,8 @@
    "jirafa",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "4-rip-curve-3f299a-00.mp4",
@@ -557,7 +619,8 @@
   "tags": [
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "4-rip-curve-3f299a-01.mp4",
@@ -566,7 +629,8 @@
   "tags": [
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "4-rip-curve-3f299a-02.mp4",
@@ -575,7 +639,8 @@
   "tags": [
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad3-182395-00.mp4",
@@ -585,7 +650,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad3-182395-01.mp4",
@@ -595,7 +661,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad3-182395-02.mp4",
@@ -603,9 +670,11 @@
   "src": "AD3.mp4",
   "tags": [
    "editor",
-   "parque"
+   "parque",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad3-182395-03.mp4",
@@ -615,7 +684,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad3-182395-04.mp4",
@@ -623,9 +693,11 @@
   "src": "AD3.mp4",
   "tags": [
    "editor",
-   "parque"
+   "parque",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-00.mp4",
@@ -635,7 +707,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-01.mp4",
@@ -645,7 +718,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-02.mp4",
@@ -655,7 +729,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-03.mp4",
@@ -665,7 +740,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-04.mp4",
@@ -675,7 +751,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5cor-1d8844-05.mp4",
@@ -685,7 +762,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-00.mp4",
@@ -695,7 +773,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-01.mp4",
@@ -705,7 +784,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-02.mp4",
@@ -715,7 +795,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-03.mp4",
@@ -725,7 +806,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-04.mp4",
@@ -735,7 +817,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-05.mp4",
@@ -746,7 +829,8 @@
    "cara",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad9-e26597-06.mp4",
@@ -756,7 +840,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10-70e213-00.mp4",
@@ -764,9 +849,11 @@
   "src": "AD10.mp4",
   "tags": [
    "editor",
-   "soak"
+   "soak",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10-70e213-01.mp4",
@@ -776,7 +863,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10-70e213-02.mp4",
@@ -786,7 +874,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10-70e213-03.mp4",
@@ -795,9 +884,11 @@
   "tags": [
    "editor",
    "cara",
-   "soak"
+   "soak",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad10-70e213-04.mp4",
@@ -807,7 +898,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad8-6b7d35-00.mp4",
@@ -817,7 +909,8 @@
    "editor",
    "cara"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad8-6b7d35-01.mp4",
@@ -827,7 +920,8 @@
    "editor",
    "cara"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad8-6b7d35-02.mp4",
@@ -837,7 +931,8 @@
    "editor",
    "cara"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad8-6b7d35-03.mp4",
@@ -847,7 +942,8 @@
    "editor",
    "cara"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5-ac6d36-00.mp4",
@@ -855,9 +951,11 @@
   "src": "AD5.mp4",
   "tags": [
    "editor",
-   "soak"
+   "soak",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5-ac6d36-01.mp4",
@@ -867,7 +965,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5-ac6d36-02.mp4",
@@ -877,7 +976,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5-ac6d36-03.mp4",
@@ -887,7 +987,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad5-ac6d36-04.mp4",
@@ -897,7 +998,8 @@
    "editor",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-00.mp4",
@@ -907,7 +1009,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-01.mp4",
@@ -917,7 +1020,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-02.mp4",
@@ -927,7 +1031,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-03.mp4",
@@ -937,7 +1042,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-04.mp4",
@@ -947,7 +1053,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad4-2275a8-05.mp4",
@@ -957,7 +1064,8 @@
    "editor",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad12-782a3b-00.mp4",
@@ -965,9 +1073,11 @@
   "src": "AD12.mp4",
   "tags": [
    "editor",
-   "parque"
+   "parque",
+   "sinproducto"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad12-782a3b-01.mp4",
@@ -977,7 +1087,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad12-782a3b-02.mp4",
@@ -987,7 +1098,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad12-782a3b-03.mp4",
@@ -997,7 +1109,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "ad12-782a3b-04.mp4",
@@ -1007,7 +1120,8 @@
    "editor",
    "parque"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "6-combo-ballena-rip-curve-854454-00.mp4",
@@ -1018,7 +1132,8 @@
    "combo",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "6-combo-ballena-rip-curve-854454-01.mp4",
@@ -1029,7 +1144,8 @@
    "combo",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "6-combo-ballena-rip-curve-854454-02.mp4",
@@ -1040,7 +1156,8 @@
    "combo",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "6-combo-ballena-rip-curve-854454-03.mp4",
@@ -1051,7 +1168,8 @@
    "combo",
    "rip"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "3-soak-3593a3-00.mp4",
@@ -1060,7 +1178,8 @@
   "tags": [
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "3-soak-3593a3-01.mp4",
@@ -1069,7 +1188,8 @@
   "tags": [
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "3-soak-3593a3-02.mp4",
@@ -1078,7 +1198,8 @@
   "tags": [
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "3-soak-3593a3-03.mp4",
@@ -1087,7 +1208,8 @@
   "tags": [
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "7-combo-2-soak-65995c-00.mp4",
@@ -1097,7 +1219,8 @@
    "combo",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "7-combo-2-soak-65995c-01.mp4",
@@ -1107,7 +1230,8 @@
    "combo",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "7-combo-2-soak-65995c-02.mp4",
@@ -1117,7 +1241,8 @@
    "combo",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  },
  {
   "file": "7-combo-2-soak-65995c-03.mp4",
@@ -1127,6 +1252,7 @@
    "combo",
    "soak"
   ],
-  "revisada": true
+  "revisada": true,
+  "revisada2": true
  }
 ]

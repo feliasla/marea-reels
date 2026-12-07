@@ -36,7 +36,7 @@ STRONG = ['navy', 'red', 'yellow', 'dark', 'teal', 'plum']
 
 
 def clips():
-    try: return [c for c in json.load(open(f'{ROOT}/assets/clips/index.json')) if 'cara' not in c.get('tags', [])]
+    try: return [c for c in json.load(open(f'{ROOT}/assets/clips/index.json')) if not {'cara', 'sinproducto'} & set(c.get('tags', []))]
     except Exception: return []
 
 
@@ -223,6 +223,9 @@ def build(spec, words):
     if fmt == 'historia':
         for sc in scenes:
             if not any(it['type'] == 'bars' for it in sc['items']): sc['items'].append({'type': 'bars'})
+    if spec.get('estilo'):
+        import estilos
+        scenes = estilos.skin(spec, scenes, random.Random(spec.get('id', 'x') + spec['estilo']), cl)
     return scenes
 
 

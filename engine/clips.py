@@ -37,6 +37,22 @@ def cara(path):
         hits += len(fs) > 0
     return hits >= 2
 
+def sin_producto(path):
+    """Toma sin pileta ni patio (ej. living, regalos): casi nada de azul/naranja/verde saturado."""
+    try:
+        import cv2, numpy as np
+    except Exception:
+        return None
+    cap = cv2.VideoCapture(path); n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 1); fr = []
+    for k in (.3, .7):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * k)); ok, f = cap.read()
+        if ok: fr.append(f)
+    if not fr: return None
+    hsv = cv2.cvtColor(np.concatenate(fr), cv2.COLOR_BGR2HSV); h, s_, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    viv = (s_ > 110) & (v > 70) & (((h >= 90) & (h <= 130)) | ((h >= 5) & (h <= 25)) | ((h >= 35) & (h <= 85)))
+    blue = ((s_ > 100) & (v > 60) & (h >= 90) & (h <= 125)).mean(); org = ((s_ > 120) & (v > 90) & (h >= 5) & (h <= 22)).mean()
+    return viv.mean() < .2 or (blue < .03 and org < .15)
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('src', nargs='+'); ap.add_argument('--tags', default=''); ap.add_argument('--prefix', default='')
     ap.add_argument('--max', type=int, default=int(os.environ.get('CLIPS_MAX_POR_VIDEO', 14)))
@@ -69,6 +85,10 @@ def main():
         if re.search(r'(^|[_/ -])ad\d', c['src'].lower()) and 'editor' not in c['tags']: c['tags'].append('editor')
         if cara(f'{OUT}/{c["file"]}') and 'cara' not in c['tags']: c['tags'].append('cara')
         c['revisada'] = True
+    for c in idx:
+        if c.get('revisada2'): continue
+        if sin_producto(f'{OUT}/{c["file"]}') and 'sinproducto' not in c['tags']: c['tags'].append('sinproducto')
+        c['revisada2'] = True
     json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1)
     print(len(idx), 'tomas en el banco,', sum('cara' in c['tags'] for c in idx), 'con persona hablando (no se usan de fondo)')
 

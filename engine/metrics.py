@@ -4,6 +4,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'engine'))
 from ig import insights
 
+def J(p, d=None):
+    try: return json.load(open(p))
+    except Exception: return d
+
+
 def main():
     cut = (dt.date.today() - dt.timedelta(days=10)).isoformat()
     per, posts = {}, []
@@ -13,7 +18,11 @@ def main():
         for it in Q['items']:
             if it.get('media_id'):
                 m = insights(it['media_id'])
-                posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **m})
+                sp = J(f'{ROOT}/library/{it["id"]}/spec.json', {}); w = J(f'{ROOT}/library/{it["id"]}/words.json', [])
+                dur = (w[-1][2] if w else 25) / float((it.get('variant') or {}).get('speed', 1)) + 1.5
+                if isinstance(m.get('ig_reels_avg_watch_time'), (int, float)): m['retencion'] = round(min(1.0, m['ig_reels_avg_watch_time'] / 1000 / dur), 3)
+                tags = {k: sp.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'rol')}
+                posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **tags, **m})
                 if isinstance(m.get('views'), (int, float)): per.setdefault(it['id'], []).append(m['views'])
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
     out = {k: {'avg_views': sum(v) / len(v), 'n': len(v), 'max': max(v)} for k, v in per.items()}
@@ -30,6 +39,9 @@ def main():
           'arriba': [info(k) for k in ids[:max(1, n // 3)]], 'medio': [info(k) for k in ids[n // 3: 2 * n // 3]], 'abajo': [info(k) for k in ids[2 * n // 3:]] if n > 2 else []}
     json.dump(rk, open(f'{ROOT}/state/ranking.json', 'w'), ensure_ascii=False, indent=1)
     print(len(posts), 'posts medidos')
+    try:
+        import mix; mix.update()
+    except Exception as e: print('no se pudo actualizar el reparto de pruebas:', e)
 
 if __name__ == '__main__':
     main()

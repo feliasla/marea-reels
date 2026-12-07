@@ -182,10 +182,12 @@ def specs_del_dia(date):
 def prep(date, shards):
     sys.path.insert(0, f'{ROOT}/engine')
     import ramp
+    import mix
     nuevos = [d for d in specs_del_dia(date) if not J(f'{d}/spec.json', {}).get('repite_de')]
+    vz = mix.asignar('voz', len(nuevos), date)               # parejo hasta tener datos; después ~70% a la que gana
     for i, d in enumerate(nuevos):
         s = J(f'{d}/spec.json')
-        if s.get('voz') not in CFG: s['voz'] = ORDER[i % len(ORDER)]; json.dump(s, open(f'{d}/spec.json', 'w'), ensure_ascii=False, indent=1)
+        if s.get('voz') not in CFG: s['voz'] = vz[i] if vz[i] in CFG else ORDER[i % len(ORDER)]; json.dump(s, open(f'{d}/spec.json', 'w'), ensure_ascii=False, indent=1)
     cupo = ramp.cap('ig', date) - len(nuevos)
     cupo = min(cupo, int(os.environ.get('WIN_MAX_PER_DAY', 8)))
     for r, n in ganadores(date, cupo):

@@ -8,7 +8,8 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
 3. `content/EDITOR.md`: lo que no se puede afirmar sin material real.
 
 ## Reparto de los 30
-- Formatos: usar **los 12** (`lista`, `mito`, `vs`, `pov`, `noticia`, `quiz`, `dato`, `chat`, `checklist`, `historia`, `ranking`, `cartel`), 2–3 de cada uno; más del formato que esté arriba en el ranking.
+- Formatos: **cuántos de cada uno dice `state/mix.json` → `formatos_por_dia`** (parejo hasta que haya datos; después ~70% a los que ganan y ~30% para seguir probando). Son 12: `lista`, `mito`, `vs`, `pov`, `noticia`, `quiz`, `dato`, `chat`, `checklist`, `historia`, `ranking`, `cartel`.
+- Estilo visual y voz NO se escriben: los asigna el sistema rotando parejo (ver README).
 - Rol: ~10 alcance (humor, identificación, nostalgia, compartible) · ~10 confianza (seguridad, cuidado, dudas de compra) · ~10 conversión (qué modelo elegir, regalo, envío Flex, cuotas en la web).
 - Productos: rotar Jirafa, Ballena, Parque acuático (aro de básquet y arco), Rip Curve (tobogán con curva), Soak N Splash (tobogán recto, de panza), combos.
 - Fechas: Navidad hasta el 24/12 (`valid_until`), Año Nuevo hasta el 31/12, Reyes hasta el 5/1.
