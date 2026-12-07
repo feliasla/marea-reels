@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "nota": "ordenado de mejor a peor por vistas promedio; sin números",
  "arriba": [
   {
@@ -7,27 +7,33 @@
    "title": "Pausá el video",
    "hook": "Pausá este video cuando quieras",
    "hipotesis": null
+  },
+  {
+   "id": "2026-11-30-t6",
+   "title": "Dos verdades y una mentira",
+   "hook": "Dos verdades y una mentira sobre estas piletas",
+   "hipotesis": null
   }
  ],
  "medio": [
-  {
-   "id": "2026-11-30-t5",
-   "title": "Hacé esta cuenta",
-   "hook": "Hacé esta cuenta con tu hijo, en serio",
-   "hipotesis": null
-  },
   {
    "id": "2026-11-30-t4",
    "title": "¿Qué significa Banzai?",
    "hook": "¿Sabés qué significa el nombre de estas piletas? Banzai",
    "hipotesis": null
+  },
+  {
+   "id": "2026-11-30-t5",
+   "title": "Hacé esta cuenta",
+   "hook": "Hacé esta cuenta con tu hijo, en serio",
+   "hipotesis": null
   }
  ],
  "abajo": [
   {
-   "id": "2026-11-30-t6",
-   "title": "Dos verdades y una mentira",
-   "hook": "Dos verdades y una mentira sobre estas piletas",
+   "id": "2026-11-30-t1",
+   "title": "Le escribí a 3.000 negocios",
+   "hook": "Hace tres meses le escribí a unos tres mil negocios de todo el país para venderles estas piletas",
    "hipotesis": null
   },
   {
