@@ -49,9 +49,9 @@ P = {
 def get(prompt, path, seed, w=1080, h=1920):
     q = urllib.parse.quote(prompt + ('' if 'isolated' in prompt else NOWATER))
     url = f'https://image.pollinations.ai/prompt/{q}?width={w}&height={h}&seed={seed}&nologo=true&model=flux'
-    for k in range(4):
+    for k in range(2):
         try:
-            data = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'marea-reels'}), timeout=180).read()
+            data = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'marea-reels'}), timeout=90).read()
             if len(data) > 20000: open(path, 'wb').write(data); return True
         except Exception as e:
             print('  reintento', k, str(e)[:80], flush=True)
