@@ -79,7 +79,8 @@
    "ritmo": null,
    "variant": {},
    "caption": "🚨 Último momento: la solución estaba en el patio\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #piletainflable",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130283959920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "10:00",
