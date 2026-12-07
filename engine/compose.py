@@ -66,7 +66,7 @@ def assets_for(spec, rnd):
     phs = [c for k in keys for c in PROD[k][1]] or ALL_PH[:]
     cl = [c for c in clips() if any(k in c.get('tags', []) for k in keys) and ('combo' not in c.get('tags', []) or 'combo' in p or len(keys) > 1)] or ([c for c in clips()] if p == 'todos' else [])
     if len(phs) < 3 or True:   # sumar cuadros reales de las tomas de ESE producto (nunca de otro modelo)
-        phs = phs + [f'clips/fotos/{c["file"][:-4]}.jpg' for c in cl if os.path.exists(f'{ROOT}/assets/clips/fotos/{c["file"][:-4]}.jpg')][:6]
+        phs = phs + [f'clips/fotos/{c["file"][:-4]}.jpg' for c in cl if c.get('foto_ok', True) and os.path.exists(f'{ROOT}/assets/clips/fotos/{c["file"][:-4]}.jpg')][:6]
     cl = [c for c in cl if 'editor' not in c.get('tags', [])] or []   # de fondo solo tomas sin subtítulos quemados (las del editor van en recuadros)
     rnd.shuffle(cuts); rnd.shuffle(phs); rnd.shuffle(cl)
     return keys, cuts, phs, cl

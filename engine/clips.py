@@ -94,6 +94,13 @@ def main():
         jp = f'{OUT}/fotos/{c["file"][:-4]}.jpg'
         if not os.path.exists(jp):
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-ss', f'{c["dur"] / 2:.2f}', '-i', f'{OUT}/{c["file"]}', '-frames:v', '1', '-vf', 'crop=iw:ih*0.46:0:ih*0.12' if 'editor' in c['tags'] else 'crop=iw:ih*0.8:0:ih*0.2', '-q:v', '4', jp])   # sin títulos quemados (arriba) ni subtítulos del editor (abajo)
+        if 'foto_ok' not in c:            # el cuadro fijo también tiene que mostrar producto (no un living o una caja)
+            try:
+                import cv2, numpy as np
+                f = cv2.imread(jp); hsv = cv2.cvtColor(f, cv2.COLOR_BGR2HSV); h, s_, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+                blue = ((s_ > 100) & (v > 60) & (h >= 90) & (h <= 125)).mean(); org = ((s_ > 120) & (v > 90) & (h >= 5) & (h <= 22)).mean()
+                c['foto_ok'] = bool(blue >= .08 or org >= .15)
+            except Exception: c['foto_ok'] = True
     json.dump(idx, open(IDX, 'w'), ensure_ascii=False, indent=1)
     print(len(idx), 'tomas en el banco,', sum('cara' in c['tags'] for c in idx), 'con persona hablando (no se usan de fondo)')
 

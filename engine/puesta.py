@@ -45,7 +45,7 @@ def fotos(spec):
     p = (spec.get('producto') or 'todos').lower(); ks = [k for k in PROD if k in p]
     todos = not ks; ks = ks or list(PROD)
     out = [c for k in ks for c in PROD[k][1]]
-    out += [f'clips/fotos/{c["file"][:-4]}.jpg' for c in clips() if (todos or (set(ks) & set(c.get('tags', [])) and ('combo' not in c.get('tags', []) or 'combo' in p))) and os.path.exists(f'{A}/clips/fotos/{c["file"][:-4]}.jpg')]
+    out += [f'clips/fotos/{c["file"][:-4]}.jpg' for c in clips() if c.get('foto_ok', True) and (todos or (set(ks) & set(c.get('tags', [])) and ('combo' not in c.get('tags', []) or 'combo' in p))) and os.path.exists(f'{A}/clips/fotos/{c["file"][:-4]}.jpg')]
     r = random.Random(spec.get('id', '')); r.shuffle(out)
     return out or (ALL_PH if todos else recortes(spec))
 
