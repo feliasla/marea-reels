@@ -39,10 +39,7 @@ def load():
 
 
 def cap(red, date=None):
-    c = load()[red]['cap']
-    if red != 'ig' and date and str(date) >= '2027-01-01' and os.environ.get('RAMP_ENERO', '1') == '1':
-        return min(c, 2)          # en enero (viaje) TikTok/Shorts bajan a 2 por día, como estaba decidido
-    return c
+    return load()[red]['cap']
 
 
 # ---------- salud de cada red ----------

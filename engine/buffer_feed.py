@@ -52,7 +52,7 @@ def per_day(day):
     v = os.environ.get('BUFFER_PER_DAY')
     if v: return int(v)
     import ramp
-    return ramp.cap(_CUR['s'], day)       # sube de a escalones (engine/ramp.py); en enero, 2 por día
+    return ramp.cap(_CUR['s'], day)       # sube de a escalones (engine/ramp.py)
 
 
 def mix_for(day):
