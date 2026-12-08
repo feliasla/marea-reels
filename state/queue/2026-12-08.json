@@ -31,7 +31,8 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿Ya armaste el arbolito? 🎄 Contame 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#arbolito #8dediciembre #feriado #verano #pileta",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130419400920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "08:20",
