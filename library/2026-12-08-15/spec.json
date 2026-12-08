@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-08-15",
+ "title": "Comunicado oficial del tobogán",
+ "formato": "noticia",
+ "producto": "rip",
+ "gancho": "COMUNICADO OFICIAL DEL TOBOGÁN",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Reglas de uso del tobogán en formato noticiero.",
+ "voice_text": "Comunicado oficial del tobogán del patio. A partir de hoy rigen estas reglas. Se baja de a uno. Se espera que el de adelante salga del agua antes de tirarse. Arriba no se empuja. Y siempre hay un adulto mirando, sin excepción. Los infractores pierden un turno. Firmado: la administración, o sea, mamá y papá. La Rip Curve, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué regla le falta al comunicado? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #seguridad #pileta #crianza #verano"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Comunicado oficial del tobogán",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "COMUNICADO OFICIAL DEL T",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.35",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "A PARTIR DE HOY RIGEN ESTAS…"
+    },
+    {
+     "type": "headline",
+     "text": "A PARTIR DE HOY…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.71
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE BAJA DE A UNO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 4.96
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.05",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE ESPERA QUE EL DE ADELANTE…"
+    },
+    {
+     "type": "headline",
+     "text": "SE ESPERA QUE EL…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 6.27
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ARRIBA NO SE EMPUJA."
+    },
+    {
+     "type": "photo",
+     "img": "rip_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      215,
+      150,
+      640,
+      400
+     ]
+    }
+   ],
+   "at": 9.7
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SIEMPRE HAY UN ADULTO MIRANDO, SIN…"
+    },
+    {
+     "type": "headline",
+     "text": "SIEMPRE HAY UN ADULT",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 12.25
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS INFRACTORES PIERDEN UN TURNO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 15.3
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.43",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FIRMADO: LA ADMINISTRACIÓN, O SEA, MAMÁ…"
+    },
+    {
+     "type": "headline",
+     "text": "FIRMADO: LA ADMINIST",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 17.59
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.28
+  }
+ ]
+}

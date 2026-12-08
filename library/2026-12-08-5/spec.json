@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-08-5",
+ "title": "Mitos de regalar una pileta",
+ "formato": "mito",
+ "producto": "soak",
+ "gancho": "¿UNA PILETA DE REGALO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Derribar objeciones de compra como mitos.",
+ "voice_text": "Mitos sobre regalar una pileta en Navidad. Mito: es un regalo de verano y Navidad es otra cosa. Verdad: acá Navidad es pleno verano, y se estrena el veinticinco. Mito: comprarla por internet es un lío. Verdad: buscás Marea en Mercado Libre y en zona Flex llega rapidísimo. Mito: es solo para un chico. Verdad: con la Soak N Splash se tiran de panza todos los primos, de a uno.",
+ "post": [
+  "¿Este año la pileta va abajo del arbolito? 🎄\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #mercadolibre"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿UNA PILETA",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE REGALO?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: ES UN",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REGALO DE",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VERANO Y…",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 3.29
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: ACÁ",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NAVIDAD ES",
+     "y": 950,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PLENO VERANO,",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 6.6
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO:",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPRARLA POR",
+     "y": 950,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "INTERNET ES",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 10.71
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.58",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.04
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: ES SOLO",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARA UN",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICO.",
+     "y": 1078,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 21.69
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: CON",
+     "y": 799,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA SOAK N",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH SE…",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 25.84
+  }
+ ]
+}

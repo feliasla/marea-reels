@@ -1,0 +1,293 @@
+{
+ "id": "2026-12-08-6",
+ "title": "Mitos que te decían de chico",
+ "formato": "mito",
+ "producto": "ballena",
+ "gancho": "MITOS QUE CREÍAS DE CHICO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Nostalgia + mito para comentar el propio.",
+ "voice_text": "Mitos que te creíste de chico. Mito: después de comer hay que esperar dos horas para meterse. Verdad, a medias: era la ley de la abuela y nadie la discutía. Mito: sandía con vino te mata. Verdad: sigue siendo la frase favorita de todo tío. Mito: los chicos nunca tienen frío. Verdad: tienen, pero jamás lo van a admitir. Comentá el tuyo. La Ballena, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Qué mito te decían a vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#nostalgia #verano #infancia #pileta #humor"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS QUE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CREÍAS DE",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHICO",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: DESPUÉS",
+     "y": 822,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE COMER HAY",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE ESPERAR…",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 1.69
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 799,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: ERA",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA LEY DE…",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 5.28
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: SANDÍA",
+     "y": 813,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON VINO TE",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MATA.",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 10.25
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: SIGUE",
+     "y": 822,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIENDO LA",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FRASE",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 12.56
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: LOS",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS NUNCA",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIENEN FRÍO.",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 15.57
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD:",
+     "y": 813,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIENEN, PERO",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JAMÁS LO VAN",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 17.92
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.17",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Comentá el tuyo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 20.67
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.45",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.62
+  }
+ ]
+}

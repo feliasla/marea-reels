@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-08-23",
+ "title": "El kit del patio",
+ "formato": "checklist",
+ "producto": "soak",
+ "gancho": "EL KIT DEL PATIO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist práctico para guardar.",
+ "voice_text": "El kit del patio para un día de pileta. Lo leés y lo tildás. Protector solar. Gorro con visera. Remera para el sol. Agua fresca para tomar. Toalla para cada uno. Ojotas para el pasto. Sombra cerca. Celular adentro. Un adulto mirando. ¿Te faltaba algo? Guardalo para el sábado. Y la Soak N Splash, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Qué agregarías al kit? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#checklist #verano #pileta #cuidado #mamas"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL KIT DEL",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PATIO",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL KIT DEL PATIO",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Lo leés y lo…",
+     "y": 580,
+     "keep": true,
+     "at": 2.19
+    },
+    {
+     "type": "check",
+     "text": "Protector solar.",
+     "y": 740,
+     "keep": true,
+     "at": 3.86
+    },
+    {
+     "type": "check",
+     "text": "Gorro con visera.",
+     "y": 900,
+     "keep": true,
+     "at": 5.61
+    },
+    {
+     "type": "check",
+     "text": "Remera para el sol.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.05
+    },
+    {
+     "type": "check",
+     "text": "Agua fresca para tomar",
+     "y": 1220,
+     "keep": true,
+     "at": 9.34
+    },
+    {
+     "type": "check",
+     "text": "Toalla para cada uno.",
+     "y": 1380,
+     "keep": true,
+     "at": 12.43
+    },
+    {
+     "type": "check",
+     "text": "Ojotas para el pasto.",
+     "y": 580,
+     "keep": true,
+     "at": 14.84
+    },
+    {
+     "type": "check",
+     "text": "Sombra cerca.",
+     "y": 740,
+     "keep": true,
+     "at": 16.45
+    },
+    {
+     "type": "check",
+     "text": "Celular adentro.",
+     "y": 900,
+     "keep": true,
+     "at": 17.37
+    },
+    {
+     "type": "check",
+     "text": "Un adulto mirando.",
+     "y": 1060,
+     "keep": true,
+     "at": 19.1
+    },
+    {
+     "type": "check",
+     "text": "¿te faltaba algo?",
+     "y": 1220,
+     "keep": true,
+     "at": 20.24
+    },
+    {
+     "type": "check",
+     "text": "Guardalo para el sábad",
+     "y": 1380,
+     "keep": true,
+     "at": 21.57
+    }
+   ],
+   "at": 2.19
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.06
+  }
+ ]
+}

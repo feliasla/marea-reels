@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-08-26",
+ "title": "Imaginate el primer chapuzón",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "IMAGINATE EL PRIMER CHAPUZÓN",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Historia emotiva con pasos de cuidado integrados.",
+ "voice_text": "Imaginate el primer chapuzón del verano. Elegís un lugar plano, sin piedras, que veas desde la cocina. La inflás con el inflador que tengas en casa. Le ponés poca agua, que con eso alcanza. Te sentás al lado, sin celular. Y tu hijo baja por el tobogán de la Jirafa por primera vez y te busca con la mirada. Ahí estás. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Te acordás del primer chapuzón de tu hijo? 💙\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #pileta #crianza #jirafa #mamas"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.22",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE EL",
+     "y": 383,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER",
+     "y": 520,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHAPUZÓN",
+     "y": 657,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.5",
+   "items": [
+    {
+     "type": "text",
+     "text": "Elegís un lugar",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Plano, sin piedras,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que veas desde la…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.15
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.78",
+   "items": [
+    {
+     "type": "text",
+     "text": "La inflás con el",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Inflador que tengas",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "En casa.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.88
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le ponés poca agua,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que con eso alcanza.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.45
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.59",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te sentás al lado,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sin celular.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.48
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.12",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tu hijo baja por el",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tobogán de la jirafa",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Por…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.83
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.24",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ahí estás.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.02
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.39",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.8
+  }
+ ]
+}

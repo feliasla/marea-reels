@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-08-27",
+ "title": "El modelo según quién regala",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "EL MODELO SEGÚN QUIÉN REGALA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Ranking de regalo por comprador para ampliar público (abuelos, padrinos, tíos).",
+ "voice_text": "Ranking: qué pileta regala cada uno. En el tercer puesto, la abuela, que elige la Ballena porque es tierna y tranquila. En el segundo, el padrino, que va con la Rip Curve porque el tobogán dobla. Y el primero: el tío, que se lleva el Parque acuático con aro y arco, para jugar él también. ¿Vos quién sos? Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Vos sos la abuela, el padrino o el tío? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ranking #navidad #regalo #pileta #familia"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL MODELO",
+     "y": 149,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SEGÚN QUIÉN",
+     "y": 300,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL TERCER",
+     "y": 283,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO, LA",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "BALLENA",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 2.27
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO, EL",
+     "y": 420,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 6.78
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "#1",
+     "size": 260,
+     "y": 380,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1000,
+     "h": 460,
+     "panel_h": 540
+    },
+    {
+     "type": "confetti",
+     "y": 600
+    }
+   ],
+   "at": 11.23
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE LLEVA EL",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "PARQUE ACUÁTICO",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 12.38
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.1",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Para jugar él también.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.14
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿VOS QUIÉN",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS?",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 16.43
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.01
+  }
+ ]
+}

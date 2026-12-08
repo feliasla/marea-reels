@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-08-20",
+ "title": "1 regalo para todos los primos",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "1 REGALO, TODOS LOS PRIMOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Regalo compartido como argumento de compra.",
+ "voice_text": "1 regalo y se resuelven todos los primos. En vez de cinco regalitos que duran una tarde, una pileta en el patio de la abuela. Se estrena el veinticinco, se usa en las vacaciones y se arma cada vez que se juntan. Siempre con un adulto mirando. Proponelo en el grupo de la familia. La Ballena, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Mandáselo al grupo de la familia 🎁\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #primos #pileta #familia"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 REGALO,",
+     "y": 969,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TODOS LOS",
+     "y": 1120,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.27",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En vez de cinco regalitos que…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.95
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNA PILETA EN",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL PATIO DE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 5.54
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.75",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se estrena el veinticinco,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.06
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE USA EN LAS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VACACIONES Y",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 9.3
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.8",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre con un adulto mirando.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.21
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PROPONELO EN",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL GRUPO DE",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LA FAMILIA.",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    }
+   ],
+   "at": 16.14
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.29
+  }
+ ]
+}

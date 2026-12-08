@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-08-7",
+ "title": "Ballena o Parque: agua tranquila o partido",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿CHAPOTEO O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS entre dos modelos que no se compararon todavía.",
+ "voice_text": "¿Tu hijo es de agua tranquila o de partido? Si lo suyo es chapotear, sentarse en el agua y jugar con los baldes, la Ballena. Si no para nunca y todo lo convierte en competencia, el Parque acuático, que trae aro de básquet y arco. ¿Cuál es el tuyo? Contame abajo. Y las dos están en Mercado Libre: buscá Marea. También en la web, link en el perfil.",
+ "post": [
+  "¿Ballena o Parque? Votá abajo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #ballena #parqueacuatico #papas"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CHAPOTEO O PARTIDO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si lo suyo es chapotear, sentarse…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 2.49
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI NO PARA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NUNCA Y TODO",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LO…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.74
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.64",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El parque acuático,",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 10.67
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRAE ARO DE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BÁSQUET Y",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ARCO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.23
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.79",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿cuál es el tuyo?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 14.9
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTAME",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABAJO.",
+     "y": 715,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 16.09
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.48",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.13
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.64",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.2
+  }
+ ]
+}

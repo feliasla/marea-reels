@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-08-1",
+ "title": "Los 4 tipos de chicos en la pileta",
+ "formato": "lista",
+ "producto": "parque",
+ "gancho": "¿CUÁL ES EL TUYO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: tipología de chicos para etiquetar (mecanismo de participación del top).",
+ "voice_text": "Hay cuatro tipos de chicos en la pileta. Uno: el que no se mete hasta que le tirás agua. Dos: el que se tira por el tobogán sin parar. Tres: el que arma un partido con el aro y el arco. Cuatro: el que sale con los labios violetas y jura que no tiene frío. Etiquetá al tuyo. La pileta, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál de los cuatro es tu hijo? Etiquetalo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #mamas #papas #humor"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL ES EL",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TUYO?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: el que no se mete…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.27
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: EL QUE",
+     "y": 409,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SE TIRA POR",
+     "y": 560,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL…",
+     "y": 711,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.8
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: el que arma un partido…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🏀"
+    }
+   ],
+   "at": 11.37
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: EL",
+     "y": 423,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE SALE CON",
+     "y": 560,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LOS LABIOS…",
+     "y": 697,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.88
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Etiquetá al tuyo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.61
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.77
+  }
+ ]
+}

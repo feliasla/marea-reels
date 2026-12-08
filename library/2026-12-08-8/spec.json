@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-08-8",
+ "title": "Rip Curve o Jirafa: dos toboganes",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "DOS TOBOGANES, DOS PERSONALIDADES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Comparar dos modelos con tobogán por personalidad del chico.",
+ "voice_text": "Dos toboganes, dos personalidades. La Jirafa: para el que quiere su pileta con tobogán y un personaje que lo acompañe todo el verano. La Rip Curve: para el que se aburre de bajar derecho y quiere que el tobogán doble. Ninguna es mejor: depende de quién se va a tirar. ¿Cuál elegís? Contame. Las dos te esperan en Mercado Libre, buscando Marea.",
+ "post": [
+  "¿Jirafa o Rip Curve? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #pileta #verano #jirafa #ripcurve"
+ ],
+ "vs": [
+  "rip",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Jirafa"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "DOS TOBOGANES, DOS PER",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "jir.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Jirafa"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La jirafa: para el que quiere…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 2.45
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA RIP CURVE:",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA EL QUE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.02
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.46",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Ninguna es mejor: depende de…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.01
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL ELEGÍS?",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.3
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.42",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Contame.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 20.31
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.07
+  }
+ ]
+}

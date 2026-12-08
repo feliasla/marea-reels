@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-19",
+ "title": "De 10 a 16: ojo con el sol",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "DE 10 A 16: OJO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Dato horario conocido para ordenar el día de pileta.",
+ "voice_text": "Entre las 10 y las 16 el sol pega más fuerte, y justo es cuando más ganas hay de pileta. ¿Qué hacer? Armala donde tenga sombra parte del día. Gorro, remera y protector, aunque estén en el agua. Y si podés, el chapuzón largo dejalo para la mañana temprano o la tarde. Guardate este video. La Jirafa, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿A qué hora usan la pileta en tu casa? ☀️\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#sol #verano #cuidado #pileta #crianza"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "10",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "DE 10 A 16:",
+     "y": 1044,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "OJO",
+     "y": 1195,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Justo es cuando más ganas hay…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.17
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ HACER?",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 5.82
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.24",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Armala donde tenga sombra parte…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.37
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "GORRO, REMERA",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "Y PROTECTOR,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "AUNQUE ESTÉN",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.11
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.61",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si podés, el chapuzón largo…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 13.18
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "GUARDATE ESTE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VIDEO.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 18.01
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.38",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.23
+  }
+ ]
+}

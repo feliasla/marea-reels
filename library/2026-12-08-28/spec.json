@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-08-28",
+ "title": "Ranking de excusas para no salir",
+ "formato": "ranking",
+ "producto": "soak",
+ "gancho": "EXCUSAS PARA NO SALIR",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Ranking humorístico de identificación.",
+ "voice_text": "Ranking de excusas para no salir de la pileta. En el tercer puesto: no tengo hambre, aunque no comió desde el desayuno. En el segundo: tengo los dedos arrugados, pero me gusta. Y el ganador, en el primer puesto: una vez más por el tobogán y salgo, dicho por décima vez. ¿Cuál dice el tuyo? Comentá. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué excusa usa el tuyo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #verano #pileta #crianza #papas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EXCUSAS PARA",
+     "y": 231,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO SALIR",
+     "y": 368,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el tercer puesto: no tengo…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.55
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO:",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TENGO LOS",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 8.76
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "#1",
+     "size": 260,
+     "y": 380,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1000,
+     "h": 460,
+     "panel_h": 540
+    },
+    {
+     "type": "confetti",
+     "y": 600
+    }
+   ],
+   "at": 13.15
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL PRIMER",
+     "y": 283,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO: UNA",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 14.05
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.32",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Dicho por décima vez.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.48
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL DICE EL",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TUYO?",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 18.77
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Comentá.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 20.06
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.89
+  }
+ ]
+}

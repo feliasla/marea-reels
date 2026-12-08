@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-08-17",
+ "title": "Suena el timbre: ¿qué hacés?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "SUENA EL TIMBRE. ¿QUÉ HACÉS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad sobre una distracción cotidiana.",
+ "voice_text": "Los chicos están en la pileta y suena el timbre. ¿Qué hacés? Opciones: A) vas corriendo y volvés enseguida, B) les decís que no se muevan, C) los sacás del agua y van con vos. La respuesta correcta es la C. Es solo un minuto, y en ese minuto nadie mira. Compartilo con quien los cuida. El Parque acuático, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué hubieras elegido? Contame 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #crianza #quiz #verano"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SUENA EL",
+     "y": 463,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIMBRE. ¿QUÉ",
+     "y": 600,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HACÉS?",
+     "y": 737,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hacés?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.81
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "OPCIONES: A)",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VAS CORRIENDO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y VOLVÉS",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 3.36
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) les decís que no se…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.36
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) LOS SACÁS",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "DEL AGUA Y",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "VAN…",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.48
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.99
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "ES SOLO UN",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MINUTO, Y EN",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESE…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤫",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.32
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Compartilo con quien los cuida.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.93
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.74
+  }
+ ]
+}

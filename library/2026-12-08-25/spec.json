@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-08-25",
+ "title": "Imaginate que sos la pileta",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "IMAGINATE QUE SOS LA PILETA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: la historia contada desde el punto de vista de la pileta.",
+ "voice_text": "Imaginate que sos la pileta del patio. Pasaste el año en una caja, en el placard. Un día de calor te sacan, te inflan entre todos y te llenan de agua. Tres chicos se te tiran encima gritando. A la noche te vacían, te secan y te dicen hasta mañana. Mejor vida no hay. La Ballena te espera en Mercado Libre: buscá Marea.",
+ "post": [
+  "Si tu pileta hablara, ¿qué diría? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #historia #humor #ballena"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.38",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS LA PILETA",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.53",
+   "items": [
+    {
+     "type": "text",
+     "text": "Pasaste el año en",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Una caja, en el",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Placard.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.19
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.18",
+   "items": [
+    {
+     "type": "text",
+     "text": "Un día de calor te",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sacan, te inflan",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Entre todos…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.7
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tres chicos se te",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tiran encima",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Gritando.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.49
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.72",
+   "items": [
+    {
+     "type": "text",
+     "text": "A la noche te",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vacían, te secan y",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Te dicen…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.76
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.64",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mejor vida no hay.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.65",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.58
+  }
+ ]
+}

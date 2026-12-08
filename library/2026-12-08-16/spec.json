@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-08-16",
+ "title": "Lo primero que dice tu hijo",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿QUÉ DICE PRIMERO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación para comentar la letra.",
+ "voice_text": "Inflaste la pileta. ¿Qué es lo primero que dice tu hijo? Opciones: A) ¿Ya está?, B) ¿Me puedo meter con ropa?, C) Está fría. La respuesta correcta es la B, y antes de que contestes ya está adentro. Comentá qué letra dijo el tuyo. Y si todavía no tenés la Ballena, buscá Marea en Mercado Libre, o entrá a la web desde el perfil.",
+ "post": [
+  "¿A, B o C? Comentá la letra 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#quiz #pileta #verano #humor #mamas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ DICE",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMERO?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.51",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué es lo primero que dice…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 1.8
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) ¿Ya está",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "¿Ya"
+    },
+    {
+     "type": "pill",
+     "text": "B) ¿Me puedo meter con ro",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "¿Me"
+    },
+    {
+     "type": "pill",
+     "text": "C) Está fría",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "Está"
+    }
+   ],
+   "at": 5.27
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.7
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMENTÁ QUÉ",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LETRA DIJO EL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TUYO.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si todavía no tenés la ballena…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 18.28
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.78",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.85
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.26",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.53
+  }
+ ]
+}

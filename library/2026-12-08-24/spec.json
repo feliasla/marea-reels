@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-08-24",
+ "title": "Bingo del verano",
+ "formato": "checklist",
+ "producto": "parque",
+ "gancho": "BINGO DEL VERANO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: bingo de situaciones para comentar cuántas marcaste.",
+ "voice_text": "Bingo del verano. Marcá las que ya te pasaron. Alguien grita que está fría. El perro se mete. Papá se moja sin querer. La pelota cae en lo del vecino. Merienda adentro del agua. Toallas en todas las sillas. Siesta en la reposera. ¿Cuántas marcaste? Comentá el número. Y para el bingo completo, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuántas marcaste? Comentá el número 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#bingo #verano #humor #pileta #familia"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "BINGO DEL",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VERANO",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "BINGO DEL VERANO",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Marcá las que ya…",
+     "y": 580,
+     "keep": true,
+     "at": 1.12
+    },
+    {
+     "type": "check",
+     "text": "Alguien grita que está",
+     "y": 740,
+     "keep": true,
+     "at": 3.19
+    },
+    {
+     "type": "check",
+     "text": "El perro se mete.",
+     "y": 900,
+     "keep": true,
+     "at": 4.94
+    },
+    {
+     "type": "check",
+     "text": "Papá se moja sin…",
+     "y": 1060,
+     "keep": true,
+     "at": 6.23
+    },
+    {
+     "type": "check",
+     "text": "La pelota cae en…",
+     "y": 1220,
+     "keep": true,
+     "at": 7.62
+    },
+    {
+     "type": "check",
+     "text": "Merienda adentro del a",
+     "y": 1380,
+     "keep": true,
+     "at": 11.91
+    },
+    {
+     "type": "check",
+     "text": "Toallas en todas las…",
+     "y": 580,
+     "keep": true,
+     "at": 14.1
+    },
+    {
+     "type": "check",
+     "text": "Siesta en la reposera.",
+     "y": 740,
+     "keep": true,
+     "at": 16.39
+    },
+    {
+     "type": "check",
+     "text": "¿cuántas marcaste?",
+     "y": 900,
+     "keep": true,
+     "at": 17.88
+    },
+    {
+     "type": "check",
+     "text": "Comentá el número.",
+     "y": 1060,
+     "keep": true,
+     "at": 18.8
+    }
+   ],
+   "at": 1.12
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.45
+  }
+ ]
+}

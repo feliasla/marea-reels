@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-08-13",
+ "title": "Pronóstico extendido del patio",
+ "formato": "noticia",
+ "producto": "rip",
+ "gancho": "PRONÓSTICO EXTENDIDO DEL PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: parodia de pronóstico del tiempo aplicado al patio.",
+ "voice_text": "Pronóstico extendido para tu patio este verano. A la mañana, chapuzones aislados. A la tarde, alerta naranja por bajadas seguidas en el tobogán con curva. Probabilidad de que alguien grite está fría: muy alta. Hacia la noche, toallas en todas las sillas y chicos agotados. Para mañana, se repite. Fuente: tu patio. La Rip Curve, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Cómo viene el pronóstico en tu patio? ☀️\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pronostico #verano #humor #pileta #tobogan"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Pronóstico extendido del patio",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "PRONÓSTICO EXTENDIDO DEL",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "A LA MAÑANA, CHAPUZONES AISLADOS."
+    },
+    {
+     "type": "headline",
+     "text": "A LA MAÑANA, CHAPUZO",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.73
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "A LA TARDE, ALERTA NARANJA POR…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 5.04
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.33",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PROBABILIDAD DE QUE ALGUIEN GRITE ESTÁ…"
+    },
+    {
+     "type": "headline",
+     "text": "PROBABILIDAD DE QUE ",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 9.67
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "HACIA LA NOCHE, TOALLAS EN TODAS…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-00.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 14.38
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.7",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PARA MAÑANA, SE REPITE."
+    },
+    {
+     "type": "headline",
+     "text": "PARA MAÑANA, SE REPI",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.55
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FUENTE: TU PATIO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 21.24
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.5
+  }
+ ]
+}

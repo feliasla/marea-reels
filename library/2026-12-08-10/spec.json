@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-08-10",
+ "title": "POV: feriado del 8 y arbolito",
+ "formato": "pov",
+ "producto": "todos",
+ "gancho": "POV: FERIADO DEL 8",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: tradición del 8/12 (armar el arbolito) con calor; se publica el mismo día.",
+ "voice_text": "POV: es 8 de diciembre, feriado, y toca armar el arbolito. Vos con las luces enredadas. Los chicos colgando bolitas tres segundos y preguntando cuándo se meten en la pileta. Afuera, un calor que no se aguanta. Final: arbolito a medias y todos en el agua. ¿El tuyo ya está armado? Contame. Y si falta la pileta, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Ya armaste el arbolito? 🎄 Contame 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#arbolito #8dediciembre #feriado #verano #pileta"
+ ],
+ "valid_until": "2026-12-08",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.51",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: FERIADO",
+     "y": 451,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL 8",
+     "y": 588,
+     "size": 113,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.48",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS CON LAS LUCES",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ENREDADAS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.79
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS CHICOS COLGANDO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BOLITAS TRES",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDOS Y",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.44
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "AFUERA, UN CALOR QUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO SE AGUANTA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 10.69
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "FINAL: ARBOLITO A",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS Y TODOS EN EL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.58
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿EL TUYO YA ESTÁ",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ARMADO?",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.61
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.18",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTAME.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 18.02
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.16",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.48
+  }
+ ]
+}

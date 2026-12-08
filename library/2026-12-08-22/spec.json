@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-08-22",
+ "title": "La abuela pregunta qué regalar",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "LA ABUELA PREGUNTA QUÉ REGALAR",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Compra delegada a abuelos con paso a paso en Mercado Libre.",
+ "voice_text": "Hija, ¿qué le regalo a Tomi para Navidad? Una pileta, ma, la Rip Curve. ¿Esa qué tiene? Un tobogán con curva. ¿Y dónde la consigo? En Mercado Libre, escribís Marea. ¿Así nomás? Así nomás. ¿Y me la traen? Sí, ma, a tu casa. ¿Y la inflo yo? No, ma, la inflamos todos. Bueno, ya le pido a tu hermano que me ayude.",
+ "post": [
+  "Mandáselo a la abuela 👵🎁\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#abuela #navidad #regalo #pileta #mercadolibre"
+ ],
+ "valid_until": "2026-12-24",
+ "chat_nombres": [
+  "Abuela",
+  "Yo"
+ ],
+ "chat_grupo": "Abuela 👵",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Abuela 👵",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LA ABUELA",
+     "y": 223,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PREGUNTA QUÉ",
+     "y": 360,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Hija, ¿qué le regalo a Tomi para Navidad?",
+     "side": "left",
+     "name": "Abuela",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Una pileta, ma, la Rip Curve.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.45
+    },
+    {
+     "type": "bubble",
+     "text": "¿Esa qué tiene?",
+     "side": "left",
+     "name": "Abuela",
+     "y": 1090,
+     "at": 5.44
+    },
+    {
+     "type": "bubble",
+     "text": "Un tobogán con curva.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.98
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y dónde la consigo?",
+     "side": "left",
+     "name": "Abuela",
+     "y": 600,
+     "at": 9.49
+    }
+   ],
+   "at": 9.49
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "¿Así nomás?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 14.91
+    },
+    {
+     "type": "bubble",
+     "text": "Así nomás.",
+     "side": "left",
+     "name": "Abuela",
+     "y": 980,
+     "at": 15.76
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y me la traen?",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 16.96
+    }
+   ],
+   "at": 10.9
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sí, ma, a tu casa.",
+     "side": "left",
+     "name": "Abuela",
+     "y": 600,
+     "at": 18.19
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y la inflo yo?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 20.1
+    },
+    {
+     "type": "bubble",
+     "text": "No, ma, la inflamos todos.",
+     "side": "left",
+     "name": "Abuela",
+     "y": 980,
+     "at": 21.35
+    },
+    {
+     "type": "bubble",
+     "text": "Bueno, ya le pido a tu hermano que me ayude.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 23.36
+    }
+   ],
+   "at": 18.19
+  }
+ ]
+}

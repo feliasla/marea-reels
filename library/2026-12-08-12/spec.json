@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-08-12",
+ "title": "POV: sos el tío favorito",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "POV: SOS EL TÍO FAVORITO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Regalo de Navidad desde un comprador secundario (tíos, padrinos).",
+ "voice_text": "POV: sos el tío que este año no regala medias. Llegás el veinticuatro con una caja que no entra por la puerta del auto. Los chicos la abren y aparece el Parque acuático, con aro de básquet y arco. Desde ese momento sos leyenda. Y los padres te miran con cara de ahora la inflás vos. Pasale este video a ese tío. Lo encuentra en Mercado Libre buscando Marea.",
+ "post": [
+  "Etiquetá al tío o la tía que tiene que ver esto 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #tios #pileta #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS EL",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TÍO FAVORITO",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "LLEGÁS EL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VEINTICUATRO CON UNA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CAJA QUE NO ENTRA",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 3.91
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS CHICOS LA ABREN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y APARECE EL PARQUE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO, CON…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.62
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESDE ESE MOMENTO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS LEYENDA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.09
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS PADRES TE MIRAN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON CARA DE AHORA LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLÁS…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 14.06
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "PASALE ESTE VIDEO A",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESE TÍO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.93
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.64
+  }
+ ]
+}
