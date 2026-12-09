@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-11-14",
+ "title": "Antes de comprar, preguntá",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "ANTES DE COMPRAR, PREGUNTÁ",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: dudas típicas de compra contadas como chat de preguntas y respuestas.",
+ "voice_text": "¿Necesito un inflador especial? No, sirve cualquiera, tiene válvulas comunes. ¿Desde qué edad? Desde los dos años. ¿Y solos? Nunca, siempre con un adulto mirando. ¿La Jirafa tiene tobogán? Sí, viene con tobogán. ¿Llega rápido? Si estás en zona Flex, sí. ¿Dónde la busco? En Mercado Libre, poné Marea. ¿Y en cuotas? En la web, link en el perfil.",
+ "post": [
+  "¿Qué otra pregunta tenés? Dejala acá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#preguntas #pileta #jirafa #mercadolibre #verano"
+ ],
+ "chat_nombres": [
+  "Vos",
+  "Marea"
+ ],
+ "chat_grupo": "Marea 🌊"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-8",
+ "title": "Lo que cambia y lo que no",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "QUÉ CAMBIA, QUÉ NO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "VS que responde dudas comunes en vez de diferencias: inflado, edad y cuidado.",
+ "voice_text": "Jirafa o Soak N Splash: lo que cambia y lo que no. Cambia el juego: una tiene la jirafa con su tobogán, la otra el tobogán recto para tirarse de panza. Lo que no cambia: las dos se inflan con cualquier inflador, porque tienen válvulas comunes. Las dos son desde los dos años. Y las dos, con un adulto mirando. En Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué duda tenías antes de comprar? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #jirafa #tobogan #verano #mamas"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ]
+}

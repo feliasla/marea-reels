@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-11-23",
+ "title": "¿Panzazo o volcada?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿PANZAZO O VOLCADA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo entre Soak N Splash y Parque para elegir regalo.",
+ "voice_text": "¿Tu hijo es de panzazo o de volcada? Si vive tirándose de panza en la cama, en el sillón y en el pasto, Soak N Splash: tobogán recto para bajar de panza. Si todo lo que encuentra lo tira a un aro o a un arco, Parque acuático: trae aro de básquet y arco. Elegí por él. Las dos, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Panzazo o volcada? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #regalo #tobogan #parqueacuatico #verano"
+ ],
+ "vs": [
+  "soak",
+  "parque"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Parque"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-10-7",
+ "title": "¿Spa o panzazo?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿SPA O PANZAZO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS por personalidad del chico (tranquilo vs inquieto), pensado para etiquetar.",
+ "voice_text": "Hay dos tipos de chicos en verano. Los que se sientan en el agua y charlan como si estuvieran en un spa: esos son Ballena. Y los que suben, se tiran de panza, vuelven a subir y no paran nunca: esos son Soak N Splash. ¿Cuál tenés en casa? Etiquetá a alguien que tenga uno de cada uno. Las dos, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Spa o panzazo? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #pileta #verano #hermanos #papas"
+ ],
+ "vs": [
+  "ballena",
+  "soak"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Soak N Splash"
+ ]
+}

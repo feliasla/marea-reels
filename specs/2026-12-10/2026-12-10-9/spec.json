@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-10-9",
+ "title": "No se ponen de acuerdo",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "NO SE PONEN DE ACUERDO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para hermanos con gustos distintos, empujando el regalo de Navidad.",
+ "voice_text": "Uno quiere tobogán con curva y el otro quiere quedarse sentado en el agua. ¿Qué regalás? Si gana el inquieto, Rip Curve, y el tranquilo se suma de a poco. Si gana el tranquilo, Ballena, y el inquieto aprende a chapotear. Si no gana nadie, que decida la carta a Papá Noel. Las dos, en Mercado Libre: buscá Marea. En zona Flex llegan rápido.",
+ "post": [
+  "¿Tus hijos se ponen de acuerdo en algo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#hermanos #navidad #regalo #pileta #verano"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ],
+ "valid_until": "2026-12-24"
+}
