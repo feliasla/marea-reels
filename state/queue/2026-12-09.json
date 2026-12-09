@@ -83,8 +83,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿En tu familia quién hace de guardavidas? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #asado #crianza #verano",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130592296920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130592296920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18168258880501002",
+   "posted_at": "2026-12-09T09:43-03:00"
   },
   {
    "time": "10:00",
