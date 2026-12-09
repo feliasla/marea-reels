@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "nota": "ordenado de mejor a peor por vistas promedio; sin números",
  "arriba": [
   {
@@ -15,10 +15,28 @@
    "hipotesis": null
   },
   {
+   "id": "2026-12-08-6",
+   "title": "Mitos que te decían de chico",
+   "hook": "Mitos que te creíste de chico",
+   "hipotesis": "Nostalgia + mito para comentar el propio."
+  },
+  {
    "id": "2026-12-07-15",
    "title": "Pa, ¿vamos al club?",
    "hook": "Pa, ¿vamos a la pileta del club? Hoy no se puede, tengo que trabajar",
    "hipotesis": "Chat padre-hijo: humor y beneficio (no salir de casa)."
+  },
+  {
+   "id": "2026-12-08-16",
+   "title": "Lo primero que dice tu hijo",
+   "hook": "Inflaste la pileta",
+   "hipotesis": "Quiz de identificación para comentar la letra."
+  },
+  {
+   "id": "2026-12-08-15",
+   "title": "Comunicado oficial del tobogán",
+   "hook": "Comunicado oficial del tobogán del patio",
+   "hipotesis": "Reglas de uso del tobogán en formato noticiero."
   },
   {
    "id": "2026-11-30-t6",
@@ -39,6 +57,12 @@
    "hipotesis": "Quiz que responde una pregunta frecuente de compra."
   },
   {
+   "id": "2026-12-08-14",
+   "title": "Urgente: Papá Noel cambia de plan",
+   "hook": "Urgente",
+   "hipotesis": "Noticiero en clave navideña para empujar compra con Flex."
+  },
+  {
    "id": "2026-11-30-t4",
    "title": "¿Qué significa Banzai?",
    "hook": "¿Sabés qué significa el nombre de estas piletas? Banzai",
@@ -55,14 +79,18 @@
    "title": "Mito o verdad: piletas inflables",
    "hook": "Mito o verdad sobre las piletas inflables",
    "hipotesis": "Derribar objeciones (pinchaduras, inflador) con formato de sellos."
-  }
- ],
- "medio": [
+  },
   {
    "id": "2026-12-07-12",
    "title": "Quiz: ¿a qué distancia?",
    "hook": "Pregunta para mamás y papás",
    "hipotesis": "Quiz de seguridad: comentarios con la respuesta + autoridad de marca."
+  },
+  {
+   "id": "2026-12-08-22",
+   "title": "La abuela pregunta qué regalar",
+   "hook": "Hija, ¿qué le regalo a Tomi para Navidad? Una pileta, ma, la Rip Curve",
+   "hipotesis": "Compra delegada a abuelos con paso a paso en Mercado Libre."
   },
   {
    "id": "2026-11-30-t5",
@@ -71,22 +99,42 @@
    "hipotesis": null
   },
   {
-   "id": "2026-11-30-t1",
-   "title": "Le escribí a 3.000 negocios",
-   "hook": "Hace tres meses le escribí a unos tres mil negocios de todo el país para venderles estas piletas",
-   "hipotesis": null
+   "id": "2026-12-08-17",
+   "title": "Suena el timbre: ¿qué hacés?",
+   "hook": "Los chicos están en la pileta y suena el timbre",
+   "hipotesis": "Quiz de seguridad sobre una distracción cotidiana."
+  },
+  {
+   "id": "2026-12-08-5",
+   "title": "Mitos de regalar una pileta",
+   "hook": "Mitos sobre regalar una pileta en Navidad",
+   "hipotesis": "Derribar objeciones de compra como mitos."
   },
   {
    "id": "2026-12-06-3",
    "title": "Mamás y papás, esto es para ustedes",
    "hook": "Mamás y papás, esto es para ustedes",
    "hipotesis": "Tono amable dirigido a padres: guardados y preguntas."
+  }
+ ],
+ "medio": [
+  {
+   "id": "2026-11-30-t1",
+   "title": "Le escribí a 3.000 negocios",
+   "hook": "Hace tres meses le escribí a unos tres mil negocios de todo el país para venderles estas piletas",
+   "hipotesis": null
   },
   {
-   "id": "2026-11-30-t2",
-   "title": "No compres una Banzai si…",
-   "hook": "No compres una pileta Banzai si te pasa alguna de estas cuatro cosas",
-   "hipotesis": null
+   "id": "2026-12-08-25",
+   "title": "Imaginate que sos la pileta",
+   "hook": "Imaginate que sos la pileta del patio",
+   "hipotesis": "Idea nueva: la historia contada desde el punto de vista de la pileta."
+  },
+  {
+   "id": "2026-12-08-7",
+   "title": "Ballena o Parque: agua tranquila o partido",
+   "hook": "¿Tu hijo es de agua tranquila o de partido? Si lo suyo es chapotear, sentarse en el agua y jugar con los baldes, la Ball",
+   "hipotesis": "VS entre dos modelos que no se compararon todavía."
   },
   {
    "id": "2026-12-05-1",
@@ -95,16 +143,40 @@
    "hipotesis": "Humor costumbrista de Navidad con calor: ¿retiene más que el dato útil?"
   },
   {
+   "id": "2026-12-07-9",
+   "title": "Jirafa o Parque: según tu hijo",
+   "hook": "¿Jirafa o Parque acuático? Depende de tu hijo",
+   "hipotesis": "Elección guiada entre dos modelos: baja la duda de compra."
+  },
+  {
+   "id": "2026-11-30-t2",
+   "title": "No compres una Banzai si…",
+   "hook": "No compres una pileta Banzai si te pasa alguna de estas cuatro cosas",
+   "hipotesis": null
+  },
+  {
+   "id": "2026-12-08-2",
+   "title": "El contrato de la pileta",
+   "hook": "Antes de estrenar la pileta, firmá este contrato con tus hijos",
+   "hipotesis": "Idea nueva: reglas de seguridad como contrato para imprimir y firmar con los chicos."
+  },
+  {
+   "id": "2026-12-08-21",
+   "title": "¿Navidad en lo de quién?",
+   "hook": "¿En lo de quién es Navidad este año? En lo de quien tenga pileta",
+   "hipotesis": "Chat familiar real de diciembre con remate de pileta."
+  },
+  {
+   "id": "2026-12-08-18",
+   "title": "¿Cuál trae aro de básquet?",
+   "hook": "A ver si sabés",
+   "hipotesis": "Quiz de producto que enseña la diferencia entre modelos."
+  },
+  {
    "id": "2026-12-07-13",
    "title": "Bastan 5 centímetros",
    "hook": "Un chico chiquito se puede ahogar en apenas 5 centímetros de agua",
    "hipotesis": "Dato de seguridad sorprendente: compartidos."
-  },
-  {
-   "id": "2026-12-07-7",
-   "title": "5 juegos que no cuestan nada",
-   "hook": "Cinco juegos para la pileta que no cuestan un peso",
-   "hipotesis": "Lista útil y guardable: apunta a guardados y compartidos."
   },
   {
    "id": "2026-12-06-5",
@@ -113,18 +185,102 @@
    "hipotesis": "Segunda ventana de regalo (Reyes) con el verano ya en marcha."
   },
   {
+   "id": "2026-12-08-26",
+   "title": "Imaginate el primer chapuzón",
+   "hook": "Imaginate el primer chapuzón del verano",
+   "hipotesis": "Historia emotiva con pasos de cuidado integrados."
+  },
+  {
+   "id": "2026-12-07-7",
+   "title": "5 juegos que no cuestan nada",
+   "hook": "Cinco juegos para la pileta que no cuestan un peso",
+   "hipotesis": "Lista útil y guardable: apunta a guardados y compartidos."
+  },
+  {
+   "id": "2026-12-08-1",
+   "title": "Los 4 tipos de chicos en la pileta",
+   "hook": "Hay cuatro tipos de chicos en la pileta",
+   "hipotesis": "Idea nueva: tipología de chicos para etiquetar (mecanismo de participación del top)."
+  },
+  {
+   "id": "2026-12-08-19",
+   "title": "De 10 a 16: ojo con el sol",
+   "hook": "Entre las 10 y las 16 el sol pega más fuerte, y justo es cuando más ganas hay de pileta",
+   "hipotesis": "Dato horario conocido para ordenar el día de pileta."
+  },
+  {
+   "id": "2026-12-08-29",
+   "title": "Carta a Papá Noel, versión sincera",
+   "hook": "Querido Papá Noel",
+   "hipotesis": "Idea nueva: carta de un chico a Papá Noel en tipografía cinética."
+  },
+  {
+   "id": "2026-12-08-11",
+   "title": "POV: hoy sos el guardavidas",
+   "hook": "POV: hoy te tocó ser el guardavidas del patio",
+   "hipotesis": "Supervisión presentada como rol divertido, no como reto."
+  },
+  {
    "id": "2026-12-05-5",
    "title": "El regalo que se usa todo el verano",
    "hook": "¿Qué le regalás a un chico que ya tiene todo? Algo que no se guarda en un cajón el veinticinco a la tarde",
    "hipotesis": "Regalo de Navidad con ángulo de uso largo (todo el verano) y ML como cierre."
+  },
+  {
+   "id": "2026-12-08-10",
+   "title": "POV: feriado del 8 y arbolito",
+   "hook": "POV: es 8 de diciembre, feriado, y toca armar el arbolito",
+   "hipotesis": "Idea nueva: tradición del 8/12 (armar el arbolito) con calor; se publica el mismo día."
   }
  ],
  "abajo": [
   {
-   "id": "2026-12-07-9",
-   "title": "Jirafa o Parque: según tu hijo",
-   "hook": "¿Jirafa o Parque acuático? Depende de tu hijo",
-   "hipotesis": "Elección guiada entre dos modelos: baja la duda de compra."
+   "id": "2026-12-08-23",
+   "title": "El kit del patio",
+   "hook": "El kit del patio para un día de pileta",
+   "hipotesis": "Checklist práctico para guardar."
+  },
+  {
+   "id": "2026-12-08-3",
+   "title": "Tu hijo necesita una curva",
+   "hook": "Tres señales de que tu hijo necesita un tobogán con curva",
+   "hipotesis": "Señales reconocibles que llevan a un modelo puntual (Rip Curve)."
+  },
+  {
+   "id": "2026-12-08-12",
+   "title": "POV: sos el tío favorito",
+   "hook": "POV: sos el tío que este año no regala medias",
+   "hipotesis": "Regalo de Navidad desde un comprador secundario (tíos, padrinos)."
+  },
+  {
+   "id": "2026-12-08-27",
+   "title": "El modelo según quién regala",
+   "hook": "Ranking: qué pileta regala cada uno",
+   "hipotesis": "Ranking de regalo por comprador para ampliar público (abuelos, padrinos, tíos)."
+  },
+  {
+   "id": "2026-12-08-4",
+   "title": "Mito o verdad: sol y agua",
+   "hook": "Tres frases de todos los veranos",
+   "hipotesis": "Mitos de cuidado distintos a los ya usados (nubes, saber nadar, protector de la mañana)."
+  },
+  {
+   "id": "2026-12-08-8",
+   "title": "Rip Curve o Jirafa: dos toboganes",
+   "hook": "Dos toboganes, dos personalidades",
+   "hipotesis": "Comparar dos modelos con tobogán por personalidad del chico."
+  },
+  {
+   "id": "2026-12-08-9",
+   "title": "Equipo panza o equipo chapuzón",
+   "hook": "En tu casa, ¿son equipo panza o equipo chapuzón? Equipo panza: se tiran de panza por el tobogán recto de la Soak N Splas",
+   "hipotesis": "VS como votación por equipos para generar comentarios."
+  },
+  {
+   "id": "2026-12-06-4",
+   "title": "Este tobogán dobla",
+   "hook": "Este tobogán no es como los demás: dobla",
+   "hipotesis": "Video de un solo producto (Rip Curve) para ver si el foco en uno convierte mejor."
   },
   {
    "id": "2026-12-05-3",
@@ -133,10 +289,22 @@
    "hipotesis": "Bajar el miedo a comprar online con la protección de Mercado Libre: ¿sube clics a ML?"
   },
   {
-   "id": "2026-12-06-4",
-   "title": "Este tobogán dobla",
-   "hook": "Este tobogán no es como los demás: dobla",
-   "hipotesis": "Video de un solo producto (Rip Curve) para ver si el foco en uno convierte mejor."
+   "id": "2026-12-08-20",
+   "title": "1 regalo para todos los primos",
+   "hook": "1 regalo y se resuelven todos los primos",
+   "hipotesis": "Regalo compartido como argumento de compra."
+  },
+  {
+   "id": "2026-12-08-30",
+   "title": "Mirar no es estar cerca",
+   "hook": "Estar cerca no es lo mismo que mirar",
+   "hipotesis": "Mensaje de seguridad de una sola idea, sin datos."
+  },
+  {
+   "id": "2026-12-08-13",
+   "title": "Pronóstico extendido del patio",
+   "hook": "Pronóstico extendido para tu patio este verano",
+   "hipotesis": "Idea nueva: parodia de pronóstico del tiempo aplicado al patio."
   },
   {
    "id": "2026-12-07-21",
@@ -151,10 +319,10 @@
    "hipotesis": "Humor en lista corta: identificación."
   },
   {
-   "id": "2026-12-07-19",
-   "title": "No le regales algo con pilas",
-   "hook": "Este año no le regales algo con pilas",
-   "hipotesis": "Navidad: contraste regalo de pantalla vs verano afuera."
+   "id": "2026-12-07-17",
+   "title": "Domingo, 34 grados",
+   "hook": "Domingo, 34 grados",
+   "hipotesis": "Narrativa en segunda persona, ritmo de cine: retención."
   },
   {
    "id": "2026-12-06-6",
@@ -163,16 +331,22 @@
    "hipotesis": "Guía de elección por tipo de chico: reduce la duda y empuja a la compra."
   },
   {
+   "id": "2026-12-07-19",
+   "title": "No le regales algo con pilas",
+   "hook": "Este año no le regales algo con pilas",
+   "hipotesis": "Navidad: contraste regalo de pantalla vs verano afuera."
+  },
+  {
    "id": "2026-12-07-24",
    "title": "Mandáselo a quien dice que no hace falta",
    "hook": "Mandale esto a quien todavía dice que no hace falta una pileta",
    "hipotesis": "Pieza para compartir: alcance por envíos."
   },
   {
-   "id": "2026-12-07-17",
-   "title": "Domingo, 34 grados",
-   "hook": "Domingo, 34 grados",
-   "hipotesis": "Narrativa en segunda persona, ritmo de cine: retención."
+   "id": "2026-12-08-24",
+   "title": "Bingo del verano",
+   "hook": "Bingo del verano",
+   "hipotesis": "Idea nueva: bingo de situaciones para comentar cuántas marcaste."
   },
   {
    "id": "2026-12-07-10",
