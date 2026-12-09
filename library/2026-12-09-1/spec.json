@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-09-1",
+ "title": "Traductor de padres en verano",
+ "formato": "lista",
+ "producto": "jirafa",
+ "gancho": "TRADUCTOR DE PADRES EN VERANO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: lo que dicen los padres vs lo que significa.",
+ "voice_text": "Traductor de padres en verano, para que tus hijos entiendan. Uno: después la inflamos significa cuando termine el mate. Dos: no salpiquen significa ya sé que me voy a mojar. Tres: última vez por el tobogán significa negociable. Cuatro: nos vamos adentro significa en una hora. Cinco: yo no me meto significa dame dos minutos. ¿Cuál decís vos? Y la Jirafa, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál de estas decís vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #papas #mamas #verano #pileta"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRADUCTOR DE",
+     "y": 463,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PADRES EN",
+     "y": 600,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VERANO",
+     "y": 737,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.09",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: después la inflamos…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🤫"
+    }
+   ],
+   "at": 4.03
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: NO",
+     "y": 423,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SALPIQUEN",
+     "y": 560,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIGNIFICA YA",
+     "y": 697,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.68
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.0",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: última vez por el tobogán…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🛝"
+    }
+   ],
+   "at": 11.75
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: NOS",
+     "y": 432,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VAMOS ADENTRO",
+     "y": 560,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIGNIFICA EN",
+     "y": 688,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 16.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.12",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: yo no me meto significa…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🤫"
+    }
+   ],
+   "at": 22.69
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL DECÍS",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VOS?",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 27.76
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.57",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 28.9
+  }
+ ]
+}

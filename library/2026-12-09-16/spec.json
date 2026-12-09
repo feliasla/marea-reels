@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-09-16",
+ "title": "Ma, ¿puedo invitar a…?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "MA, ¿PUEDO INVITAR A…?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat de identificación: la pileta como imán de amigos.",
+ "voice_text": "Ma, ¿puedo invitar a Benja a la pileta? Sí. ¿Y a Tomi? Bueno. ¿Y a los mellizos? Mmm, está bien. ¿Y a todo el grado? No. ¿Y a la mitad del grado? Hijo. ¿Y a la seño? Ya hablamos. ¿Puedo jugar al arco con Benja? Sí, conmigo mirando. ¿Y si compramos otra pileta, que en Mercado Libre la encontrás buscando Marea? Andá a jugar.",
+ "post": [
+  "¿Cuántos invitó el tuyo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #mamas #verano #pileta #amigos"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá ❤️",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá ❤️",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MA, ¿PUEDO",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INVITAR A…?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, ¿puedo invitar a Benja a la pileta?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.51
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a Tomi?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 2.77
+    },
+    {
+     "type": "bubble",
+     "text": "Bueno.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.16
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y a los mellizos?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 4.73
+    },
+    {
+     "type": "bubble",
+     "text": "Mmm, está bien.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 6.79
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a todo el grado?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 7.71
+    },
+    {
+     "type": "bubble",
+     "text": "No.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 9.42
+    }
+   ],
+   "at": 4.73
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y a la mitad del grado?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 9.62
+    },
+    {
+     "type": "bubble",
+     "text": "Hijo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 11.57
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a la seño?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 11.94
+    },
+    {
+     "type": "bubble",
+     "text": "Ya hablamos.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 13.22
+    }
+   ],
+   "at": 9.62
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Puedo jugar al arco con Benja?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 14.0
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, conmigo mirando.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 16.31
+    }
+   ],
+   "at": 14.0
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Andá a jugar.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 21.7
+    }
+   ],
+   "at": 17.44
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-09-15",
+ "title": "0 segundos",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "0 SEGUNDOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Número llamativo sin inventar estadísticas.",
+ "voice_text": "0 segundos: ese es el tiempo que un chico tiene que estar en la pileta sin un adulto mirando. No un minuto para buscar la toalla. No un ratito para atender el teléfono. Cero. Si tenés que irte, sale del agua con vos. Es la regla más simple del verano. Compartila con quien los cuida. La Jirafa, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Compartilo con quien cuida a tus hijos 💙\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #crianza #verano #mamas"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "0",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "0 SEGUNDOS",
+     "y": 1120,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.81",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No un minuto para buscar la…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.73
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO UN RATITO",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARA ATENDER",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL TELÉFONO.",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.16
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.38",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cero.",
+     "y": 1300,
+     "size": 54,
+     "icon": "0️⃣"
+    }
+   ],
+   "at": 10.33
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI TENÉS QUE",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "IRTE, SALE",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "DEL AGUA…",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.66
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.64",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Es la regla más simple del…",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 13.28
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMPARTILA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON QUIEN LOS",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUIDA.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.07
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.66",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.88
+  }
+ ]
+}

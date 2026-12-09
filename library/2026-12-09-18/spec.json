@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-09-18",
+ "title": "¿La pagaste en cuotas?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿LA PAGASTE EN CUOTAS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuotas en la web y Mercado Libre como objeción resuelta en chat.",
+ "voice_text": "Vi la pileta en tus historias. ¿Cuál es? La Soak N Splash, la del tobogán de panza. ¿Y la pagaste en cuotas? Sí, en la web, el link está en su perfil. ¿Y en Mercado Libre está? También, buscás Marea. ¿Te llegó rápido? Con Flex, sí. Ok, pásame el link. Te lo mando. Y el sábado venís con los chicos.",
+ "post": [
+  "Mandáselo a esa amiga que te pregunta todo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuotas #pileta #verano #amigas #mercadolibre"
+ ],
+ "chat_nombres": [
+  "Amiga",
+  "Yo"
+ ],
+ "chat_grupo": "Amigas 💬",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Amigas 💬",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LA PAGASTE",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN CUOTAS?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Vi la pileta en tus historias.",
+     "side": "left",
+     "name": "Amiga",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál es?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.97
+    },
+    {
+     "type": "bubble",
+     "text": "La Soak N Splash, la del tobogán de panza.",
+     "side": "left",
+     "name": "Amiga",
+     "y": 1030,
+     "at": 2.58
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y la pagaste en cuotas?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.8
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.74",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 8.61
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.1",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 11.46
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "También, buscás Marea.",
+     "side": "left",
+     "name": "Amiga",
+     "y": 600,
+     "at": 14.19
+    },
+    {
+     "type": "bubble",
+     "text": "¿Te llegó rápido?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.76
+    },
+    {
+     "type": "bubble",
+     "text": "Con Flex, sí.",
+     "side": "left",
+     "name": "Amiga",
+     "y": 980,
+     "at": 17.52
+    },
+    {
+     "type": "bubble",
+     "text": "Ok, pásame el link.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 18.36
+    }
+   ],
+   "at": 14.19
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Te lo mando.",
+     "side": "left",
+     "name": "Amiga",
+     "y": 600,
+     "at": 20.23
+    },
+    {
+     "type": "bubble",
+     "text": "Y el sábado venís con los chicos.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 21.16
+    }
+   ],
+   "at": 20.23
+  }
+ ]
+}

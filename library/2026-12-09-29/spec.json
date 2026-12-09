@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-09-29",
+ "title": "Regla número uno",
+ "formato": "cartel",
+ "producto": "soak",
+ "gancho": "REGLA NÚMERO UNO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Una sola regla de seguridad repetida en cartel.",
+ "voice_text": "Regla número uno del verano. Nadie se mete al agua. Sin un grande mirando. No importa la edad. No importa cuánta agua. No importa si es un ratito. Regla número dos. Ver la regla número uno. Así de simple. Guardalo y compartilo con quien los cuida. La Soak N Splash, en Mercado Libre: buscá Marea. O en la web, link en el perfil.",
+ "post": [
+  "Compartí la regla número uno 💙\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #crianza #verano #mamas"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGLA NÚMERO",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UNO",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE SE METE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL AGUA.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 1.75
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIN UN GRANDE",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRANDO.",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.44
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO IMPORTA LA",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EDAD.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 4.97
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO IMPORTA",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUÁNTA AGUA.",
+     "y": 708,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.34
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO IMPORTA SI",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ES UN RATITO.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGLA NÚMERO",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DOS.",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧮",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 11.24
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "VER LA REGLA",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NÚMERO UNO.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🧮",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.37
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "DE SIMPLE.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 14.41
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "GUARDALO Y",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPARTILO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON QUIEN LOS",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.5
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.31",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.68
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.49
+  }
+ ]
+}

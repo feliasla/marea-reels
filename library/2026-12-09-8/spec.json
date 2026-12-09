@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-09-8",
+ "title": "POV: vienen seis primos",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "POV: VIENEN SEIS PRIMOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cuidado con muchos chicos: turnos y adulto designado.",
+ "voice_text": "POV: vienen seis primos a la pileta y sos el único adulto que no está en el asado. Antes de que se metan, explicás las reglas. Se juega por turnos. Al arco y al aro, de a uno. Cada tanto contás cabezas. Si necesitás ir adentro, salen todos con vos. Y cuando te cansás, pasás la posta a otro adulto. El Parque acuático, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Cuántos primos se juntan en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#primos #seguridad #pileta #verano #familia"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: VIENEN",
+     "y": 444,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SEIS PRIMOS",
+     "y": 595,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE QUE SE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "METAN, EXPLICÁS LAS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REGLAS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.59
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE JUEGA POR TURNOS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 6.98
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL ARCO Y AL ARO, DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "A UNO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.23
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "CADA TANTO CONTÁS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CABEZAS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 11.52
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI NECESITÁS IR",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADENTRO, SALEN TODOS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON VOS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.77
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "CUANDO TE CANSÁS,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PASÁS LA POSTA A",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "OTRO ADULTO.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.42
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.79
+  }
+ ]
+}

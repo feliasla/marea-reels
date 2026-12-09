@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-09-6",
+ "title": "¿Baja sentado o de panza?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿SENTADO O DE PANZA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS como encuesta de hábitos para comentar.",
+ "voice_text": "Pregunta seria para los que tienen chicos: ¿el tuyo baja sentado o de panza? Si es de los que bajan sentados y miran todo con cara de aventura, la Jirafa. Si es de los que se tiran de panza como si fuera una competencia olímpica, la Soak N Splash, con su tobogán recto. Comentá: sentado o panza. Y las dos te esperan en Mercado Libre, buscando Marea.",
+ "post": [
+  "¿Sentado o de panza? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #pileta #humor #verano #mamas"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SENTADO O DE PANZA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Soak N Splash"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es de los que bajan…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 4.49
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES DE LOS",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE SE TIRAN…",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.78
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La soak n splash,",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 12.37
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON SU",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RECTO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.33
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.04",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Comentá: sentado o panza.",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 15.12
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.21
+  }
+ ]
+}

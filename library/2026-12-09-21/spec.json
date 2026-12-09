@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-09-21",
+ "title": "Qué mirar en la publicación",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "ANTES DE TOCAR COMPRAR",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de compra en Mercado Libre para bajar fricción.",
+ "voice_text": "Antes de tocar comprar, mirá esto. Que diga Marea. El modelo que querés. Las fotos de la caja. Qué incluye. Si te llega con Flex. Las preguntas de otros. Las cuotas en la web. Listo, ahora sí. Buscá Marea en Mercado Libre, o entrá a la web, link en el perfil. Y el finde, estreno.",
+ "post": [
+  "¿Qué mirás vos antes de comprar? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#mercadolibre #compras #pileta #verano #regalo"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOCAR COMPRAR",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE TOCAR COMPR",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Diga marea.",
+     "y": 580,
+     "keep": true,
+     "at": 2.07
+    },
+    {
+     "type": "check",
+     "text": "El modelo que querés.",
+     "y": 740,
+     "keep": true,
+     "at": 2.91
+    },
+    {
+     "type": "check",
+     "text": "Las fotos de la…",
+     "y": 900,
+     "keep": true,
+     "at": 4.44
+    },
+    {
+     "type": "check",
+     "text": "Qué incluye.",
+     "y": 1060,
+     "keep": true,
+     "at": 5.79
+    },
+    {
+     "type": "check",
+     "text": "Si te llega con…",
+     "y": 1220,
+     "keep": true,
+     "at": 6.62
+    },
+    {
+     "type": "check",
+     "text": "Las preguntas de otros",
+     "y": 1380,
+     "keep": true,
+     "at": 8.22
+    }
+   ],
+   "at": 2.07
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.16",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "Listo, ahora sí.",
+     "y": 580,
+     "keep": true,
+     "at": 12.36
+    }
+   ],
+   "at": 9.77
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.55",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "El finde, estreno.",
+     "y": 740,
+     "keep": true,
+     "at": 17.69
+    }
+   ],
+   "at": 13.51
+  }
+ ]
+}

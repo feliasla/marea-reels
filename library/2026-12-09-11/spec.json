@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-09-11",
+ "title": "¿Con qué te refrescabas vos?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿CON QUÉ TE REFRESCABAS VOS?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz nostálgico para padres (participación del top).",
+ "voice_text": "Pregunta para grandes: ¿con qué te refrescabas de chico en el verano? Opciones: A) la manguera del jardín, B) un balde con agua, C) el regador del pasto. La respuesta correcta es la A, y siempre terminaba alguien empapado sin querer. Comentá tu letra. Tus hijos tienen otra suerte: la Ballena en el patio. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿A, B o C? Tu letra te delata 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#nostalgia #verano #infancia #quiz #pileta"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CON QUÉ TE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REFRESCABAS",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VOS?",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la manguera del jardín",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) un balde con agua",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "un"
+    },
+    {
+     "type": "pill",
+     "text": "C) el regador del pasto",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    }
+   ],
+   "at": 5.35
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.72
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.19",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Comentá tu letra.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.73
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "TUS HIJOS",
+     "y": 489,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TIENEN OTRA",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "SUERTE: LA",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 21.47
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.09",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.94
+  }
+ ]
+}

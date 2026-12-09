@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-09-24",
+ "title": "25 a la tarde",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "25 A LA TARDE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Escena de Navidad imaginada para empujar el regalo.",
+ "voice_text": "Imaginate el 25 a la tarde. Los grandes, dormidos en las sillas después de tanta comida. El calor, pesado. Y los chicos, en la pileta que abrieron a la noche, estrenándola entre risas, con el abuelo mirando desde la sombra. Ese es el regalo que se nota al día siguiente. Para que llegue a tiempo, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cómo es el 25 a la tarde en tu casa? 🎄\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #familia #pileta #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.2",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "25 A LA TARDE",
+     "y": 520,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.07",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los grandes,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Dormidos en las",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sillas después de",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.43
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.47",
+   "items": [
+    {
+     "type": "text",
+     "text": "El calor, pesado.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.18
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los chicos,",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.36
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "En la pileta que",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Abrieron a la noche,",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 9.18
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "Estrenándola entre",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Risas,",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.59
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.33",
+   "items": [
+    {
+     "type": "text",
+     "text": "Con el abuelo",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mirando desde la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sombra.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.65
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ese es el regalo que",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Se nota al día",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Siguiente.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.02
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.35
+  }
+ ]
+}

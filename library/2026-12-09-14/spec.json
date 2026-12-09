@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-09-14",
+ "title": "3 meses de patio",
+ "formato": "dato",
+ "producto": "rip",
+ "gancho": "3 MESES DE PATIO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Dato de calendario (dic-ene-feb) para justificar la compra ahora.",
+ "voice_text": "3 meses de verano tiene el patio por delante: diciembre, enero y febrero. Diciembre, para estrenar. Enero, para las vacaciones en casa. Febrero, para los últimos chapuzones antes de las clases. Si la pileta llega ahora, la usan los tres. Si llega en febrero, uno. La cuenta es fácil. La Rip Curve, en Mercado Libre: buscá Marea. O en la web, link en el perfil.",
+ "post": [
+  "¿Ya arrancó la temporada en tu patio? ☀️\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #pileta #vacaciones #ripcurve #familia"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "3",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "3 MESES DE",
+     "y": 1044,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PATIO",
+     "y": 1195,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.58",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Diciembre, para estrenar.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.37
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "ENERO, PARA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LAS",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VACACIONES EN",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.92
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.5",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Febrero, para los últimos…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.72
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LA PILETA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLEGA AHORA,",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA USAN…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 14.03
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si llega en febrero, uno.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 16.54
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA CUENTA ES",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FÁCIL.",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧮",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 18.63
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.42",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.9
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.95
+  }
+ ]
+}

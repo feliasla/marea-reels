@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-09-20",
+ "title": "El botiquín del patio",
+ "formato": "checklist",
+ "producto": "soak",
+ "gancho": "EL BOTIQUÍN DEL PATIO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist de cuidado para guardar y compartir.",
+ "voice_text": "El botiquín del patio para este verano. Revisalo hoy. Protector solar. Gorro para cada uno. Agua fresca. Curitas. Repelente. Toallas secas. Sombra armada. Teléfono a mano, pero guardado. Un adulto mirando el agua. Guardalo y compartilo con quien cuida a tus hijos. La Soak N Splash, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Qué tenés siempre a mano en verano? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#botiquin #verano #cuidado #pileta #mamas"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL BOTIQUÍN",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL PATIO",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL BOTIQUÍN DEL PATI",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Revisalo hoy.",
+     "y": 580,
+     "keep": true,
+     "at": 2.55
+    },
+    {
+     "type": "check",
+     "text": "Protector solar.",
+     "y": 740,
+     "keep": true,
+     "at": 3.56
+    },
+    {
+     "type": "check",
+     "text": "Gorro para cada uno.",
+     "y": 900,
+     "keep": true,
+     "at": 4.92
+    },
+    {
+     "type": "check",
+     "text": "Agua fresca.",
+     "y": 1060,
+     "keep": true,
+     "at": 7.81
+    },
+    {
+     "type": "check",
+     "text": "Curitas.",
+     "y": 1220,
+     "keep": true,
+     "at": 8.75
+    },
+    {
+     "type": "check",
+     "text": "Repelente.",
+     "y": 1380,
+     "keep": true,
+     "at": 9.46
+    },
+    {
+     "type": "check",
+     "text": "Toallas secas.",
+     "y": 580,
+     "keep": true,
+     "at": 10.76
+    },
+    {
+     "type": "check",
+     "text": "Sombra armada.",
+     "y": 740,
+     "keep": true,
+     "at": 11.59
+    },
+    {
+     "type": "check",
+     "text": "Teléfono a mano, pero…",
+     "y": 900,
+     "keep": true,
+     "at": 12.97
+    },
+    {
+     "type": "check",
+     "text": "Un adulto mirando el…",
+     "y": 1060,
+     "keep": true,
+     "at": 15.18
+    },
+    {
+     "type": "check",
+     "text": "Guardalo y compartilo ",
+     "y": 1220,
+     "keep": true,
+     "at": 16.87
+    }
+   ],
+   "at": 2.55
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.58",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.24
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-09-22",
+ "title": "Primer día de vacaciones",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "PRIMER DÍA DE VACACIONES",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Historia nostálgica en segunda persona.",
+ "voice_text": "Imaginate que tenés ocho años y es el primer día de vacaciones. No hay alarma. No hay mochila. Te levantás y ya hace calor. Desayunás en malla. Salís al patio y la pileta está inflada, esperando. Subís al tobogán, bajás por la curva y el agua te salpica hasta la nariz. Y todavía es martes. La Rip Curve, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Te acordás de tu primer día de vacaciones? ☀️\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#nostalgia #vacaciones #verano #pileta #infancia"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.17",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER DÍA DE",
+     "y": 456,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VACACIONES",
+     "y": 584,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "No hay alarma.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.79
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "No hay mochila.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.74
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.98",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te levantás y ya",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Hace calor.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.04
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Desayunás en malla.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.05
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.83",
+   "items": [
+    {
+     "type": "text",
+     "text": "Salís al patio y la",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Pileta está inflada,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Esperando.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.6
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.82",
+   "items": [
+    {
+     "type": "text",
+     "text": "Subís al tobogán,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Bajás por la curva y",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El agua…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.32
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Todavía es martes.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.89
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.26",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 22.54
+  }
+ ]
+}

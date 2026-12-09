@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-09-5",
+ "title": "Parque o Rip Curve: pelota o curva",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿PELOTA O CURVA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo entre Parque y Rip Curve.",
+ "voice_text": "¿Tu hijo es de pelota o de tobogán? Si vive pateando todo lo que encuentra, Parque acuático: trae aro de básquet y arco. Si lo que quiere es tirarse una y otra vez, y que el tobogán doble, Rip Curve. Elegí con el corazón de tu hijo, no con el tuyo. Las dos, en Mercado Libre: buscá Marea, o en la web.",
+ "post": [
+  "¿Pelota o curva? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #verano #parqueacuatico #ripcurve #papas"
+ ],
+ "vs": [
+  "parque",
+  "rip"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Rip Curve"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PELOTA O CURVA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "par_front.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Parque",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.74",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si vive pateando todo lo que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 2.87
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LO QUE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUIERE ES",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIRARSE UNA…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.14
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.18",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El tobogán doble,",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 11.06
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "RIP CURVE.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.68
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.19",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Elegí con el corazón de tu…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 13.59
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@0.84",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.04
+  }
+ ]
+}

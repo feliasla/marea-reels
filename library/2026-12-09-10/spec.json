@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-09-10",
+ "title": "Edición especial: plan para el 31",
+ "formato": "noticia",
+ "producto": "soak",
+ "gancho": "EDICIÓN ESPECIAL: PLAN PARA EL 31",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Año Nuevo como motivo de compra en formato noticiero.",
+ "voice_text": "Edición especial de fin de año. Los especialistas en sobremesa recomiendan este plan. El 31, brindis con la familia. El 1 de enero, después del almuerzo, chapuzón en el patio. Los chicos, tirándose de panza por el tobogán de la Soak N Splash. Los grandes, con los pies en el agua. Y todos, mirando. Para llegar con la pileta, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Dónde pasás el 1 de enero? 🥂\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#añonuevo #verano #pileta #familia #mercadolibre"
+ ],
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Edición especial: plan para el 31",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "EDICIÓN ESPECIAL: PLAN P",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.21",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS ESPECIALISTAS EN SOBREMESA RECOMIENDAN ESTE…"
+    },
+    {
+     "type": "headline",
+     "text": "LOS ESPECIALISTAS EN",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 1.99
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL 31, BRINDIS CON LA FAMILIA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad10-70e213-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 5.1
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL 1 DE ENERO, DESPUÉS DEL…"
+    },
+    {
+     "type": "headline",
+     "text": "EL 1 DE ENERO…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 7.63
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS CHICOS, TIRÁNDOSE DE PANZA POR…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad5cor-1d8844-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 11.02
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.02",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS GRANDES, CON LOS PIES EN…"
+    },
+    {
+     "type": "headline",
+     "text": "LOS GRANDES, CON LOS",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 14.69
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "TODOS, MIRANDO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad10cor-497b71-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 16.84
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.09",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.32
+  }
+ ]
+}

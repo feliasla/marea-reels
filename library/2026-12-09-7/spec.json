@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-09-7",
+ "title": "POV: te invitó a la pileta",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "POV: TE INVITÓ A LA PILETA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "POV tierno desde la invitación del hijo.",
+ "voice_text": "POV: tu hijo te invita formalmente a la pileta. Te pide que traigas taza para tomar el té. El té es agua de la pileta. Vos decís que no te vas a meter. Terminás sentado adentro de la Ballena, con las rodillas en la pera y una taza de plástico en la mano. Y es la mejor reunión de la semana. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Te tomaste el té de la pileta alguna vez? ☕\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pov #papas #mamas #verano #pileta"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.36",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: TE",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INVITÓ A LA",
+     "y": 520,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.73",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE PIDE QUE TRAIGAS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TAZA PARA TOMAR EL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TÉ.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 2.87
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.12",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL TÉ ES AGUA DE LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.08
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS DECÍS QUE NO TE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VAS A METER.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "TERMINÁS SENTADO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADENTRO DE LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA,",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 10.78
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.65",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LAS RODILLAS EN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA PERA Y UNA TAZA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.17
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.15",
+   "items": [
+    {
+     "type": "text",
+     "text": "ES LA MEJOR REUNIÓN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE LA SEMANA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.6
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.17",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.69
+  }
+ ]
+}

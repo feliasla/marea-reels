@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-09-12",
+ "title": "¿Quién mira la pileta?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿QUIÉN MIRA LA PILETA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Adulto designado explicado con un quiz.",
+ "voice_text": "Asado, diez adultos y los chicos en la pileta. ¿Quién los está mirando? Opciones: A) todos, B) el que está más cerca, C) un adulto elegido, que avisa cuando deja de mirar. La respuesta correcta es la C. Cuando todos miran, en realidad no mira nadie. Elegí quién, y que se vaya turnando. Compartilo. La Ballena, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿En tu familia quién hace de guardavidas? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #asado #crianza #verano"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUIÉN MIRA",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA PILETA?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿quién los está mirando?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.23
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "OPCIONES: A)",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TODOS,",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 7.4
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) el que está más cerca,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.81
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) UN ADULTO",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ELEGIDO,",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 10.47
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Avisa cuando deja de mirar.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.67
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.26
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cuando todos miran, en realidad…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🤫"
+    }
+   ],
+   "at": 16.89
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "ELEGÍ QUIÉN,",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Y QUE SE VAYA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TURNANDO.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.42
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Compartilo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 23.95
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.61",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.99
+  }
+ ]
+}

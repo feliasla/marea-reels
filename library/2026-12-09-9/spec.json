@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-09-9",
+ "title": "El perro volvió a hacerlo",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "EL PERRO VOLVIÓ A HACERLO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: noticiero parodia con la mascota como protagonista.",
+ "voice_text": "Último momento desde un patio cualquiera. El perro de la familia volvió a meterse en la pileta. Según los chicos, entró por el tobogán de la Jirafa. Según el perro, no tiene nada que declarar. La familia evalúa ponerle turno como a todos. Mientras tanto, pide que no lo dejen solo en el agua, igual que a los chicos. Etiquetá a tu perro. Buscá Marea en Mercado Libre.",
+ "post": [
+  "Etiquetá a alguien con perro pilero 🐶\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#perros #humor #pileta #verano #mascotas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "El perro volvió a hacerlo",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "EL PERRO VOLVIÓ A HACERL",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.08",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL PERRO DE LA FAMILIA VOLVIÓ…"
+    },
+    {
+     "type": "headline",
+     "text": "EL PERRO DE LA…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 4.57
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGÚN LOS CHICOS, ENTRÓ POR EL…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad6-1881b1-02.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 8.5
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.08",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGÚN EL PERRO, NO TIENE NADA…"
+    },
+    {
+     "type": "headline",
+     "text": "SEGÚN EL PERRO, NO…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 11.55
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA FAMILIA EVALÚA PONERLE TURNO COMO…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad6-1881b1-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 15.78
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.51",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "MIENTRAS TANTO, PIDE QUE NO LO…"
+    },
+    {
+     "type": "headline",
+     "text": "MIENTRAS TANTO, PIDE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.37
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ETIQUETÁ A TU PERRO."
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ]
+    }
+   ],
+   "at": 23.94
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.58",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.67
+  }
+ ]
+}
