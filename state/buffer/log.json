@@ -558,5 +558,27 @@
   "due": "2026-12-11T20:30:00-03:00",
   "asset": "6b1887b130797864b76427af",
   "created": "2026-12-08T19:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b191b3a9e71314ae5f51488",
+  "src": "2026-12-08-6",
+  "rol": "alcance",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-10T18:30:00-03:00",
+  "asset": "6b191b39302c271bd2ef0ceb",
+  "created": "2026-12-09T06:11-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b191b490604ac486e2b3714",
+  "src": "2026-12-08-14",
+  "rol": "conversion",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-12T12:30:00-03:00",
+  "asset": "6b191b486238e7974a7f119e",
+  "created": "2026-12-09T06:11-03:00"
  }
 ]
