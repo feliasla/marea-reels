@@ -229,8 +229,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿Te acordás de tu primer día de vacaciones? ☀️\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#nostalgia #vacaciones #verano #pileta #infancia",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130640077920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130640077920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18507016090098980",
+   "posted_at": "2026-12-09T15:04-03:00"
   },
   {
    "time": "15:00",
