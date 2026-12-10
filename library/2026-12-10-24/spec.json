@@ -1,0 +1,329 @@
+{
+ "id": "2026-12-10-24",
+ "title": "Lista del súper de diciembre",
+ "formato": "cartel",
+ "producto": "rip",
+ "gancho": "LISTA DEL SÚPER DE DICIEMBRE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: la pileta escondida en la lista de compras navideña.",
+ "voice_text": "Lista del súper de diciembre. Pan dulce. Turrón. Sidra. Garrapiñada. Hielo. Y una pileta con tobogán que dobla. La Rip Curve. La última no es para la mesa. Es para el 25 a la tarde. Y para todo enero. Se busca así: Marea, en Mercado Libre. Si estás en zona Flex, llega rápido. Tachá esa primero.",
+ "post": [
+  "¿Qué no falta en tu lista de diciembre? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #ripcurve #regalo #pileta #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LISTA DEL",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SÚPER DE",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DICIEMBRE",
+     "y": 751,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PAN DULCE.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 2.25
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "TURRÓN.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 3.19
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIDRA.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.82
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "GARRAPIÑADA.",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.8
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "HIELO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.46
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNA PILETA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON TOBOGÁN",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE DOBLA.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.12
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA RIP CURVE.",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 11.77
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA ÚLTIMA NO",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "ES PARA LA",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "MESA.",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    }
+   ],
+   "at": 13.21
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "ES PARA EL 25",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "A LA TARDE.",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 17.52
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA TODO",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ENERO.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.53
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.3",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.68
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ESTÁS EN",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ZONA FLEX,",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LLEGA RÁPIDO.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 23.53
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "TACHÁ ESA",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMERO.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 28.32
+  }
+ ]
+}

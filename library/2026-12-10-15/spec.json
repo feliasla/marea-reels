@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-10-15",
+ "title": "Faltan 11 días: verano oficial",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "FALTAN 11 DÍAS: VERANO OFICIAL",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuenta regresiva al inicio del verano (21/12) como excusa de compra.",
+ "voice_text": "Flash informativo. Faltan once días para que empiece el verano oficial: el 21 de diciembre. Aunque en tu patio ya empezó hace rato. Se recomienda a la población tener la pileta antes de la fecha. En zona Flex, las Marea llegan rápido. Y en la web se pagan en cuotas. Más información: buscá Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "¿En tu casa el verano ya empezó? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #calor #pileta #mercadolibre #noticia"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Faltan 11 días: verano oficial",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "FALTAN 11 DÍAS: VERANO O",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.93",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FALTAN ONCE DÍAS PARA QUE EMPIECE…"
+    },
+    {
+     "type": "headline",
+     "text": "FALTAN ONCE DÍAS PAR",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 0.89
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "AUNQUE EN TU PATIO YA EMPEZÓ…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-02.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 5.29
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.52",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE RECOMIENDA A LA POBLACIÓN TENER…"
+    },
+    {
+     "type": "headline",
+     "text": "SE RECOMIENDA A LA…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 8.66
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EN ZONA FLEX, LAS MAREA LLEGAN…"
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ]
+    }
+   ],
+   "at": 12.09
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.7
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.57
+  }
+ ]
+}

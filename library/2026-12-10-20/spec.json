@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-10-20",
+ "title": "Faltan 14 días",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "FALTAN 14 DÍAS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuenta regresiva a Navidad con número grande en pantalla.",
+ "voice_text": "Faltan 14 días para Navidad. Catorce. Y el regalo que más se va a usar en enero todavía no está en tu lista. Una pileta en el patio se estrena el 25 y sigue todo el verano, con hermanos, primos y amigos. La Ballena, para los que disfrutan del agua tranquila. Buscá Marea en Mercado Libre: en zona Flex, llega rápido.",
+ "post": [
+  "¿Ya tenés la lista de regalos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #ballena #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "14",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "FALTAN 14",
+     "y": 1044,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DÍAS",
+     "y": 1195,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Catorce.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.69
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL REGALO QUE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MÁS SE VA A…",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 3.18
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "25",
+     "size": 330,
+     "y": 700
+    },
+    {
+     "type": "text",
+     "text": "UNA PILETA EN",
+     "y": 1052,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PATIO SE",
+     "y": 1180,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 7.76
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON HERMANOS,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 12.41
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.43",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos y amigos.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.55
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA BALLENA,",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARA LOS QUE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DISFRUTAN",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.74
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.62
+  }
+ ]
+}

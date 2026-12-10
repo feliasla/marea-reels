@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-10-3",
+ "title": "Tres pistas, un modelo",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "TRES PISTAS, UN MODELO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: adivinanza por pistas para presentar un modelo.",
+ "voice_text": "Tres pistas, un modelo. Tiene tobogán. El tobogán no es recto. Los chicos dicen que dobla. ¿Cuál es? A) la Ballena, B) la Rip Curve, C) la Soak N Splash. La respuesta correcta es la B: la Rip Curve, la del tobogán con curva. Si acertaste, ya sabés cuál le va a tu hijo. Buscá Marea en Mercado Libre, o entrá a la web, link en el perfil.",
+ "post": [
+  "¿La sacaste en la primera pista? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ripcurve #tobogan #pileta #verano #quiz"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRES PISTAS,",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN MODELO",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.14",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Tiene tobogán.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 3.11
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL TOBOGÁN NO",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ES RECTO.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.46
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.12",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Los chicos dicen que dobla.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 6.96
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL ES?",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.71
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la Ballena",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) la Rip Curve",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "C) la Soak N Splash",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    }
+   ],
+   "at": 9.28
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.28
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.92",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si acertaste, ya sabés cuál le…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 21.39
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.32
+  }
+ ]
+}

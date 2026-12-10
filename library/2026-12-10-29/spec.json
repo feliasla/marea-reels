@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-10-29",
+ "title": "¿La llevás a lo de la abuela?",
+ "formato": "checklist",
+ "producto": "rip",
+ "gancho": "PILETA DE VIAJE: CHECK",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist para llevar la pileta a otra casa: uso real en fiestas.",
+ "voice_text": "¿La pileta viaja a lo de la abuela? Que no falte nada. Pileta desinflada. Inflador. Protector solar. Un gorro cada uno. Toallas. Mallas de repuesto. Agua fresca. Un adulto designado. Celular guardado. Nadie se mete solo. Guardalo para las fiestas y mandáselo a la abuela. La Rip Curve, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Dónde se arma la pileta en las fiestas? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#fiestas #abuela #pileta #verano #checklist"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PILETA DE",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VIAJE: CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PILETA DE VIAJE: CHE",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "No falte nada.",
+     "y": 580,
+     "keep": true,
+     "at": 1.93
+    },
+    {
+     "type": "check",
+     "text": "Pileta desinflada.",
+     "y": 740,
+     "keep": true,
+     "at": 4.32
+    },
+    {
+     "type": "check",
+     "text": "Inflador.",
+     "y": 900,
+     "keep": true,
+     "at": 5.62
+    },
+    {
+     "type": "check",
+     "text": "Protector solar.",
+     "y": 1060,
+     "keep": true,
+     "at": 6.17
+    },
+    {
+     "type": "check",
+     "text": "Un gorro cada uno.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.45
+    },
+    {
+     "type": "check",
+     "text": "Toallas.",
+     "y": 1380,
+     "keep": true,
+     "at": 9.84
+    },
+    {
+     "type": "check",
+     "text": "Mallas de repuesto.",
+     "y": 580,
+     "keep": true,
+     "at": 10.27
+    },
+    {
+     "type": "check",
+     "text": "Agua fresca.",
+     "y": 740,
+     "keep": true,
+     "at": 11.91
+    },
+    {
+     "type": "check",
+     "text": "Un adulto designado.",
+     "y": 900,
+     "keep": true,
+     "at": 12.67
+    },
+    {
+     "type": "check",
+     "text": "Celular guardado.",
+     "y": 1060,
+     "keep": true,
+     "at": 14.54
+    },
+    {
+     "type": "check",
+     "text": "Nadie se mete solo.",
+     "y": 1220,
+     "keep": true,
+     "at": 15.72
+    },
+    {
+     "type": "check",
+     "text": "Guardalo para las fies",
+     "y": 1380,
+     "keep": true,
+     "at": 17.45
+    }
+   ],
+   "at": 1.93
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.12",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.3
+  }
+ ]
+}

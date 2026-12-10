@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-10-5",
+ "title": "Antes del primer panzazo",
+ "formato": "lista",
+ "producto": "soak",
+ "gancho": "ANTES DEL PRIMER PANZAZO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Reglas generales de tobogán contadas como lista corta y guardable.",
+ "voice_text": "Antes del primer panzazo del verano, cuatro reglas. Uno: se tira de a uno, y el que sigue espera que el de adelante salga. Dos: alrededor no se corre, el piso mojado resbala. Tres: nada de juguetes duros en el agua mientras bajan. Cuatro: un adulto mirando, siempre, sin el celular. Guardalo y leéselo a tus hijos. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Cuál es la regla que más cuesta en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #tobogan #pileta #verano #crianza"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DEL",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANZAZO",
+     "y": 751,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.13",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: se tira de a uno…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.45
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS:",
+     "y": 423,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ALREDEDOR NO",
+     "y": 560,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE CORRE, EL",
+     "y": 697,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.0
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.32",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: nada de juguetes duros en…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 11.65
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: UN",
+     "y": 409,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ADULTO",
+     "y": 560,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRANDO,",
+     "y": 711,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.14
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Guardalo y leéselo a tus hijos.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 18.91
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.1",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.32
+  }
+ ]
+}

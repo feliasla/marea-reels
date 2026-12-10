@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-10-1",
+ "title": "Elegí una letra en 3 segundos",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "ELEGÍ UNA LETRA, YA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Interacción con tiempo límite (mecanismo de 'Pausá el video') aplicado a un quiz de identificación.",
+ "voice_text": "Tenés tres segundos para elegir una letra, sin pensar. ¿Qué hace tu hijo apenas ve la pileta armada? A) se mete con la remera puesta, B) sale corriendo a llamar a los primos, C) pregunta si ya está fría. La respuesta correcta es la A, y vos lo sabés. Contá tu letra en los comentarios. Y si todavía no la tienen, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿A, B o C? Confesá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #mamas #papas #verano #pileta"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "ELEGÍ UNA",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LETRA, YA",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.44",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hace tu hijo apenas ve…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.11
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "A) SE METE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON LA REMERA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUESTA,",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 6.7
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.55",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) sale corriendo a llamar a…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.39
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) PREGUNTA",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "SI YA ESTÁ",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "FRÍA.",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.73
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.02
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTÁ TU",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LETRA EN LOS",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMENTARIOS.",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 16.97
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.62",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.58
+  }
+ ]
+}

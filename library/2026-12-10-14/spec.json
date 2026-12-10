@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-10-14",
+ "title": "Aviso: el piso también moja",
+ "formato": "noticia",
+ "producto": "rip",
+ "gancho": "AVISO: EL PISO TAMBIÉN MOJA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Seguridad alrededor de la pileta (resbalones), un ángulo que no se tocó.",
+ "voice_text": "Aviso importante para este verano. El cuidado no termina en el borde de la pileta. Alrededor, el piso mojado resbala, y más si son baldosas. Las recomendaciones: armala sobre pasto o en un lugar parejo, alrededor no se corre, y poné una toalla o una alfombra donde salen del agua. Pasalo al grupo de la familia. La Rip Curve, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Dónde la armás en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #patio #pileta #verano #crianza"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Aviso: el piso también moja",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "AVISO: EL PISO TAMBIÉN M",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.29",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL CUIDADO NO TERMINA EN EL…"
+    },
+    {
+     "type": "headline",
+     "text": "EL CUIDADO NO TERMIN",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 1.87
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ALREDEDOR, EL PISO MOJADO RESBALA, Y…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 4.18
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LAS RECOMENDACIONES: ARMALA SOBRE PASTO O…"
+    },
+    {
+     "type": "headline",
+     "text": "LAS RECOMENDACIONES:",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 7.91
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ALREDEDOR NO SE CORRE,"
+    },
+    {
+     "type": "photo",
+     "img": "rip_life.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 11.39
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.29",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PONÉ UNA TOALLA O UNA ALFOMBRA…"
+    },
+    {
+     "type": "headline",
+     "text": "PONÉ UNA TOALLA O…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 13.04
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PASALO AL GRUPO DE LA FAMILIA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 16.27
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.76",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.62
+  }
+ ]
+}

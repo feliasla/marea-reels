@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-10-9",
+ "title": "No se ponen de acuerdo",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "NO SE PONEN DE ACUERDO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para hermanos con gustos distintos, empujando el regalo de Navidad.",
+ "voice_text": "Uno quiere tobogán con curva y el otro quiere quedarse sentado en el agua. ¿Qué regalás? Si gana el inquieto, Rip Curve, y el tranquilo se suma de a poco. Si gana el tranquilo, Ballena, y el inquieto aprende a chapotear. Si no gana nadie, que decida la carta a Papá Noel. Las dos, en Mercado Libre: buscá Marea. En zona Flex llegan rápido.",
+ "post": [
+  "¿Tus hijos se ponen de acuerdo en algo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#hermanos #navidad #regalo #pileta #verano"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO SE PONEN DE ACUERDO",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Ballena",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.4",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué regalás?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.87
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI GANA EL",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INQUIETO, RIP",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CURVE, Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.44
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si gana el tranquilo, ballena, y…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 8.14
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI NO GANA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NADIE, QUE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DECIDA LA…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.34",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.24
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN ZONA FLEX",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LLEGAN",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "RÁPIDO.",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    }
+   ],
+   "at": 18.91
+  }
+ ]
+}

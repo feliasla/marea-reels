@@ -1,0 +1,240 @@
+{
+ "id": "2026-12-10-22",
+ "title": "Una tarde sin sustos",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "UNA TARDE SIN SUSTOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Historia en segunda persona donde cada paso de cuidado es parte de la escena.",
+ "voice_text": "Imaginate una tarde de pileta sin sustos. La armaste donde a la tarde hay sombra. Les pusiste gorro y protector antes de salir. Hay una jarra de agua fresca en la mesa. Tu celular quedó adentro. Mirás el agua todo el tiempo, y cuando te vas, otro adulto toma tu lugar. A la noche, la vaciás. Así de simple. La Jirafa, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué no falta nunca en tu tarde de pileta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #seguridad #pileta #verano #mamas"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.44",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "UNA TARDE SIN",
+     "y": 456,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SUSTOS",
+     "y": 584,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.16",
+   "items": [
+    {
+     "type": "text",
+     "text": "La armaste donde a",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "La tarde hay sombra.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.71
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.32",
+   "items": [
+    {
+     "type": "text",
+     "text": "Les pusiste gorro y",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Protector antes de",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Salir.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.7
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.52",
+   "items": [
+    {
+     "type": "text",
+     "text": "Hay una jarra de",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Agua fresca en la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mesa.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.95
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tu celular quedó",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Adentro.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.52
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.49",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mirás el agua todo",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El tiempo, y cuando",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Te vas…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.37
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.6",
+   "items": [
+    {
+     "type": "text",
+     "text": "A la noche, la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vaciás.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 21.1
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.73",
+   "items": [
+    {
+     "type": "text",
+     "text": "De simple.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 22.97
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.76",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 24.02
+  }
+ ]
+}

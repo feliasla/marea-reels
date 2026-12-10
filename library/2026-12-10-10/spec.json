@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-10-10",
+ "title": "POV: sos el arquero",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "POV: SOS EL ARQUERO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "POV emotivo de padre jugando, con el arco del Parque como excusa.",
+ "voice_text": "POV: tu hijo te puso de arquero en la pileta. Te arrodillás en el pasto. Patea. Atajás. Se enoja. La próxima la dejás pasar. Festeja como si fuera una final del mundo. Te pide revancha. Así hasta que se hace de noche, con las rodillas verdes. Ese es el verano que vas a recordar. El Parque acuático trae arco y aro de básquet: buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Vos atajás o pateás? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#papas #futbol #parqueacuatico #verano #pileta"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "photo:par_life.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS EL",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ARQUERO",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE ARRODILLÁS EN EL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PASTO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 3.87
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "PATEA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 5.48
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "ATAJÁS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 5.94
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE ENOJA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 6.62
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA PRÓXIMA LA DEJÁS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PASAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.89
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "FESTEJA COMO SI",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FUERA UNA FINAL DEL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MUNDO.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.9
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE PIDE REVANCHA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 12.65
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "HASTA QUE SE HACE DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NOCHE, CON LAS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RODILLAS VERDES…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.83
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "ESE ES EL VERANO QUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VAS A RECORDAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.86
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.41
+  }
+ ]
+}

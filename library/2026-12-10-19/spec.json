@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-10-19",
+ "title": "1 inflador: el que tengas",
+ "formato": "dato",
+ "producto": "soak",
+ "gancho": "1 INFLADOR: EL QUE TENGAS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Responder la duda de compra sobre inflado con un dato simple.",
+ "voice_text": "1 inflador alcanza, y sirve el que ya tenés en casa. Las piletas Banzai tienen válvulas comunes, así que va el de pie, el de mano o el eléctrico del colchón inflable. No hace falta comprar nada especial. Inflás, llenás y a jugar. Lo único que no se negocia: un adulto mirando. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué inflador tenés vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#inflador #pileta #verano #tobogan #mamas"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 INFLADOR:",
+     "y": 1056,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL QUE TENGAS",
+     "y": 1184,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.15",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Las piletas banzai tienen…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.41
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "VA EL DE PIE,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.0
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.81",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El de mano o el eléctrico…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 7.7
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO HACE FALTA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPRAR NADA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESPECIAL.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🛒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.87
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.03",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Inflás, llenás y a jugar.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.98
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO ÚNICO QUE",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "NO SE",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "NEGOCIA: UN…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 15.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.66",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.54
+  }
+ ]
+}

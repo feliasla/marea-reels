@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-10-13",
+ "title": "En vivo: el panzazo del año",
+ "formato": "noticia",
+ "producto": "soak",
+ "gancho": "EN VIVO: EL PANZAZO DEL AÑO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: relato de fútbol aplicado a una bajada de tobogán.",
+ "voice_text": "Atención, que arranca. Se acomoda arriba del tobogán. Mira a la tribuna. Se acuesta de panza. Se larga por el tobogán recto… ¡y entra al agua! ¡Panzazo, panzazo, panzazo! La tribuna de primos se viene abajo. La abuela pide la repetición. El perro invade el campo de juego. Qué tarde, señores. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Relatá el panzazo de tu hijo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #relato #tobogan #pileta #verano"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "En vivo: el panzazo del año",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "EN VIVO: EL PANZAZO DEL ",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.36",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE ACOMODA ARRIBA DEL TOBOGÁN."
+    },
+    {
+     "type": "headline",
+     "text": "SE ACOMODA ARRIBA DE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 0.96
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "MIRA A LA TRIBUNA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad10cor-497b71-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 2.83
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE ACUESTA DE PANZA."
+    },
+    {
+     "type": "headline",
+     "text": "SE ACUESTA DE PANZA.",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 3.98
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE LARGA POR EL TOBOGÁN RECTO…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad10-70e213-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 6.27
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.01",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ENTRA AL AGUA!"
+    },
+    {
+     "type": "headline",
+     "text": "ENTRA AL AGUA!",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 8.26
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¡PANZAZO, PANZAZO, PANZAZO!"
+    },
+    {
+     "type": "photo",
+     "img": "soak_life.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 11.15
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.32",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA TRIBUNA DE PRIMOS SE VIENE…"
+    },
+    {
+     "type": "headline",
+     "text": "LA TRIBUNA DE PRIMOS",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 13.59
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA ABUELA PIDE LA REPETICIÓN."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad5cor-1d8844-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 16.98
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.35",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL PERRO INVADE EL CAMPO DE…"
+    },
+    {
+     "type": "headline",
+     "text": "EL PERRO INVADE EL…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.91
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "QUÉ TARDE, SEÑORES."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad5cor-1d8844-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 20.8
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.13",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.24
+  }
+ ]
+}

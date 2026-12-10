@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-10-27",
+ "title": "¿Inflaste la pileta?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿INFLASTE LA PILETA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja con humor de tareas de verano.",
+ "voice_text": "¿Inflaste la pileta? Estoy en eso. Hace una hora que estás en eso. Encontré el inflador. ¿Y la pileta? En el garage. ¿Entonces? Estoy juntando fuerzas. Los chicos ya tienen la malla puesta. Voy. Y la Jirafa la elegiste vos en Mercado Libre buscando Marea. Ya sé, ya sé. Dale, que hace calor. Ya estoy inflando.",
+ "post": [
+  "Etiquetá a quien infla en tu casa 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #pareja #verano #pileta #jirafa"
+ ],
+ "chat_nombres": [
+  "Mamá",
+  "Papá"
+ ],
+ "chat_grupo": "Casa 🏠",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Casa 🏠",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿INFLASTE LA",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Inflaste la pileta?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Estoy en eso.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.14
+    },
+    {
+     "type": "bubble",
+     "text": "Hace una hora que estás en eso.",
+     "side": "left",
+     "name": "Mamá",
+     "y": 1030,
+     "at": 2.31
+    },
+    {
+     "type": "bubble",
+     "text": "Encontré el inflador.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 4.28
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y la pileta?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 600,
+     "at": 5.35
+    },
+    {
+     "type": "bubble",
+     "text": "En el garage.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 6.47
+    },
+    {
+     "type": "bubble",
+     "text": "¿Entonces?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 980,
+     "at": 7.43
+    },
+    {
+     "type": "bubble",
+     "text": "Estoy juntando fuerzas.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 8.36
+    }
+   ],
+   "at": 5.35
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Los chicos ya tienen la malla puesta.",
+     "side": "left",
+     "name": "Mamá",
+     "y": 600,
+     "at": 9.97
+    },
+    {
+     "type": "bubble",
+     "text": "Voy.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 12.85
+    }
+   ],
+   "at": 9.97
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.48",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Ya sé, ya sé.",
+     "side": "left",
+     "name": "Mamá",
+     "y": 1040,
+     "at": 17.16
+    },
+    {
+     "type": "bubble",
+     "text": "Dale, que hace calor.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 18.71
+    }
+   ],
+   "at": 13.02
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Ya estoy inflando.",
+     "side": "left",
+     "name": "Mamá",
+     "y": 600,
+     "at": 20.16
+    }
+   ],
+   "at": 20.16
+  }
+ ]
+}

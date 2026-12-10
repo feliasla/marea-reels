@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-10-6",
+ "title": "Por qué antes del 24",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "ANTES DEL 24, POR ESTO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Lista de motivos concretos para comprar ya (Flex, cuotas, uso en familia).",
+ "voice_text": "Cuatro motivos para tenerla antes del 24. Uno: si estás en zona Flex, te llega rapidísimo. Dos: el 25 a la tarde, con calor, ya la están estrenando. Tres: la usan los hermanos, los primos y hasta el abuelo con los pies. Cuatro: en la web la podés pagar en cuotas. Elegí el modelo hoy. Buscá Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "¿Ya resolviste el regalo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #mercadolibre #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DEL 24,",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "POR ESTO",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.09",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: si estás en zona flex…",
+     "y": 1340,
+     "size": 50,
+     "icon": "✅"
+    }
+   ],
+   "at": 3.47
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: EL 25 A",
+     "y": 423,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LA TARDE,",
+     "y": 560,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON…",
+     "y": 697,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.82
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.55",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: la usan los hermanos, los…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 10.69
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.66
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Elegí el modelo hoy.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 18.43
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.54",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.96
+  }
+ ]
+}

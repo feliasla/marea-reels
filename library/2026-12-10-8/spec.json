@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-10-8",
+ "title": "Lo que cambia y lo que no",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "QUÉ CAMBIA, QUÉ NO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "VS que responde dudas comunes en vez de diferencias: inflado, edad y cuidado.",
+ "voice_text": "Jirafa o Soak N Splash: lo que cambia y lo que no. Cambia el juego: una tiene la jirafa con su tobogán, la otra el tobogán recto para tirarse de panza. Lo que no cambia: las dos se inflan con cualquier inflador, porque tienen válvulas comunes. Las dos son desde los dos años. Y las dos, con un adulto mirando. En Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Qué duda tenías antes de comprar? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #jirafa #tobogan #verano #mamas"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "QUÉ CAMBIA, QUÉ NO",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Soak N Splash"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cambia el juego: una tiene la…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 3.59
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA OTRA EL",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN RECTO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA TIRARSE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.22
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-02.mp4@0.78",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Lo que no cambia: las dos…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🎈"
+    }
+   ],
+   "at": 11.67
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS SON",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "DESDE LOS DOS",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS.",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "⏳",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 16.28
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.82",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Las dos, con un adulto mirando…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.55
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.15",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.7
+  }
+ ]
+}

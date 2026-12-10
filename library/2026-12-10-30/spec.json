@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-10-30",
+ "title": "Cómo llega antes del 24",
+ "formato": "checklist",
+ "producto": "soak",
+ "gancho": "CÓMO LLEGA ANTES DEL 24",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de pasos de compra para bajar la fricción.",
+ "voice_text": "Así llega antes del 24, paso a paso. Abrí Mercado Libre. Buscá Marea. Elegí el modelo. Fijate si llega con Flex. Comprala hoy. Escondé la caja. Esperá el 25. Mirá su cara. Si preferís pagar en cuotas, también está la web, link en el perfil. La Soak N Splash te espera para el 25.",
+ "post": [
+  "¿Ya la tachaste de la lista? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #mercadolibre #pileta #flex"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CÓMO LLEGA",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ANTES DEL 24",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "Buscá marea.",
+     "y": 580,
+     "keep": true,
+     "at": 4.27
+    },
+    {
+     "type": "check",
+     "text": "Elegí el modelo.",
+     "y": 740,
+     "keep": true,
+     "at": 5.34
+    },
+    {
+     "type": "check",
+     "text": "Fijate si llega con…",
+     "y": 900,
+     "keep": true,
+     "at": 6.65
+    },
+    {
+     "type": "check",
+     "text": "Comprala hoy.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.49
+    },
+    {
+     "type": "check",
+     "text": "Escondé la caja.",
+     "y": 1220,
+     "keep": true,
+     "at": 9.27
+    },
+    {
+     "type": "check",
+     "text": "Esperá el 25.",
+     "y": 1380,
+     "keep": true,
+     "at": 10.78
+    },
+    {
+     "type": "check",
+     "text": "Mirá su cara.",
+     "y": 580,
+     "keep": true,
+     "at": 12.05
+    }
+   ],
+   "at": 3.01
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.27",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "La soak n splash…",
+     "y": 740,
+     "keep": true,
+     "at": 17.72
+    }
+   ],
+   "at": 13.19
+  }
+ ]
+}

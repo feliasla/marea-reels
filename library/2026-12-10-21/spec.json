@@ -1,0 +1,297 @@
+{
+ "id": "2026-12-10-21",
+ "title": "Próximamente en tu patio",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "PRÓXIMAMENTE EN TU PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: tráiler de película aplicado al verano en casa.",
+ "voice_text": "Imaginate el tráiler. En un mundo donde la temperatura no baja. Un patio. Una caja. Un padre con un inflador. Una misión: que los chicos salgan de adentro. Habrá chapuzones. Habrá gritos. Habrá un tobogán. Y una abuela que dice que se van a resfriar. Este verano, en tu patio. La película más mojada del año. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Quién sería el protagonista en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #verano #pileta #familia #pelicula"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.19",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PRÓXIMAMENTE",
+     "y": 451,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN TU PATIO",
+     "y": 588,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "En un mundo donde la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Temperatura no baja.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 1.29
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.36",
+   "items": [
+    {
+     "type": "text",
+     "text": "Un patio.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.09
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.25",
+   "items": [
+    {
+     "type": "text",
+     "text": "Una caja.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.67
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "Un padre con un",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Inflador.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.8
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "items": [
+    {
+     "type": "text",
+     "text": "Una misión: que los",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Chicos salgan de",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Adentro.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.41
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.49",
+   "items": [
+    {
+     "type": "text",
+     "text": "Habrá chapuzones.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 9.94
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.03",
+   "items": [
+    {
+     "type": "text",
+     "text": "Habrá gritos.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.98
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.72",
+   "items": [
+    {
+     "type": "text",
+     "text": "Habrá un tobogán.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.03
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.07",
+   "items": [
+    {
+     "type": "text",
+     "text": "Una abuela que dice",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que se van a",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Resfriar.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.04
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.04",
+   "items": [
+    {
+     "type": "text",
+     "text": "Este verano, en tu",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Patio.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.9
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.16",
+   "items": [
+    {
+     "type": "text",
+     "text": "La película más",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mojada del año.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.53
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.78",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.42
+  }
+ ]
+}

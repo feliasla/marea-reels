@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-10-26",
+ "title": "Lo que te distrae del agua",
+ "formato": "ranking",
+ "producto": "soak",
+ "gancho": "LO QUE TE DISTRAE DEL AGUA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Supervisión contada como ranking de distracciones reconocibles.",
+ "voice_text": "Ranking de lo que más te saca los ojos del agua. En el tercer puesto: el grupo de WhatsApp. En el segundo: prender el fuego. Y en el primer puesto: la charla con el vecino por arriba del tapial. Las tres son normales. La solución es simple: turnos. Mientras uno mira, el otro hace lo demás. Compartilo. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál es la tuya? Sé sincero 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #pileta #verano #crianza #ranking"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO QUE TE",
+     "y": 149,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DISTRAE DEL",
+     "y": 300,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el tercer puesto: el grupo…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.53
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO:",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PRENDER EL",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 6.68
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.15",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el primer puesto: la charla…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.43
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS TRES SON",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NORMALES.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 13.44
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La solución es simple: turnos.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.05
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIENTRAS UNO",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRA, EL OTRO",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HACE LO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 18.34
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Compartilo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 22.31
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.2
+  }
+ ]
+}

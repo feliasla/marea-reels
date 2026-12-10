@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-10-28",
+ "title": "Algo que usemos los dos",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "PA, YA SÉ QUÉ QUIERO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá que lleva al Parque como regalo compartido.",
+ "voice_text": "Pa, ya sé qué quiero para Navidad. ¿Qué? Algo que podamos usar los dos. ¿Una consola? No, algo para afuera. ¿Una bici? Algo con agua. ¿Una manguera? Una pileta con arco. ¿Con arco? Y aro de básquet: el Parque acuático. ¿Y quién ataja? Vos. ¿Dónde se consigue? En Mercado Libre, buscando Marea. Le aviso a Papá Noel.",
+ "post": [
+  "¿Qué pidió el tuyo este año? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #papas #parqueacuatico #regalo #pileta"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá ⚽",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá ⚽",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, YA SÉ QUÉ",
+     "y": 296,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUIERO",
+     "y": 424,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ya sé qué quiero para Navidad.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.73
+    },
+    {
+     "type": "bubble",
+     "text": "Algo que podamos usar los dos.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 2.9
+    },
+    {
+     "type": "bubble",
+     "text": "¿Una consola?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 4.98
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "No, algo para afuera.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 5.83
+    },
+    {
+     "type": "bubble",
+     "text": "¿Una bici?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.67
+    },
+    {
+     "type": "bubble",
+     "text": "Algo con agua.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 8.39
+    },
+    {
+     "type": "bubble",
+     "text": "¿Una manguera?",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 9.64
+    }
+   ],
+   "at": 5.83
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Una pileta con arco.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 10.47
+    },
+    {
+     "type": "bubble",
+     "text": "¿Con arco?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 12.15
+    },
+    {
+     "type": "bubble",
+     "text": "Y aro de básquet: el Parque acuático.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 12.64
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién ataja?",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 15.24
+    }
+   ],
+   "at": 10.47
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Vos.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 16.56
+    },
+    {
+     "type": "bubble",
+     "text": "¿Dónde se consigue?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.17
+    }
+   ],
+   "at": 16.56
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Le aviso a Papá Noel.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 20.1
+    }
+   ],
+   "at": 18.04
+  }
+ ]
+}

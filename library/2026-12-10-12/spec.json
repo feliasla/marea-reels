@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-10-12",
+ "title": "POV: 00:05, queda un paquete",
+ "formato": "pov",
+ "producto": "jirafa",
+ "gancho": "POV: 00:05, QUEDA UN PAQUETE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Escena de apertura de regalo en Nochebuena para empujar la compra a tiempo.",
+ "voice_text": "POV: son las doce y cinco del 25 y queda un paquete grande abajo del árbol. Tu hijo lo sacude. Lo abre. Ve la jirafa en la caja. Grita. Quiere inflarla ya, en el patio, de noche. Vos le decís mañana, sabiendo que mañana va a ser el mejor día del verano. Para que llegue a tiempo, buscá Marea en Mercado Libre. En zona Flex, llega rápido.",
+ "post": [
+  "¿A qué hora abren los regalos en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #jirafa #pileta #nochebuena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.05",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: 00:05,",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUEDA UN",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PAQUETE",
+     "y": 671,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.3",
+   "items": [
+    {
+     "type": "text",
+     "text": "TU HIJO LO SACUDE.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 5.23
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.8",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO ABRE.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 6.56
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.38",
+   "items": [
+    {
+     "type": "text",
+     "text": "VE LA JIRAFA EN LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CAJA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.07
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.43",
+   "items": [
+    {
+     "type": "text",
+     "text": "GRITA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 8.93
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.62",
+   "items": [
+    {
+     "type": "text",
+     "text": "QUIERE INFLARLA YA,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL PATIO, DE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NOCHE.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.27
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.3",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS LE DECÍS MAÑANA,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SABIENDO QUE MAÑANA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VA A SER…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.08
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.48",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.85
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.12",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN ZONA FLEX, LLEGA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RÁPIDO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.84
+  }
+ ]
+}
