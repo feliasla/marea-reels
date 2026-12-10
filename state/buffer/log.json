@@ -712,5 +712,16 @@
   "due": "2026-12-13T17:30:00-03:00",
   "asset": "6b1acf34b51f00bb18684fa8",
   "created": "2026-12-10T13:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b1b011b3c070797c739da52",
+  "src": "2026-12-08-5",
+  "rol": "conversion",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-12T10:00:00-03:00",
+  "asset": "6b1b011a2e7e7a7da55fd740",
+  "created": "2026-12-10T16:44-03:00"
  }
 ]
