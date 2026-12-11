@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-11-22",
+ "title": "Horóscopo de pileta",
+ "formato": "lista",
+ "producto": "jirafa",
+ "gancho": "HORÓSCOPO DE PILETA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: horóscopo aplicado a cómo se comportan los chicos en la pileta.",
+ "voice_text": "Horóscopo de pileta: ¿de qué signo es tu hijo? Uno: Aries, el primero en tirarse por el tobogán. Dos: Tauro, no sale ni para merendar. Tres: Géminis, entra y sale cada dos minutos. Cuatro: Cáncer, llora cuando la vacían. Cinco: Leo, pide que lo filmes en cada bajada. ¿Acerté? Comentá el signo. La Jirafa, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿De qué signo es tu hijo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#horoscopo #humor #pileta #verano #mamas"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "HORÓSCOPO DE",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.28",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: aries, el primero en tirarse…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🛝"
+    }
+   ],
+   "at": 6.31
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: TAURO,",
+     "y": 409,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "NO SALE NI",
+     "y": 560,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PARA",
+     "y": 711,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.7
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.03",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: géminis, entra y sale cada…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 12.49
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 432,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CÁNCER, LLORA",
+     "y": 560,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUANDO LA",
+     "y": 688,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.86
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.38",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: leo, pide que lo filmes…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 18.57
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿ACERTÉ?",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 22.1
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.33",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Comentá el signo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 22.74
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.49",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.37
+  }
+ ]
+}

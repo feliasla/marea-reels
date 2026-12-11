@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-11-2",
+ "title": "0 cables cerca del agua",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "0 CABLES CERCA DEL AGUA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Tema de seguridad nuevo: electricidad cerca de la pileta.",
+ "voice_text": "0 cables cerca de la pileta. Ni alargues, ni parlante enchufado, ni el ventilador que sacaste al patio. El agua y la electricidad no se mezclan, y con chicos salpicando, el agua llega más lejos de lo que pensás. Si querés música, que sea a batería y bien lejos del borde. Compartilo. La Jirafa, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Tenés un alargue en el patio? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#seguridad #electricidad #pileta #verano #cuidado"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "0",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "0 CABLES",
+     "y": 969,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CERCA DEL",
+     "y": 1120,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.76",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Ni alargues, ni parlante…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.07
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL AGUA Y LA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ELECTRICIDAD",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO SE…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.58
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.75",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Con chicos salpicando,",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 9.29
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL AGUA LLEGA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MÁS LEJOS DE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 11.25
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.82",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si querés música, que sea a…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 13.74
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMPARTILO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 18.79
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.58
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-11-13",
+ "title": "La pelota en lo del vecino",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "LA PELOTA EN LO DEL VECINO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat con el vecino: humor de barrio y producto explicado al pasar.",
+ "voice_text": "Vecino, ¿esta pelota es tuya? Sí, perdón, la patearon desde la pileta. ¿Desde la pileta? Tiene arco. ¿Una pileta con arco? Y aro de básquet. ¿Y cuál es? El Parque acuático. ¿Dónde lo conseguiste? En Mercado Libre, buscando Marea. Te devuelvo la pelota si me pasás el link. Trato hecho. Y mandá a tus chicos.",
+ "post": [
+  "¿Cuántas pelotas perdiste en lo del vecino? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #vecinos #parqueacuatico #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Vecino",
+  "Yo"
+ ],
+ "chat_grupo": "Vecino 🏡",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vecino 🏡",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "LA PELOTA EN",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LO DEL VECINO",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Vecino, ¿esta pelota es tuya?",
+     "side": "left",
+     "name": "Vecino",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, perdón, la patearon desde la pileta.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.43
+    },
+    {
+     "type": "bubble",
+     "text": "¿Desde la pileta?",
+     "side": "left",
+     "name": "Vecino",
+     "y": 1090,
+     "at": 5.4
+    },
+    {
+     "type": "bubble",
+     "text": "Tiene arco.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.72
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Una pileta con arco?",
+     "side": "left",
+     "name": "Vecino",
+     "y": 600,
+     "at": 7.95
+    },
+    {
+     "type": "bubble",
+     "text": "Y aro de básquet.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.62
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cuál es?",
+     "side": "left",
+     "name": "Vecino",
+     "y": 980,
+     "at": 11.05
+    },
+    {
+     "type": "bubble",
+     "text": "El Parque acuático.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 12.33
+    }
+   ],
+   "at": 7.95
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Dónde lo conseguiste?",
+     "side": "left",
+     "name": "Vecino",
+     "y": 600,
+     "at": 15.66
+    }
+   ],
+   "at": 15.66
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Te devuelvo la pelota si me pasás el link.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 18.79
+    },
+    {
+     "type": "bubble",
+     "text": "Trato hecho.",
+     "side": "left",
+     "name": "Vecino",
+     "y": 1040,
+     "at": 21.74
+    },
+    {
+     "type": "bubble",
+     "text": "Y mandá a tus chicos.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 23.32
+    }
+   ],
+   "at": 16.7
+  }
+ ]
+}

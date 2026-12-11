@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-11-27",
+ "title": "Hallazgo: apareció el inflador",
+ "formato": "noticia",
+ "producto": "ballena",
+ "gancho": "HALLAZGO: APARECIÓ EL INFLADOR",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Noticiero de humor con un objeto que todos pierden.",
+ "voice_text": "Atención. Tras meses de búsqueda, apareció el inflador. Estaba detrás de los adornos de Navidad, abajo de una bolsa de cables. La familia celebra. Los chicos ya se pusieron la malla. El papá declaró: sabía que estaba ahí. Nadie le cree. En minutos, la pileta estará inflada. Seguiremos informando. La Ballena, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Dónde apareció el inflador en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #noticia #inflador #pileta #verano"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Hallazgo: apareció el inflador",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "HALLAZGO: APARECIÓ EL IN",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.01",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "TRAS MESES DE BÚSQUEDA, APARECIÓ EL…"
+    },
+    {
+     "type": "headline",
+     "text": "TRAS MESES DE BÚSQUE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 0.48
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ESTABA DETRÁS DE LOS ADORNOS DE…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad7-e4e441-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 3.47
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.5",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA FAMILIA CELEBRA."
+    },
+    {
+     "type": "headline",
+     "text": "LA FAMILIA CELEBRA.",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 7.52
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS CHICOS YA SE PUSIERON LA…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/2-ballena-ff6d62-02.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 8.76
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.74",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL PAPÁ DECLARÓ: SABÍA QUE ESTABA…"
+    },
+    {
+     "type": "headline",
+     "text": "EL PAPÁ DECLARÓ: SAB",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 11.07
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "NADIE LE CREE."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad2-b9fc1a-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 13.42
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.58",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EN MINUTOS, LA PILETA ESTARÁ INFLADA."
+    },
+    {
+     "type": "headline",
+     "text": "EN MINUTOS, LA PILET",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 14.42
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGUIREMOS INFORMANDO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/2-ballena-ff6d62-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 18.43
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.79",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.86
+  }
+ ]
+}

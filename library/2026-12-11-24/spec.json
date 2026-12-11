@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-11-24",
+ "title": "¿Chapotear o tirarse?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿CHAPOTEAR O TIRARSE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Jirafa vs Ballena orientado al regalo de Navidad.",
+ "voice_text": "Antes de comprar, una sola pregunta: ¿tu hijo quiere chapotear o tirarse? Si lo suyo es sentarse en el agua, jugar con baldecitos y quedarse horas, Ballena. Si cada cosa alta que ve la quiere usar de tobogán, Jirafa, que trae el suyo. Ya está, ya sabés cuál. Buscá Marea en Mercado Libre. En zona Flex, llega antes de Navidad.",
+ "post": [
+  "¿Chapotear o tirarse? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #jirafa #ballena #pileta"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CHAPOTEAR O TIRARSE?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.26",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si lo suyo es sentarse en…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 4.99
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI CADA COSA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ALTA QUE VE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.16
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.1",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Ya está, ya sabés cuál.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.41
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.34",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.42
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.12",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En zona flex, llega antes de…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.75
+  }
+ ]
+}

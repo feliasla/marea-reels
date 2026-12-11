@@ -1,0 +1,276 @@
+{
+ "id": "2026-12-11-7",
+ "title": "Cómo mojar a papá",
+ "formato": "cartel",
+ "producto": "soak",
+ "gancho": "CÓMO MOJAR A PAPÁ",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: instructivo escrito para los chicos, pensado para compartir.",
+ "voice_text": "Instrucciones para mojar a papá. Esperá que se siente cerca. Que tenga el mate en la mano. Hacete el distraído. Subí al tobogán. Tirate de panza. Con todas tus fuerzas. Y cuando grite, decí que fue sin querer. Funciona siempre. Mandáselo a tu papá. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Mandáselo a ese papá que nunca se moja 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #papas #tobogan #pileta #verano"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CÓMO MOJAR A",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PAPÁ",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "ESPERÁ QUE SE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIENTE CERCA.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 2.07
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "TENGA EL MATE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN LA MANO.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 3.8
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "HACETE EL",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DISTRAÍDO.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 5.37
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SUBÍ AL",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.44
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "TIRATE DE",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PANZA.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💦",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.7
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON TODAS TUS",
+     "y": 576,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "FUERZAS.",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 8.79
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CUANDO GRITE,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DECÍ QUE FUE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIN QUERER…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 10.23
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "FUNCIONA",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 12.62
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "MANDÁSELO A",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TU PAPÁ.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 13.47
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.73",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.19
+  }
+ ]
+}

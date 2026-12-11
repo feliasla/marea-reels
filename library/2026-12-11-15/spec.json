@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-11-15",
+ "title": "¿Hacemos vaquita?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿HACEMOS VAQUITA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: regalo compartido entre hermanos adultos para los sobrinos.",
+ "voice_text": "Che, ¿hacemos vaquita para los chicos? Dale. ¿Qué les regalamos? Algo para la casa de mamá. ¿Una pileta? Con tobogán que dobla. ¿La Rip Curve? Esa. ¿Dónde la busco? Mercado Libre, poné Marea. ¿Llega antes del 24? En zona Flex, rapidísimo. Pongo la mitad. Y yo la inflo. Trato hecho.",
+ "post": [
+  "Etiquetá a tu hermano para la vaquita 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #hermanos #regalo #ripcurve #pileta"
+ ],
+ "chat_nombres": [
+  "Hermana",
+  "Hermano"
+ ],
+ "chat_grupo": "Hermanos 👫",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermanos 👫",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿HACEMOS",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VAQUITA?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Che, ¿hacemos vaquita para los chicos?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Dale.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.15
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué les regalamos?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 1030,
+     "at": 2.7
+    },
+    {
+     "type": "bubble",
+     "text": "Algo para la casa de mamá.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.7
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Una pileta?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 6.45
+    },
+    {
+     "type": "bubble",
+     "text": "Con tobogán que dobla.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.37
+    },
+    {
+     "type": "bubble",
+     "text": "¿La Rip Curve?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 980,
+     "at": 9.0
+    },
+    {
+     "type": "bubble",
+     "text": "Esa.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 9.91
+    }
+   ],
+   "at": 6.45
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Dónde la busco?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 10.71
+    }
+   ],
+   "at": 10.71
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "¿Llega antes del 24?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 13.6
+    },
+    {
+     "type": "bubble",
+     "text": "En zona Flex, rapidísimo.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 980,
+     "at": 15.51
+    },
+    {
+     "type": "bubble",
+     "text": "Pongo la mitad.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 20.48
+    }
+   ],
+   "at": 11.57
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Y yo la inflo.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 21.88
+    },
+    {
+     "type": "bubble",
+     "text": "Trato hecho.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 23.63
+    }
+   ],
+   "at": 21.88
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-11-25",
+ "title": "POV: sos la abuela",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "POV: SOS LA ABUELA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "POV de la abuela que recibe la pileta en su patio: ternura y humor.",
+ "voice_text": "POV: sos la abuela y te trajeron la pileta a tu patio. Tu patio, que era tuyo. Ahora hay un tobogán para tirarse de panza, seis toallas colgadas de tus plantas y nietos gritando. Te quejás un poco. Después te sentás con los pies en el agua. Y ya nadie te saca de ahí. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "Etiquetá a la abuela del patio 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#abuela #nietos #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.3",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS LA",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABUELA",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.01",
+   "items": [
+    {
+     "type": "text",
+     "text": "TU PATIO, QUE ERA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TUYO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.59
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.19",
+   "items": [
+    {
+     "type": "text",
+     "text": "AHORA HAY UN TOBOGÁN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA TIRARSE DE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANZA,",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.3
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.19",
+   "items": [
+    {
+     "type": "text",
+     "text": "SEIS TOALLAS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "COLGADAS DE TUS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PLANTAS Y NIETOS",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.27
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.16",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE QUEJÁS UN POCO.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 12.47
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.6",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS TE SENTÁS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON LOS PIES EN EL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 15.36
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.15",
+   "items": [
+    {
+     "type": "text",
+     "text": "YA NADIE TE SACA DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AHÍ.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.55
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.09",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.4
+  }
+ ]
+}

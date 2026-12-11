@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-11-12",
+ "title": "Top 3 para estrenar el 1°",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "TOP 3 PARA ESTRENAR EL 1°",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Año Nuevo como fecha de estreno, con un modelo por puesto.",
+ "voice_text": "Top tres piletas para estrenar el primero de enero. En el tercer puesto: la Ballena, para el primer chapuzón tranquilo del año. En el segundo: el Parque acuático, para el primer gol del año, con arco y aro. Y en el primer puesto: la Rip Curve, para la primera bajada con curva. Elegí la tuya: buscá Marea en Mercado Libre, o en la web.",
+ "post": [
+  "¿Con cuál arrancás el año? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#añonuevo #pileta #verano #regalo #ranking"
+ ],
+ "valid_until": "2026-12-31",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "TOP 3 PARA",
+     "y": 149,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESTRENAR EL",
+     "y": 300,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL TERCER",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO: LA",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "BALLENA",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 2.69
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 269,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO: EL",
+     "y": 420,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "PARQUE ACUÁTICO",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 7.68
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL PRIMER",
+     "y": 283,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO: LA",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 12.71
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.2
+  }
+ ]
+}

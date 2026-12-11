@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-11-6",
+ "title": "El 6 de enero a la mañana",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "EL 6 DE ENERO, 8 AM",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Escena de Reyes para empujar el Parque como regalo de enero.",
+ "voice_text": "Imaginate el 6 de enero a la mañana. Los zapatos al lado de la ventana. El pasto que dejaron para los camellos, comido. Y una caja grande. Tu hijo la abre: el Parque acuático, con aro de básquet y arco. A las diez ya está inflado. A las once, primer gol. Los Reyes saben lo que hacen. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué dejan para los camellos en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyesmagos #parqueacuatico #regalo #pileta #enero"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "EL 6 DE",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ENERO, 8 AM",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los zapatos al lado",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De la ventana.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.87
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "El pasto que dejaron",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Para los camellos,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Comido.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.18
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Una caja grande.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.81
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tu hijo la abre: el",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Parque acuático, con",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Aro de…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.16
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "A las diez ya está",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Inflado.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.27
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "A las once, primer",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Gol.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.2
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los reyes saben lo",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que hacen.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.03
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.88
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "2026-12-11-20",
+ "title": "¿Labios morados?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿LABIOS MORADOS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado sobre frío y cansancio en el agua, tema no tocado.",
+ "voice_text": "Tu hijo está temblando y con los labios morados, pero dice que no tiene frío. ¿Qué hacés? A) cinco minutos más, B) afuera del agua, toalla seca y un rato al sol, C) que se mueva más adentro de la pileta. La respuesta correcta es la B. Después de un rato, si quiere, vuelve. Compartilo. La Soak N Splash, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿El tuyo admite que tiene frío? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #pileta #verano #crianza #quiz"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿LABIOS",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MORADOS?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hacés?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.41
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "A) CINCO",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MINUTOS MÁS,",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.91
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) afuera del agua,",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 6.17
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "TOALLA SECA Y",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN RATO AL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SOL,",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.45
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.65",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) que se mueva más adentro…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 9.56
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.95
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Después de un rato, si quiere…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 13.86
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMPARTILO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 16.59
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.06",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.81
+  }
+ ]
+}

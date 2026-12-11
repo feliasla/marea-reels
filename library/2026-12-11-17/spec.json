@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-11-17",
+ "title": "Vienen amiguitos",
+ "formato": "checklist",
+ "producto": "soak",
+ "gancho": "VIENEN AMIGUITOS: CHECK",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist para cuando vienen chicos de otras familias.",
+ "voice_text": "Vienen amiguitos a la pileta. Antes de abrir la puerta, chequeá esto. Teléfono de sus papás. Preguntar si nadan. Protector para cada uno. Gorros. Malla de repuesto. Reglas claras. Un adulto mirando. Merienda a la sombra. Guardalo y compartilo con los papás del grado. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuántos amiguitos vienen a tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#amigos #cuidado #pileta #verano #checklist"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "VIENEN",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AMIGUITOS:",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHECK",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "VIENEN AMIGUITOS: CH",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Antes de abrir la…",
+     "y": 580,
+     "keep": true,
+     "at": 3.39
+    },
+    {
+     "type": "check",
+     "text": "Teléfono de sus papás.",
+     "y": 740,
+     "keep": true,
+     "at": 7.48
+    },
+    {
+     "type": "check",
+     "text": "Preguntar si nadan.",
+     "y": 900,
+     "keep": true,
+     "at": 8.93
+    },
+    {
+     "type": "check",
+     "text": "Protector para cada un",
+     "y": 1060,
+     "keep": true,
+     "at": 10.39
+    },
+    {
+     "type": "check",
+     "text": "Gorros.",
+     "y": 1220,
+     "keep": true,
+     "at": 12.94
+    },
+    {
+     "type": "check",
+     "text": "Malla de repuesto.",
+     "y": 1380,
+     "keep": true,
+     "at": 13.21
+    },
+    {
+     "type": "check",
+     "text": "Reglas claras.",
+     "y": 580,
+     "keep": true,
+     "at": 14.37
+    },
+    {
+     "type": "check",
+     "text": "Un adulto mirando.",
+     "y": 740,
+     "keep": true,
+     "at": 15.1
+    },
+    {
+     "type": "check",
+     "text": "Merienda a la sombra.",
+     "y": 900,
+     "keep": true,
+     "at": 16.72
+    },
+    {
+     "type": "check",
+     "text": "Guardalo y compartilo ",
+     "y": 1060,
+     "keep": true,
+     "at": 18.43
+    }
+   ],
+   "at": 3.39
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.82
+  }
+ ]
+}

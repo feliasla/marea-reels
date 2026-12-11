@@ -1,0 +1,202 @@
+{
+ "id": "2026-12-11-1",
+ "title": "0 siestas en enero",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "0 SIESTAS EN ENERO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Dato humorístico (número absurdo) para identificación.",
+ "voice_text": "0 siestas en enero. Esa es la cifra en cualquier casa con chicos y pileta. Vos decís: un ratito a dormir y después agua. Ellos escuchan: agua. A las tres de la tarde, todos mojados. A las cuatro, más mojados. Y vos, que eras el de la siesta, con los pies adentro. ¿Pasa en tu casa? La Ballena, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿En tu casa se duerme la siesta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #siesta #verano #pileta #mamas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "0",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "0 SIESTAS EN",
+     "y": 1051,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ENERO",
+     "y": 1188,
+     "size": 113,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.05",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Esa es la cifra en cualquier…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 1.61
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS DECÍS: UN",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RATITO A",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DORMIR Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 4.38
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.47",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Ellos escuchan: agua.",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 7.59
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "A LAS TRES DE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA TARDE,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TODOS…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 9.73
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.24",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A las cuatro, más mojados.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.6
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, QUE ERAS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL DE LA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIESTA…",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.29
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.4",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿pasa en tu casa?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 18.4
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.55
+  }
+ ]
+}

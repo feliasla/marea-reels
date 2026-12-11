@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-11-14",
+ "title": "Antes de comprar, preguntá",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "ANTES DE COMPRAR, PREGUNTÁ",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: dudas típicas de compra contadas como chat de preguntas y respuestas.",
+ "voice_text": "¿Necesito un inflador especial? No, sirve cualquiera, tiene válvulas comunes. ¿Desde qué edad? Desde los dos años. ¿Y solos? Nunca, siempre con un adulto mirando. ¿La Jirafa tiene tobogán? Sí, viene con tobogán. ¿Llega rápido? Si estás en zona Flex, sí. ¿Dónde la busco? En Mercado Libre, poné Marea. ¿Y en cuotas? En la web, link en el perfil.",
+ "post": [
+  "¿Qué otra pregunta tenés? Dejala acá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#preguntas #pileta #jirafa #mercadolibre #verano"
+ ],
+ "chat_nombres": [
+  "Vos",
+  "Marea"
+ ],
+ "chat_grupo": "Marea 🌊",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Marea 🌊",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPRAR,",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Necesito un inflador especial?",
+     "side": "left",
+     "name": "Vos",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "No, sirve cualquiera, tiene válvulas comunes.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.75
+    },
+    {
+     "type": "bubble",
+     "text": "¿Desde qué edad?",
+     "side": "left",
+     "name": "Vos",
+     "y": 1090,
+     "at": 5.2
+    },
+    {
+     "type": "bubble",
+     "text": "Desde los dos años.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.01
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y solos?",
+     "side": "left",
+     "name": "Vos",
+     "y": 600,
+     "at": 7.33
+    },
+    {
+     "type": "bubble",
+     "text": "Nunca, siempre con un adulto mirando.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.92
+    },
+    {
+     "type": "bubble",
+     "text": "¿La Jirafa tiene tobogán?",
+     "side": "left",
+     "name": "Vos",
+     "y": 1040,
+     "at": 10.76
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, viene con tobogán.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 12.99
+    }
+   ],
+   "at": 7.33
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Llega rápido?",
+     "side": "left",
+     "name": "Vos",
+     "y": 600,
+     "at": 14.56
+    },
+    {
+     "type": "bubble",
+     "text": "Si estás en zona Flex, sí.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.63
+    },
+    {
+     "type": "bubble",
+     "text": "¿Dónde la busco?",
+     "side": "left",
+     "name": "Vos",
+     "y": 980,
+     "at": 17.83
+    }
+   ],
+   "at": 14.56
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.67",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y en cuotas?",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 20.72
+    }
+   ],
+   "at": 18.64
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.62",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.51
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-11-19",
+ "title": "¿Cuál nunca dijiste?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿CUÁL NUNCA DIJISTE?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Mecanismo de 'Dos verdades y una mentira' (arriba en el ranking) aplicado a frases de padres.",
+ "voice_text": "Una de estas tres frases no la dijo nunca ningún padre en verano. A) salgan que se van a arrugar como pasas, B) yo no me meto, solo miro, C) quédense en el agua todo lo que quieran, no se sequen. La respuesta correcta es la C. Nunca, jamás. ¿Cuál decís más vos? Contalo abajo. La Ballena, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál decís vos todos los días? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #papas #mamas #verano #quiz"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL NUNCA",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DIJISTE?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) salgan que se van a…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.07
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) YO NO ME",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "METO,",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 9.6
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.49",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Solo miro,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.2
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) QUÉDENSE",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL AGUA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TODO LO…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.68
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No se sequen.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.87
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 17.09
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.58",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Nunca, jamás.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.54
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL DECÍS",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MÁS VOS?",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 20.78
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Contalo abajo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 22.45
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.55",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.38
+  }
+ ]
+}

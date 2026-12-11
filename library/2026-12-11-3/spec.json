@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-11-3",
+ "title": "26 días para Reyes",
+ "formato": "dato",
+ "producto": "todos",
+ "gancho": "26 DÍAS PARA REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Reyes como segunda fecha de regalo, en pleno verano.",
+ "voice_text": "26 días para Reyes. Y el 6 de enero estás en pleno verano, con los chicos de vacaciones y el patio esperando. Si Papá Noel ya tiene su regalo, los Reyes pueden traer la pileta. Pasto y agua para los camellos, y una caja grande al lado de los zapatos. Buscá Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "¿En tu casa vienen los Reyes? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyesmagos #regalo #pileta #verano #enero"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "26",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "26 DÍAS PARA",
+     "y": 1051,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES",
+     "y": 1188,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "6",
+     "size": 330,
+     "y": 700
+    },
+    {
+     "type": "text",
+     "text": "EL 6 DE ENERO",
+     "y": 1052,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESTÁS EN",
+     "y": 1180,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 2.35
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LOS",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS DE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VACACIONES Y",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 5.3
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.71",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si papá noel ya tiene su…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 8.84
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PASTO Y AGUA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARA LOS",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CAMELLOS, Y…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.73
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.48",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.96
+  }
+ ]
+}

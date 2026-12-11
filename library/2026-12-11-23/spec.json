@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-11-23",
+ "title": "¿Panzazo o volcada?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿PANZAZO O VOLCADA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo entre Soak N Splash y Parque para elegir regalo.",
+ "voice_text": "¿Tu hijo es de panzazo o de volcada? Si vive tirándose de panza en la cama, en el sillón y en el pasto, Soak N Splash: tobogán recto para bajar de panza. Si todo lo que encuentra lo tira a un aro o a un arco, Parque acuático: trae aro de básquet y arco. Elegí por él. Las dos, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿Panzazo o volcada? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pileta #regalo #tobogan #parqueacuatico #verano"
+ ],
+ "vs": [
+  "soak",
+  "parque"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Parque"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PANZAZO O VOLCADA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.77",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si vive tirándose de panza en…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 2.29
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL SILLÓN",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y EN EL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PASTO,",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 4.65
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Soak n splash: tobogán recto para…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 6.56
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI TODO LO",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "QUE ENCUENTRA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "LO TIRA…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.91
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@1.29",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Parque acuático: trae aro de…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 13.8
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "ELEGÍ POR ÉL.",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 17.45
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.33",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.45
+  }
+ ]
+}
