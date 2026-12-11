@@ -452,8 +452,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿Spa o panzazo? Votá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #pileta #verano #hermanos #papas",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130891972920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130891972920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18121583185811036",
+   "posted_at": "2026-12-10T22:43-03:00"
   },
   {
    "time": "23:00",
