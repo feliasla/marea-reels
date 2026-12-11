@@ -813,5 +813,16 @@
   "due": "2026-12-14T17:30:00-03:00",
   "asset": "6b1c20f24dc94599653b4d30",
   "created": "2026-12-11T13:12-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b1c51d48f298016c65bf45c",
+  "src": "2026-12-09-15",
+  "rol": "confianza",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-13T10:00:00-03:00",
+  "asset": "6b1c51d36f5bcb3838d5fd7d",
+  "created": "2026-12-11T16:41-03:00"
  }
 ]
