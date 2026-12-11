@@ -158,8 +158,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿Cuántos amiguitos vienen a tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#amigos #cuidado #pileta #verano #checklist",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130998766920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18130998766920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18402579088166488",
+   "posted_at": "2026-12-11T12:43-03:00"
   },
   {
    "time": "12:40",
