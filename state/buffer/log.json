@@ -780,5 +780,38 @@
   "due": "2026-12-14T12:30:00-03:00",
   "asset": "6b1bbe42387553e81200fe43",
   "created": "2026-12-11T06:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b1c20c0a005c256b6fdf87c",
+  "src": "2026-12-08-16",
+  "rol": "alcance",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-12T19:30:00-03:00",
+  "asset": "6b1c20bf586309f6e70f3c99",
+  "created": "2026-12-11T13:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b1c20e1f0acc85badce8c94",
+  "src": "2026-12-10-15",
+  "rol": "conversion",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-12T21:00:00-03:00",
+  "asset": "6b1c20df586309f6e70f3cc2",
+  "created": "2026-12-11T13:12-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b1c20f3a005c256b6fe16df",
+  "src": "2026-12-07-16",
+  "rol": "confianza",
+  "remix": false,
+  "variant": {},
+  "due": "2026-12-14T17:30:00-03:00",
+  "asset": "6b1c20f24dc94599653b4d30",
+  "created": "2026-12-11T13:12-03:00"
  }
 ]
