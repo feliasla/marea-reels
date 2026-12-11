@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-13-4",
+ "title": "¿Hoy hay pileta en tu casa?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿HOY HAY PILETA EN TU CASA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat entre dos chicos (no padre-hijo) con el modelo nombrado.",
+ "voice_text": "¿Hoy hay pileta en tu casa? Sí, mamá ya la llenó. ¿La del tobogán de panza? Esa, la Soak N Splash. ¿Puedo ir? Preguntale a tu mamá. Ya me dijo que sí. ¿Traés malla? Y antiparras. Mi papá dice que él mira. Entonces venite ya. Si los chicos ya se organizan, vos solo buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Quién es el Benja de tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#amigos #chicos #tobogan #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Benja",
+  "Tomi"
+ ],
+ "chat_grupo": "Benja 🏊"
+}

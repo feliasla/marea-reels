@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-13-1",
+ "title": "Pa, ¿el agua está fría?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "PA, ¿EL AGUA ESTÁ FRÍA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá: humor del padre que no se mete y pasa el turno de mirar.",
+ "voice_text": "Pa, ¿el agua está fría? Está perfecta, hijo. ¿Y por qué no te metés? Porque estoy mirando. ¿Desde la reposera? Desde acá se mira bien. Te reto a un chapuzón. Tengo el mate en la mano. Mamá dice que ahora mira ella. Bueno, ahí voy. ¡Papá se metió! Domingo resuelto, sin salir de casa. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Tu papá se mete o mira? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#papas #humor #pileta #verano #domingo"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🧉"
+}

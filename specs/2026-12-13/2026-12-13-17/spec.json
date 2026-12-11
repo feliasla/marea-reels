@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-13-17",
+ "title": "¿Domingo de siesta o de partido?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿SIESTA O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por ritmo familiar del domingo (Ballena vs Parque).",
+ "voice_text": "¿En tu casa el domingo es de siesta o de partido? Si es de calma, la Ballena: agua tranquila, baldes y chapoteo después del almuerzo. Si es de partido, el Parque acuático: aro de básquet y arco para jugar en el agua. En las dos, un adulto al lado. Elegí la de tu familia y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Siesta o partido en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#domingo #pileta #verano #familia #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ]
+}

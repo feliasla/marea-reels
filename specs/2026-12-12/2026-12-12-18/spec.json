@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-12-18",
+ "title": "¿Se tira o se sienta?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿SE TIRA O SE SIENTA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para regalo navideño: elegir por forma de jugar, no por tamaño.",
+ "voice_text": "¿Tu hijo se tira o se sienta? Si es de subir y bajar mil veces, la Jirafa, con su tobogán. Si es de quedarse en el agua, con baldes y chapoteo, la Ballena. Para regalar en Navidad, pensá en cómo juega, no en cuál es más grande. Las dos están en Mercado Libre: buscá Marea. También en la web, link en el perfil.",
+ "post": [
+  "¿Jirafa o Ballena para el tuyo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #chicos"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "valid_until": "2026-12-24"
+}

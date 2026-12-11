@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-12-3",
+ "title": "La del tobogán que dobla",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿VISTE LA DEL TOBOGÁN?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja que resuelve las dudas de compra (Flex, inflador, cuotas) en diálogo.",
+ "voice_text": "¿Viste la pileta del tobogán que dobla? ¿La Rip Curve? Esa. Ya la quiero yo. ¿Llega antes de Navidad? En Mercado Libre tiene envío Flex. ¿Y el inflador? Sirve el que tenemos. ¿Y si queremos cuotas? En la web tienen cuotas. Bueno, pedila. Ya está en el carrito. Buscá Marea en Mercado Libre, o entrá a la web desde el perfil.",
+ "post": [
+  "¿Quién la pone en el carrito en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #tobogan #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Mamá",
+  "Papá"
+ ],
+ "chat_grupo": "Casa 🏠",
+ "valid_until": "2026-12-24"
+}

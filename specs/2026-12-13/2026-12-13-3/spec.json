@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-13-3",
+ "title": "¿Los Reyes traen piletas?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "MA, ¿LOS REYES TRAEN PILETAS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de Reyes: pedido del chico con salida a Mercado Libre.",
+ "voice_text": "Ma, ¿los Reyes traen piletas? Si se lo pedís bien, capaz. ¿Y entra en un camello? Los camellos son fuertes. ¿Y si no entra? Los Reyes también usan Mercado Libre. ¿Y si traen la Jirafa? Entonces a la mañana la inflamos juntos. ¿Con tobogán? Con tobogán. Voy a escribir la carta ya. Reyes, tomen nota: buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué le piden a los Reyes en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyes #regalo #pileta #verano #chicos"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 👑",
+ "valid_until": "2027-01-05"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-12-17",
+ "title": "¿Velocidad o aventura?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿VELOCIDAD O AVENTURA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS de toboganes por personalidad del chico (identificación).",
+ "voice_text": "¿Tu hijo es de velocidad o de aventura? Si quiere salir disparado, la Soak N Splash: tobogán recto, se tira de panza y entra al agua de una. Si le gusta la vuelta, la Rip Curve: el tobogán dobla antes de llegar. Las dos, desde los dos años y con un adulto al lado. ¿Cuál es el tuyo? Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿El tuyo es de velocidad o de aventura? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #chicos #pileta #verano #mamas"
+ ],
+ "vs": [
+  "soak",
+  "rip"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Rip Curve"
+ ]
+}

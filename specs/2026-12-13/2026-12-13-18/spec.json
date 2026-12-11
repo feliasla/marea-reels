@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-13-18",
+ "title": "Para el 24: ¿curva o recto?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "PARA EL 24: ¿CURVA O RECTO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS de toboganes con urgencia navideña y Flex.",
+ "voice_text": "Para Navidad, ¿curva o recto? La Rip Curve tiene un tobogán que dobla antes de llegar al agua: para el que disfruta la bajada. La Soak N Splash es recta: se tiran de panza y salen disparados. Las dos se inflan con el inflador que tengas. Pedila en Mercado Libre con envío Flex: buscá Marea. O en la web, link en el perfil.",
+ "post": [
+  "¿Curva o recto? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #tobogan #regalo #pileta #verano"
+ ],
+ "vs": [
+  "rip",
+  "soak"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Soak N Splash"
+ ],
+ "valid_until": "2026-12-24"
+}

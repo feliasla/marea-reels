@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-13-13",
+ "title": "Entrevista exclusiva a la Ballena",
+ "formato": "noticia",
+ "producto": "ballena",
+ "gancho": "ENTREVISTA EXCLUSIVA: LA BALLENA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: entrevista al producto que responde dudas de compra.",
+ "voice_text": "Entrevista exclusiva. Hoy, con nosotros, la Ballena. ¿Para quién sos? Para los que juegan tranquilos, con baldes y chapoteo. ¿Necesitás algo especial para inflarte? No, cualquier inflador sirve. ¿Un deseo para esta Navidad? Llegar a un patio antes del 24. ¿Dónde te encuentran? En Mercado Libre, buscando Marea, o en la web, link en el perfil. Gracias, Ballena.",
+ "post": [
+  "¿Qué le preguntarías vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ballena #navidad #pileta #verano #regalo"
+ ],
+ "valid_until": "2026-12-24"
+}
