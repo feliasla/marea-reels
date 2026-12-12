@@ -229,7 +229,8 @@
    "ritmo": null,
    "variant": {},
    "caption": "¿Cuál falta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #chicos #pileta #verano #mamas",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131250490920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "15:00",
