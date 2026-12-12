@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-12-2",
+ "title": "La abuela de guardavidas",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿MAÑANA LOS CUIDÁS VOS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat con la abuela: reglas de supervisión dichas con cariño, no como advertencia.",
+ "voice_text": "Ma, ¿mañana podés cuidar a los chicos? Sí, hija, ¿los llevo a la plaza? No, quedate en casa, inflamos la pileta. ¿Y yo qué hago? Sentate al lado, con el mate. ¿Al lado, al lado? A un brazo de distancia. ¿Y si suena el teléfono? Que suene, o los sacás del agua. Entonces mañana soy guardavidas. La mejor del barrio. La Ballena, buscala como Marea en Mercado Libre.",
+ "post": [
+  "Etiquetá a la abuela guardavidas 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#abuela #cuidado #pileta #verano #familia"
+ ],
+ "chat_nombres": [
+  "Hija",
+  "Abuela"
+ ],
+ "chat_grupo": "Mamá 👵",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá 👵",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿MAÑANA LOS",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUIDÁS VOS?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, ¿mañana podés cuidar a los chicos?",
+     "side": "left",
+     "name": "Hija",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, hija, ¿los llevo a la plaza?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.13
+    },
+    {
+     "type": "bubble",
+     "text": "No, quedate en casa, inflamos la pileta.",
+     "side": "left",
+     "name": "Hija",
+     "y": 1090,
+     "at": 4.36
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y yo qué hago?",
+     "side": "right",
+     "name": "",
+     "y": 1340,
+     "at": 7.57
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sentate al lado, con el mate.",
+     "side": "left",
+     "name": "Hija",
+     "y": 600,
+     "at": 8.76
+    },
+    {
+     "type": "bubble",
+     "text": "¿Al lado, al lado?",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 10.91
+    },
+    {
+     "type": "bubble",
+     "text": "A un brazo de distancia.",
+     "side": "left",
+     "name": "Hija",
+     "y": 1040,
+     "at": 12.68
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y si suena el teléfono?",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 15.61
+    }
+   ],
+   "at": 8.76
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Que suene, o los sacás del agua.",
+     "side": "left",
+     "name": "Hija",
+     "y": 600,
+     "at": 17.16
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces mañana soy guardavidas.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 20.59
+    },
+    {
+     "type": "bubble",
+     "text": "La mejor del barrio.",
+     "side": "left",
+     "name": "Hija",
+     "y": 1100,
+     "at": 24.52
+    }
+   ],
+   "at": 17.16
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.34",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.23
+  }
+ ]
+}

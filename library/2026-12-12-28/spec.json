@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-12-28",
+ "title": "¿Cuál hace gritar más?",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "¿CUÁL HACE GRITAR MÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Ranking de modelos por tipo de juego (grito) para elegir.",
+ "voice_text": "Ranking de piletas según el grito que vas a escuchar. En el tercer puesto: la Ballena, risas de chapoteo tranquilo. En el segundo: el Parque acuático, grito de gol y de doble. Y en el primer puesto: la Soak N Splash, el grito del panzazo en el tobogán recto. ¿Cuál querés escuchar en tu patio? Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué grito querés escuchar? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ranking #tobogan #pileta #verano #regalo"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL HACE",
+     "y": 224,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRITAR MÁS?",
+     "y": 375,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL TERCER",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO: LA",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "BALLENA",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 4.71
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 269,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO: EL",
+     "y": 420,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "PARQUE ACUÁTICO",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 9.08
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.58",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el primer puesto:",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 14.79
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SOAK N",
+     "y": 344,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH,",
+     "y": 495,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 16.48
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL GRITO DEL",
+     "y": 292,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANZAZO EN EL",
+     "y": 420,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 17.5
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL QUERÉS",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESCUCHAR EN",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TU PATIO?",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 20.92
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.65",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.35
+  }
+ ]
+}

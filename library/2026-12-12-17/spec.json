@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-12-17",
+ "title": "¿Velocidad o aventura?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿VELOCIDAD O AVENTURA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS de toboganes por personalidad del chico (identificación).",
+ "voice_text": "¿Tu hijo es de velocidad o de aventura? Si quiere salir disparado, la Soak N Splash: tobogán recto, se tira de panza y entra al agua de una. Si le gusta la vuelta, la Rip Curve: el tobogán dobla antes de llegar. Las dos, desde los dos años y con un adulto al lado. ¿Cuál es el tuyo? Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿El tuyo es de velocidad o de aventura? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tobogan #chicos #pileta #verano #mamas"
+ ],
+ "vs": [
+  "soak",
+  "rip"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Rip Curve"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿VELOCIDAD O AVENTURA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.32",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si quiere salir disparado,",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 2.43
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SOAK N",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH:",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.35
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.26",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se tira de panza y entra…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 6.76
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LE GUSTA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA VUELTA, LA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RIP…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.77
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Las dos, desde los dos años…",
+     "y": 1300,
+     "size": 54,
+     "icon": "⏳"
+    }
+   ],
+   "at": 15.0
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL ES EL",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TUYO?",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 18.45
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.02
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-12-7",
+ "title": "¿Qué pileta para el que chapotea?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "TU HIJO ES DE CHAPOTEAR",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de elección de modelo por estilo de juego (Ballena).",
+ "voice_text": "Si tu hijo es de sentarse en el agua y jugar con baldes, ¿qué pileta le va? A) la Soak N Splash, B) el Parque acuático, C) la Ballena. La respuesta correcta es la C. La Ballena es para agua tranquila, chapoteo y juego sin apuro. Los toboganes quedan para los que se tiran. Buscala como Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "¿Tu hijo chapotea o se tira? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ballena #pileta #verano #regalo #mamas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "TU HIJO ES DE",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHAPOTEAR",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.79",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué pileta le va?",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.02
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la Soak N Splash",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) el Parque acuático",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) la Ballena",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    }
+   ],
+   "at": 4.29
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.08
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA BALLENA ES",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARA AGUA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TRANQUILA,",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.01
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Los toboganes quedan para los que…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 14.42
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.32",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.63
+  }
+ ]
+}

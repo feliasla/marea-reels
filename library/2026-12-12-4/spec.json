@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-12-4",
+ "title": "Pa, ¿jugamos un partido?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "PA, ¿JUGAMOS UN PARTIDO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá con desafío deportivo: humor + muestra aro y arco.",
+ "voice_text": "Pa, ¿jugamos un partido? Hace un calor tremendo, hijo. En la pileta. ¿Qué pileta? La que tiene aro de básquet y arco. Ah, esa. Mamá y yo contra vos. ¿Dos contra uno? Vos sos alto, es justo. ¿Y quién mira? Mamá juega y mira al mismo tiempo. Voy a buscar la malla. El Parque acuático, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Quién gana en tu casa, grandes o chicos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#basquet #papas #pileta #verano #humor"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá ⚽",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá ⚽",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, ¿JUGAMOS",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN PARTIDO?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿jugamos un partido?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Hace un calor tremendo, hijo.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.99
+    },
+    {
+     "type": "bubble",
+     "text": "En la pileta.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1090,
+     "at": 3.92
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué pileta?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.12
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "La que tiene aro de básquet y arco.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 6.43
+    },
+    {
+     "type": "bubble",
+     "text": "Ah, esa.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 8.7
+    },
+    {
+     "type": "bubble",
+     "text": "Mamá y yo contra vos.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 9.84
+    },
+    {
+     "type": "bubble",
+     "text": "¿Dos contra uno?",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 12.35
+    }
+   ],
+   "at": 6.43
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Vos sos alto, es justo.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 14.09
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién mira?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.12
+    },
+    {
+     "type": "bubble",
+     "text": "Mamá juega y mira al mismo tiempo.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 17.88
+    },
+    {
+     "type": "bubble",
+     "text": "Voy a buscar la malla.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 20.51
+    }
+   ],
+   "at": 14.09
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.88
+  }
+ ]
+}

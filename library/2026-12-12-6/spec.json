@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-12-6",
+ "title": "¿El hermano grande puede cuidar?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿EL MÁS GRANDE PUEDE CUIDAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad sobre un ángulo no tocado: el hermano mayor no reemplaza al adulto.",
+ "voice_text": "Tu hijo de diez años, ¿puede cuidar al de tres en la pileta? A) sí, ya es grande, B) un ratito, mientras cocino, C) no, siempre tiene que haber un adulto. La respuesta correcta es la C. El hermano grande puede jugar, ayudar y avisar, pero no es el guardavidas. Ese papel es de un adulto. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué respondías vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#hermanos #cuidado #pileta #verano #crianza"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿EL MÁS",
+     "y": 463,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE PUEDE",
+     "y": 600,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUIDAR?",
+     "y": 737,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.8",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) sí,",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 3.13
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "YA ES GRANDE,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.68
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.73",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) un ratito,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.65
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIENTRAS",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "COCINO,",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 5.81
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) no,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.98
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIEMPRE TIENE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE HABER UN",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ADULTO.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 7.54
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.14
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL HERMANO",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE PUEDE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JUGAR, AYUDAR",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 11.93
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.41",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Ese papel es de un adulto.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 16.04
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.08",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.73
+  }
+ ]
+}

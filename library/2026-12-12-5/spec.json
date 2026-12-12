@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-12-5",
+ "title": "¿Qué tipo de papá sos?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿QUÉ PAPÁ SOS EN LA PILETA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación para padres que cierra con la regla de estar cerca.",
+ "voice_text": "¿Qué tipo de mamá o papá sos en la pileta? Opciones: A) el que mira desde la reposera, B) el que se tira con todo, C) el que infla y desaparece adentro. La respuesta correcta es cualquiera, menos la C. Podés jugar o mirar, pero estando ahí, cerca y sin el celular. Contá en los comentarios cuál sos. La Jirafa, en Mercado Libre: buscá Marea.",
+ "post": [
+  "¿A, B o C? Confesá 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#mamas #papas #pileta #verano #quiz"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ PAPÁ SOS",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EN LA PILETA?",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.32",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Opciones: a) el que mira desde…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.67
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) EL QUE SE",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TIRA CON",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "TODO,",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    }
+   ],
+   "at": 8.38
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.54",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) el que infla y desaparece…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 10.92
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.61
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.69",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Podés jugar o mirar, pero estando…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 16.54
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTÁ EN LOS",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMENTARIOS",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUÁL SOS.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 20.31
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.4
+  }
+ ]
+}

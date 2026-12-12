@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-12-29",
+ "title": "Prospecto de la pileta",
+ "formato": "cartel",
+ "producto": "rip",
+ "gancho": "LEER ANTES DE INFLAR",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: parodia de prospecto con la regla del adulto como contraindicación.",
+ "voice_text": "Prospecto de la pileta del patio. Indicaciones: días de calor y chicos aburridos. Modo de uso: inflar, llenar y mirar. Contraindicaciones: no usar sin un adulto al lado. Efectos secundarios: risas, hambre y siestas largas. Puede provocar pedidos de cinco minutitos más. Ante cualquier duda, consulte a su hijo. La Rip Curve, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué efecto secundario agregás? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #pileta #verano #mamas #papas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LEER ANTES DE",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLAR",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "INDICACIONES:",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DÍAS DE CALOR",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Y CHICOS",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 3.59
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "MODO DE USO:",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "INFLAR,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "LLENAR Y",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.28
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTRAINDICACIONES:",
+     "y": 554,
+     "size": 71,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO USAR SIN",
+     "y": 640,
+     "size": 71,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN ADULTO AL…",
+     "y": 726,
+     "size": 71,
+     "color": "white"
+    }
+   ],
+   "at": 12.77
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "EFECTOS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SECUNDARIOS:",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RISAS, HAMBRE",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 16.16
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUEDE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PROVOCAR",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PEDIDOS DE",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 19.77
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DUDA,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 22.16
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.66",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.47
+  }
+ ]
+}

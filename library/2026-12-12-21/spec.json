@@ -1,0 +1,281 @@
+{
+ "id": "2026-12-12-21",
+ "title": "Lo que pregunta en la pileta",
+ "formato": "lista",
+ "producto": "rip",
+ "gancho": "LO QUE PREGUNTA EN LA PILETA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Lista de frases reconocibles para comentar la que falta.",
+ "voice_text": "Las preguntas que vas a escuchar en la pileta. Uno: ¿ya me puedo meter? Dos: ¿me mirás? Tres: ¿me viste? Cuatro: ¿puede venir Benja? Cinco: ¿por qué no te metés? Último: ¿mañana también? Respuesta para todas: sí, pero con vos al lado. ¿Cuál falta? Dejala en comentarios. La Rip Curve, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál falta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #chicos #pileta #verano #mamas"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO QUE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PREGUNTA EN",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA PILETA",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.18",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: ¿ya me puedo meter?",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.07
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: ¿ME",
+     "y": 484,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "MIRÁS?",
+     "y": 635,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.92
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: ¿me viste?",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 7.23
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 423,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "¿PUEDE VENIR",
+     "y": 560,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BENJA?",
+     "y": 697,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.89
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.96",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: ¿por qué no te metés?",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 11.18
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "badge",
+     "n": 6,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "ÚLTIMO:",
+     "y": 409,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "¿MAÑANA",
+     "y": 560,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TAMBIÉN?",
+     "y": 711,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.05
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.98",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Respuesta para todas: sí, pero…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 14.9
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL FALTA?",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 18.74
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Dejala en comentarios.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.28
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.01",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.07
+  }
+ ]
+}

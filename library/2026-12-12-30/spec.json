@@ -1,0 +1,188 @@
+{
+ "id": "2026-12-12-30",
+ "title": "Vale por un verano",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "VALE POR UN VERANO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: vale imprimible para poner arriba de la caja el 25.",
+ "voice_text": "Vale por un verano en el patio. Canjeable el 25 a la mañana, abajo del arbolito. Incluye: una Jirafa con tobogán, tardes de agua y un adulto mirando. Válido hasta marzo, o hasta que se acabe el calor. Imprimilo, ponelo arriba de la caja y esperá la cara. Buscá Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "Guardalo para el 24 🎄\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #ideas"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "VALE POR UN",
+     "y": 524,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "VERANO",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "CANJEABLE EL",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "25 A LA",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MAÑANA,",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 3.77
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "INCLUYE: UNA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA CON",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN,",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🦒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.76
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "VÁLIDO HASTA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MARZO, O",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HASTA QUE SE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.05
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "IMPRIMILO,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "PONELO ARRIBA",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "DE LA CAJA Y…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    }
+   ],
+   "at": 17.36
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.43",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.71
+  }
+ ]
+}

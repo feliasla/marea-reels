@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-12-26",
+ "title": "Antes de pedirla",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "ANTES DE PEDIRLA, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de compra que baja la fricción (lugar, modelo, inflador, Flex, cuotas).",
+ "voice_text": "Antes de pedir la pileta. Ver cómo juega tu hijo. Lugar plano elegido. A la vista desde casa. Sin piedras ni ramitas. Modelo según tu hijo. Inflador de casa, sirve. Envío Flex elegido. Cuotas, en la web. Adulto mirando, siempre. Toallas a mano. Protector en la mesa. Todo listo. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuántos tenés tildados? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#checklist #regalo #pileta #verano #navidad"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PEDIRLA,",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHECK",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE PEDIRLA, CH",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Ver cómo juega tu…",
+     "y": 580,
+     "keep": true,
+     "at": 1.57
+    },
+    {
+     "type": "check",
+     "text": "Lugar plano elegido.",
+     "y": 740,
+     "keep": true,
+     "at": 4.5
+    },
+    {
+     "type": "check",
+     "text": "A la vista desde…",
+     "y": 900,
+     "keep": true,
+     "at": 5.89
+    },
+    {
+     "type": "check",
+     "text": "Sin piedras ni ramitas",
+     "y": 1060,
+     "keep": true,
+     "at": 7.63
+    },
+    {
+     "type": "check",
+     "text": "Modelo según tu hijo.",
+     "y": 1220,
+     "keep": true,
+     "at": 9.44
+    },
+    {
+     "type": "check",
+     "text": "Inflador de casa, sirv",
+     "y": 1380,
+     "keep": true,
+     "at": 11.45
+    },
+    {
+     "type": "check",
+     "text": "Envío flex elegido.",
+     "y": 580,
+     "keep": true,
+     "at": 13.52
+    }
+   ],
+   "at": 1.57
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.76",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "Adulto mirando, siempr",
+     "y": 740,
+     "keep": true,
+     "at": 16.65
+    },
+    {
+     "type": "check",
+     "text": "Toallas a mano.",
+     "y": 900,
+     "keep": true,
+     "at": 18.45
+    },
+    {
+     "type": "check",
+     "text": "Protector en la mesa.",
+     "y": 1060,
+     "keep": true,
+     "at": 19.84
+    },
+    {
+     "type": "check",
+     "text": "Todo listo.",
+     "y": 1220,
+     "keep": true,
+     "at": 21.35
+    }
+   ],
+   "at": 15.05
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.15
+  }
+ ]
+}

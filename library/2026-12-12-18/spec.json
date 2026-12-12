@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-12-18",
+ "title": "¿Se tira o se sienta?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿SE TIRA O SE SIENTA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para regalo navideño: elegir por forma de jugar, no por tamaño.",
+ "voice_text": "¿Tu hijo se tira o se sienta? Si es de subir y bajar mil veces, la Jirafa, con su tobogán. Si es de quedarse en el agua, con baldes y chapoteo, la Ballena. Para regalar en Navidad, pensá en cómo juega, no en cuál es más grande. Las dos están en Mercado Libre: buscá Marea. También en la web, link en el perfil.",
+ "post": [
+  "¿Jirafa o Ballena para el tuyo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #chicos"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SE TIRA O SE SIENTA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.82",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es de subir y bajar…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 1.83
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES DE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUEDARSE EN",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL AGUA…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.48
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.63",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Para regalar en navidad, pensá en…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.49
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.83",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.18
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.56",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.09
+  }
+ ]
+}

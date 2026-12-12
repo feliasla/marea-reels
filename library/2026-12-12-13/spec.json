@@ -1,0 +1,210 @@
+{
+ "id": "2026-12-12-13",
+ "title": "En vivo: final de básquet",
+ "formato": "noticia",
+ "producto": "parque",
+ "gancho": "FINAL DE BÁSQUET EN EL PATIO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Relato deportivo de básquet para mostrar el aro del Parque acuático.",
+ "voice_text": "Buenas tardes, final de básquet en vivo desde el patio. Toma la pelota el más chico. Esquiva a la hermana. Salta en el agua. ¡Lanza al aro… y adentro! La tribuna, que es la abuela, se pone de pie. Papá pide revisar la jugada. No hay revisión. El Parque acuático, con aro de básquet y arco. Buscá Marea en Mercado Libre.",
+ "post": [
+  "Relatá el doble de tu hijo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#basquet #relato #pileta #verano #humor"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "En vivo: final de básquet",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "FINAL DE BÁSQUET EN EL P",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "TOMA LA PELOTA EL MÁS CHICO."
+    },
+    {
+     "type": "headline",
+     "text": "TOMA LA PELOTA EL…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 3.63
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ESQUIVA A LA HERMANA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 5.38
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SALTA EN EL AGUA."
+    },
+    {
+     "type": "headline",
+     "text": "SALTA EN EL AGUA.",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 8.87
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¡LANZA AL ARO…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ADENTRO!"
+    },
+    {
+     "type": "headline",
+     "text": "ADENTRO!",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 11.16
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA TRIBUNA, QUE ES LA ABUELA…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 12.27
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PAPÁ PIDE REVISAR LA JUGADA."
+    },
+    {
+     "type": "headline",
+     "text": "PAPÁ PIDE REVISAR LA",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 15.38
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "NO HAY REVISIÓN."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-00.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 17.65
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL PARQUE ACUÁTICO, CON ARO DE…"
+    },
+    {
+     "type": "headline",
+     "text": "EL PARQUE ACUÁTICO, ",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.68
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.48
+  }
+ ]
+}

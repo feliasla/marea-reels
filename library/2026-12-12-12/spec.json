@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-12-12",
+ "title": "Horario oficial de la pileta",
+ "formato": "noticia",
+ "producto": "soak",
+ "gancho": "HORARIO OFICIAL DE LA PILETA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Reglas de seguridad como horario de apertura y cierre (mecanismo del top 'comunicado oficial').",
+ "voice_text": "Atención, se informa el horario oficial de la pileta del patio. Abre cuando hay un adulto sentado al lado. Cierra cuando ese adulto entra a la casa, sin excepción. Cierra también si truena. Al mediodía, con el sol más fuerte, se recomienda sombra. Y al final del día, se vacía. Fin del comunicado. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿A qué hora abre la pileta en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #reglas #pileta #verano #familia"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Horario oficial de la pileta",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "HORARIO OFICIAL DE LA PI",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.06",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ABRE CUANDO HAY UN ADULTO SENTADO…"
+    },
+    {
+     "type": "headline",
+     "text": "ABRE CUANDO HAY UN…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 3.79
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "CIERRA CUANDO ESE ADULTO ENTRA A…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad10-70e213-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 7.18
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.15",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "CIERRA TAMBIÉN SI TRUENA."
+    },
+    {
+     "type": "headline",
+     "text": "CIERRA TAMBIÉN SI TR",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 10.93
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "AL MEDIODÍA, CON EL SOL MÁS…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad5cor-1d8844-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 12.52
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.09",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "AL FINAL DEL DÍA, SE VACÍA…"
+    },
+    {
+     "type": "headline",
+     "text": "AL FINAL DEL DÍA…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 17.71
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FIN DEL COMUNICADO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad5cor-1d8844-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 21.4
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.55",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.11
+  }
+ ]
+}

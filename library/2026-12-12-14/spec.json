@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-12-14",
+ "title": "El juego del pincel",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "1 PINCEL Y UN VASO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: juego concreto y gratis con el agua de la pileta (guardable/compartible).",
+ "voice_text": "1 pincel y un vaso de agua: el juego más barato del verano. Los chicos mojan el pincel en la pileta y pintan el piso del patio. Un sol, una casa, su nombre. El sol lo borra y vuelven a empezar. Nadie mancha nada y nadie se aburre. Vos, cerca, mirando la obra. La Ballena, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Qué dibujarían tus hijos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#juegos #chicos #pileta #verano #ideas"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 PINCEL Y UN",
+     "y": 1056,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VASO",
+     "y": 1184,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.32",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Los chicos mojan el pincel en…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.59
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "UN SOL, UNA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CASA, SU",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NOMBRE.",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.22
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.02",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El sol lo borra y vuelven…",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 10.63
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE MANCHA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADA Y NADIE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE ABURRE.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤫",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.32
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.04",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vos, cerca, mirando la obra.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.57
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.56",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.84
+  }
+ ]
+}

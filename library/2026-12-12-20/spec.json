@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-12-20",
+ "title": "POV: te toca guardarla",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "POV: TE TOCA GUARDARLA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: cuidado del producto a fin de temporada (durabilidad sin inventar datos).",
+ "voice_text": "POV: terminó el verano y te toca guardar la pileta. La vaciás. La secás bien, al sol, de los dos lados. Revisás que no quede agua en los pliegues. La doblás sin apuro y la guardás en un lugar seco. Así el próximo verano sale igual que hoy. Cuidarla es la mitad del juego. La Ballena, buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Dónde la guardás vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #pov #pileta #verano #tips"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.19",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: TE TOCA",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GUARDARLA",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.51",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA VACIÁS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 3.69
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SECÁS BIEN, AL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOL, DE LOS DOS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LADOS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.32
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.66",
+   "items": [
+    {
+     "type": "text",
+     "text": "REVISÁS QUE NO QUEDE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AGUA EN LOS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PLIEGUES.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.26
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.72",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA DOBLÁS SIN APURO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y LA GUARDÁS EN UN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LUGAR…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.53
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.36",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PRÓXIMO VERANO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SALE IGUAL QUE HOY.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.46
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.75",
+   "items": [
+    {
+     "type": "text",
+     "text": "CUIDARLA ES LA MITAD",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL JUEGO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.83",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.74
+  }
+ ]
+}
