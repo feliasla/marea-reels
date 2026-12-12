@@ -129,8 +129,10 @@
    "ritmo": null,
    "variant": {},
    "caption": "Relatá el doble de tu hijo 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#basquet #relato #pileta #verano #humor",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131211436920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131211436920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18444256372196507",
+   "posted_at": "2026-12-12T11:22-03:00"
   },
   {
    "time": "11:40",
