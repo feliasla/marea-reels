@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-14-18",
+ "title": "Para el más chiquito",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿PARA EL MÁS CHIQUITO?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Jirafa vs Ballena con la regla de edad y supervisión.",
+ "voice_text": "Para el más chiquito de la casa, ¿Jirafa o Ballena? La Ballena, si lo suyo es quedarse sentado en el agua y chapotear tranquilo. La Jirafa, si ya quiere subir y bajar por un tobogán. En las dos, la regla es la misma: desde los dos años y con un adulto al lado, mirando. Elegí según cómo juega y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál elegirías para el más chico? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#chicos #cuidado #pileta #verano #regalo"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ]
+}

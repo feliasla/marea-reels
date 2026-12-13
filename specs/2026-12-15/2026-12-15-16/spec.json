@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-15-16",
+ "title": "¿Manda el chico o el grande?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿MANDA EL CHICO O EL GRANDE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Ballena vs Soak N Splash para hermanos de edades distintas.",
+ "voice_text": "En una casa con un hermano de tres y otro de ocho, ¿quién manda en la pileta? Si manda el chiquito, la Ballena: agua tranquila para sentarse y chapotear. Si manda el grande, la Soak N Splash: tobogán recto para tirarse de panza. Y el otro se suma igual, con un adulto mirando. Decidan en familia y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Quién manda en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#hermanos #regalo #pileta #verano #tobogan"
+ ],
+ "vs": [
+  "ballena",
+  "soak"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Soak N Splash"
+ ]
+}

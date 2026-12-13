@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-15-2",
+ "title": "Tía, ¿qué me regalás?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "TÍA, ¿QUÉ ME REGALÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat sobrino-tía a 9 días de Nochebuena: el regalo adivinado.",
+ "voice_text": "Tía, ¿ya sabés qué me vas a regalar? Es sorpresa. ¿Es grande? Puede ser. ¿Se infla? No te voy a decir. ¿Tiene tobogán? Basta de preguntas. ¿Es la Jirafa? ¿Quién te dijo? Nadie, la vi en Mercado Libre. Faltan nueve días, hacete el sorprendido. Tías del mundo: buscá Marea en Mercado Libre.",
+ "post": [
+  "Etiquetá a la tía que regala lo mejor 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tias #navidad #regalo #pileta #humor"
+ ],
+ "chat_nombres": [
+  "Sobrino",
+  "Tía"
+ ],
+ "chat_grupo": "Tía 🎁",
+ "valid_until": "2026-12-24"
+}

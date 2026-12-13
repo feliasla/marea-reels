@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-15-17",
+ "title": "¿Cancha o plaza?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿TU PATIO ES CANCHA O PLAZA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "VS Parque vs Jirafa con metáfora de lugar (cancha o plaza).",
+ "voice_text": "¿Tu patio es cancha o plaza? Si es cancha, el Parque acuático: aro de básquet y arco para que el partido siga en el agua. Si es plaza, la Jirafa: tobogán para subir, tirarse y volver a la fila. Contá en los comentarios qué es tu patio un sábado. Con un adulto mirando, siempre. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cancha o plaza? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#patio #chicos #pileta #verano #juegos"
+ ],
+ "vs": [
+  "parque",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Jirafa"
+ ]
+}

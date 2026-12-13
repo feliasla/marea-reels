@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-12",
+ "title": "Los renos piden licencia",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "LOS RENOS PIDEN LICENCIA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Noticiero navideño (mecanismo de 'Papá Noel cambia de plan') con ML y Flex.",
+ "voice_text": "Comunicado desde el Polo Norte: los renos piden licencia por calor. Papá Noel confirma que este año los regalos grandes llegan por Mercado Libre. La pileta, por ejemplo. Fuentes cercanas al trineo recomiendan buscar Marea y fijarse si aparece envío Flex. Quedan diez días para Nochebuena. Seguiremos informando. Buscá Marea en Mercado Libre, o en la web, link en el perfil.",
+ "post": [
+  "¿Papá Noel ya hizo su pedido? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #papanoel #regalo #pileta #humor"
+ ],
+ "valid_until": "2026-12-24"
+}

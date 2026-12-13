@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-14-2",
+ "title": "¿Vos compraste el regalo?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿VOS COMPRASTE EL REGALO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja a 10 días: el regalo que cada uno creía que compraba el otro, resuelto con ML y Flex.",
+ "voice_text": "¿Vos compraste el regalo de los chicos? No, pensé que vos. Yo pensé que vos. Faltan diez días. ¿Qué les regalamos? Algo para todo el verano. ¿La pileta del tobogán que dobla? La Rip Curve, esa. ¿Llega a tiempo? Buscá Marea en Mercado Libre y fijate si te sale envío Flex. Comprada. ¿Y el inflador? El que tenemos, sirve cualquiera.",
+ "post": [
+  "¿En tu casa quién compra los regalos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #parejas #pileta #humor"
+ ],
+ "chat_nombres": [
+  "Ella",
+  "Él"
+ ],
+ "chat_grupo": "Amor ❤️",
+ "valid_until": "2026-12-24"
+}

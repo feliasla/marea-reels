@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-14-16",
+ "title": "¿Recién se anima o ya pide más?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿SE ANIMA O PIDE MÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Ballena vs Rip Curve según el momento del chico con el agua.",
+ "voice_text": "¿Tu hijo recién se anima al agua o ya pide más? Si recién empieza, la Ballena: agua tranquila para sentarse, chapotear y tomar confianza. Si ya pide más, la Rip Curve: un tobogán que dobla antes de llegar al agua. Las dos, desde los dos años y con un adulto al lado. Elegí la de su momento y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿El tuyo en qué momento está? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#chicos #tobogan #pileta #verano #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ]
+}
