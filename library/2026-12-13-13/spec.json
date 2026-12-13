@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-13-13",
+ "title": "Entrevista exclusiva a la Ballena",
+ "formato": "noticia",
+ "producto": "ballena",
+ "gancho": "ENTREVISTA EXCLUSIVA: LA BALLENA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: entrevista al producto que responde dudas de compra.",
+ "voice_text": "Entrevista exclusiva. Hoy, con nosotros, la Ballena. ¿Para quién sos? Para los que juegan tranquilos, con baldes y chapoteo. ¿Necesitás algo especial para inflarte? No, cualquier inflador sirve. ¿Un deseo para esta Navidad? Llegar a un patio antes del 24. ¿Dónde te encuentran? En Mercado Libre, buscando Marea, o en la web, link en el perfil. Gracias, Ballena.",
+ "post": [
+  "¿Qué le preguntarías vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ballena #navidad #pileta #verano #regalo"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Entrevista exclusiva a la Ballena",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "ENTREVISTA EXCLUSIVA: LA",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.75",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "HOY, CON NOSOTROS, LA BALLENA."
+    },
+    {
+     "type": "headline",
+     "text": "HOY, CON NOSOTROS, L",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.14
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿PARA QUIÉN SOS?"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad7-e4e441-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 5.29
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.15",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PARA LOS QUE JUEGAN TRANQUILOS, CON…"
+    },
+    {
+     "type": "headline",
+     "text": "PARA LOS QUE JUEGAN…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 6.11
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿NECESITÁS ALGO ESPECIAL PARA INFLARTE?"
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ]
+    }
+   ],
+   "at": 9.88
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.04",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "NO, CUALQUIER INFLADOR SIRVE."
+    },
+    {
+     "type": "headline",
+     "text": "NO, CUALQUIER INFLAD",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 12.81
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿UN DESEO PARA ESTA NAVIDAD?"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad7-e4e441-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 16.5
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.46",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LLEGAR A UN PATIO ANTES DEL…"
+    },
+    {
+     "type": "headline",
+     "text": "LLEGAR A UN PATIO…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.49
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿DÓNDE TE ENCUENTRAN?"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad2-b9fc1a-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 21.9
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.92
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "GRACIAS, BALLENA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/2-ballena-ff6d62-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 27.01
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-13-26",
+ "title": "Para los Reyes, check",
+ "formato": "checklist",
+ "producto": "jirafa",
+ "gancho": "PARA LOS REYES, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de Reyes que termina en el pedido en Mercado Libre.",
+ "voice_text": "Noche de Reyes. Zapatillas en la ventana. Pasto para los camellos. Agua para los camellos. Patio despejado. Inflador a mano. Jirafa ya pedida. Carta escrita. Toallas listas para la mañana. Todos a dormir temprano. Si te falta el regalo, buscá Marea en Mercado Libre. También en la web, link en el perfil.",
+ "post": [
+  "¿Qué le dejan a los camellos en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyes #regalo #pileta #verano #chicos"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA LOS",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA LOS REYES, CHEC",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Zapatillas en la venta",
+     "y": 580,
+     "keep": true,
+     "at": 1.26
+    },
+    {
+     "type": "check",
+     "text": "Pasto para los camello",
+     "y": 740,
+     "keep": true,
+     "at": 3.91
+    },
+    {
+     "type": "check",
+     "text": "Agua para los camellos",
+     "y": 900,
+     "keep": true,
+     "at": 5.38
+    },
+    {
+     "type": "check",
+     "text": "Patio despejado.",
+     "y": 1060,
+     "keep": true,
+     "at": 6.73
+    },
+    {
+     "type": "check",
+     "text": "Inflador a mano.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.67
+    },
+    {
+     "type": "check",
+     "text": "Jirafa ya pedida.",
+     "y": 1380,
+     "keep": true,
+     "at": 8.96
+    },
+    {
+     "type": "check",
+     "text": "Carta escrita.",
+     "y": 580,
+     "keep": true,
+     "at": 9.99
+    },
+    {
+     "type": "check",
+     "text": "Toallas listas para la",
+     "y": 740,
+     "keep": true,
+     "at": 11.07
+    },
+    {
+     "type": "check",
+     "text": "Todos a dormir tempran",
+     "y": 900,
+     "keep": true,
+     "at": 12.84
+    }
+   ],
+   "at": 1.26
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.45",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.55
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.13",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.4
+  }
+ ]
+}

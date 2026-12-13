@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-13-6",
+ "title": "¿Qué malla se ve mejor?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿QUÉ MALLA SE VE MEJOR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: color de malla y visibilidad en el agua (dato general de seguridad).",
+ "voice_text": "Pregunta rápida: ¿qué color de malla se ve mejor dentro del agua? A) celeste, B) azul oscuro, C) un color fuerte, como naranja o flúor. La respuesta correcta es la C. Los colores fuertes se distinguen más en el agua; el celeste se confunde. Igual, ninguna malla reemplaza tu mirada. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿De qué color es la malla del tuyo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #malla #pileta #verano #tips"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ MALLA SE",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VE MEJOR?",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) celeste",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "celeste"
+    },
+    {
+     "type": "pill",
+     "text": "B) azul oscuro",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "azul"
+    },
+    {
+     "type": "pill",
+     "text": "C) un color fuerte",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "un"
+    }
+   ],
+   "at": 4.47
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.02
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Los colores fuertes se distinguen…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 13.25
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "IGUAL,",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "NINGUNA MALLA",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "REEMPLAZA TU",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 17.9
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.19",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.15
+  }
+ ]
+}

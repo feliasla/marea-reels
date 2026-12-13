@@ -1,0 +1,281 @@
+{
+ "id": "2026-12-13-29",
+ "title": "Cerrado por pileta",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "CERRADO POR PILETA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: cartel de puerta con humor que esconde la regla de no distraerse.",
+ "voice_text": "Cartel para la puerta de casa. Cerrado por pileta. No atendemos el timbre de dos a seis. Los chicos están en el agua y el adulto de turno está mirando. Si traés malla, pasá por el costado. Si vendés algo, volvé mañana. Si sos la abuela, entrá con la sandía. Atentamente, la familia. La Jirafa, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Lo pegarías en tu puerta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #domingo #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "CERRADO POR",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "PILETA",
+     "y": 675,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "CERRADO POR",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 1.81
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO ATENDEMOS",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL TIMBRE DE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DOS A…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 3.07
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS CHICOS",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESTÁN EN EL",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA Y…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 5.58
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI TRAÉS",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MALLA, PASÁ",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POR EL",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.45
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI VENDÉS",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "ALGO, VOLVÉ",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "MAÑANA.",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.24
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI SOS LA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABUELA, ENTRÁ",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON LA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 14.57
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "ATENTAMENTE,",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA FAMILIA.",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 17.06
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.02
+  }
+ ]
+}

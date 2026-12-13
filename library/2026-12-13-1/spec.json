@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-13-1",
+ "title": "Pa, ¿el agua está fría?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "PA, ¿EL AGUA ESTÁ FRÍA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá: humor del padre que no se mete y pasa el turno de mirar.",
+ "voice_text": "Pa, ¿el agua está fría? Está perfecta, hijo. ¿Y por qué no te metés? Porque estoy mirando. ¿Desde la reposera? Desde acá se mira bien. Te reto a un chapuzón. Tengo el mate en la mano. Mamá dice que ahora mira ella. Bueno, ahí voy. ¡Papá se metió! Domingo resuelto, sin salir de casa. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Tu papá se mete o mira? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#papas #humor #pileta #verano #domingo"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🧉",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 🧉",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, ¿EL AGUA",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESTÁ FRÍA?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿el agua está fría?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Está perfecta, hijo.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.11
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y por qué no te metés?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 3.03
+    },
+    {
+     "type": "bubble",
+     "text": "Porque estoy mirando.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.12
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Desde la reposera?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 6.13
+    },
+    {
+     "type": "bubble",
+     "text": "Desde acá se mira bien.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.49
+    },
+    {
+     "type": "bubble",
+     "text": "Te reto a un chapuzón.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 9.32
+    },
+    {
+     "type": "bubble",
+     "text": "Tengo el mate en la mano.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 10.77
+    }
+   ],
+   "at": 6.13
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Mamá dice que ahora mira ella.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 12.34
+    },
+    {
+     "type": "bubble",
+     "text": "Bueno, ahí voy.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 13.87
+    },
+    {
+     "type": "bubble",
+     "text": "¡Papá se metió!",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 15.05
+    },
+    {
+     "type": "bubble",
+     "text": "Domingo resuelto, sin salir de casa.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 16.44
+    }
+   ],
+   "at": 12.34
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.83",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.99
+  }
+ ]
+}

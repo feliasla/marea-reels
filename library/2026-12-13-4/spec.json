@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-13-4",
+ "title": "¿Hoy hay pileta en tu casa?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿HOY HAY PILETA EN TU CASA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat entre dos chicos (no padre-hijo) con el modelo nombrado.",
+ "voice_text": "¿Hoy hay pileta en tu casa? Sí, mamá ya la llenó. ¿La del tobogán de panza? Esa, la Soak N Splash. ¿Puedo ir? Preguntale a tu mamá. Ya me dijo que sí. ¿Traés malla? Y antiparras. Mi papá dice que él mira. Entonces venite ya. Si los chicos ya se organizan, vos solo buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Quién es el Benja de tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#amigos #chicos #tobogan #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Benja",
+  "Tomi"
+ ],
+ "chat_grupo": "Benja 🏊",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Benja 🏊",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿HOY HAY",
+     "y": 223,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PILETA EN TU",
+     "y": 360,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Hoy hay pileta en tu casa?",
+     "side": "left",
+     "name": "Benja",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, mamá ya la llenó.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.63
+    },
+    {
+     "type": "bubble",
+     "text": "¿La del tobogán de panza?",
+     "side": "left",
+     "name": "Benja",
+     "y": 1030,
+     "at": 3.52
+    },
+    {
+     "type": "bubble",
+     "text": "Esa, la Soak N Splash.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.37
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Puedo ir?",
+     "side": "left",
+     "name": "Benja",
+     "y": 600,
+     "at": 7.72
+    },
+    {
+     "type": "bubble",
+     "text": "Preguntale a tu mamá.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.28
+    },
+    {
+     "type": "bubble",
+     "text": "Ya me dijo que sí.",
+     "side": "left",
+     "name": "Benja",
+     "y": 980,
+     "at": 10.11
+    },
+    {
+     "type": "bubble",
+     "text": "¿Traés malla?",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 11.32
+    }
+   ],
+   "at": 7.72
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Y antiparras.",
+     "side": "left",
+     "name": "Benja",
+     "y": 600,
+     "at": 12.08
+    },
+    {
+     "type": "bubble",
+     "text": "Mi papá dice que él mira.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 13.71
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces venite ya.",
+     "side": "left",
+     "name": "Benja",
+     "y": 980,
+     "at": 17.92
+    }
+   ],
+   "at": 12.08
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.43",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.04
+  }
+ ]
+}

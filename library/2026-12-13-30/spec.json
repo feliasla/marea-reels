@@ -1,0 +1,296 @@
+{
+ "id": "2026-12-13-30",
+ "title": "Pileta abierta solo si…",
+ "formato": "cartel",
+ "producto": "soak",
+ "gancho": "PILETA ABIERTA SOLO SI…",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cartel imprimible de reglas para la puerta del patio.",
+ "voice_text": "Cartel para pegar en la puerta del patio. Pileta abierta solo si hay un adulto afuera. Antes de salir, avisá. Protector puesto. Nada de correr en el borde. En el tobogán, de a uno. Si el adulto entra, entran todos. Firmado: la familia, y el perro, que también respeta las reglas. Imprimilo. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "Guardalo e imprimilo 📌\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reglas #cuidado #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PILETA",
+     "y": 463,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ABIERTA SOLO",
+     "y": 600,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "SI…",
+     "y": 737,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PILETA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABIERTA SOLO",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SI HAY UN",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 2.99
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SALIR, AVISÁ.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 5.86
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PROTECTOR",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUESTO.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 7.75
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADA DE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CORRER EN EL",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BORDE.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "0️⃣",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.55
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN, DE A",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "UNO.",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.34
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI EL ADULTO",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ENTRA, ENTRAN",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TODOS.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.07
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "FIRMADO: LA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FAMILIA, Y EL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PERRO, QUE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 14.48
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "IMPRIMILO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.51",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.33
+  }
+ ]
+}

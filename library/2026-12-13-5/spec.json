@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-13-5",
+ "title": "¿Quién se moja primero?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿QUIÉN SE MOJA PRIMERO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación familiar para comentar la letra (mecanismo top).",
+ "voice_text": "En tu casa, ¿quién se moja primero cuando inflan la pileta? A) los chicos, B) el perro, C) papá, sin querer y con ropa. La respuesta correcta es la C. Siempre hay un papá que se acerca a probar la temperatura y termina empapado. Contá en los comentarios qué letra pasa en tu casa. El Parque acuático, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿A, B o C en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #papas #pileta #verano #quiz"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUIÉN SE",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJA PRIMERO?",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) los chicos",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "los"
+    },
+    {
+     "type": "pill",
+     "text": "B) el perro",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) papá",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "papá"
+    }
+   ],
+   "at": 3.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.3
+  },
+  {
+   "bg": "cover:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Siempre hay un papá que se…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 9.39
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTÁ EN LOS",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMENTARIOS",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUÉ LETRA",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 12.96
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.81
+  }
+ ]
+}

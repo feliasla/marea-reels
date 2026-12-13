@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-13-23",
+ "title": "Imaginate que tiene 30 años",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "IMAGINATE QUE TIENE 30",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Nostalgia a futuro: el recuerdo de infancia que se arma hoy.",
+ "voice_text": "Imaginate que tu hijo tiene treinta años. Alguien le pregunta por su infancia. Y no habla de juguetes ni de pantallas. Habla de un patio. De un tobogán que doblaba. De la abuela con la manguera. Y de vos, sentado al borde, contando hasta tres. Eso se arma hoy, este verano. La Rip Curve, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué recuerdo de verano tenés vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#infancia #nostalgia #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.28",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIENE 30",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.97",
+   "items": [
+    {
+     "type": "text",
+     "text": "Alguien le pregunta",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Por su infancia.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.99
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "No habla de juguetes",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Ni de pantallas.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.78
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.53",
+   "items": [
+    {
+     "type": "text",
+     "text": "Habla de un patio.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 9.01
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.97",
+   "items": [
+    {
+     "type": "text",
+     "text": "De un tobogán que",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Doblaba.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.22
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "De la abuela con la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Manguera.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.99
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "De vos, sentado al",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Borde, contando",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Hasta tres.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.16
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.32",
+   "items": [
+    {
+     "type": "text",
+     "text": "Eso se arma hoy,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Este verano.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.57
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 21.88
+  }
+ ]
+}

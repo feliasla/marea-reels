@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-13-19",
+ "title": "POV: sos el vecino",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "POV: SOS EL VECINO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: POV desde el vecino que escucha la tarde de pileta.",
+ "voice_text": "POV: sos el vecino de al lado. Domingo, dos de la tarde. Escuchás un contá hasta tres. Después, un panzazo. Después, aplausos. Después, otra vez. Así toda la tarde. Te asomás por el tapial y ves un tobogán recto, una pileta y un adulto mirando desde el borde. Ya sabés qué vas a pedir. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Tu vecino ya preguntó? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#pov #humor #vecinos #pileta #verano"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.09",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS EL",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VECINO",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.25",
+   "items": [
+    {
+     "type": "text",
+     "text": "DOMINGO, DOS DE LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TARDE.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 2.09
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.36",
+   "items": [
+    {
+     "type": "text",
+     "text": "ESCUCHÁS UN CONTÁ",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HASTA TRES.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.46
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS, UN PANZAZO.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 7.89
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.35",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS, APLAUSOS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 9.75
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS, OTRA VEZ.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 11.68
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.71",
+   "items": [
+    {
+     "type": "text",
+     "text": "TODA LA TARDE.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 13.66
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.14",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE ASOMÁS POR EL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TAPIAL Y VES UN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN RECTO,",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.45
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNA PILETA Y UN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADULTO MIRANDO DESDE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL BORDE.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 19.28
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.04",
+   "items": [
+    {
+     "type": "text",
+     "text": "YA SABÉS QUÉ VAS A",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PEDIR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 22.51
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.24",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.3
+  }
+ ]
+}

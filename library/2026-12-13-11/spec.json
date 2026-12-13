@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-13-11",
+ "title": "Juicio en el patio",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "JUICIO EN EL PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: tribunal del patio, el tobogán acusado (humor de formato).",
+ "voice_text": "Cobertura en vivo desde el tribunal del patio. El acusado: el tobogán de la Jirafa. El cargo: que ningún chico quiera entrar a merendar. Declara la abuela: los llamé seis veces. Declara el perro: guau. La defensa pide un último chapuzón. El juez, que es mamá, dicta sentencia: diez minutos más y a la ducha. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué sentencia dictás vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #tobogan #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Juicio en el patio",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "JUICIO EN EL PATIO",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.25",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL ACUSADO: EL TOBOGÁN DE LA…"
+    },
+    {
+     "type": "headline",
+     "text": "EL ACUSADO: EL TOBOG",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.41
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL CARGO: QUE NINGÚN CHICO QUIERA…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/1-jirafa-f206c3-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 5.18
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.64",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "DECLARA LA ABUELA: LOS LLAMÉ SEIS…"
+    },
+    {
+     "type": "headline",
+     "text": "DECLARA LA ABUELA: L",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 9.11
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "DECLARA EL PERRO: GUAU."
+    },
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      225,
+      120,
+      630,
+      330
+     ]
+    }
+   ],
+   "at": 11.8
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.23",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA DEFENSA PIDE UN ÚLTIMO CHAPUZÓN."
+    },
+    {
+     "type": "headline",
+     "text": "LA DEFENSA PIDE UN…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 13.63
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL JUEZ, QUE ES MAMÁ, DICTA…"
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ]
+    }
+   ],
+   "at": 15.86
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.48",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.37
+  }
+ ]
+}

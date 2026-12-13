@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-13-17",
+ "title": "¿Domingo de siesta o de partido?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿SIESTA O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por ritmo familiar del domingo (Ballena vs Parque).",
+ "voice_text": "¿En tu casa el domingo es de siesta o de partido? Si es de calma, la Ballena: agua tranquila, baldes y chapoteo después del almuerzo. Si es de partido, el Parque acuático: aro de básquet y arco para jugar en el agua. En las dos, un adulto al lado. Elegí la de tu familia y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Siesta o partido en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#domingo #pileta #verano #familia #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SIESTA O PARTIDO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.02",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es de calma, la ballena…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 3.65
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES DE",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARTIDO,",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.44
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El parque acuático: aro de…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 9.64
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LAS DOS,",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN ADULTO AL",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LADO.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 14.23
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.35",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.18
+  }
+ ]
+}

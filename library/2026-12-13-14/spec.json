@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-13-14",
+ "title": "1 foto por día",
+ "formato": "dato",
+ "producto": "parque",
+ "gancho": "1 FOTO POR DÍA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: álbum del verano, una foto diaria en la pileta.",
+ "voice_text": "1 foto por día en la pileta, y en marzo tenés el álbum del verano. Misma esquina del patio, misma hora. Un día con antiparras, otro con el perro, otro con los primos. Al final, los vas a ver crecer en fotos mojadas. Vos sacás la foto desde el borde, mirando. El Parque acuático, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Te sumás al reto? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#ideas #recuerdos #pileta #verano #familia"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 FOTO POR",
+     "y": 1044,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DÍA",
+     "y": 1195,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Misma esquina del patio, misma…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.83
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "UN DÍA CON",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ANTIPARRAS,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "OTRO CON EL…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 6.28
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Al final, los vas a ver…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 10.13
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS SACÁS LA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FOTO DESDE EL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BORDE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 13.16
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.49
+  }
+ ]
+}
