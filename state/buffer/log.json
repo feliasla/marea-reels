@@ -1161,5 +1161,53 @@
   "due": "2026-12-16T10:00:00-03:00",
   "asset": "6b204667cee5e140e35f8878",
   "created": "2026-12-14T16:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2070adde170f7913b528a8",
+  "src": "2026-12-13-20",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "rip",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-16T12:30:00-03:00",
+  "asset": "6b2070ab1dd9daae801ac6c7",
+  "created": "2026-12-14T19:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2070dade170f7913b537f0",
+  "src": "2026-12-13-16",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-16T15:00:00-03:00",
+  "asset": "6b2070d9fcde31740d8d5271",
+  "created": "2026-12-14T19:42-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b2070faac21d036a8c220a4",
+  "src": "2026-12-12-6",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-19T17:30:00-03:00",
+  "asset": "6b2070f9fcde31740d8d5287",
+  "created": "2026-12-14T19:43-03:00"
  }
 ]
