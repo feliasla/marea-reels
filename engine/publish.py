@@ -32,7 +32,10 @@ def main():
     it = due_item(Q)
     if mode == 'check':
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
-        print(f'due={1 if it else 0}'); print(f"herramienta={(it or {}).get('herramienta') or 'motor'}"); return
+        her = (it or {}).get('herramienta') or 'motor'
+        if (it or {}).get('ficha', 'motor') != 'motor':
+            sys.path.insert(0, f'{ROOT}/formatos'); import rotacion; her = rotacion.instalar(it['ficha'])
+        print(f'due={1 if it else 0}'); print(f"herramienta={her}"); return
     if not it:
         print('nada para publicar'); json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1); return
     d = f'{ROOT}/library/{it["id"]}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
@@ -42,7 +45,11 @@ def main():
         spec_path = f'{d}/_remix_{it["time"].replace(":", "")}.json'
         subprocess.run([sys.executable, f'{ROOT}/engine/remix.py', f'{d}/spec.json', spec_path, '--style', V['remix_style'], '--seed', str(V.get('remix_seed', 1))], check=True, cwd=ROOT)
     her = it.get('herramienta') or 'motor'; r = None
-    if her != 'motor' and it.get('kind') != 'remix':
+    if it.get('ficha', 'motor') != 'motor' and it.get('kind') != 'remix':   # laboratorio de formatos: plantilla de la ficha
+        sys.path.insert(0, f'{ROOT}/formatos'); import rotacion
+        if rotacion.render(d, out, it['ficha'], 'ig'): r = subprocess.CompletedProcess([], 0); her = 'motor'
+        else: it['ficha_fallo'] = it['ficha']; it['ficha'] = it['familia'] = 'motor'; it['herramienta'] = 'motor'; her = 'motor'; print('falló la ficha → motor de siempre')
+    if r is None and her != 'motor' and it.get('kind') != 'remix':
         r = subprocess.run([sys.executable, f'{ROOT}/herramientas/render.py', d, out, '--herramienta', her], cwd=ROOT)
         if r.returncode != 0: it['herramienta_fallo'] = her; it['herramienta'] = 'motor'; r = None; print('falló', her, '→ motor de siempre')
     if r is None:

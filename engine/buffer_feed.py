@@ -189,7 +189,12 @@ def render(sid, is_remix, seed):
     if V.get('remix_style'):
         spec_path = f'{d}/_remix_bf{seed}.json'
         subprocess.run([sys.executable, f'{ROOT}/engine/remix.py', f'{d}/spec.json', spec_path, '--style', V['remix_style'], '--seed', str(V['remix_seed'])], check=True, cwd=ROOT)
+    spec = J(f'{d}/spec.json', {}) or {}
     try:
+        if not is_remix and spec.get('ficha', 'motor') != 'motor':      # laboratorio: la plantilla de la ficha (Shorts hasta 60 s)
+            sys.path.insert(0, f'{ROOT}/formatos'); import rotacion
+            if rotacion.render(d, out, spec['ficha'], 'youtube'): V['ficha'] = spec['ficha']; return out, V
+            V['ficha_fallo'] = spec['ficha']
         subprocess.run([sys.executable, f'{ROOT}/engine/render.py', spec_path, out, '--variant', json.dumps(V)], check=True, cwd=ROOT)
     finally:
         if '/_remix_' in spec_path and os.path.exists(spec_path): os.remove(spec_path)
@@ -246,6 +251,8 @@ def main():
                 post = B.create_post(ch[x['service']]['id'], caption(spec, x['service'], is_remix), x['t'].astimezone(dt.timezone.utc).isoformat().replace('+00:00', 'Z'),
                                      asset['id'], metadata(spec, x['service']))
                 log.append({'service': x['service'], 'post_id': post['id'], 'src': sid, 'rol': x['rol'], 'remix': is_remix,
+                            'ficha': V.get('ficha') or 'motor', 'familia': spec.get('familia') if V.get('ficha') else 'motor',
+                            'voz': spec.get('voz'), 'producto': spec.get('producto'), 'herramienta': spec.get('herramienta') if V.get('ficha') else 'motor',
                             'variant': V, 'due': x['t'].isoformat(), 'asset': asset['id'], 'created': now().isoformat(timespec='minutes')})
                 json.dump(log, open(LOG, 'w'), ensure_ascii=False, indent=1)
                 print('programado', x['service'], x['t'].strftime('%d/%m %H:%M'), sid)

@@ -1,0 +1,97 @@
+{
+ "id": "responder-comentario",
+ "familia": "comentarios",
+ "nombre": "Respuesta a comentarios",
+ "plantilla": "comentarios",
+ "herramienta": "ffmpeg",
+ "descripcion": "Sticker de comentario real (Instagram o pregunta de Mercado Libre, sin usuario) y la respuesta con tomas reales. Solo comentarios reales de state/comentarios.json; si la respuesta tiene un dato, sale de la respuesta que dio Marea.",
+ "duracion": [
+  15,
+  28
+ ],
+ "gancho": {
+  "dur": 1.2,
+  "visual": "sticker del comentario que entra con rebote sobre la toma",
+  "texto": "el comentario real (acortado con …)",
+  "sonido": "tecla"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.2,
+   "que": "sticker"
+  },
+  {
+   "id": "lectura",
+   "dur": 3,
+   "que": "se lee el comentario"
+  },
+  {
+   "id": "respuesta",
+   "dur": 14,
+   "que": "respuesta en 2–3 partes, cada una con su toma real"
+  },
+  {
+   "id": "remate",
+   "dur": 2,
+   "que": "\"¿Otra pregunta? Dejala en los comentarios\""
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "sticker de comentario + toma",
+   "toma real con detalle señalado",
+   "sticker achicado en la esquina"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   62
+  ],
+  "estructura": "lee la pregunta textual → responde solo con lo que se sabe (respuesta de Marea en ML o reglas de GUIONES.md)",
+  "ejemplo": "Nos preguntaron: … La respuesta corta: …",
+  "prohibido": "comentarios inventados, nombres de usuario, datos que no estén en la respuesta real"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "lofi",
+  "efectos": [
+   "tecla",
+   "pop",
+   "swish"
+  ],
+  "voz": "la que toque"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "sticker \"¿otra pregunta?\" + CTA"
+ },
+ "loop_abierto": "\"La respuesta corta… y la que nadie te dice\"",
+ "requiere": {
+  "voz": true,
+  "ia": null,
+  "material_real": "state/comentarios.json"
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

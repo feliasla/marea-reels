@@ -54,13 +54,21 @@ def ingest_new(date):
         spec['id'] = sid
         if not spec.get('estilo'): spec['estilo'] = est[k]
         if on: spec.setdefault('apertura', aps[k]); spec.setdefault('ritmo', rts[k])
+        if spec.get('ficha') and spec['ficha'] != 'motor':           # guion escrito para una ficha del laboratorio
+            sys.path.insert(0, os.path.join(ROOT, 'formatos')); import rotacion
+            fi = rotacion.fichas().get(spec['ficha'])
+            if fi and fi['id'] in rotacion.opciones('ficha'):
+                spec['familia'] = fi['familia']; spec['herramienta'] = fi.get('herramienta') or 'ffmpeg'; spec.pop('estilo', None)
+            else:
+                alerts.append(f"{sid}: ficha {spec['ficha']} apagada o inexistente → motor"); spec['ficha'] = 'motor'
+        spec.setdefault('ficha', 'motor'); spec.setdefault('familia', 'motor')
         spec.setdefault('herramienta', hers[k])
         if spec.get('scenes') and estilos.get(spec['estilo']):     # guion con escenas a mano: igual se le aplica el estilo
             import random as _r
             cl_ = compose.assets_for(spec, _r.Random(sid))[3]
             spec['scenes'] = estilos.skin(spec, spec['scenes'], _r.Random(sid + spec['estilo']), cl_)
             import puesta; spec['scenes'] = puesta.arrange(spec, spec['scenes'], _r.Random(sid + 'puesta'), cl_)
-        if not spec.get('scenes'):
+        if not spec.get('scenes') and spec['ficha'] == 'motor':
             try: spec['scenes'] = compose.build(spec, J(f'{d}/words.json'))
             except Exception as e:
                 alerts.append(f'{sid}: no se pudo armar ({str(e)[:120]})'); shutil.rmtree(d, ignore_errors=True); continue
@@ -81,6 +89,7 @@ def item(sid, slot):
     return {'time': slot, 'id': sid, 'kind': 'repeat' if spec.get('repite_de') else 'new', 'voz': spec.get('voz'),
             'estilo': spec.get('estilo'), 'formato': spec.get('formato'), 'producto': spec.get('producto'),
             'apertura': spec.get('apertura'), 'ritmo': spec.get('ritmo'), 'herramienta': spec.get('herramienta') or 'motor',
+            'familia': spec.get('familia') or 'motor', 'ficha': spec.get('ficha') or 'motor',
             'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'}
 
 
@@ -90,7 +99,7 @@ def order(ids):
     left = list(ids); out = []
     while left:
         prev = specs[out[-1]] if out else {}
-        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato') and specs[s].get('estilo') != prev.get('estilo') and specs[s].get('herramienta') != prev.get('herramienta')), None)
+        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato') and specs[s].get('estilo') != prev.get('estilo') and specs[s].get('familia', 'motor') != prev.get('familia', '-') and specs[s].get('herramienta') != prev.get('herramienta')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('herramienta') != prev.get('herramienta')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz')), 0)

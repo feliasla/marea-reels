@@ -41,6 +41,29 @@ Rotación: `plan.py` asigna `herramienta` a cada guion con `mix.asignar` (parejo
 
 Descartadas: **Blender MCP** (necesita Blender abierto con interfaz y un agente que lo maneje: en Actions no hay; se usa Blender headless directo) y **OpenMontage** (AGPL, lo maneja un agente de IA con claves pagas para correr solo, y arma con material de stock: rompe la regla de tomas reales).
 
+## Laboratorio de formatos (`formatos/`)
+Además de los 5 estilos del motor, el sistema prueba **familias de formato**. Cada formato es una **ficha** (`formatos/fichas/*.json`: gancho ≤ 1,5 s, beats con duración, planos, guion, subtítulos, sonido, cierre) que renderiza una **plantilla** (`formatos/plantillas/`):
+
+| Familia | Plantilla | Herramienta |
+|---|---|---|
+| Personajes en serie | `personajes` (Gotita, 3D en Blender, sobre tomas reales) | Blender (gratis) · opcional Kling Avatar |
+| Animación de personas | `animacion` (papá/mamá/abuela planos + polaroid con la toma real) | HyperFrames |
+| Informativo con motion graphics | `informativo` | HyperFrames |
+| Formas y tipografía animada | `tipografia` (la forma se llena y se vuelve máscara de la toma real) | HyperFrames |
+| B-roll real con voz | `broll` | ffmpeg |
+| Real / UGC | `ugc` | ffmpeg |
+| UGC con IA realista | `ugc_ia` (image-to-video desde la foto real del producto) | Veo 3.1 Fast por API, con tope |
+| ASMR y satisfactorio | `asmr` | ffmpeg |
+| Memes y trends | `meme` | ffmpeg |
+| Respuesta a comentarios | `comentarios` (solo comentarios reales de IG / preguntas de ML) | ffmpeg |
+
+- **Reglas fijas** (`formatos/reglas.py`, se miden en cada render y si falla una dura se usa el motor): cortes cada 1–2 s, subtítulos de 1–2 palabras arriba del 15% inferior, 15–30 s (hasta 60 en Shorts), loop abierto, CTA a Mercado Libre (Marea) o la web, nada de testimonios inventados.
+- **Probar una ficha**: `python formatos/render.py formatos/pruebas/p03-informativo out/x.mp4`.
+- **Rotación**: `config/laboratorio.json` (`en_rotacion`, `parte_laboratorio`) y `activo` por familia en `formatos/familias.json`. El reparto lo hace `state/mix.json` con las dimensiones `familia` y `ficha` (~70% a lo que gana, ~30% a pruebas; el motor conserva al menos `1 - parte_laboratorio`). Cada publicación registra formato, familia, ficha, herramienta, voz y producto (IG, TikTok y Shorts).
+- **Viernes**: el reporte suma el ranking por familia y por ficha; lo que queda 2 semanas seguidas debajo del 70% de la mediana se apaga solo (`state/formatos_estado.json`, encriptado).
+- **Referencias**: subí videos o un `.txt` con links a `referencias/` (ver `referencias/README.md`). El workflow `formatos` mide cada una (cortes, gancho, voz, colores, texto en pantalla), y escribe una ficha `ref-…` + parámetros de plantilla. El video original se borra después de medirlo: el repo es público.
+- **Generadores IA** (`formatos/generadores.py`, `config/generadores.json`): siempre image-to-video desde fotos reales del producto (la pileta nunca se inventa; sin personas generadas), con tope de gasto diario (`tope_diario_usd`, o la variable `IA_TOPE_DIARIO_USD`). Sin clave o sin presupuesto, la plantilla usa la foto real animada y lo dice en pantalla.
+
 ## Banco de tomas reales
 `python engine/clips.py <carpeta>` corta los videos del editor y las filmaciones crudas en tomas de 1,5–6 s (720x1280, sin audio) a `assets/clips/` y las etiqueta por el nombre del archivo (`jirafa`, `ballena`, `parque`, `rip`, `soak`, `combo`, `chicos`, `caja`, `inflado`). Desde ahí las escenas "reales" de cada formato usan esas tomas de fondo en lugar de fotos. Mejor sin subtítulos quemados.
 
@@ -92,6 +115,8 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 | `ML_CLIENT_ID`, `ML_CLIENT_SECRET` | Mercado Libre Developers → tu aplicación |
 | `ML_REFRESH_TOKEN` | El refresh token de la autorización de tu cuenta vendedora (una sola vez: después se renueva solo, encriptado en el repo) |
 | `SHOPIFY_STORE`, `SHOPIFY_TOKEN` | `tutienda.myshopify.com` y un token de Admin API con `read_orders` (app personalizada) |
+| `GEMINI_API_KEY` | Opcional (clips IA): Google AI Studio → Get API key, en un proyecto con facturación. Lo gasta con tope diario |
+| `FAL_KEY` | Opcional: fal.ai → Keys (para Kling / Seedance / Kling Avatar) |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Opcional: para recibir el reporte por Telegram |
 | `REPORT_EMAIL_USER`, `REPORT_EMAIL_PASS`, `REPORT_EMAIL_TO` | Opcional: Gmail + contraseña de aplicación, para recibirlo por mail |
 

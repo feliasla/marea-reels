@@ -76,7 +76,7 @@ jobs:
       - if: steps.hay.outputs.n != '0'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q yt-dlp faster-whisper==1.1.1
+          pip install -q yt-dlp faster-whisper==1.1.1 opencv-python-headless pillow numpy
       - if: steps.hay.outputs.n != '0'
         run: python formatos/referencias.py procesar
       - uses: actions/upload-artifact@v4
@@ -116,6 +116,8 @@ jobs:
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
           ML_REFRESH_TOKEN: ${{ secrets.ML_REFRESH_TOKEN }}
         run: python3 engine/comentarios.py
+      - name: referencias procesadas -> se borra el video original (el repo es público)
+        run: python3 formatos/referencias.py limpiar
       - run: echo "con voz $(ls formatos/pruebas/*/voice.mp3 2>/dev/null | wc -l) de $(ls formatos/pruebas/*/spec.json | wc -l)"
       - name: guardar (con reintentos)
         env:

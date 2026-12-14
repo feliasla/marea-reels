@@ -47,6 +47,9 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # opcional: clips IA (image-to-video desde fotos reales), con tope diario
+          FAL_KEY: ${{ secrets.FAL_KEY }}                 # opcional: Kling / Seedance
+          BPY_PYTHON: python                              # Blender como módulo (familia personajes)
           DO_NOT_TRACK: '1'
           HYPERFRAMES_NO_UPDATE_CHECK: '1'
         run: python engine/publish.py run

@@ -1,0 +1,96 @@
+{
+ "id": "nadie-mi-hijo",
+ "familia": "meme",
+ "nombre": "Memes y trends",
+ "plantilla": "meme",
+ "herramienta": "ffmpeg",
+ "descripcion": "Formato meme: barra blanca con texto negro arriba (\"Nadie: / Mi hijo a las 8 AM:\"), toma real como reacción, zoom de golpe, efectos de meme sintetizados (sin audios con derechos).",
+ "duracion": [
+  15,
+  22
+ ],
+ "gancho": {
+  "dur": 0.8,
+  "visual": "barra blanca \"Nadie:\" sobre negro",
+  "texto": "plantilla de meme conocida",
+  "sonido": "scratch"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 0.8,
+   "que": "\"Nadie:\""
+  },
+  {
+   "id": "setup",
+   "dur": 5,
+   "que": "\"Mi hijo a las 8 AM…\" + toma real"
+  },
+  {
+   "id": "expectativa",
+   "dur": 3,
+   "que": "EXPECTATIVA (toma tranquila)"
+  },
+  {
+   "id": "realidad",
+   "dur": 6,
+   "que": "REALIDAD (toma caótica, zoom de golpe, boom)"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA en formato meme"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "barra de meme + toma",
+   "zoom de golpe 1,6x",
+   "cuadro congelado"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   30,
+   50
+  ],
+  "estructura": "plantilla de meme (Nadie:, Expectativa/Realidad, POV) leída en tono seco",
+  "ejemplo": "Nadie. Absolutamente nadie. Mi hijo a las ocho…",
+  "prohibido": "audios de tendencia con derechos"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "rebote",
+  "efectos": [
+   "scratch",
+   "boom",
+   "pop"
+  ],
+  "voz": "hombre-A (seco)"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "barra de meme con el CTA"
+ },
+ "loop_abierto": "Expectativa → (¿realidad?)",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

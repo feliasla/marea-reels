@@ -1,0 +1,96 @@
+{
+ "id": "cinco-formas",
+ "familia": "tipografia",
+ "nombre": "Formas geométricas y tipografía animada",
+ "plantilla": "tipografia",
+ "herramienta": "hyperframes",
+ "descripcion": "Kinetic type: cada palabra fuerte es una forma (círculo, rectángulo, curva, gotas) que se transforma y se abre como máscara sobre la toma real.",
+ "duracion": [
+  15,
+  25
+ ],
+ "gancho": {
+  "dur": 1.0,
+  "visual": "número enorme que se arma con formas",
+  "texto": "\"5 formas\"",
+  "sonido": "swish"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.0,
+   "que": "número de formas"
+  },
+  {
+   "id": "promesa",
+   "dur": 1.6,
+   "que": "\"la última es la mejor\""
+  },
+  {
+   "id": "formas",
+   "dur": 12,
+   "que": "una forma por frase: aparece, se convierte en máscara, deja ver la toma real"
+  },
+  {
+   "id": "remate",
+   "dur": 3,
+   "que": "la última forma: sonrisa / máscara total"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "forma sola sobre color plano",
+   "forma como máscara de la toma real",
+   "tipografía gigante que cruza la pantalla"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   35,
+   50
+  ],
+  "estructura": "lista de formas \"Un círculo: el aro.\" + remate",
+  "ejemplo": "Cinco formas arman este verano…",
+  "prohibido": "nada inventado"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "pop",
+  "efectos": [
+   "swish",
+   "pop",
+   "whoosh"
+  ],
+  "voz": "hombre-C"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "todas las formas juntas formando el logo de texto"
+ },
+ "loop_abierto": "contador de formas 1–5 y \"la última es la mejor\"",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

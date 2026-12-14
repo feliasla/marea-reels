@@ -1,0 +1,93 @@
+{
+ "id": "solo-agua",
+ "familia": "asmr",
+ "nombre": "ASMR y satisfactorio",
+ "plantilla": "asmr",
+ "herramienta": "ffmpeg",
+ "descripcion": "Primeros planos del agua y del plástico, cámara lenta, sonido de agua al frente, casi sin texto y sin voz hasta el CTA.",
+ "duracion": [
+  15,
+  24
+ ],
+ "gancho": {
+  "dur": 1.0,
+  "visual": "macro de gota/chorro en cámara lenta",
+  "texto": "\"🔊 subí el volumen\"",
+  "sonido": "plip fuerte + chorro"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.0,
+   "que": "macro + texto"
+  },
+  {
+   "id": "texturas",
+   "dur": 12,
+   "que": "detalles en cámara lenta: chorro, gotas, superficie, deslizamiento"
+  },
+  {
+   "id": "climax",
+   "dur": 3,
+   "que": "el splash más satisfactorio (la promesa)"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.6,
+   "que": "CTA susurrado"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "macro (crop 2–3x)",
+   "cámara lenta 0,5x",
+   "plano cenital"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   0,
+   12
+  ],
+  "estructura": "sin voz; solo el CTA al final",
+  "ejemplo": "(solo CTA)",
+  "prohibido": "música fuerte"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior",
+  "nota": "solo en el CTA"
+ },
+ "sonido": {
+  "cama": "pad",
+  "efectos": [
+   "chorro",
+   "plip",
+   "burbuja",
+   "splash"
+  ],
+  "voz": "mujer, solo CTA"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "macro desenfocado + CTA fino"
+ },
+ "loop_abierto": "\"esperá la última gota\" en pantalla",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

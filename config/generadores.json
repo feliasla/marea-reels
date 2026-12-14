@@ -1,0 +1,64 @@
+{
+ "nota": "Generadores por API. Siempre image-to-video desde fotos reales del producto (formatos/generadores.py). tope_diario_usd corta los pedidos del día; se puede pisar con la variable IA_TOPE_DIARIO_USD. Precios de lista dic-2026 (se usan para el tope; la factura real la da cada proveedor).",
+ "activo": true,
+ "tope_diario_usd": 3.0,
+ "reusar_hasta": 4,
+ "realista": {
+  "proveedor": "veo",
+  "modelo": "veo-3.1-fast-generate-preview",
+  "usd_por_s": 0.1,
+  "dur_s": 4,
+  "clave": "GEMINI_API_KEY"
+ },
+ "personajes": {
+  "proveedor": "fal",
+  "modelo": "fal-ai/kling-video/ai-avatar/v2/standard",
+  "usd_por_s": 0.0562,
+  "clave": "FAL_KEY",
+  "activo": false,
+  "nota": "opcional: anima a Gotita desde su render fijo con la voz; apagado, Gotita sale del render 3D propio (gratis)"
+ },
+ "opciones": {
+  "veo-lite": {
+   "proveedor": "veo",
+   "modelo": "veo-3.1-lite-generate-preview",
+   "usd_por_s": 0.05,
+   "dur_s": 4,
+   "clave": "GEMINI_API_KEY"
+  },
+  "veo-fast": {
+   "proveedor": "veo",
+   "modelo": "veo-3.1-fast-generate-preview",
+   "usd_por_s": 0.1,
+   "dur_s": 4,
+   "clave": "GEMINI_API_KEY"
+  },
+  "veo": {
+   "proveedor": "veo",
+   "modelo": "veo-3.1-generate-preview",
+   "usd_por_s": 0.4,
+   "dur_s": 4,
+   "clave": "GEMINI_API_KEY"
+  },
+  "kling": {
+   "proveedor": "fal",
+   "modelo": "fal-ai/kling-video/v3/turbo/standard/image-to-video",
+   "usd_por_s": 0.112,
+   "dur_s": 5,
+   "clave": "FAL_KEY"
+  },
+  "seedance": {
+   "proveedor": "fal",
+   "modelo": "bytedance/seedance-2.0/image-to-video",
+   "usd_por_s": 0.3024,
+   "dur_s": 5,
+   "clave": "FAL_KEY"
+  }
+ },
+ "fondo": {
+  "modelo": "imagen-4.0-fast-generate-001",
+  "usd": 0.02,
+  "nota": "solo el patio vacío; el producto siempre es la foto real pegada encima"
+ },
+ "fondos_ia": 6
+}

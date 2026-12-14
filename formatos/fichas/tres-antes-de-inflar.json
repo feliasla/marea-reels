@@ -1,0 +1,101 @@
+{
+ "id": "tres-antes-de-inflar",
+ "familia": "informativo",
+ "nombre": "Informativo con motion graphics",
+ "plantilla": "informativo",
+ "herramienta": "hyperframes",
+ "descripcion": "Datos útiles y verdaderos en tarjetas animadas (número grande, íconos, barra de progreso) con la toma real que lo muestra.",
+ "duracion": [
+  18,
+  28
+ ],
+ "gancho": {
+  "dur": 1.3,
+  "visual": "número gigante que entra con golpe + título",
+  "texto": "\"3 cosas antes de…\"",
+  "sonido": "boom suave"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.3,
+   "que": "número + título"
+  },
+  {
+   "id": "promesa",
+   "dur": 2.0,
+   "que": "\"la tercera casi nadie la hace\""
+  },
+  {
+   "id": "punto_1",
+   "dur": 5,
+   "que": "tarjeta 1 + toma real"
+  },
+  {
+   "id": "punto_2",
+   "dur": 5,
+   "que": "tarjeta 2 + toma real"
+  },
+  {
+   "id": "punto_3",
+   "dur": 6,
+   "que": "tarjeta 3 resaltada (la promesa)"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "tarjeta con número + toma real en ventana",
+   "toma real a pantalla completa con ícono",
+   "check animado"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   62
+  ],
+  "estructura": "\"N cosas…\" + promesa sobre la última + puntos cortos",
+  "ejemplo": "Tres cosas antes de inflar la pileta. La tercera casi nadie la hace…",
+  "prohibido": "medidas, litros o tiempos que no estén en la publicación de ML"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "pulso",
+  "efectos": [
+   "boom",
+   "swish",
+   "ding"
+  ],
+  "voz": "mujer"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "tarjeta final con checklist completo"
+ },
+ "loop_abierto": "\"la tercera casi nadie la hace\" + contador 1/3, 2/3, 3/3",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

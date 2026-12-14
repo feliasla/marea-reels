@@ -9,6 +9,7 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
 
 ## Reparto de los 30
 - Formatos: **cuántos de cada uno dice `state/mix.json` → `formatos_por_dia`** (parejo hasta que haya datos; después ~70% a los que ganan y ~30% para seguir probando). Son 12: `lista`, `mito`, `vs`, `pov`, `noticia`, `quiz`, `dato`, `chat`, `checklist`, `historia`, `ranking`, `cartel`.
+- **Laboratorio de formatos** (solo si `config/laboratorio.json` → `en_rotacion: true`): `state/mix.json` → `fichas_por_dia` dice cuántos de los 30 se escriben para cada ficha de `formatos/fichas/` (`motor` = los de siempre). Un guion para una ficha lleva `"ficha": "<id>"` y sigue esa ficha: gancho ≤ 1,5 s (`gancho.texto`), beats en orden y con su duración, `guion.palabras` (rango), `guion.estructura` y `guion.prohibido`. Mirá `guion.ejemplo` para el tono, nunca lo copies. Extras por familia: `personajes` → `"capitulo": n` y cerrar con un gancho al capítulo siguiente; `comentarios` → `"comentario": {"texto": …}` copiado **tal cual** de `state/comentarios.json` (si no hay reales, no se escribe esa ficha); `meme` → frases cortas tipo "Nadie: / Absolutamente nadie: / Yo:"; `asmr` → `voice_text` = solo el CTA.
 - Estilo visual y voz NO se escriben: los asigna el sistema rotando parejo (ver README).
 - Rol: ~10 alcance (humor, identificación, nostalgia, compartible) · ~10 confianza (seguridad, cuidado, dudas de compra) · ~10 conversión (qué modelo elegir, regalo, envío Flex, cuotas en la web).
 - Productos: rotar Jirafa, Ballena, Parque acuático (aro de básquet y arco), Rip Curve (tobogán con curva), Soak N Splash (tobogán recto, de panza), combos.
@@ -38,4 +39,5 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
 {"id": "2026-12-08-1", "title": "…", "formato": "quiz", "producto": "jirafa", "gancho": "¿DESDE QUÉ EDAD?",
  "rol": "confianza", "cta": "ml", "hipotesis": "…", "voice_text": "…", "post": ["…"]}
 ```
+Para una ficha del laboratorio, sumar `"ficha": "tres-antes-de-inflar"` (y `"familia"` la completa el sistema). Revisalo con `python formatos/reglas.py guion specs/<fecha>/<id>/spec.json` antes de pushear.
 Después: sumar una línea a `HOOKS.md` con los 30 ganchos del día y commitear/pushear a `main` antes de las 00:30 (a las 00:40 se generan las voces).

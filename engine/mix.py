@@ -32,7 +32,11 @@ def opciones(dim=None):
         import puesta; return list(puesta.RITMOS)
     def her():
         sys.path.insert(0, os.path.join(ROOT, 'herramientas')); from render import activas; return activas()
-    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt, 'herramienta': her}
+    def lab(d):
+        def g():
+            sys.path.insert(0, os.path.join(ROOT, 'formatos')); import rotacion; return rotacion.opciones(d)
+        return g
+    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt, 'herramienta': her, 'familia': lab('familia'), 'ficha': lab('ficha')}
     return f[dim]() if dim else {k: v() for k, v in f.items()}
 
 
@@ -62,13 +66,25 @@ def pesos(dim, ops, posts):
     return {o: round(v, 4) for o, v in out.items()}, 'ganadores: ' + ', '.join(top[:3])
 
 
+def lab_ajuste(dim, w):
+    """familia/ficha: 'motor' (los 5 estilos de siempre) se queda con al menos 1 - parte_laboratorio del día;
+    el resto se reparte entre las fichas con el mismo 70/30. Si el laboratorio gana, la parte sube sola (pesos ya lo dicen)."""
+    if dim not in ('familia', 'ficha') or 'motor' not in w or len(w) < 2: return w
+    parte = float((J(f'{ROOT}/config/laboratorio.json', {}) or {}).get('parte_laboratorio', .3))
+    lab = {k: v for k, v in w.items() if k != 'motor'}; tl = sum(lab.values()) or 1
+    m = max(w['motor'], 1 - parte); out = {k: (1 - m) * v / tl for k, v in lab.items()}; out['motor'] = m
+    return {k: round(v, 4) for k, v in out.items()}
+
+
 def update():
     lim = (dt.date.today() - dt.timedelta(days=2)).isoformat()      # solo posts con 2+ días (las vistas ya se asentaron)
     posts = [p for p in (J(f'{ROOT}/state/posts_last10d.json', []) or []) if not p.get('error') and p.get('date', '9') <= lim]
     ops = opciones(); st = {'actualizado': dt.date.today().isoformat(), 'nota': '~70% a lo que gana, ~30% parejo para seguir probando'}
     for dim, o in ops.items():
-        w, why = pesos(dim, o, posts); st[dim] = {'pesos': w, 'criterio': why}
+        w, why = pesos(dim, o, posts); st[dim] = {'pesos': lab_ajuste(dim, w), 'criterio': why}
     st['formatos_por_dia'] = cuotas(st['formato']['pesos'], 30)
+    # laboratorio: de 30 guiones, cuántos se escriben para cada ficha (el resto, 'motor' = los 5 estilos de siempre)
+    if len(st['ficha']['pesos']) > 1: st['fichas_por_dia'] = cuotas(st['ficha']['pesos'], 30)
     json.dump(st, open(P, 'w'), ensure_ascii=False, indent=1)
     print('mix:', {d: st[d]['criterio'] for d in ops})
     return st
@@ -88,6 +104,7 @@ def asignar(dim, n, seed, evitar=None):
     ops = opciones(dim)
     w = {k: v for k, v in (st.get(dim, {}).get('pesos') or {}).items() if k in ops} or {o: 1 / len(ops) for o in ops}
     for o in ops: w.setdefault(o, EXPLORE / len(ops))
+    w = lab_ajuste(dim, w)
     q = cuotas({k: v / sum(w.values()) for k, v in w.items()}, n)
     bolsa = [k for k, c in q.items() for _ in range(c)]
     rnd = random.Random(seed); rnd.shuffle(bolsa); out = []

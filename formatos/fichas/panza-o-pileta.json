@@ -1,0 +1,100 @@
+{
+ "id": "panza-o-pileta",
+ "familia": "ugc_ia",
+ "nombre": "UGC con IA realista",
+ "plantilla": "ugc_ia",
+ "herramienta": "generador-realista",
+ "descripcion": "Tomas realistas generadas por image-to-video DESDE FOTOS REALES del producto (la IA mueve la cámara, el agua y la luz; el producto queda igual), intercaladas con tomas reales. Rotulado \"imágenes con IA\".",
+ "duracion": [
+  18,
+  28
+ ],
+ "gancho": {
+  "dur": 1.2,
+  "visual": "toma IA de cámara en mano acercándose al producto en un patio",
+  "texto": "pregunta de decisión",
+  "sonido": "whoosh"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.2,
+   "que": "pregunta + toma IA"
+  },
+  {
+   "id": "promesa",
+   "dur": 2,
+   "que": "\"te ayudo en 20 segundos\""
+  },
+  {
+   "id": "opcion_a",
+   "dur": 5,
+   "que": "caso A con toma real"
+  },
+  {
+   "id": "opcion_b",
+   "dur": 5,
+   "que": "caso B con toma real"
+  },
+  {
+   "id": "solucion",
+   "dur": 6,
+   "que": "el producto resuelve las dos: tomas IA desde la foto real"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA + rótulo IA"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "IA: push-in de cámara en mano desde la foto real",
+   "IA: órbita lenta con agua",
+   "toma real con chicos"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   62
+  ],
+  "estructura": "consejo de decisión en segunda persona (no testimonio)",
+  "ejemplo": "¿Tobogán de panza o pileta? Te ayudo en veinte segundos…",
+  "prohibido": "personas de IA que digan que lo compraron o lo usan; chicos generados con IA"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "pop",
+  "efectos": [
+   "whoosh",
+   "pop"
+  ],
+  "voz": "mujer-E"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "CTA + \"Imágenes con IA a partir de fotos reales\""
+ },
+ "loop_abierto": "\"¿y si no te decidís?\" resuelto al final",
+ "requiere": {
+  "voz": true,
+  "ia": "realista (Kling 3.0 / Veo 3.1 / Seedance, image-to-video desde foto real)"
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

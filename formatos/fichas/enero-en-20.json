@@ -1,0 +1,91 @@
+{
+ "id": "enero-en-20",
+ "familia": "broll",
+ "nombre": "B-roll real con voz",
+ "plantilla": "broll",
+ "herramienta": "ffmpeg",
+ "descripcion": "Solo tomas reales cortadas al ritmo de la voz (cada 1–2 s), color cálido, zoom lento, sin gráficos salvo el gancho y el CTA.",
+ "duracion": [
+  18,
+  28
+ ],
+ "gancho": {
+  "dur": 1.2,
+  "visual": "toma real más fuerte (salto, chorro) con título grande",
+  "texto": "\"Enero, en 20 segundos\"",
+  "sonido": "splash"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.2,
+   "que": "la mejor toma + título"
+  },
+  {
+   "id": "descripcion",
+   "dur": 16,
+   "que": "una toma por frase, en orden de la historia (armado → primer salto → fila → atardecer)"
+  },
+  {
+   "id": "pregunta",
+   "dur": 3,
+   "que": "la pregunta final en cámara lenta"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA sobre la última toma desenfocada"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "detalle",
+   "plano general",
+   "cámara lenta 0,6x",
+   "punch-in"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   60
+  ],
+  "estructura": "narración en presente, frases de 3–7 palabras, cada una describe lo que se ve",
+  "ejemplo": "Se abre la canilla. El plástico empieza a brillar…",
+  "prohibido": "describir cosas que no están en las tomas"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "lofi",
+  "efectos": [
+   "splash",
+   "whoosh"
+  ],
+  "voz": "mujer"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "última toma con blur y CTA"
+ },
+ "loop_abierto": "\"lo único que importa\" que se dice recién al final",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

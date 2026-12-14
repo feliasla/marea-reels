@@ -1,0 +1,6 @@
+{
+ "en_rotacion": false,
+ "nota": "Interruptor general del laboratorio de formatos. false = solo publican los 5 estilos del motor. true = las familias con activo:true en formatos/familias.json entran al reparto 70/30 (dimensiones 'familia' y 'ficha' de state/mix.json). Los viernes se apaga solo lo que no rinde 2 semanas seguidas.",
+ "parte_laboratorio": 0.3,
+ "nota_parte": "Parte mínima del día para el laboratorio mientras no haya datos (el motor se queda con el resto)."
+}

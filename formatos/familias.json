@@ -1,0 +1,55 @@
+{
+ "nota": "Catálogo de familias del laboratorio. Cada familia tiene una o más fichas en formatos/fichas/ (las de referencias se suman solas). \"activo\": false saca la familia de la rotación; el reporte de los viernes apaga sola la que no rinde 2 semanas seguidas (state/formatos_estado.json).",
+ "familias": {
+  "personajes": {
+   "nombre": "Personajes en serie",
+   "descripcion": "IA realista o 3D tipo Pixar; el mismo personaje vuelve en cada capítulo",
+   "activo": true
+  },
+  "animacion": {
+   "nombre": "Animación de personas",
+   "descripcion": "personas dibujadas (vector plano / recorte) que actúan la situación",
+   "activo": true
+  },
+  "informativo": {
+   "nombre": "Informativos con motion graphics",
+   "descripcion": "datos verdaderos en tarjetas, números y barras animadas",
+   "activo": true
+  },
+  "tipografia": {
+   "nombre": "Formas geométricas y tipografía animada",
+   "descripcion": "kinetic type y formas que se vuelven máscaras de la toma real",
+   "activo": true
+  },
+  "broll": {
+   "nombre": "B-roll real con voz",
+   "descripcion": "solo tomas reales al ritmo de la voz",
+   "activo": true
+  },
+  "ugc": {
+   "nombre": "Real / UGC",
+   "descripcion": "look casero nativo de la app, con tomas reales",
+   "activo": true
+  },
+  "ugc_ia": {
+   "nombre": "UGC con IA realista",
+   "descripcion": "image-to-video desde fotos reales del producto, rotulado como IA",
+   "activo": true
+  },
+  "asmr": {
+   "nombre": "ASMR y satisfactorio",
+   "descripcion": "macros, cámara lenta y sonido de agua",
+   "activo": true
+  },
+  "meme": {
+   "nombre": "Memes y trends",
+   "descripcion": "plantillas de meme con tomas reales y efectos sintetizados",
+   "activo": true
+  },
+  "comentarios": {
+   "nombre": "Respuesta a comentarios",
+   "descripcion": "comentarios y preguntas reales respondidos con tomas reales",
+   "activo": true
+  }
+ }
+}

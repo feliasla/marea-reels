@@ -1,0 +1,90 @@
+{
+ "id": "mira-la-fila",
+ "familia": "ugc",
+ "nombre": "Real / UGC (estilo nativo)",
+ "plantilla": "ugc",
+ "herramienta": "ffmpeg",
+ "descripcion": "Look de video casero: celular en mano, textos nativos de la app (caja blanca), cortes con salto, sin música de fondo marcada. Con tomas reales; la voz es de Marea, nunca un cliente inventado.",
+ "duracion": [
+  15,
+  25
+ ],
+ "gancho": {
+  "dur": 1.0,
+  "visual": "toma real temblada con texto nativo \"Mirá la fila 👀\"",
+  "texto": "orden corta en segunda persona",
+  "sonido": "ninguno (sonido directo)"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.0,
+   "que": "texto nativo + toma"
+  },
+  {
+   "id": "mira",
+   "dur": 14,
+   "que": "\"Mirá X\" por toma, con zoom digital sobre el detalle"
+  },
+  {
+   "id": "remate",
+   "dur": 3,
+   "que": "el remate (el que decía que hacía frío)"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA en texto nativo"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "cámara en mano",
+   "zoom digital al detalle",
+   "jump cut"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   40,
+   58
+  ],
+  "estructura": "\"Mirá…\" repetido, segunda persona, tono de amigo",
+  "ejemplo": "Mirá la fila. Esto pasa cuando…",
+  "prohibido": "\"lo compré\", \"me llegó\", reseñas o reacciones inventadas"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": null,
+  "efectos": [
+   "click"
+  ],
+  "voz": "hombre-C",
+  "ambiente": "patio sintetizado bajo"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "texto nativo con el CTA"
+ },
+ "loop_abierto": "\"Y ahora mirá al que…\" (el remate del final)",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

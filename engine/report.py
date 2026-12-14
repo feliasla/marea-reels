@@ -61,7 +61,7 @@ def meta_posts(start, end):
         out.append({'service': 'ig', 'src': p['id'], 'date': p['date'], 'kind': p.get('kind'),
                     'views': p.get('views') or 0, 'intent': sum(p.get(k) or 0 for k in ('saved', 'shares', 'comments')),
                     'likes': p.get('likes') or 0, 'shares': p.get('shares') or 0, 'saves': p.get('saved') or 0, 'comments': p.get('comments') or 0,
-                    **{k: p.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'apertura', 'ritmo', 'herramienta', 'retencion', 'follows', 'profile_visits')}})
+                    **{k: p.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'apertura', 'ritmo', 'herramienta', 'familia', 'ficha', 'retencion', 'follows', 'profile_visits')}})
     return out
 
 
@@ -76,7 +76,7 @@ def pruebas_md(posts):
          'Clics: Instagram no da clics por reel; "visitas al perfil" es lo más cercano (el link de la web y Mercado Libre están ahí). '
          'Peso = qué parte de los videos le toca la próxima semana (~70% a lo que gana, ~30% parejo para seguir probando).', '']
     hay = False
-    for dim, nombre in (('herramienta', 'Herramienta de video'), ('estilo', 'Estilo'), ('apertura', 'Apertura (primer segundo)'), ('ritmo', 'Ritmo'), ('voz', 'Voz'), ('formato', 'Formato'), ('producto', 'Producto')):
+    for dim, nombre in (('familia', 'Familia de formato (laboratorio)'), ('ficha', 'Ficha de formato (laboratorio)'), ('herramienta', 'Herramienta de video'), ('estilo', 'Estilo'), ('apertura', 'Apertura (primer segundo)'), ('ritmo', 'Ritmo'), ('voz', 'Voz'), ('formato', 'Formato'), ('producto', 'Producto')):
         G = defaultdict(list)
         for p in ig:
             if p.get(dim): G[p[dim]].append(p)
@@ -94,7 +94,24 @@ def pruebas_md(posts):
         rows.sort(key=lambda r: -r[0])
         L += [f'**{nombre}**', '', table([nombre, 'Posts', 'Vistas (mediana)', 'Retención', 'Seguidores', 'Visitas al perfil', 'Int./1000', 'Peso próx.'], [r[1] for r in rows]), '']
     if not hay: L += ['Todavía no hay publicaciones con etiquetas medidas (empiezan a contarse desde que arrancan los estilos).', '']
+    L += laboratorio_md()
     return L
+
+
+def laboratorio_md():
+    """Viernes: apagados automáticos del laboratorio (2 semanas seguidas debajo del 70% de la mediana)."""
+    try:
+        sys.path.insert(0, f'{ROOT}/formatos'); import rotacion
+        R = rotacion.semana(J(f'{ROOT}/state/posts_last10d.json', []) or [])
+    except Exception as e:
+        return ['_Laboratorio: no se pudo calcular el ranking (' + str(e)[:120] + ')._', '']
+    L = ['### Laboratorio de formatos', '', 'Interruptor general: ' + ('**prendido**' if rotacion.en_rotacion() else '**apagado** (solo publican los 5 estilos del motor; se prende en config/laboratorio.json)') + '.', '']
+    for dim in ('familia', 'ficha'):
+        off = [f"{x['id']}" for x in R.get(dim, []) if x['apagada_hoy']]
+        warn = [f"{x['id']} ({x['semanas_sin_rendir']} sem.)" for x in R.get(dim, []) if x['semanas_sin_rendir'] == 1]
+        if off: L.append(f'- Se apaga ({dim}): ' + ', '.join(off) + ' — 2 semanas seguidas debajo del 70% de la mediana.')
+        if warn: L.append(f'- En capilla ({dim}): ' + ', '.join(warn) + ' — si la semana que viene tampoco rinde, se apaga.')
+    return L + ['']
 
 
 def buffer_posts(start, end, notes):

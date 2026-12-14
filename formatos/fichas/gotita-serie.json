@@ -1,0 +1,101 @@
+{
+ "id": "gotita-serie",
+ "familia": "personajes",
+ "nombre": "Gotita (serie 3D)",
+ "plantilla": "personajes",
+ "herramienta": "blender-personaje",
+ "descripcion": "Personaje 3D tipo Pixar que vuelve en cada capítulo (Gotita, una gota de agua). Habla a cámara con la voz del guion; el producto y los chicos siempre en tomas reales detrás o en una pantalla.",
+ "duracion": [
+  20,
+  30
+ ],
+ "gancho": {
+  "dur": 1.2,
+  "visual": "Gotita cae del cielo y frena en primer plano, rebote squash & stretch",
+  "texto": "frase absurda de Gotita (≤5 palabras)",
+  "sonido": "whoosh + pop"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.2,
+   "que": "Gotita entra cayendo"
+  },
+  {
+   "id": "problema",
+   "dur": 6,
+   "que": "Gotita cuenta su problema del día (calor, dónde caer)"
+  },
+  {
+   "id": "busqueda",
+   "dur": 7,
+   "que": "opciones absurdas descartadas, cada una en un plano real distinto"
+  },
+  {
+   "id": "hallazgo",
+   "dur": 6,
+   "que": "encuentra el producto: tomas reales a pantalla completa, Gotita reacciona en un costado"
+  },
+  {
+   "id": "gancho_siguiente",
+   "dur": 2.5,
+   "que": "promete el capítulo siguiente"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA con Gotita saludando"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "Gotita primer plano sobre toma real desenfocada",
+   "toma real a pantalla completa con Gotita chica en un costado",
+   "Gotita de cuerpo entero saltando"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   62
+  ],
+  "estructura": "primera persona de Gotita (es un personaje, no un cliente): problema → búsqueda → hallazgo → \"en el capítulo dos…\"",
+  "ejemplo": "Me caí del cielo. Literal. Soy Gotita, y hace treinta y cinco grados…",
+  "prohibido": "que Gotita opine como compradora o cuente que la compró"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "pop",
+  "efectos": [
+   "whoosh",
+   "pop",
+   "plip"
+  ],
+  "voz": "mujer-E (la voz fija de Gotita)"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "panel azul con el nombre del producto y Gotita saludando"
+ },
+ "loop_abierto": "\"Lo que pasó después te lo cuento en el capítulo dos\" + número de capítulo en pantalla",
+ "requiere": {
+  "voz": true,
+  "ia": "personaje (opcional: Kling Avatar anima a Gotita con la voz)"
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1
+}

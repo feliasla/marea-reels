@@ -21,8 +21,9 @@ def main():
                 sp = J(f'{ROOT}/library/{it["id"]}/spec.json', {}); w = J(f'{ROOT}/library/{it["id"]}/words.json', [])
                 dur = (w[-1][2] if w else 25) / float((it.get('variant') or {}).get('speed', 1)) + 1.5
                 if isinstance(m.get('ig_reels_avg_watch_time'), (int, float)): m['retencion'] = round(min(1.0, m['ig_reels_avg_watch_time'] / 1000 / dur), 3)
-                tags = {k: sp.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'rol', 'apertura', 'ritmo', 'herramienta')}
+                tags = {k: sp.get(k) for k in ('estilo', 'voz', 'formato', 'producto', 'rol', 'apertura', 'ritmo', 'herramienta', 'familia', 'ficha')}
                 tags['herramienta'] = it.get('herramienta') or sp.get('herramienta') or 'motor'   # la que de verdad renderizó
+                tags['ficha'] = it.get('ficha') or 'motor'; tags['familia'] = it.get('familia') or 'motor'   # laboratorio de formatos
                 if tags['herramienta'] != 'motor': tags.update(estilo=None, apertura=None, ritmo=None)   # esas dimensiones son del motor
                 posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **tags, **m})
                 if isinstance(m.get('views'), (int, float)): per.setdefault(it['id'], []).append(m['views'])
