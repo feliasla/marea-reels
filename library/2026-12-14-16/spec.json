@@ -1,0 +1,127 @@
+{
+ "id": "2026-12-14-16",
+ "title": "¿Recién se anima o ya pide más?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿SE ANIMA O PIDE MÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Ballena vs Rip Curve según el momento del chico con el agua.",
+ "voice_text": "¿Tu hijo recién se anima al agua o ya pide más? Si recién empieza, la Ballena: agua tranquila para sentarse, chapotear y tomar confianza. Si ya pide más, la Rip Curve: un tobogán que dobla antes de llegar al agua. Las dos, desde los dos años y con un adulto al lado. Elegí la de su momento y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿El tuyo en qué momento está? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#chicos #tobogan #pileta #verano #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SE ANIMA O PIDE MÁS?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Ballena",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si recién empieza, la ballena…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 2.77
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI YA PIDE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MÁS, LA RIP",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CURVE…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.26
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.83",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Las dos, desde los dos años…",
+     "y": 1300,
+     "size": 54,
+     "icon": "⏳"
+    }
+   ],
+   "at": 13.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.53",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.62
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-14-25",
+ "title": "Lo que termina en la pileta",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "TOP 3: LO QUE CAE",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Ranking de identificación con remate que recuerda alejar el celular.",
+ "voice_text": "Ranking de cosas que terminan en la pileta sin permiso. En el tercer puesto: las hojas del árbol del vecino. En el segundo: el perro, que entra corriendo y sale sacudiéndose al lado tuyo. Y en el primer puesto: el celular de quien juraba que solo iba a sacar una foto. ¿Qué cayó en la tuya? Contalo acá. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué cayó en tu pileta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#humor #ranking #pileta #verano #perros"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "TOP 3: LO QUE",
+     "y": 236,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CAE",
+     "y": 364,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.28",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el tercer puesto: las hojas…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.93
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN EL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEGUNDO: EL",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PERRO, QUE",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 6.12
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.23",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el primer puesto:",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.29
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL CELULAR DE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUIEN JURABA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE SOLO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 12.6
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.66",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué cayó en la tuya?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 16.54
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTALO ACÁ.",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 17.77
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.71
+  }
+ ]
+}
