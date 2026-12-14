@@ -1,0 +1,48 @@
+name: rescate
+# Recupera el día si fallaron las voces: genera las voces de hoy y suma esos guiones a la cola (plan --add).
+# Se dispara solo al pushear un cambio en rescate/pedido.txt, o a mano: Actions → rescate → Run workflow.
+on:
+  push:
+    branches: [main]
+    paths: ['rescate/pedido.txt']
+  workflow_dispatch:
+permissions: {contents: read, actions: write}
+concurrency: {group: rescate, cancel-in-progress: false}
+jobs:
+  rescate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: voces de hoy
+        run: |
+          D=$(TZ=America/Argentina/Buenos_Aires date +%F)
+          T0=$(date -u +%FT%TZ)
+          gh workflow run voces.yml --ref main -f date=$D
+          for i in $(seq 1 170); do
+            sleep 60
+            R=$(gh run list --workflow voces.yml --limit 5 --json databaseId,createdAt,status,conclusion \
+                --jq "[.[] | select(.createdAt >= \"$T0\")][0]")
+            [ -z "$R" ] && continue
+            echo "$R"
+            [ "$(echo "$R" | jq -r .status)" = completed ] || continue
+            [ "$(echo "$R" | jq -r .conclusion)" = success ] && break
+            echo "voces falló"; exit 1
+          done
+      - name: sumar a la cola de hoy
+        # el grupo marea-state deja un solo run en espera: se dispara cuando la fila está libre y se verifica
+        run: |
+          for intento in 1 2 3 4 5; do
+            until [ -z "$(gh run list --limit 20 --json workflowName,status --jq '.[] | select(.status != "completed") | select(.workflowName | test("^(metricas|plan-diario|publicar-reel|buffer-tiktok-shorts|reporte-viernes)$")) | .workflowName')" ]; do sleep 15; done
+            T0=$(date -u +%FT%TZ)
+            gh workflow run plan.yml --ref main -f add=1
+            for i in $(seq 1 40); do
+              sleep 30
+              C=$(gh run list --workflow plan.yml --limit 3 --json createdAt,status,conclusion --jq "[.[] | select(.createdAt >= \"$T0\")][0] | select(.status == \"completed\") | .conclusion")
+              [ -n "$C" ] && break
+            done
+            echo "plan: $C"; [ "$C" = success ] && exit 0
+          done
+          exit 1

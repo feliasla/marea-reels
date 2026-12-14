@@ -16,7 +16,7 @@ DRY = os.environ.get('RELOJ_DRY') == '1'
 def agenda(day):
     """[(workflow, hora ART, ventana en min)] del día. Si se pasó la hora (reloj caído o cambio de turno), se dispara
     igual mientras siga dentro de la ventana. Si ese workflow ya corrió desde 5 min antes de la hora, no se repite."""
-    a = [('voces.yml', '00:40', 4 * 60),                                  # voces de los 30 guiones del día (Chatterbox, en paralelo)
+    a = [('voces.yml', '00:40', 16 * 60),                                 # voces de los 30 guiones del día (Chatterbox); si fallan, reintenta hasta las 16:40
          ('metrics.yml', '04:00', 50), ('plan.yml', '05:10', 17 * 60)]     # sin plan no sale nada en el día: se recupera hasta las 22
     a += [('buffer.yml', h, 120) for h in ('06:10', '09:40', '13:10', '16:40', '19:40')]
     a += [('publish.yml', f'{h:02d}:{m:02d}', 15) for h in range(7, 24) for m in (1, 21, 41)]
@@ -55,17 +55,36 @@ def fila_ocupada():
     return next((r['workflowName'] for r in runs if r['workflowName'] in FILA and r['status'] != 'completed'), None)
 
 
-def disparar(wf, motivo):
-    if DRY: print('[dry]', wf, motivo, flush=True); return
-    gh('workflow', 'run', wf, '--ref', os.environ.get('RELOJ_REF', 'main'))
+def disparar(wf, motivo, *extra):
+    if DRY: print('[dry]', wf, motivo, *extra, flush=True); return
+    gh('workflow', 'run', wf, '--ref', os.environ.get('RELOJ_REF', 'main'), *extra)
     print(dt.datetime.now(ART).strftime('%H:%M:%S'), 'disparado', wf, motivo, flush=True)
+
+
+def voces_tardias(now):
+    """Si las voces de hoy terminaron bien DESPUÉS del plan (fallaron y se reintentaron), suma esos guiones a la
+    cola con plan --add. Devuelve la hora de esas voces si disparó, para no repetir."""
+    runs = lambda wf: json.loads(gh('run', 'list', '--workflow', wf, '--limit', '5', '--json', 'createdAt,updatedAt,status,conclusion') or '[]')
+    t = lambda x: dt.datetime.fromisoformat(x.replace('Z', '+00:00')).astimezone(ART)
+    hoy = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    ok = [r for r in runs('voces.yml') if r['conclusion'] == 'success' and t(r['createdAt']) >= hoy]
+    plan = [r for r in runs('plan.yml') if t(r['createdAt']) >= hoy]
+    if not ok or not plan: return None
+    fin_voces = t(ok[0]['updatedAt'])
+    if fin_voces <= t(plan[0]['createdAt']): return None            # el último plan ya vio estas voces
+    if fila_ocupada(): return None
+    disparar('plan.yml', '(voces tardías: suma los guiones a la cola)', '-f', 'add=1')
+    return fin_voces
 
 
 def main():
     fin = time.time() + 60 * int(os.environ.get('RELOJ_MINUTOS', 350))
-    hechos = set(); esperando = None
+    hechos = set(); esperando = None; vuelta = 0
     while time.time() < fin:
-        now = dt.datetime.now(ART)
+        now = dt.datetime.now(ART); vuelta += 1
+        if vuelta % 15 == 0 and 5 <= now.hour < 22:                    # cada ~5 min
+            try: voces_tardias(now)
+            except Exception as e: print(now.strftime('%H:%M:%S'), 'ERROR voces tardías', e, flush=True)
         pendientes = []
         for day in (now.date() - dt.timedelta(days=1), now.date()):
             for wf, hm, win in agenda(day):
