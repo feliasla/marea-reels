@@ -65,7 +65,8 @@ jobs:
             ~/.cache/pip
           key: chatterbox-v1
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          for i in 1 2 3; do command -v ffmpeg >/dev/null && break; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null || sleep 20; done
+          command -v ffmpeg >/dev/null || { echo 'no se pudo instalar ffmpeg'; exit 1; }
           pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q chatterbox-tts num2words "setuptools<81"
       - run: python engine/voices.py gen ${{ needs.prep.outputs.date }} --shard ${{ matrix.shard }} --of ${{ needs.prep.outputs.shards }}
