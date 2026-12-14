@@ -226,5 +226,13 @@ if __name__ == '__main__':
     a = ap.parse_args()
     if a.cmd == 'prep': prep(a.arg, a.shards)
     elif a.cmd == 'gen': gen(a.arg, a.shard, a.of)
+    elif a.cmd == 'dir':          # carpeta con subcarpetas <id>/spec.json (pruebas de formatos): genera las que no tienen voz
+        todo = sorted(os.path.dirname(p) for p in glob.glob(f'{os.path.abspath(a.arg)}/*/spec.json') if not os.path.exists(os.path.join(os.path.dirname(p), 'voice.mp3')))
+        if a.cmd == 'dir' and a.shard < 0: print(json.dumps(list(range(len(todo))))); sys.exit(0)
+        for i, d in enumerate(todo):
+            if i % a.of != a.shard: continue
+            s = J(f'{d}/spec.json', {})
+            if not (s.get('voice_text') or '').strip(): continue
+            generar(d, s.get('voz') if s.get('voz') in CFG else 'mujer', seed=random.Random(d).randrange(10**6))
     elif a.cmd == 'one':
         s = J(f'{a.arg}/spec.json', {}); generar(a.arg, a.voz or s.get('voz') or 'mujer')

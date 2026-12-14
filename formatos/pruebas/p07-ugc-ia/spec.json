@@ -1,0 +1,17 @@
+{
+ "id": "p07-ugc-ia",
+ "familia": "ugc_ia",
+ "ficha": "panza-o-pileta",
+ "producto": "soak",
+ "voz": "mujer-E",
+ "gancho": "¿TOBOGÁN O PILETA?",
+ "title": "¿Tobogán de panza o pileta?",
+ "rol": "conversion",
+ "ia": true,
+ "voice_text": "¿Tobogán de panza o pileta? Te ayudo en veinte segundos. Si tus chicos no se quedan quietos ni un minuto: tobogán. Si son más chiquitos: pileta, siempre con un adulto al lado. ¿Y si no te decidís? El Soak N Splash tiene las dos cosas: tobogán, y una pileta al final para frenar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tobogán o pileta? 🤔 Te ayudo en 20 segundos\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil.\nImágenes con IA a partir de fotos reales del producto.\n#pileta #verano #tobogan #regalo #mercadolibre"
+ ],
+ "cta": "ml",
+ "hipotesis": "Prueba de familia ugc_ia: ¿retiene y genera más que los 5 estilos actuales?"
+}
