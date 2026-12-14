@@ -30,11 +30,19 @@ def gh(*args):
     return r.stdout
 
 
+REINTENTOS = {'voces.yml': 2, 'plan.yml': 2, 'metrics.yml': 1, 'report.yml': 2}   # si falló, se vuelve a disparar (dentro de su ventana)
+
+
 def ultima_corrida(wf):
-    out = gh('run', 'list', '--workflow', wf, '--limit', '1', '--json', 'createdAt,status,event')
+    out = gh('run', 'list', '--workflow', wf, '--limit', '4', '--json', 'createdAt,status,conclusion,event')
     runs = json.loads(out or '[]')
     if not runs: return None
-    return dt.datetime.fromisoformat(runs[0]['createdAt'].replace('Z', '+00:00'))
+    t = lambda r: dt.datetime.fromisoformat(r['createdAt'].replace('Z', '+00:00'))
+    if runs[0].get('status') == 'completed' and runs[0].get('conclusion') == 'failure':
+        hoy = t(runs[0]) - dt.timedelta(hours=12)
+        fallas = sum(1 for r in runs if r.get('conclusion') == 'failure' and t(r) > hoy)
+        if fallas <= REINTENTOS.get(wf, 0): return None        # falló: que el reloj lo vuelva a disparar
+    return t(runs[0])
 
 
 FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes')   # `voces` no: corre aparte y guarda al final   # grupo marea-state

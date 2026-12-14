@@ -53,6 +53,7 @@ jobs:
           sparse-checkout: |
             engine
             voices
+            herramientas
       - uses: actions/download-artifact@v4
         with: {name: guiones, path: 'specs/${{ needs.prep.outputs.date }}/'}
       - uses: actions/setup-python@v5
