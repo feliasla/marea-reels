@@ -1,0 +1,9 @@
+{
+ "id": "chunk8-jurw-5645c8",
+ "tipo": "link",
+ "fuente": "https://www.instagram.com/reel/Chunk8-jurw/",
+ "fecha": "2026-12-14",
+ "estado": "error",
+ "error": "module 'cv2' has no attribute 'CascadeClassifier'",
+ "ayuda": "si es un link de Instagram/TikTok que no baja, subí el video a referencias/"
+}
