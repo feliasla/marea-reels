@@ -1,0 +1,21 @@
+{
+ "id": "p10-comentarios",
+ "familia": "comentarios",
+ "ficha": "responder-comentario",
+ "producto": "ballena",
+ "voz": "mujer",
+ "title": "¿Se infla con cualquier inflador?",
+ "rol": "confianza",
+ "cta": "ml",
+ "gancho": "¿SE INFLA CON CUALQUIER INFLADOR?",
+ "comentario": {
+  "texto": "¿Se infla con cualquier inflador o hay que comprar uno especial?",
+  "fuente": "ejemplo",
+  "real": false
+ },
+ "voice_text": "Nos preguntaron esto. ¿Se infla con cualquier inflador? La respuesta corta: sí. Las válvulas son comunes, así que sirve el inflador que ya tenés en casa. ¿Y la respuesta que nadie te dice? Inflala a la sombra y con paciencia: el primer chapuzón llega igual. ¿Otra pregunta? Dejala en los comentarios. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Se infla con cualquier inflador? 👇 Dejá tu pregunta\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil.\n#pileta #verano #preguntas #ballena #mercadolibre"
+ ],
+ "hipotesis": "Prueba de familia comentarios (con comentario de EJEMPLO: no se publica)."
+}
