@@ -1,9 +1,42 @@
 {
+ "intentos": 1,
  "id": "chunk8-jurw-5645c8",
  "tipo": "link",
  "fuente": "https://www.instagram.com/reel/Chunk8-jurw/",
  "fecha": "2026-12-14",
- "estado": "error",
- "error": "module 'cv2' has no attribute 'CascadeClassifier'",
- "ayuda": "si es un link de Instagram/TikTok que no baja, subí el video a referencias/"
+ "estado": "ok",
+ "familia": "asmr",
+ "por": "casi sin voz y planos lentos",
+ "ficha": "ref-chunk8-jurw-5645c8",
+ "medicion": {
+  "duracion": 4.97,
+  "cortes": [],
+  "n_planos": 1,
+  "plano_medio": 4.97,
+  "plano_min": 4.97,
+  "plano_max": 4.97,
+  "cortes_gancho": 0,
+  "gancho_texto": "",
+  "voz_ratio": 0.0,
+  "palabras_s": 0.0,
+  "frases": [],
+  "n_frases": 0,
+  "texto": "",
+  "colores": [
+   "#383B10",
+   "#76633A",
+   "#94805A",
+   "#958263",
+   "#B19C7B"
+  ],
+  "saturacion": 0.487,
+  "luz": 0.418,
+  "movimiento": 0.06,
+  "texto_pantalla": 0.0,
+  "caras": null,
+  "audio": {
+   "hay_audio": false
+  }
+ },
+ "fallas_ficha": []
 }

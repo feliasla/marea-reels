@@ -1,0 +1,18 @@
+{
+ "id": "ref-chunk8-jurw-5645c8",
+ "familia": "asmr",
+ "plantilla_base": "asmr",
+ "paleta": [
+  "#383B10",
+  "#76633A",
+  "#94805A",
+  "#958263",
+  "#B19C7B"
+ ],
+ "corte_min": 1.7,
+ "corte_max": 2.0,
+ "cama": "pad",
+ "zoom": 0.16,
+ "texto_pantalla": 0.0,
+ "saturacion": 0.487
+}
