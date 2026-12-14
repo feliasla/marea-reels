@@ -1065,5 +1065,37 @@
   "due": "2026-12-18T12:30:00-03:00",
   "asset": "6b1f1f408181bcd74618f488",
   "created": "2026-12-13T19:42-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b1fb2c3cc218f1d97fc386e",
+  "src": "2026-12-12-6",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-15T18:30:00-03:00",
+  "asset": "6b1fb2c2fb82a154bf262438",
+  "created": "2026-12-14T06:11-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b1fb2d8b4e977580568e1d9",
+  "src": "2026-12-12-8",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "jirafa",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-18T17:30:00-03:00",
+  "asset": "6b1fb2d7b79e0b2af38e520d",
+  "created": "2026-12-14T06:11-03:00"
  }
 ]
