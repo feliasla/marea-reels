@@ -225,6 +225,9 @@ def tomas(prod, n, seed):
         if out[i]['file'] == out[i - 1]['file']:
             j = next((k for k in range(i + 1, len(out)) if out[k]['file'] != out[i]['file']), None)
             if j: out[i], out[j] = out[j], out[i]
+    if out and 'nogancho' in out[0]['tags']:                              # el gancho nunca arranca con la caja/puerta
+        j = next((k for k in range(1, len(out)) if 'nogancho' not in out[k]['tags']), None)
+        if j: out[0], out[j] = out[j], out[0]
     return out[:n]
 
 

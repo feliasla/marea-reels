@@ -706,7 +706,8 @@
   "src": "AD3.mp4",
   "tags": [
    "editor",
-   "parque"
+   "parque",
+   "nogancho"
   ],
   "revisada": true,
   "revisada2": true,
@@ -743,11 +744,12 @@
   "src": "AD3.mp4",
   "tags": [
    "editor",
-   "parque"
+   "parque",
+   "sinproducto"
   ],
   "revisada": true,
   "revisada2": true,
-  "foto_ok": true
+  "foto_ok": false
  },
  {
   "file": "ad3-182395-04.mp4",
