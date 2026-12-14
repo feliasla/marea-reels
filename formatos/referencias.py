@@ -53,7 +53,12 @@ def slug(s):
 
 
 def hechas():
-    return {os.path.basename(p)[:-5] for p in glob.glob(f'{PROC}/*.json')}
+    """Procesadas OK, o que fallaron 3 veces (las demás se reintentan en la próxima corrida)."""
+    out = set()
+    for p in glob.glob(f'{PROC}/*.json'):
+        r = J(p, {}) or {}
+        if r.get('estado') == 'ok' or r.get('intentos', 1) >= 3: out.add(os.path.basename(p)[:-5])
+    return out
 
 
 def pendientes():
@@ -125,8 +130,9 @@ def imagen_stats(frames):
 def caras(frames):
     try:
         import cv2
+        det = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
     except Exception: return None
-    det = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'); n = 0; grande = 0
+    n = 0; grande = 0
     for _, p in frames:
         im = cv2.imread(p, cv2.IMREAD_GRAYSCALE); fs = det.detectMultiScale(im, 1.15, 5, minSize=(24, 24))
         if len(fs): n += 1; grande += any(w * h > .04 * im.shape[0] * im.shape[1] for (x, y, w, h) in fs)
@@ -228,7 +234,8 @@ def ficha(e, m, fam, por):
 def procesar():
     os.makedirs(PROC, exist_ok=True); os.makedirs(f'{AQUI}/plantillas_ref', exist_ok=True)
     for e in pendientes():
-        tmp = tempfile.mkdtemp(prefix='ref_'); rec = {'id': e['id'], 'tipo': e['tipo'], 'fuente': e['src'] if e['tipo'] == 'link' else os.path.basename(e['src']),
+        prev = J(f'{PROC}/{e["id"]}.json', {}) or {}
+        tmp = tempfile.mkdtemp(prefix='ref_'); rec = {'intentos': prev.get('intentos', 0) + 1,'id': e['id'], 'tipo': e['tipo'], 'fuente': e['src'] if e['tipo'] == 'link' else os.path.basename(e['src']),
                                                        'fecha': dt.date.today().isoformat()}
         try:
             v = bajar(e['src'], tmp) if e['tipo'] == 'link' else e['src']
@@ -241,7 +248,9 @@ def procesar():
             rec.update(estado='ok', familia=fam, por=por, ficha=f['id'], medicion=m, fallas_ficha=fl)
             print('ok', e['id'], fam, por, fl or '')
         except Exception as ex:
-            rec.update(estado='error', error=str(ex)[:400], ayuda='si es un link de Instagram/TikTok que no baja, subí el video a referencias/')
+            ayuda = ('TikTok no deja bajar desde los servidores de GitHub: guardá el video y subilo a referencias/'
+                     if 'tiktok' in e['src'] else 'si el link no baja, subí el video a referencias/')
+            rec.update(estado='error', error=str(ex)[:400], ayuda=ayuda)
             print('ERROR', e['id'], ex)
         json.dump(rec, open(f'{PROC}/{e["id"]}.json', 'w'), ensure_ascii=False, indent=1)
         shutil.rmtree(tmp, ignore_errors=True)
