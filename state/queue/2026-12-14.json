@@ -107,12 +107,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "animate-recorte",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "variant": {},
    "caption": "¿Papá Noel ya hizo su pedido? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #papanoel #regalo #pileta #humor",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "animate-recorte",
+   "media_id": "17907673167608515",
+   "posted_at": "2026-12-14T12:23-03:00"
   },
   {
    "time": "12:40",
