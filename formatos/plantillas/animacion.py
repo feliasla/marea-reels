@@ -11,9 +11,19 @@ PERS = {   # piel, pelo, remera, short, extra
     'abuela': dict(piel='#F0C6A8', pelo='#D9D9D9', remera='#8E44AD', short='#2C3E50', bigote=False, largo=False, canas=True),
     'abuelo': dict(piel='#EDBE98', pelo='#DADADA', remera='#16A085', short='#2C3E50', bigote=True, largo=False, canas=True),
 }
-POSES = [('rociador', r'rociador|abajo del agua|chorro'), ('mojado', r'moj|no se quiere ir|empapad|feliz'), ('mate', r'reposera|mate'),
+POSES = [('abanico', r'abanic|calor|transpir|derrit'), ('pie', r'un pie|la punta|el dedo|prueba el agua|mete un'),
+         ('rociador', r'rociador|abajo del agua|chorro'), ('mojado', r'moj|no se quiere ir|empapad|feliz|se tira'), ('mate', r'reposera|mate'),
          ('ojotas', r'ojotas|zapatillas|se saca'), ('chicos', r'chicos|nenes|hijos'), ('cruzado', r'no me meto|ni loco|no pienso|dijo')]
-NUM = {'uno': 1, 'dos': 2, 'tres': 3, 'cinco': 5, 'diez': 10, 'quince': 15, 'veinte': 20, 'treinta': 30}
+NUM = {'uno': 1, 'dos': 2, 'tres': 3, 'cuatro': 4, 'cinco': 5, 'seis': 6, 'siete': 7, 'ocho': 8, 'nueve': 9, 'diez': 10, 'once': 11, 'doce': 12,
+       'quince': 15, 'veinte': 20, 'veinticinco': 25, 'treinta': 30, 'treinta y dos': 32, 'treinta y cuatro': 34, 'treinta y cinco': 35,
+       'treinta y seis': 36, 'treinta y ocho': 38, 'cuarenta': 40}
+DIAS = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
+# variantes del formato (la ficha elige; si no, se deduce del guion)
+ESCENAS = {
+    'dia': dict(cielo='linear-gradient(#7CCBFF, #CDEEFF 62%)', astro='#FFD23F', halo='rgba(255,210,63,.25)', nube='#fff', cerco=('#E9D3A6', '#D4B983', '#C9A86B'), pasto=('#5BC46A', '#4AAE59'), luces=False),
+    'atardecer': dict(cielo='linear-gradient(#FF8A5B, #FFC46B 48%, #FFE3A3 70%)', astro='#FFF1C1', halo='rgba(255,241,193,.35)', nube='#FFD9C2', cerco=('#D9A77A', '#BF8B5F', '#A8744A'), pasto=('#4FA85A', '#3F9049'), luces=False),
+    'noche': dict(cielo='linear-gradient(#0E1B4D, #24346E 60%, #3A4C8C)', astro='#F4F1DE', halo='rgba(244,241,222,.18)', nube='#33467F', cerco=('#5B4B6E', '#4A3C5C', '#3B2F4A'), pasto=('#2F6B45', '#285C3B'), luces=True),
+}
 
 
 def personaje(p):
@@ -65,10 +75,14 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     wav, words, D = B.voz(spec_dir, tmp, B.R.DUR_MAX[red])
     F = B.frases(words)
     cta_i = next((i for i, f in enumerate(F) if 'ncontralo' in f[0][0]), len(F)); cta_t = (F[cta_i][0][1] if cta_i < len(F) else D) - .05
-    TOT = D + .5
+    TOT = D + .2
     txt = lambda f: ' '.join(w[0] for w in f)
     full = spec.get('voice_text', '').lower()
-    quien = next((p for p in ('abuela', 'abuelo', 'mamá', 'papá') if p in full), 'papá')
+    V = dict(ficha.get('variante') or {}); V.update(spec.get('variante') or {})
+    quien = V.get('personaje') or next((p for p in ('abuela', 'abuelo', 'mamá', 'papá') if p in full), 'papá')
+    escena = V.get('escena') or ('noche' if re.search(r'de noche|las once|medianoche|luna', full) else 'atardecer' if re.search(r'atardecer|las siete|las ocho de la tarde|se va el sol', full) else 'dia')
+    E = ESCENAS[escena]
+    contador = V.get('contador') or ('termo' if re.search(r'\bgrados\b', full) else 'cal' if re.search(r'^(lunes|martes)|\. (lunes|martes)', full) else 'reloj')
     m = re.search(r'dijo:?\s*([^.!?]+[.!?]?)', spec.get('voice_text', ''), re.I)
     frase_globo = (m.group(1).strip() if m else (spec.get('gancho') or '').strip('"')).strip().rstrip('.')
     cuts = B.plan_cortes(cta_t, rnd, [f[0][1] - .04 for f in F]) + [TOT]
@@ -86,13 +100,13 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     for i, f in enumerate(F[:cta_i]):
         a = 0.0 if i == 0 else f[0][1] - .05
         t = txt(f).lower(); pose = next((p for p, rx in POSES if re.search(rx, t)), pose_prev or 'cruzado')
-        mm = re.match(r'minuto\s+(\w+)', t)
-        if mm:
-            n = NUM.get(mm.group(1), None) or (int(mm.group(1)) if mm.group(1).isdigit() else None)
-            if n is not None:
-                js.append(f'''  tl.set("#rtxt", {{innerText: "MIN {n}"}}, {a + .05:.2f}); tl.fromTo("#reloj", {{rotationX: 90}}, {{rotationX: 0, duration: .3, ease: "back.out(2)"}}, {a:.2f});
-  tl.to("#aguja", {{rotation: {n * 24}, duration: .5, ease: "back.out(2)", svgOrigin: "60 60"}}, {a:.2f});''')
-                fx.append((a, 'tick', .6)); reloj = True
+        lab, ang, nivel = contar(t)
+        if lab:
+            js.append(f'''  tl.set("#rtxt", {{innerText: "{lab}"}}, {a + .05:.2f}); tl.fromTo("#reloj", {{rotationX: 90}}, {{rotationX: 0, duration: .3, ease: "back.out(2)"}}, {a:.2f});''')
+            if contador == 'reloj': js.append(f'  tl.to("#aguja", {{rotation: {ang}, duration: .5, ease: "back.out(2)", svgOrigin: "60 60"}}, {a:.2f});')
+            if contador == 'termo': js.append(f'  tl.to("#merc", {{scaleY: {nivel:.2f}, duration: .5, ease: "back.out(1.6)", svgOrigin: "60 104"}}, {a:.2f});')
+            if contador == 'cal': js.append(f'  tl.fromTo("#hoja", {{rotationX: 0}}, {{rotationX: -90, duration: .25, ease: "power2.in", transformOrigin: "50% 0%"}}, {a:.2f}); tl.set("#hoja", {{rotationX: 0}}, {a + .26:.2f});')
+            fx.append((a, 'tick', .6)); reloj = True
         if i == 1 and not reloj:
             js.append(f'  tl.fromTo("#reloj", {{scale: 0}}, {{scale: 1, duration: .3, ease: "back.out(2)"}}, {a:.2f});')
         if i == 1: js.append(f'  tl.to("#bub", {{scale: 0, duration: .2, ease: "power2.in"}}, {a + .2:.2f});')
@@ -116,12 +130,17 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
   tl.to("#brR", {{rotation: -120, svgOrigin: "296 272", duration: .25, ease: "sine.inOut", yoyo: true, repeat: 5}}, {cta_t + .25:.2f});
   tl.fromTo("#end .ml", {{scale: .4}}, {{scale: 1, duration: .4, ease: "back.out(2.2)"}}, {cta_t + .4:.2f});''')
     css = f'''
-#sky {{ position: absolute; inset: 0; background: linear-gradient(#7CCBFF, #CDEEFF 62%); }}
-#sun {{ position: absolute; left: 70px; top: 90px; width: 180px; height: 180px; border-radius: 50%; background: #FFD23F; box-shadow: 0 0 0 26px rgba(255,210,63,.25); }}
-.cl {{ position: absolute; height: 70px; border-radius: 40px; background: #fff; }}
-#fence {{ position: absolute; left: 0; right: 0; top: 1040px; height: 200px; background: repeating-linear-gradient(90deg, #E9D3A6 0 54px, #D4B983 54px 62px); border-top: 10px solid #C9A86B; }}
-#grass {{ position: absolute; left: 0; right: 0; top: 1230px; bottom: 0; background: #5BC46A; }}
-#grass::after {{ content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26px; background: #4AAE59; }}
+#sky {{ position: absolute; inset: 0; background: {E['cielo']}; }}
+#sun {{ position: absolute; left: 70px; top: 90px; width: 180px; height: 180px; border-radius: 50%; background: {E['astro']}; box-shadow: 0 0 0 26px {E['halo']}; }}
+.cl {{ position: absolute; height: 70px; border-radius: 40px; background: {E['nube']}; }}
+#fence {{ position: absolute; left: 0; right: 0; top: 1040px; height: 200px; background: repeating-linear-gradient(90deg, {E['cerco'][0]} 0 54px, {E['cerco'][1]} 54px 62px); border-top: 10px solid {E['cerco'][2]}; }}
+#grass {{ position: absolute; left: 0; right: 0; top: 1230px; bottom: 0; background: {E['pasto'][0]}; }}
+#grass::after {{ content: ""; position: absolute; left: 0; right: 0; top: 0; height: 26px; background: {E['pasto'][1]}; }}
+#luces {{ position: absolute; left: -20px; right: -20px; top: 990px; height: 90px; }}
+.lz {{ position: absolute; width: 26px; height: 26px; border-radius: 50%; background: #FFE08A; box-shadow: 0 0 22px 8px rgba(255,224,138,.55); }}
+.st {{ position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #fff; }}
+#abanico {{ position: absolute; left: 330px; top: 1260px; width: 0; height: 0; border-left: 70px solid transparent; border-right: 70px solid transparent; border-top: 120px solid #FF5A1F; border-radius: 50%; opacity: 0; }}
+#hoja {{ position: absolute; inset: 0; }}
 #frame {{ position: absolute; left: 270px; top: 150px; width: {FW + 48}px; height: {FH + 140}px; background: #fff; padding: 24px; box-shadow: 0 26px 50px rgba(0,0,0,.25); transform: rotate(3deg); }}
 #frame .ph {{ position: relative; width: {FW}px; height: {FH}px; overflow: hidden; background: #000; }}
 #frame .cap {{ font-family: Hand; font-size: 56px; color: #333; text-align: center; margin-top: 14px; }}
@@ -140,25 +159,64 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
 #end .ml {{ display: inline-block; background: #FFE600; color: #1b1b1b; padding: 10px 28px 16px; border-radius: 18px; margin-top: 18px; }}
 #end .e3 {{ font-family: MareaXB; font-size: 52px; margin-top: 22px; }}
 '''
+    estrellas = ''.join(f'<div class="st" style="left:{rnd.uniform(0, 1080):.0f}px;top:{rnd.uniform(0, 900):.0f}px;opacity:{rnd.uniform(.4, 1):.2f}"></div>' for _ in range(60)) if escena == 'noche' else ''
+    luces = ('<svg id="luces" viewBox="0 0 1120 90" preserveAspectRatio="none"><path d="M0 10 Q 280 90 560 20 T 1120 14" stroke="#222" stroke-width="4" fill="none"/></svg>'
+             + ''.join(f'<div class="lz" style="left:{x}px;top:{1000 + int(40 * abs(((x / 560) % 1) - .5) * -2 + 40)}px"></div>' for x in range(30, 1080, 92))) if E['luces'] else ''
     nubes = ''.join(f'<div class="cl" style="left:{x}px;top:{y}px;width:{w}px"></div>' for x, y, w in ((300, 80, 220), (760, 140, 260), (520, 40, 160)))
     body = f'''
-  <div id="sky"></div><div id="sun"></div>{nubes}<div id="fence"></div><div id="grass"></div>
+  <div id="sky"></div>{estrellas}<div id="sun"></div>{nubes}<div id="fence"></div>{luces}<div id="grass"></div>
   <div id="frame"><div class="ph">{''.join(vids)}</div><div class="cap">{B.esc(B.NOMBRES.get(prod, prod))} · foto real</div></div>
-  <div id="reloj"><svg width="130" height="130" viewBox="0 0 120 120"><circle cx="60" cy="60" r="6" fill="#111"/><path id="aguja" d="M60 60 L60 14" stroke="#E53935" stroke-width="10" stroke-linecap="round"/></svg><div id="rtxt">MIN 0</div></div>
-  <div id="pjw">{personaje(quien)}<div id="gts">{gotas(26, rnd)}</div></div>
+  <div id="reloj">{widget(contador)}<div id="rtxt">{ {'reloj': 'MIN 0', 'termo': '25°', 'cal': 'HOY'}[contador] }</div></div>
+  <div id="pjw">{personaje(quien)}<div id="gts">{gotas(26, rnd)}</div></div><div id="abanico"></div>
   <div id="bub">"{B.esc(frase_globo)}"<div id="tach"></div></div>
   <div id="end"><div class="e1">{B.esc(nombre)}</div><div class="e2">Encontralo en<br><span class="ml">Mercado Libre</span></div><div class="e3">(Marea) o en la web</div></div>'''
     js.insert(1, '  gsap.set("#tach", {scaleX: 0}); gsap.set("#end", {yPercent: -100}); gsap.set("#reloj", {transformPerspective: 600});')
+    if contador == 'reloj': js.insert(1, '  gsap.set("#aguja", {rotation: 0, svgOrigin: "60 60"});')
+    if contador == 'termo': js.insert(1, '  gsap.set("#merc", {scaleY: .15, svgOrigin: "60 104"});')
     mudo = B.hf_render(proj, B.hf_doc(TOT, css, body, '\n'.join(js), '#7CCBFF'))
     B.cerrar(mudo, wav, words, out, tmp, cama='rebote', cama_db=-18, sfx=fx, sub_y=1560, sin_subs_desde=cta_t)
     cortes = sorted(set([0.0] + [a for a, _ in segs] + [cta_t, TOT]))
-    return B.informe(out, ficha, words, cortes, gancho_hasta=min(1.0, F[0][-1][2]), red=red)
+    rep = B.informe(out, ficha, words, cortes, gancho_hasta=min(1.0, F[0][-1][2]), red=red)
+    if isinstance(rep, dict): rep['variante'] = {'personaje': quien, 'escena': escena, 'contador': contador}
+    return rep
+
+
+def numero(w):
+    w = w.strip(' .,:;').lower()
+    return int(w) if w.isdigit() else NUM.get(w)
+
+
+def contar(t):
+    """Frase -> (etiqueta del contador, ángulo de aguja, nivel del termómetro 0–1)."""
+    t = t.strip().lower()
+    m = re.match(r'(minuto|hora)s?\s+([\w ]+?)[:,.]', t + ':')
+    if m:
+        n = numero(m.group(2))
+        if n is not None: return (('MIN ' if m.group(1) == 'minuto' else 'HORA ') + str(n), n * (24 if m.group(1) == 'minuto' else 30), 0)
+    m = re.match(r'([\w ]+?)\s+grados', t)
+    if m:
+        n = numero(m.group(1))
+        if n is not None: return (f'{n}°', 0, max(.15, min(1, (n - 20) / 22)))
+    m = re.match(r'(lunes|martes|miércoles|jueves|viernes|sábado|domingo)', t)
+    if m: return (m.group(1).upper()[:3], 0, 0)
+    return (None, 0, 0)
+
+
+def widget(c):
+    if c == 'termo':
+        return ('<svg width="130" height="150" viewBox="0 0 120 140" style="top:18px"><rect x="48" y="8" width="24" height="96" rx="12" fill="#eee" stroke="#111" stroke-width="5"/>'
+                '<rect id="merc" x="54" y="14" width="12" height="90" rx="6" fill="#E53935"/><circle cx="60" cy="112" r="20" fill="#E53935" stroke="#111" stroke-width="5"/></svg>')
+    if c == 'cal':
+        return ('<svg width="130" height="130" viewBox="0 0 120 120"><rect x="14" y="20" width="92" height="86" rx="12" fill="#fff" stroke="#111" stroke-width="6"/>'
+                '<rect x="14" y="20" width="92" height="26" rx="10" fill="#E53935"/><g id="hoja"><path d="M30 64 H90 M30 82 H74" stroke="#111" stroke-width="7" stroke-linecap="round"/></g>'
+                '<path d="M38 10 V30 M82 10 V30" stroke="#111" stroke-width="7" stroke-linecap="round"/></svg>')
+    return '<svg width="130" height="130" viewBox="0 0 120 120"><circle cx="60" cy="60" r="6" fill="#111"/><path id="aguja" d="M60 60 L60 14" stroke="#E53935" stroke-width="10" stroke-linecap="round"/></svg>'
 
 
 def pose_js(pose, a):
     """Transiciones de pose del personaje (todas en .35 s)."""
     base = (f'  tl.to("#brL", {{rotation: 0, svgOrigin: "104 272", duration: .3}}, {a:.2f}); tl.to("#brR", {{rotation: 0, svgOrigin: "296 272", duration: .3}}, {a:.2f});'
-            f' tl.to("#cuerpo", {{y: 0, rotation: 0, svgOrigin: "200 700", duration: .3}}, {a:.2f}); tl.to("#repo, #mate, #ojota", {{opacity: 0, duration: .15}}, {a:.2f});'
+            f' tl.to("#cuerpo", {{y: 0, rotation: 0, svgOrigin: "200 700", duration: .3}}, {a:.2f}); tl.to("#repo, #mate, #ojota, #abanico", {{opacity: 0, duration: .15}}, {a:.2f}); tl.to("#pierR", {{rotation: 0, svgOrigin: "235 440", duration: .2}}, {a:.2f});'
             f' tl.to("#risa", {{opacity: 0, duration: .1}}, {a:.2f}); tl.to("#serio", {{opacity: 1, duration: .1}}, {a:.2f});'
             f' tl.to("#cejaL", {{rotation: 0, svgOrigin: "166 132", duration: .2}}, {a:.2f}); tl.to("#cejaR", {{rotation: 0, svgOrigin: "234 132", duration: .2}}, {a:.2f});'
             f' tl.to(".gt", {{opacity: 0, duration: .15}}, {a:.2f}); tl.to("#pjw", {{x: 0, scale: 1, duration: .35, ease: "power3.out"}}, {a:.2f});')
@@ -184,6 +242,15 @@ def pose_js(pose, a):
                     f' tl.fromTo(".gt", {{y: 0}}, {{y: 460, duration: .7, ease: "power1.in", stagger: {{each: .05, repeat: 4}}, immediateRender: false}}, {a2:.2f});')
         if jump: s += f'\n  tl.to("#cuerpo", {{y: -60, duration: .25, ease: "power2.out", yoyo: true, repeat: 5}}, {a2:.2f});'
         return s
+    if pose == 'abanico':
+        return base + (f'\n  tl.to("#abanico", {{opacity: 1, duration: .15}}, {a2:.2f}); tl.to("#brR", {{rotation: -70, svgOrigin: "296 272", duration: .3}}, {a2:.2f});'
+                       f' tl.fromTo("#abanico", {{rotation: -20}}, {{rotation: 20, duration: .18, yoyo: true, repeat: 9, ease: "sine.inOut", transformOrigin: "50% 100%", immediateRender: false}}, {a2:.2f});'
+                       f' tl.to("#abanico", {{opacity: 0, duration: .15}}, {a2 + 1.9:.2f});'
+                       f' tl.to("#cejaL", {{rotation: -10, svgOrigin: "166 132", duration: .2}}, {a2:.2f}); tl.to("#cejaR", {{rotation: 10, svgOrigin: "234 132", duration: .2}}, {a2:.2f});')
+    if pose == 'pie':
+        return base + (f'\n  tl.to("#pierR", {{rotation: -38, svgOrigin: "235 440", duration: .35, ease: "back.out(2)"}}, {a2:.2f});'
+                       f' tl.to("#brL", {{rotation: 40, svgOrigin: "104 272", duration: .3}}, {a2:.2f}); tl.to("#brR", {{rotation: -40, svgOrigin: "296 272", duration: .3}}, {a2:.2f});'
+                       f' tl.to("#pierR", {{rotation: 0, svgOrigin: "235 440", duration: .3, ease: "power2.inOut"}}, {a2 + 1.2:.2f});')
     if pose == 'chicos':
         return base + (f'\n  tl.to("#pjw", {{x: -120, scale: .82, duration: .4, ease: "power3.out"}}, {a2:.2f});'
                        f' tl.to("#risa", {{opacity: 1, duration: .1}}, {a2:.2f}); tl.to("#serio", {{opacity: 0, duration: .1}}, {a2:.2f});')

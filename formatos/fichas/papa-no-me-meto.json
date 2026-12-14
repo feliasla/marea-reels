@@ -1,7 +1,7 @@
 {
  "id": "papa-no-me-meto",
  "familia": "animacion",
- "nombre": "Animación de personas (cartoon plano)",
+ "nombre": "Animación · papá \"yo no me meto\" (reloj, de día)",
  "plantilla": "animacion",
  "herramienta": "hyperframes",
  "descripcion": "Personas dibujadas en vector plano (papá, mamá, abuela) actúan la situación del guion con cronómetro; la pileta aparece solo en tomas reales dentro de un marco tipo celular/foto.",
@@ -92,5 +92,11 @@
  ],
  "origen": "catalogo",
  "estado": "prueba",
- "version": 1
+ "version": 1,
+ "variante": {
+  "personaje": "papá",
+  "escena": "dia",
+  "contador": "reloj"
+ },
+ "grupo": "animacion-frase-rota"
 }

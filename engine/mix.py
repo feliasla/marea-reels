@@ -71,7 +71,12 @@ def lab_ajuste(dim, w):
     el resto se reparte entre las fichas con el mismo 70/30. Si el laboratorio gana, la parte sube sola (pesos ya lo dicen)."""
     if dim not in ('familia', 'ficha') or 'motor' not in w or len(w) < 2: return w
     parte = float((J(f'{ROOT}/config/laboratorio.json', {}) or {}).get('parte_laboratorio', .3))
-    lab = {k: v for k, v in w.items() if k != 'motor'}; tl = sum(lab.values()) or 1
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'formatos')); import rotacion
+        lab = {k: v * rotacion.prioridad(dim, k) for k, v in w.items() if k != 'motor'}
+    except Exception:
+        lab = {k: v for k, v in w.items() if k != 'motor'}
+    tl = sum(lab.values()) or 1
     m = max(w['motor'], 1 - parte); out = {k: (1 - m) * v / tl for k, v in lab.items()}; out['motor'] = m
     return {k: round(v, 4) for k, v in out.items()}
 
@@ -84,7 +89,11 @@ def update():
         w, why = pesos(dim, o, posts); st[dim] = {'pesos': lab_ajuste(dim, w), 'criterio': why}
     st['formatos_por_dia'] = cuotas(st['formato']['pesos'], 30)
     # laboratorio: de 30 guiones, cuántos se escriben para cada ficha (el resto, 'motor' = los 5 estilos de siempre)
-    if len(st['ficha']['pesos']) > 1: st['fichas_por_dia'] = cuotas(st['ficha']['pesos'], 30)
+    if len(st['ficha']['pesos']) > 1:
+        q = cuotas(st['ficha']['pesos'], 30)
+        for k in q:                                   # toda ficha prendida sigue en prueba: al menos 1 por día
+            if k != 'motor' and q[k] == 0 and q.get('motor', 0) > 1: q[k] = 1; q['motor'] -= 1
+        st['fichas_por_dia'] = q
     json.dump(st, open(P, 'w'), ensure_ascii=False, indent=1)
     print('mix:', {d: st[d]['criterio'] for d in ops})
     return st

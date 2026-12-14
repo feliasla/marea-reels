@@ -38,7 +38,49 @@ def voz(spec_dir, tmp, max_total=None, cierre=2.2, tempo=None):
         out = f'{tmp}/voz_rap.wav'
         sh('ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', f'atempo={k:.4f}', out)
         words = [[w, round(a / k, 3), round(b / k, 3)] for w, a, b in words]; D = D / k; wav = out
-    return wav, words, D
+    return cta_corto(wav, words, D, tmp)
+
+
+CTA_MAX = 2.55   # voz del CTA; + .3 s de cola = cierre ≤ 3 s (regla)
+
+
+def cta_corto(wav, words, D, tmp, objetivo=CTA_MAX):
+    """Achica el CTA final a ≤ objetivo: primero acorta las pausas entre palabras (a 0,07 s), después acelera
+    lo que falte (hasta 1,22x, sin cambiar el tono). El resto de la voz no se toca."""
+    i = next((k for k, w in enumerate(words) if 'ncontralo' in w[0].lower()), None)
+    if i is None or D - words[i][1] <= objetivo: return wav, words, D
+    t0 = max(0.0, words[i][1] - .03); fin = D + .05
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-ss', f'{t0:.3f}', '-i', wav, '-af', 'silencedetect=noise=-36dB:d=0.09', '-f', 'null', '-'], capture_output=True, text=True)
+    st = [t0 + float(x) for x in re.findall(r'silence_start: ([\d.]+)', r.stderr)]; en = [t0 + float(x) for x in re.findall(r'silence_end: ([\d.]+)', r.stderr)]
+    sil = [(a, b) for a, b in zip(st, en + [fin] * (len(st) - len(en))) if b - a > .09]
+    corr, cur = [], t0                      # tramos con voz; cada silencio queda en 0,06 s
+    for a, b in sil:
+        if a > cur: corr.append((cur, a + .03))
+        cur = max(cur, b - .03)
+    if fin > cur + .02: corr.append((cur, fin))
+    def mapa(t):                            # tiempo original -> tiempo en la voz recortada (antes de acelerar)
+        pos = t0
+        for a, b in corr:
+            if t <= a: return pos
+            if t <= b: return pos + (t - a)
+            pos += b - a
+        return pos
+    out_w = [[w, round(mapa(a), 3), round(mapa(b), 3)] for w, a, b in words[i:]]
+    pos = mapa(fin)
+    largo = pos - t0
+    k = min(1.25, largo / objetivo) if largo > objetivo else 1.0
+    out_w = [[w, round(t0 + (a - t0) / k, 3), round(t0 + (b - t0) / k, 3)] for w, a, b in out_w]
+    n = len(corr)
+    sr = (subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=sample_rate', '-of', 'csv=p=0', wav], capture_output=True, text=True).stdout.strip() or '24000')
+    fc = ['[0:a]aformat=channel_layouts=mono,asplit=' + str(n + 1) + ''.join(f'[s{j}]' for j in range(n + 1)), f'[s{n}]atrim=0:{t0:.3f},asetpts=N/SR/TB[h]']
+    labs = []
+    for j, (a0, b0) in enumerate(corr):
+        fc.append(f'[s{j}]atrim={a0:.3f}:{b0:.3f},asetpts=N/SR/TB,afade=t=in:d=0.01,afade=t=out:st={max(0, b0 - a0 - .01):.3f}:d=0.01[w{j}]'); labs.append(f'[w{j}]')
+    fc.append(''.join(labs) + f'concat=n={len(labs)}:v=0:a=1[t0];[t0]atempo={k:.4f}[t];[h][t]concat=n=2:v=0:a=1[o]')
+    out = f'{tmp}/voz_cta.wav'
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-filter_complex', ';'.join(fc), '-map', '[o]', '-ar', sr, '-ac', '1', out], capture_output=True, text=True)
+    if r.returncode != 0 or not os.path.exists(out): return wav, words, D        # si algo falla, voz original
+    return out, words[:i] + out_w, out_w[-1][2] + .05
 
 
 def frases(words):

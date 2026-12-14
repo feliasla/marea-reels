@@ -39,7 +39,8 @@
   "asmr": {
    "nombre": "ASMR y satisfactorio",
    "descripcion": "macros, cámara lenta y sonido de agua",
-   "activo": true
+   "activo": false,
+   "nota": "apagada: no gustó en la prueba (14/12)"
   },
   "meme": {
    "nombre": "Memes y trends",

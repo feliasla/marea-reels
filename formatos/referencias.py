@@ -234,6 +234,7 @@ def procesar():
             v = bajar(e['src'], tmp) if e['tipo'] == 'link' else e['src']
             m = medir(v, tmp); fam, por = familia(m, e.get('familia'))
             f, pl = ficha(e, m, fam, por)
+            if os.path.basename(e.get('lista') or e['src']).lower().startswith('prueba'): f['estado'] = 'apagada'   # prueba del sistema: no entra a la rotación
             fl = R.verificar_ficha(f)
             json.dump(f, open(f'{AQUI}/fichas/{f["id"]}.json', 'w'), ensure_ascii=False, indent=1)
             json.dump(pl, open(f'{AQUI}/plantillas_ref/{pl["id"]}.json', 'w'), ensure_ascii=False, indent=1)

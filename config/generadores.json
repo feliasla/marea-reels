@@ -1,6 +1,6 @@
 {
  "nota": "Generadores por API. Siempre image-to-video desde fotos reales del producto (formatos/generadores.py). tope_diario_usd corta los pedidos del día; se puede pisar con la variable IA_TOPE_DIARIO_USD. Precios de lista dic-2026 (se usan para el tope; la factura real la da cada proveedor).",
- "activo": true,
+ "activo": false,
  "tope_diario_usd": 3.0,
  "reusar_hasta": 4,
  "realista": {

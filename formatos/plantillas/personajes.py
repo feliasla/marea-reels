@@ -32,7 +32,7 @@ def render(spec_dir, ficha, out, seed=1, red='ig', res=None, samples=None):
     wav, words, D = B.voz(spec_dir, tmp, B.R.DUR_MAX[red])
     F = B.frases(words)
     cta_i = next((i for i, f in enumerate(F) if 'ncontralo' in f[0][0]), len(F)); cta_t = (F[cta_i][0][1] if cta_i < len(F) else D) - .05
-    TOT = D + .5
+    TOT = D + .2
     estados = [{'t': 0, 'modo': 'centro'}]; prev = 'centro'; limpio = []
     for i, f in enumerate(F[:cta_i]):
         if i == 0: continue

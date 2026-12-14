@@ -64,7 +64,7 @@ def verificar_video(D, cortes, words, gancho_hasta, red='ig', ficha=None):
     cortos = [g for g in cuerpo if g < CORTE_MIN - .35]
     if largos: fallas.append(f'{len(largos)} planos de más de 2 s ({max(largos)} s)')
     if cortos: avisos.append(f'{len(cortos)} planos de menos de 1 s')
-    if gaps and gaps[-1] > CIERRE_MAX + .3: avisos.append(f'cierre de {gaps[-1]} s')
+    if gaps and gaps[-1] > CIERRE_MAX + .05: avisos.append(f'cierre de {gaps[-1]} s')
     if gancho_hasta > GANCHO_MAX + .05: fallas.append(f'gancho resuelto a los {gancho_hasta:.2f} s (máx 1,5)')
     return {'duracion': round(D, 2), 'planos': len(gaps), 'plano_medio': round(sum(cuerpo) / max(1, len(cuerpo)), 2),
             'gancho_s': round(gancho_hasta, 2), 'subs_palabras_max': SUB_MAX_PALABRAS, 'fallas': fallas, 'avisos': avisos, 'ok': not fallas}

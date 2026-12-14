@@ -1,6 +1,18 @@
 {
- "en_rotacion": false,
+ "en_rotacion": true,
  "nota": "Interruptor general del laboratorio de formatos. false = solo publican los 5 estilos del motor. true = las familias con activo:true en formatos/familias.json entran al reparto 70/30 (dimensiones 'familia' y 'ficha' de state/mix.json). Los viernes se apaga solo lo que no rinde 2 semanas seguidas.",
- "parte_laboratorio": 0.3,
- "nota_parte": "Parte mínima del día para el laboratorio mientras no haya datos (el motor se queda con el resto)."
+ "parte_laboratorio": 0.4,
+ "nota_parte": "Parte mínima del día para el laboratorio mientras no haya datos (el motor se queda con el resto).",
+ "prioridad": {
+  "animacion": 3,
+  "personajes": 4,
+  "informativo": 4,
+  "tipografia": 1,
+  "broll": 1,
+  "ugc": 1,
+  "meme": 1,
+  "comentarios": 1,
+  "ugc_ia": 0
+ },
+ "nota_prioridad": "Multiplica el peso de cada familia (y de cada una de sus fichas) en el reparto del laboratorio. 0 = fuera de la rotación (ugc_ia hasta que haya GEMINI_API_KEY). El 70/30 por resultados se aplica encima."
 }

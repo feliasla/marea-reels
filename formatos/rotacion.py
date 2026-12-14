@@ -49,7 +49,22 @@ def fichas_activas(familia=None, todas=False):
     fs = [f for f in fichas().values() if f.get('estado') != 'apagada' and f['id'] not in ap]
     if not todas:
         act = set(familias_activas()); fs = [f for f in fs if f['familia'] in act]
+    pr = cfg().get('prioridad') or {}
+    fs = [f for f in fs if pr.get(f['familia'], 1) > 0 and (f['familia'] != 'comentarios' or hay_comentario_real())]
     return [f for f in fs if familia in (None, f['familia'])]
+
+
+def hay_comentario_real():
+    C = J(f'{ROOT}/state/comentarios.json', {}) or {}
+    usados = set(C.get('usados') or [])
+    return any(c.get('id') not in usados for c in C.get('comentarios') or [])
+
+
+def prioridad(dim, k):
+    """Multiplicador del reparto (config/laboratorio.json → prioridad, por familia)."""
+    if k == 'motor': return 1
+    fam = k if dim == 'familia' else (fichas().get(k) or {}).get('familia')
+    return float((cfg().get('prioridad') or {}).get(fam, 1))
 
 
 def opciones(dim):
@@ -107,6 +122,10 @@ def semana(posts, hoy=None):
                           'semanas_sin_rendir': seguidas, 'apagada': k in ap[clave], 'apagada_hoy': apagar})
         out[dim] = filas
     json.dump(st, open(EST, 'w'), ensure_ascii=False, indent=1)
+    # versión pública (sin vistas ni ventas): solo el orden, cuántas publicaciones y la relación con la mediana
+    pub = {'semana_hasta': hoy.isoformat(), 'fuente': 'Instagram, publicaciones con 2+ días', 'publicaciones': len(P),
+           **{dim: [{k: x[k] for k in ('id', 'n', 'vs_mediana', 'semanas_sin_rendir', 'apagada', 'apagada_hoy')} for x in filas] for dim, filas in out.items()}}
+    json.dump(pub, open(f'{ROOT}/state/laboratorio_ranking.json', 'w'), ensure_ascii=False, indent=1)
     return out
 
 

@@ -1,0 +1,102 @@
+{
+ "id": "abuela-en-mis-tiempos",
+ "familia": "animacion",
+ "nombre": "Animación · abuela \"en mis tiempos no hacía falta\" (termómetro, de día)",
+ "plantilla": "animacion",
+ "herramienta": "hyperframes",
+ "descripcion": "Personas dibujadas en vector plano (papá, mamá, abuela) actúan la situación del guion con cronómetro; la pileta aparece solo en tomas reales dentro de un marco tipo celular/foto.",
+ "duracion": [
+  18,
+  28
+ ],
+ "gancho": {
+  "dur": 1.0,
+  "visual": "personaje dibujado con globo de diálogo grande",
+  "texto": "en mis tiempos no hacía falta",
+  "sonido": "pop"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.0,
+   "que": "personaje + globo"
+  },
+  {
+   "id": "reto",
+   "dur": 2.0,
+   "que": "\"mirá cuánto le duró\" + reloj"
+  },
+  {
+   "id": "escalada",
+   "dur": 12,
+   "que": "minuto 1, 5, 10, 15: el personaje cambia de pose, la toma real cambia en el marco"
+  },
+  {
+   "id": "remate",
+   "dur": 4,
+   "que": "los chicos reales en el marco grande, el personaje mojado"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.4,
+   "que": "CTA"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "escena dibujada + marco con toma real",
+   "toma real grande + personaje en esquina",
+   "primer plano del personaje con expresión"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   45,
+   60
+  ],
+  "estructura": "situación en segunda o tercera persona, con escalada por tiempos (\"Minuto uno…\")",
+  "ejemplo": "La abuela dijo: en mis tiempos no hacía falta pileta…",
+  "prohibido": "casos presentados como reales"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "rebote",
+  "efectos": [
+   "pop",
+   "tick",
+   "splash"
+  ],
+  "voz": "mujer-E"
+ },
+ "cierre": {
+  "dur": 2.4,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web",
+  "voz": "Encontralo en Mercado Libre como Marea, o en la web.",
+  "visual": "personaje con el cartel del CTA"
+ },
+ "loop_abierto": "termómetro que sube: ¿hasta cuántos grados aguanta?",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "prueba",
+ "version": 1,
+ "variante": {
+  "personaje": "abuela",
+  "escena": "dia",
+  "contador": "termo"
+ },
+ "grupo": "animacion-frase-rota"
+}

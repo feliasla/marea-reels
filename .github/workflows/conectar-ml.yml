@@ -1,0 +1,27 @@
+name: conectar-mercado-libre
+# Una sola vez (o si ML se desconecta): autorizá la app y pegá el "code" (empieza con TG-, vence en ~10 min).
+# https://auth.mercadolibre.com.ar/authorization?response_type=code&client_id=TU_CLIENT_ID&redirect_uri=https://www.google.com/
+on:
+  workflow_dispatch:
+    inputs:
+      code: {description: 'Código de autorización (lo que viene después de code= en la dirección)', required: true}
+permissions: {contents: write}
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: {group: marea-state, cancel-in-progress: false}
+    steps:
+      - name: ocultar el code en los logs
+        run: echo "::add-mask::${{ inputs.code }}"
+      - uses: actions/checkout@v4
+      - run: python3 engine/vault.py unlock
+        env: {STATE_KEY: '${{ secrets.STATE_KEY }}'}
+      - run: python3 engine/conectar_ml.py
+        env:
+          ML_CODE: ${{ inputs.code }}
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_REDIRECT_URI: ${{ vars.ML_REDIRECT_URI }}
+      - run: python3 engine/guardar.py "ml conectado" state
+        env: {STATE_KEY: '${{ secrets.STATE_KEY }}'}

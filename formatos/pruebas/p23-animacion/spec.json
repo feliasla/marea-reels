@@ -1,0 +1,16 @@
+{
+ "id": "p23-animacion",
+ "familia": "animacion",
+ "ficha": "abuelo-ni-loco",
+ "producto": "parque",
+ "voz": "hombre-C",
+ "gancho": "\"NI LOCO ME PONGO LA MALLA\"",
+ "title": "El abuelo dijo: ni loco me pongo la malla",
+ "rol": "alcance",
+ "voice_text": "El abuelo no se mete. ¿Qué día afloja? Lunes: mira todo desde la reposera, con el mate. Martes: se saca las ojotas, por las dudas. Miércoles: mete un pie. Jueves: ya está abajo del chorro. Viernes: feliz, les gana a los nietos al aro de básquet. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Al abuelo le duró hasta el miércoles 😂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil.\n#pileta #verano #humor #mercadolibre"
+ ],
+ "cta": "ml",
+ "hipotesis": "Variante del formato 2 (abuelo \"ni loco me pongo la malla\" (calendario, de día)): ¿qué personaje/contador/escena retiene más?"
+}

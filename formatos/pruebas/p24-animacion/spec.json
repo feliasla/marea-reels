@@ -1,0 +1,16 @@
+{
+ "id": "p24-animacion",
+ "familia": "animacion",
+ "ficha": "papa-una-mas-noche",
+ "producto": "soak",
+ "voz": "hombre-A",
+ "gancho": "\"UNA MÁS Y NOS VAMOS\"",
+ "title": "Papá dijo: una tirada más y nos vamos a dormir",
+ "rol": "alcance",
+ "voice_text": "Papá dijo: una más. ¿Cuánto duró? Hora uno: se saca las ojotas para ayudar. Hora dos: prueba el agua con un pie. Hora tres: se tira de panza él también. Y ahora el que no se quiere ir es papá. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "\"Una más y nos vamos\"… 3 horas después 🌙\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil.\n#pileta #verano #humor #mercadolibre"
+ ],
+ "cta": "ml",
+ "hipotesis": "Variante del formato 2 (papá \"una tirada más y nos vamos\" (reloj por horas, de noche)): ¿qué personaje/contador/escena retiene más?"
+}

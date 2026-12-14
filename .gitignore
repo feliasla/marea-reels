@@ -5,6 +5,9 @@ state/*.json
 !state/queue/
 !state/ranking.json
 !state/last_posted.json
+!state/mix.json
+!state/comentarios.json
+!state/laboratorio_ranking.json
 _*.json
 # privados en claro (se suben solo encriptados, ver engine/vault.py)
 state/buffer/metrics.json

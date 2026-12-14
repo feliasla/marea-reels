@@ -1,0 +1,138 @@
+{
+ "actualizado": "2026-12-14",
+ "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
+ "estilo": {
+  "pesos": {
+   "clasico": 0.0667,
+   "ia": 0.0667,
+   "ugc": 0.0667,
+   "cartoon": 0.0667,
+   "collage": 0.0667,
+   "premium": 0.0667,
+   "recorte": 0.0667,
+   "circular": 0.0667,
+   "bauhaus": 0.0667,
+   "minimal": 0.0667,
+   "tv": 0.0667,
+   "pantalla": 0.0667,
+   "vhs": 0.0667,
+   "album": 0.0667,
+   "neon": 0.0667
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "voz": {
+  "pesos": {
+   "mujer": 0.25,
+   "hombre-A": 0.25,
+   "mujer-E": 0.25,
+   "hombre-C": 0.25
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "formato": {
+  "pesos": {
+   "lista": 0.0833,
+   "mito": 0.0833,
+   "vs": 0.0833,
+   "pov": 0.0833,
+   "noticia": 0.0833,
+   "quiz": 0.0833,
+   "dato": 0.0833,
+   "chat": 0.0833,
+   "checklist": 0.0833,
+   "historia": 0.0833,
+   "ranking": 0.0833,
+   "cartel": 0.0833
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "apertura": {
+  "pesos": {
+   "slam": 0.1667,
+   "zoomout": 0.1667,
+   "blur": 0.1667,
+   "pausa": 0.1667,
+   "flash": 0.1667,
+   "escrito": 0.1667
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "ritmo": {
+  "pesos": {
+   "rapido": 0.3333,
+   "medio": 0.3333,
+   "lento": 0.3333
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "herramienta": {
+  "pesos": {
+   "motor": 0.1667,
+   "hyperframes": 0.1667,
+   "animate-recorte": 0.1667,
+   "animate-pixel": 0.1667,
+   "ffmpeg": 0.1667,
+   "blender": 0.1667
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "familia": {
+  "pesos": {
+   "personajes": 0.1067,
+   "animacion": 0.08,
+   "informativo": 0.1067,
+   "tipografia": 0.0267,
+   "broll": 0.0267,
+   "ugc": 0.0267,
+   "meme": 0.0267,
+   "motor": 0.6
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "ficha": {
+  "pesos": {
+   "abuela-en-mis-tiempos": 0.0444,
+   "abuelo-ni-loco": 0.0444,
+   "cinco-formas": 0.0148,
+   "enero-en-20": 0.0148,
+   "gotita-serie": 0.0593,
+   "mama-cinco-minutitos": 0.0444,
+   "mira-la-fila": 0.0148,
+   "nadie-mi-hijo": 0.0148,
+   "papa-no-me-meto": 0.0444,
+   "papa-una-mas-noche": 0.0444,
+   "tres-antes-de-inflar": 0.0593,
+   "motor": 0.6
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "formatos_por_dia": {
+  "lista": 3,
+  "mito": 3,
+  "vs": 3,
+  "pov": 3,
+  "noticia": 3,
+  "quiz": 3,
+  "dato": 2,
+  "chat": 2,
+  "checklist": 2,
+  "historia": 2,
+  "ranking": 2,
+  "cartel": 2
+ },
+ "fichas_por_dia": {
+  "abuela-en-mis-tiempos": 1,
+  "abuelo-ni-loco": 1,
+  "cinco-formas": 1,
+  "enero-en-20": 1,
+  "gotita-serie": 2,
+  "mama-cinco-minutitos": 1,
+  "mira-la-fila": 1,
+  "nadie-mi-hijo": 1,
+  "papa-no-me-meto": 1,
+  "papa-una-mas-noche": 1,
+  "tres-antes-de-inflar": 2,
+  "motor": 17
+ }
+}

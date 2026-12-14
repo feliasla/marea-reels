@@ -16,7 +16,7 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     wav, words, D = B.voz(spec_dir, tmp, B.R.DUR_MAX[red])
     F = B.frases(words)
     cta_t = next((f[0][1] for f in F if 'ncontralo' in f[0][0]), D) - .05
-    TOT = D + .45
+    TOT = D + .2
     cuts = B.plan_cortes(cta_t, rnd, [f[0][1] - .04 for f in F], lo=1.0, hi=1.8) + [TOT]
     segs = B.segmentos(cuts)
     base_clips = B.tomas(prod, max(3, len(segs) // 2 + 1), seed)

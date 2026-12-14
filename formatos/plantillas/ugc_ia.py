@@ -24,7 +24,7 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     wav, words, D = B.voz(spec_dir, tmp, B.R.DUR_MAX[red])
     F = B.frases(words)
     cta_i = next((i for i, f in enumerate(F) if 'ncontralo' in f[0][0]), len(F)); cta_t = (F[cta_i][0][1] if cta_i < len(F) else D) - .05
-    TOT = D + .5
+    TOT = D + .2
     cuts = B.plan_cortes(cta_t, rnd, [f[0][1] - .04 for f in F]) + [TOT]
     segs = B.segmentos(cuts)
     # qué segmentos van con IA: el gancho y la "solución" (desde la frase que nombra el producto), alternando con reales
