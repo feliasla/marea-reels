@@ -73,7 +73,8 @@
    "ficha": "motor",
    "variant": {},
    "caption": "¿Quién ganó en tu patio este finde? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#lunes #humor #pileta #verano #deportes",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131613958920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "11:40",
