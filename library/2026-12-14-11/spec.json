@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-14-11",
+ "title": "Celular suspendido",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "CELULAR SUSPENDIDO EN EL PATIO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Noticiero de humor con una regla real: el adulto que mira no usa el celular.",
+ "voice_text": "Último momento desde el patio. Se suspende el celular del adulto de turno mientras haya chicos en el agua. La medida rige todo el verano. Los mensajes del grupo pueden esperar. Las fotos, las saca otro. Y si hay que entrar a la casa, los chicos salen del agua con vos. Fuentes oficiales confirman: los ojos, en la pileta. La Jirafa, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Lo aprobás en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #noticias #pileta #verano #familia"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Celular suspendido",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "CELULAR SUSPENDIDO EN EL",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.19",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE SUSPENDE EL CELULAR DEL ADULTO…"
+    },
+    {
+     "type": "headline",
+     "text": "SE SUSPENDE EL CELUL",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 3.31
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA MEDIDA RIGE TODO EL VERANO."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/1-jirafa-f206c3-00.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 8.46
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.28",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS MENSAJES DEL GRUPO PUEDEN ESPERAR."
+    },
+    {
+     "type": "headline",
+     "text": "LOS MENSAJES DEL GRU",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 11.59
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LAS FOTOS, LAS SACA OTRO."
+    },
+    {
+     "type": "photo",
+     "img": "bal_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right",
+     "crop": [
+      190,
+      128,
+      628,
+      370
+     ]
+    }
+   ],
+   "at": 13.84
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.78",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SI HAY QUE ENTRAR A LA…"
+    },
+    {
+     "type": "headline",
+     "text": "SI HAY QUE ENTRAR…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 15.77
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FUENTES OFICIALES CONFIRMAN: LOS OJOS, EN…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad6-1881b1-03.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 19.04
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.69",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.57
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-14-13",
+ "title": "10 días para Nochebuena",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "10 DÍAS PARA NOCHEBUENA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuenta regresiva con número grande y un modelo puntual.",
+ "voice_text": "10 días para Nochebuena y todavía no sabés qué regalar. Pensá en algo que usen todos los hermanos y que salga al patio cada tarde de calor. La Jirafa, con su tobogán. Se infla con el inflador que tengas. Buscá Marea en Mercado Libre y fijate si te aparece envío Flex. Después, solo queda esconder la caja hasta el 24.",
+ "post": [
+  "¿Ya tenés el regalo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #cuentaregresiva"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "10",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "10 DÍAS PARA",
+     "y": 1051,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NOCHEBUENA",
+     "y": 1188,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.44",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Pensá en algo que usen todos…",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 3.11
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA JIRAFA,",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON SU",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN.",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.08
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.4",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se infla con el inflador que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🎈"
+    }
+   ],
+   "at": 11.69
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.42",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.1
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "24",
+     "size": 330,
+     "y": 700
+    },
+    {
+     "type": "text",
+     "text": "DESPUÉS, SOLO",
+     "y": 1052,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUEDA",
+     "y": 1180,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 18.13
+  }
+ ]
+}

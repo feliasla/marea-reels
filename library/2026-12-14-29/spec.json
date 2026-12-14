@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-14-29",
+ "title": "Antes de irte a trabajar",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "ANTES DE IRTE A TRABAJAR",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist para el adulto que deja a los chicos con otra persona en un día de pileta.",
+ "voice_text": "Te vas a trabajar. Hoy hay pileta. Quién mira, definido. Que sea un adulto. Celular lejos del agua. Protector al lado. Agua fresca para tomar. Gorro para cada uno. Sombra desde temprano. Mediodía, mejor adentro. Al final, pileta vacía. Tu número en la heladera. Ahora sí, andá tranquilo. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué le sumás a la lista? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #trabajo #pileta #verano #mamas"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE IRTE",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "A TRABAJAR",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE IRTE A TRAB",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Hoy hay pileta.",
+     "y": 580,
+     "keep": true,
+     "at": 2.33
+    },
+    {
+     "type": "check",
+     "text": "Quién mira, definido.",
+     "y": 740,
+     "keep": true,
+     "at": 3.2
+    },
+    {
+     "type": "check",
+     "text": "Un adulto.",
+     "y": 900,
+     "keep": true,
+     "at": 4.88
+    },
+    {
+     "type": "check",
+     "text": "Celular lejos del agua",
+     "y": 1060,
+     "keep": true,
+     "at": 6.17
+    },
+    {
+     "type": "check",
+     "text": "Protector al lado.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.82
+    },
+    {
+     "type": "check",
+     "text": "Agua fresca para tomar",
+     "y": 1380,
+     "keep": true,
+     "at": 8.74
+    },
+    {
+     "type": "check",
+     "text": "Gorro para cada uno.",
+     "y": 580,
+     "keep": true,
+     "at": 10.31
+    },
+    {
+     "type": "check",
+     "text": "Sombra desde temprano.",
+     "y": 740,
+     "keep": true,
+     "at": 11.62
+    },
+    {
+     "type": "check",
+     "text": "Mediodía, mejor adentr",
+     "y": 900,
+     "keep": true,
+     "at": 12.85
+    },
+    {
+     "type": "check",
+     "text": "Al final, pileta vacía",
+     "y": 1060,
+     "keep": true,
+     "at": 14.73
+    },
+    {
+     "type": "check",
+     "text": "Tu número en la…",
+     "y": 1220,
+     "keep": true,
+     "at": 16.52
+    },
+    {
+     "type": "check",
+     "text": "Ahora sí, andá tranqui",
+     "y": 1380,
+     "keep": true,
+     "at": 19.51
+    }
+   ],
+   "at": 2.33
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.32
+  }
+ ]
+}

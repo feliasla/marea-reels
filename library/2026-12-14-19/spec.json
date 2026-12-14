@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-14-19",
+ "title": "Lo que aparece el lunes en el patio",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "LO QUE APARECE EL LUNES",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Lista de identificación de lunes (mecanismo del top 'Solo pasa en una pileta de patio').",
+ "voice_text": "Lo que encontrás en el patio el lunes después de un finde de pileta. Uno: una ojota sola, la otra no aparece. Dos: un balde lleno de pasto. Tres: un dinosaurio que se tiró del tobogán y se quedó ahí. Cuatro: la pelota, que volvió del vecino. Cinco: los chicos preguntando si hoy también hay. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué apareció en tu patio? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#lunes #humor #pileta #verano #chicos"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO QUE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "APARECE EL",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LUNES",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.43",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: una ojota sola, la otra…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 4.43
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: UN BALDE",
+     "y": 432,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "LLENO DE",
+     "y": 560,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PASTO.",
+     "y": 688,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.24
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.66",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: un dinosaurio que se tiró…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🛝"
+    }
+   ],
+   "at": 10.79
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: LA",
+     "y": 409,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PELOTA, QUE",
+     "y": 560,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VOLVIÓ DEL",
+     "y": 711,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.62
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: los chicos preguntando si…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🧒"
+    }
+   ],
+   "at": 17.53
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.87",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.56
+  }
+ ]
+}

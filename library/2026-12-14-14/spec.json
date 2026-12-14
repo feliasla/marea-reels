@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-14-14",
+ "title": "2 manos libres",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "2 MANOS LIBRES",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: supervisión explicada como 'manos libres' (sin celular, sin tareas).",
+ "voice_text": "2 manos libres: así se mira una pileta con chicos. Sin celular, sin el mate en la mano, sin ponerte a doblar ropa. Si tenés que ir adentro, los chicos salen con vos. Si llega alguien, que mire otro adulto mientras atendés. Parece mucho, pero es una tarde tranquila. La Ballena, para agua tranquila y chapoteo: buscala como Marea en Mercado Libre.",
+ "post": [
+  "¿Quién tiene las manos libres en tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#cuidado #seguridad #pileta #verano #papas"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "2",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "2 MANOS",
+     "y": 1044,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LIBRES",
+     "y": 1195,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.3",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Sin celular, sin el mate en…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.99
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI TENÉS QUE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "IR ADENTRO,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS CHICOS…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.38
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.37",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si llega alguien, que mire otro…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 12.39
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARECE MUCHO,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "PERO ES UNA",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TARDE",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    }
+   ],
+   "at": 15.6
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.78",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.97
+  }
+ ]
+}

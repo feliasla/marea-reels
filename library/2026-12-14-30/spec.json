@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-14-30",
+ "title": "Regalo del 24, en orden",
+ "formato": "checklist",
+ "producto": "parque",
+ "gancho": "REGALO DEL 24, EN ORDEN",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de compra navideña: modelo, inflador, Flex, cuotas y escondite.",
+ "voice_text": "Regalo del 24, en orden. Modelo elegido. Parque acuático, aro y arco. Buscado en Mercado Libre. Escrito Marea. Envío Flex, chequeado. Cuotas, en la web. Inflador, el que tengas. Lugar plano, pensado. Caja bien escondida. Moño enorme, listo. Tarjeta escrita. Cara de sorpresa, ensayada. Faltan diez días. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuántos tildaste ya? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #pileta #verano #checklist"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGALO DEL",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "24, EN ORDEN",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGALO DEL 24, EN OR",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Modelo elegido.",
+     "y": 580,
+     "keep": true,
+     "at": 2.17
+    },
+    {
+     "type": "check",
+     "text": "Parque acuático, aro y",
+     "y": 740,
+     "keep": true,
+     "at": 3.67
+    }
+   ],
+   "at": 2.17
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "Escrito marea.",
+     "y": 900,
+     "keep": true,
+     "at": 8.05
+    },
+    {
+     "type": "check",
+     "text": "Envío flex, chequeado.",
+     "y": 1060,
+     "keep": true,
+     "at": 9.16
+    }
+   ],
+   "at": 6.52
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "check",
+     "text": "Inflador, el que tenga",
+     "y": 1220,
+     "keep": true,
+     "at": 12.51
+    },
+    {
+     "type": "check",
+     "text": "Lugar plano, pensado.",
+     "y": 1380,
+     "keep": true,
+     "at": 15.2
+    },
+    {
+     "type": "check",
+     "text": "Caja bien escondida.",
+     "y": 580,
+     "keep": true,
+     "at": 16.78
+    },
+    {
+     "type": "check",
+     "text": "Moño enorme, listo.",
+     "y": 740,
+     "keep": true,
+     "at": 18.57
+    },
+    {
+     "type": "check",
+     "text": "Tarjeta escrita.",
+     "y": 900,
+     "keep": true,
+     "at": 20.44
+    },
+    {
+     "type": "check",
+     "text": "Cara de sorpresa, ensa",
+     "y": 1060,
+     "keep": true,
+     "at": 22.24
+    },
+    {
+     "type": "check",
+     "text": "Faltan diez días.",
+     "y": 1220,
+     "keep": true,
+     "at": 24.63
+    }
+   ],
+   "at": 11.0
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.37
+  }
+ ]
+}

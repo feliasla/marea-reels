@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-14-3",
+ "title": "¿Pileta para los dos años?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿PILETA PARA LOS DOS AÑOS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat con la madrina: la duda de edad e inflador resuelta como charla, no como ficha.",
+ "voice_text": "¿Le puedo regalar una pileta a Mía si cumple dos? Sí, se recomiendan desde los dos años, siempre con un adulto al lado. ¿Y cuál le va? Para empezar, la Ballena: agua tranquila para sentarse y chapotear. ¿Necesito un inflador especial? No, tiene válvulas comunes, sirve cualquiera. ¿Y dónde la busco? Marea, en Mercado Libre. La madrina del año, entonces.",
+ "post": [
+  "¿Quién es la madrina o el padrino que siempre acierta? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#madrina #regalo #pileta #verano #chicos"
+ ],
+ "chat_nombres": [
+  "Madrina",
+  "Yo"
+ ],
+ "chat_grupo": "Madrina 💛",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Madrina 💛",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿PILETA PARA",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS DOS AÑOS?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Le puedo regalar una pileta a Mía si cumple dos?",
+     "side": "left",
+     "name": "Madrina",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, se recomiendan desde los dos años, siempre con un adulto al lado.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.95
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cuál le va?",
+     "side": "left",
+     "name": "Madrina",
+     "y": 1150,
+     "at": 7.1
+    },
+    {
+     "type": "bubble",
+     "text": "Para empezar, la Ballena: agua tranquila para sentarse y chapotear.",
+     "side": "right",
+     "name": "",
+     "y": 1340,
+     "at": 8.23
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Necesito un inflador especial?",
+     "side": "left",
+     "name": "Madrina",
+     "y": 600,
+     "at": 12.4
+    },
+    {
+     "type": "bubble",
+     "text": "No, tiene válvulas comunes, sirve cualquiera.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 14.25
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y dónde la busco?",
+     "side": "left",
+     "name": "Madrina",
+     "y": 1100,
+     "at": 20.12
+    }
+   ],
+   "at": 12.4
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.54",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "La madrina del año, entonces.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 23.18
+    }
+   ],
+   "at": 21.45
+  }
+ ]
+}

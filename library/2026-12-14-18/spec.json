@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-14-18",
+ "title": "Para el más chiquito",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿PARA EL MÁS CHIQUITO?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Jirafa vs Ballena con la regla de edad y supervisión.",
+ "voice_text": "Para el más chiquito de la casa, ¿Jirafa o Ballena? La Ballena, si lo suyo es quedarse sentado en el agua y chapotear tranquilo. La Jirafa, si ya quiere subir y bajar por un tobogán. En las dos, la regla es la misma: desde los dos años y con un adulto al lado, mirando. Elegí según cómo juega y buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Cuál elegirías para el más chico? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#chicos #cuidado #pileta #verano #regalo"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PARA EL MÁS CHIQUITO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.33",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La ballena, si lo suyo es…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 3.15
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA JIRAFA, SI",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "YA QUIERE",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SUBIR Y…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.44
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.02",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En las dos,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.85
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA REGLA ES",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA MISMA:",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 16.45
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Desde los dos años y con…",
+     "y": 1300,
+     "size": 54,
+     "icon": "⏳"
+    }
+   ],
+   "at": 18.04
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIRANDO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 20.56
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.46",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.39
+  }
+ ]
+}

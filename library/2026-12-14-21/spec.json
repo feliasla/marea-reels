@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-14-21",
+ "title": "POV: último en la fila",
+ "formato": "pov",
+ "producto": "rip",
+ "gancho": "POV: ÚLTIMO EN LA FILA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "POV de chico con la fila del tobogán y los turnos que ordena el adulto.",
+ "voice_text": "POV: sos el último de la fila del tobogán. Adelante tuyo, tres primos y tu hermana. Cada uno se tira, sale corriendo y se vuelve a poner adelante tuyo. Protestás. Mamá, que mira desde el borde, ordena los turnos. Te toca. Subís, la curva te lleva y entrás al agua gritando. Y volvés a la fila. La Rip Curve, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Tus hijos respetan la fila? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#primos #tobogan #pileta #verano #humor"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: ÚLTIMO",
+     "y": 444,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN LA FILA",
+     "y": 595,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.17",
+   "items": [
+    {
+     "type": "text",
+     "text": "ADELANTE TUYO, TRES",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PRIMOS Y TU HERMANA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.21
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.05",
+   "items": [
+    {
+     "type": "text",
+     "text": "CADA UNO SE TIRA,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SALE CORRIENDO Y SE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VUELVE A…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.1
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "PROTESTÁS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 13.19
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "MAMÁ, QUE MIRA DESDE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL BORDE, ORDENA LOS",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TURNOS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.62
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.82",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE TOCA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 16.48
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "SUBÍS, LA CURVA TE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLEVA Y ENTRÁS AL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA GRITANDO.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.19
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.83",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOLVÉS A LA FILA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 21.75
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.44",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.8
+  }
+ ]
+}
