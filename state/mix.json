@@ -23,29 +23,29 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.25,
-   "hombre-A": 0.25,
-   "mujer-E": 0.25,
-   "hombre-C": 0.25
+   "mujer": 0.2138,
+   "hombre-A": 0.3532,
+   "mujer-E": 0.1504,
+   "hombre-C": 0.2826
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: hombre-A, hombre-C, mujer"
  },
  "formato": {
   "pesos": {
-   "lista": 0.0833,
-   "mito": 0.0833,
-   "vs": 0.0833,
-   "pov": 0.0833,
-   "noticia": 0.0833,
-   "quiz": 0.0833,
-   "dato": 0.0833,
-   "chat": 0.0833,
-   "checklist": 0.0833,
-   "historia": 0.0833,
-   "ranking": 0.0833,
-   "cartel": 0.0833
+   "lista": 0.0522,
+   "mito": 0.0568,
+   "vs": 0.0632,
+   "pov": 0.0287,
+   "noticia": 0.0692,
+   "quiz": 0.2131,
+   "dato": 0.0541,
+   "chat": 0.3371,
+   "checklist": 0.0275,
+   "historia": 0.0371,
+   "ranking": 0.0362,
+   "cartel": 0.025
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: chat, quiz, noticia"
  },
  "apertura": {
   "pesos": {
@@ -108,18 +108,18 @@
   "criterio": "parejo (faltan datos)"
  },
  "formatos_por_dia": {
-  "lista": 3,
-  "mito": 3,
-  "vs": 3,
-  "pov": 3,
-  "noticia": 3,
-  "quiz": 3,
+  "lista": 1,
+  "mito": 2,
+  "vs": 2,
+  "pov": 1,
+  "noticia": 2,
+  "quiz": 6,
   "dato": 2,
-  "chat": 2,
-  "checklist": 2,
-  "historia": 2,
-  "ranking": 2,
-  "cartel": 2
+  "chat": 10,
+  "checklist": 1,
+  "historia": 1,
+  "ranking": 1,
+  "cartel": 1
  },
  "fichas_por_dia": {
   "abuela-en-mis-tiempos": 1,
