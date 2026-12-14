@@ -113,7 +113,9 @@ def generar(d, voz, seed=1):
     spec = json.load(open(f'{d}/spec.json'))
     m = model(); c = CFG[voz]; ref = f'{VDIR}/{c["ref"]}'
     sr = m.sr; parts, words, t = [], [], 0.0
-    for k, fr in enumerate(frases(spec['voice_text'])):
+    sys.path.insert(0, f'{os.path.dirname(os.path.dirname(os.path.abspath(__file__)))}/herramientas')
+    from comun import cta_voz
+    for k, fr in enumerate(frases(cta_voz(spec['voice_text']))):
         x = gen_frase(m, fr, ref, c['exaggeration'], c['cfg_weight'], seed * 101 + k)
         dur = len(x) / sr
         toks = fr.split()

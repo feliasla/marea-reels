@@ -9,12 +9,12 @@ Instagram (directo) + TikTok y YouTube Shorts (por Buffer) + reporte de los vier
 | 00:40 | Voces de los 30 guiones + repeticiones de ganadores (10 máquinas en paralelo, ~30–45 min) | `voces` |
 | 04:00 | Trae las vistas de los últimos 10 días | `metricas` → `state/metrics.json` |
 | 05:10 | Sube/baja el tope de cada red y arma la cola con horarios | `plan-diario` → `state/queue/<fecha>.json`, `state/ramp.json` |
-| 07:00–23:40 | Cada 20 min: arma el video que toca y lo publica | `publicar-reel` |
+| 07:00–23:40 | Cada 20 min: arma el video que toca (con la herramienta que le tocó) y lo publica como reel **solo en la pestaña Reels** (`share_to_feed=false`: no aparece en la grilla del perfil) | `publicar-reel` |
 
 Los videos se reparten parejo entre 07:00 y 23:40, intercalando voz y formato (nunca dos seguidos con la misma voz). Los ganadores repetidos van a los horarios fuertes (12–13 y 19–22).
 
 ## Tope por red (de a escalones)
-`engine/ramp.py`, una vez por día. Arranca en Instagram 30 · TikTok 6 · Shorts 3. Cada 3 días sube un escalón (IG +5 hasta 50 o el cupo de la API, TikTok +2 hasta 16, Shorts +1 hasta 6) **solo si** no hubo errores de límite y las vistas no se desplomaron. Si la red rechaza por límite/spam o la mediana de vistas cae a menos de la mitad, baja un escalón y se queda quieto 7 días. Historial en `state/ramp.json`. Para cambiar los números sin tocar código: variables de Actions `RAMP_IG="30,5,50"` (inicio,escalón,máximo), `RAMP_TIKTOK`, `RAMP_YOUTUBE`.
+`engine/ramp.py`, una vez por día. Arranca en Instagram 30 · TikTok 6 · Shorts 2. Cada 3 días sube un escalón (IG +5 hasta 50 o el cupo de la API, TikTok +2 hasta 16; Shorts queda en 2 porque el plan gratis de Buffer no deja más de 2 por canal cada 24 h: con plan pago, `RAMP_YOUTUBE="5,1,10"`) **solo si** no hubo errores de límite y las vistas no se desplomaron. Si la red rechaza por límite/spam o la mediana de vistas cae a menos de la mitad, baja un escalón y se queda quieto 7 días. Historial en `state/ramp.json`. Para cambiar los números sin tocar código: variables de Actions `RAMP_IG="30,5,50"` (inicio,escalón,máximo), `RAMP_TIKTOK`, `RAMP_YOUTUBE`.
 
 ## Estilos visuales y medición
 Cada video sale con un **estilo** (`engine/estilos.py`): clásico, IA surrealista, real/UGC, animado 3D infantil, collage/glitch, premium de marca, recortes reales, todo circular, bauhaus, minimalista tipográfico, noticiero/TV, captura de pantalla, retro VHS, álbum de fotos y neón. **La pileta es siempre la foto o el video real**; lo hecho con IA (fondos y personajes de `assets/bg/`, workflow `fondos` con Pollinations, gratis) va solo de fondo o personaje. Se prenden con `config/estilos.json` → `"activo": true`.
@@ -22,6 +22,24 @@ Cada video sale con un **estilo** (`engine/estilos.py`): clásico, IA surrealist
 Además del look, cada video cambia **cómo cuenta** (`engine/puesta.py`): 12 composiciones por escena (texto abajo, lateral, gigante detrás del producto, palabra por palabra, flecha y círculo sobre la toma real, pantalla partida, grilla de fotos, zoom, recuadro, sin texto, tarjetas que se deslizan, reseña real de Mercado Libre), al menos 4 distintas por video y nunca dos seguidas; 6 aperturas para el primer segundo (golpe, zoom de lejos, desenfoque, "pará", flash, escrito); 3 ritmos (rápido con saltos de cámara, medio, lento) y movimientos de cámara. Las reseñas salen solo de `state/resenas.json` (reales, workflow `resenas`, necesita los secretos de Mercado Libre).
 
 Cada video queda etiquetado con estilo + apertura + ritmo + voz + formato + producto. `engine/mix.py` (corre con las métricas a las 04:00) reparte el lugar: parejo hasta que cada opción tenga 6 publicaciones con 2+ días; después ~70% a lo que gana (vistas, con retención y seguidores como ajuste) y ~30% parejo para seguir probando. El reporte de los viernes trae el ranking por estilo, voz, formato y producto.
+
+## Herramientas de video (rotación)
+Además del motor de siempre, cada video del día puede salir con otra herramienta (`herramientas/`, todas gratis en Actions y sin cuentas):
+
+| herramienta | qué hace | de dónde |
+|---|---|---|
+| `motor` | el motor de siempre (`engine/render.py`) | este repo |
+| `hyperframes` | manual de pasos: número gigante + instrucción, tomas reales en ventana con barrido, flecha que se dibuja, cierre azul | [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache-2.0), render local con `npx hyperframes render` |
+| `animate-recorte` | recortes de papel: pared de ladrillos, soga con toallas, flores, globos de diálogo; las tomas reales en ventanas recortadas | [Animate](https://github.com/cth9191/animate) (MIT), copiado en `herramientas/animate/skill` |
+| `animate-pixel` | pixel art arcade: HUD, puntaje, cuadro de diálogo que se escribe; si el guion es quiz muestra A/B/C y la correcta +1000 | Animate (MIT), estilo pixel |
+| `ffmpeg` | POV cámara en mano: voz sin silencios (`silence.py`), cortes de ≤1,5 s, temblor, cámara lenta, interfaz REC, color cálido | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) (MIT), commit fijo |
+| `blender` | diorama 3D low-poly: isla de patio, sol que cruza el cielo, reloj, nube con rayo si el guion la nombra, cartel 3D por frase | Blender como módulo (`pip install bpy`, GPL), Cycles en CPU |
+
+Reglas fijas para todas (`herramientas/comun.py`): **la pileta y los chicos son siempre la toma real** (los decorados, el papel, el pixel art y el 3D son fondo/marco; las ventanas se pintan de verde o magenta y ffmpeg pone el clip real detrás, a resolución completa); subtítulos blancos con la palabra que suena en verde sobre caja negra sutil; cierre **"Encontralo en Mercado Libre (Marea) o en la web"** (la voz lo dice igual desde ahora: `voices.py` reemplaza la última frase del guion que nombre Mercado Libre). De los clips del editor se usa solo la zona sin textos quemados (o se desenfoca la franja de subtítulos viejos, justo debajo de los nuevos).
+
+Rotación: `plan.py` asigna `herramienta` a cada guion con `mix.asignar` (parejo hasta tener 6 publicaciones medidas por opción; después ~70% a la que gana y ~30% parejo). Queda en el spec, en la cola del día (`state/queue/<fecha>.json`) y en las métricas, y el reporte de los viernes la rankea como una dimensión más (junto a voz, formato y producto). Si una herramienta falla en el turno, `publish.py` publica con el motor y lo anota en `herramienta_fallo`. Sacar una de la rotación: `config/herramientas.json` → `"activo": false`. Probar una a mano: `bash herramientas/instalar.sh blender && python herramientas/render.py library/<id> out/x.mp4 --herramienta blender`.
+
+Descartadas: **Blender MCP** (necesita Blender abierto con interfaz y un agente que lo maneje: en Actions no hay; se usa Blender headless directo) y **OpenMontage** (AGPL, lo maneja un agente de IA con claves pagas para correr solo, y arma con material de stock: rompe la regla de tomas reales).
 
 ## Banco de tomas reales
 `python engine/clips.py <carpeta>` corta los videos del editor y las filmaciones crudas en tomas de 1,5–6 s (720x1280, sin audio) a `assets/clips/` y las etiqueta por el nombre del archivo (`jirafa`, `ballena`, `parque`, `rip`, `soak`, `combo`, `chicos`, `caja`, `inflado`). Desde ahí las escenas "reales" de cada formato usan esas tomas de fondo en lugar de fotos. Mejor sin subtítulos quemados.
@@ -48,7 +66,7 @@ El cron de GitHub se atrasa o no corre (el 5/12 no corrieron ni el plan ni Buffe
 `buffer-tiktok-shorts` corre a las 06:10, 13:10 y 19:40 (lo dispara el reloj) y completa la cola de cada canal hasta **10 posts programados** (`engine/buffer_feed.py`).
 - Topes por día: los de `state/ramp.json` (suben de a escalones; Buffer además respeta el tope de cada red). Corre 5 veces por día (06:10 · 09:40 · 13:10 · 16:40 · 19:40) para mantener la cola llena.
 - Qué sale: reparte por rol (alcance / confianza / conversión, 30/30/40 en diciembre). Solo videos que nunca salieron en ese canal; se repite únicamente un ganador (buen indicio de vistas), con 4 días de espacio.
-- Texto: el del guion, y siempre **Mercado Libre primero** ("Buscá MAREA en Mercado Libre…"), la web como segunda opción. Shorts lleva título propio.
+- Texto: el del guion, y siempre **Mercado Libre primero** ("Encontralo en Mercado Libre (MAREA) o en la web…"). Shorts lleva título propio.
 - Se marcan como contenido hecho con IA (la voz es sintética). Para no marcarlo: variable `BUFFER_AI_LABEL=0`.
 - Registro de lo programado: `state/buffer/log.json`. Errores: `state/buffer/alerts.json`.
 - Probar sin programar: Actions → buffer-tiktok-shorts → Run workflow → `dry_run = 1`.

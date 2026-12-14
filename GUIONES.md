@@ -17,7 +17,7 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
 
 ## Reglas del guion
 - `voice_text`: 50–70 palabras, voseo argentino, frases cortas. La primera frase es el gancho: tiene que frenar el scroll en 2 segundos (pregunta incómoda, afirmación rara, número, "POV", conflicto). Nada de "Hola" ni presentaciones.
-- Cierre con CTA: "buscá Marea en Mercado Libre" (y a veces "o en la web, link en el perfil"). Variar la forma del cierre.
+- Cierre con CTA fijo: "Encontralo en Mercado Libre como Marea, o en la web." (voices.py lo normaliza solo: reemplaza la última frase que nombre Mercado Libre).
 - Prohibido inventar: medidas, litros, tiempos de inflado, ventas, stock, testimonios o reseñas. Datos de seguridad solo los conocidos y generales. Edad recomendada: desde 2 años, siempre con un adulto. Infla con cualquier inflador (válvulas comunes). Nada de "quedan pocas" (hay stock de sobra).
 - `historia`/`pov`: en segunda persona o como "imaginate"; nunca presentado como caso real de un cliente.
 - Formato y guion tienen que coincidir (ver `engine/compose.py`):
@@ -29,7 +29,7 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
   - `chat`: cada oración es un mensaje, alternando; `"chat_nombres": ["Mamá","Yo"]`, `"chat_grupo": "Familia"`.
   - `checklist`: oraciones cortas de 2–5 palabras, una por renglón.
 - `gancho`: texto de pantalla del principio, ≤6 palabras, en mayúsculas.
-- `post`: 1 línea con gancho o pregunta para comentar + "🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil" + 4–5 hashtags.
+- `post`: 1 línea con gancho o pregunta para comentar + "🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil" + 4–5 hashtags.
 - `hipotesis`: una línea con qué se prueba.
 
 ## Formato del archivo

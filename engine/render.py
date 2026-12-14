@@ -141,8 +141,8 @@ def draw_item(fr, t, it, V):
             paste(fr, pill(it['sub'], 64, WHITE, RED), W / 2, it.get('y', 860) + it.get('size', 400) * .7, scale=lerp(.5, 1, back(prog(t, st + .25, .3))), alpha=q)
     elif ty == 'mlweb':
         pm = prog(t, it['_ml'] - .1, .35); pw = prog(t, it['_web'] - .25, .35); y = it.get('y', 560)
-        if pm > 0: paste(fr, pill('Mercado Libre → buscá MAREA', 52, NAVY, (255, 230, 0), padx=40, pady=26, icon='🔎'), W / 2, y, scale=lerp(.4, 1, back(pm)))
-        if pw > 0: paste(fr, pill('Web → link en el perfil', 52, WHITE, NAVY, padx=40, pady=26, icon='👆'), W / 2, y + 180, scale=lerp(.4, 1, back(pw)))
+        if pm > 0: paste(fr, pill('Encontralo en Mercado Libre (Marea)', 50, NAVY, (255, 230, 0), padx=40, pady=26, icon='🔎'), W / 2, y, scale=lerp(.4, 1, back(pm)))
+        if pw > 0: paste(fr, pill('o en la web → link en el perfil', 50, WHITE, NAVY, padx=40, pady=26, icon='👆'), W / 2, y + 180, scale=lerp(.4, 1, back(pw)))
     elif ty == 'confetti':
         confetti(fr, t, st, it.get('x', W / 2), it.get('y', 700), n=it.get('n', 50))
     elif ty == 'ring':
@@ -309,7 +309,7 @@ def build(spec, words, V):
             if t < D + .05: estilos.captions(fr, t, CH, S, y=sc.get('cap_y', CAPY), bgcol=fr.getpixel((W // 2, 1700))[:3])
         elif t < D + .05: captions(fr, t, CH, y=sc.get('cap_y', CAPY))
         if spec.get('end', True) is not False:
-            end_logo(fr, t, D + .05, sub=(spec.get('end') or {}).get('sub', 'Buscá MAREA en Mercado Libre') if isinstance(spec.get('end'), dict) else 'Buscá MAREA en Mercado Libre')
+            end_logo(fr, t, D + .05, sub=(spec.get('end') or {}).get('sub', 'Encontralo en Mercado Libre (Marea)') if isinstance(spec.get('end'), dict) else 'Encontralo en Mercado Libre (Marea)')
         for s0 in shakes: fr = shake(fr, t, s0, 22, .35)
         if S: fr = estilos.post(fr, t, S, cuts)
         return fr

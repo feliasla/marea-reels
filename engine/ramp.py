@@ -10,7 +10,7 @@ Cambiar los números sin tocar código: variables de Actions RAMP_IG="30,5,50" (
 import os, sys, json, glob, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = f'{ROOT}/state/ramp.json'
-DEF = {'ig': (30, 5, 50), 'tiktok': (6, 2, 16), 'youtube': (3, 1, 6)}
+DEF = {'ig': (30, 5, 50), 'tiktok': (6, 2, 16), 'youtube': (2, 1, 2)}   # youtube: Buffer gratis deja 2 por canal cada 24 h; con plan pago subir con RAMP_YOUTUBE="5,1,10"
 STEP_DAYS = int(os.environ.get('RAMP_STEP_DAYS', 3))
 HOLD_DAYS = int(os.environ.get('RAMP_HOLD_DAYS', 7))
 LIMIT_WORDS = ('limit', 'límite', 'spam', 'too many', 'rate', 'quota', 'blocked', '9007', '2207042', '2207051')

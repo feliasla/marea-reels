@@ -42,6 +42,7 @@ def ingest_new(date):
     est = mix.asignar('estilo', len(files), date) if on else ['clasico'] * len(files)
     aps = mix.asignar('apertura', len(files), date + 'a') if on else [None] * len(files)
     rts = mix.asignar('ritmo', len(files), date + 'r') if on else [None] * len(files)
+    hers = mix.asignar('herramienta', len(files), date + 'h')        # rotación pareja de herramientas (config/herramientas.json)
     for k, f in enumerate(files):
         src = os.path.dirname(f); spec = J(f)
         if not spec: continue
@@ -53,6 +54,7 @@ def ingest_new(date):
         spec['id'] = sid
         if not spec.get('estilo'): spec['estilo'] = est[k]
         if on: spec.setdefault('apertura', aps[k]); spec.setdefault('ritmo', rts[k])
+        spec.setdefault('herramienta', hers[k])
         if spec.get('scenes') and estilos.get(spec['estilo']):     # guion con escenas a mano: igual se le aplica el estilo
             import random as _r
             cl_ = compose.assets_for(spec, _r.Random(sid))[3]
@@ -78,7 +80,7 @@ def item(sid, slot):
     d = f'{ROOT}/library/{sid}'; spec = J(f'{d}/spec.json', {}); sp = speed_for(d)
     return {'time': slot, 'id': sid, 'kind': 'repeat' if spec.get('repite_de') else 'new', 'voz': spec.get('voz'),
             'estilo': spec.get('estilo'), 'formato': spec.get('formato'), 'producto': spec.get('producto'),
-            'apertura': spec.get('apertura'), 'ritmo': spec.get('ritmo'),
+            'apertura': spec.get('apertura'), 'ritmo': spec.get('ritmo'), 'herramienta': spec.get('herramienta') or 'motor',
             'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'}
 
 
@@ -88,7 +90,8 @@ def order(ids):
     left = list(ids); out = []
     while left:
         prev = specs[out[-1]] if out else {}
-        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato') and specs[s].get('estilo') != prev.get('estilo')), None)
+        k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato') and specs[s].get('estilo') != prev.get('estilo') and specs[s].get('herramienta') != prev.get('herramienta')), None)
+        if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('herramienta') != prev.get('herramienta')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz') and specs[s].get('formato') != prev.get('formato')), None)
         if k is None: k = next((i for i, s in enumerate(left) if specs[s].get('voz') != prev.get('voz')), 0)
         out.append(left.pop(k))

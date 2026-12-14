@@ -10,3 +10,4 @@ _*.json
 state/buffer/metrics.json
 reports/*.md
 .vault_base.json
+node_modules/

@@ -120,10 +120,10 @@ def end_logo(fr, t, st, sub='Envío gratis a todo el país'):
         if lw > 5: d.line(pts, fill=NAVY, width=14, joint='curve')
         ps = prog(t, st + .6, .3)
         if ps > 0:
-            paste(fr, pill(sub, 46, YEL, NAVY, icon='🚚'), W / 2, 1150, scale=lerp(.6, 1, back(ps)))
+            paste(fr, pill(sub, 46, YEL, NAVY, icon='🛒' if 'Mercado' in sub else '🚚'), W / 2, 1150, scale=lerp(.6, 1, back(ps)))
         pl = prog(t, st + .8, .3)
         if pl > 0:
-            paste(fr, text_img('Link en el perfil', 44, 'Bold', NAVY), W / 2, 1270, alpha=eo(pl))
+            paste(fr, text_img('o en la web · link en el perfil', 44, 'Bold', NAVY), W / 2, 1270, alpha=eo(pl))
 
 def punch(fr, t, beats):
     """camera punch: zoom 1.04 on given beat times decaying"""

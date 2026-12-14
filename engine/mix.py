@@ -7,7 +7,7 @@ y solo cuenta una opción con al menos MIN_N publicaciones medidas: hasta entonc
 state/mix.json (público, sin números de vistas): pesos por dimensión + cuántos guiones de cada formato escribir por día.
 Lo usan: voices.py (voz), plan.py/compose (estilo) y el guionista (formatos).
 """
-import os, json, random, datetime as dt
+import os, sys, json, random, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = f'{ROOT}/state/mix.json'
 EXPLORE = float(os.environ.get('MIX_EXPLORE', .3))
@@ -30,7 +30,9 @@ def opciones(dim=None):
         import puesta; return list(puesta.APERTURAS)
     def rt():
         import puesta; return list(puesta.RITMOS)
-    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt}
+    def her():
+        sys.path.insert(0, os.path.join(ROOT, 'herramientas')); from render import activas; return activas()
+    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt, 'herramienta': her}
     return f[dim]() if dim else {k: v() for k, v in f.items()}
 
 

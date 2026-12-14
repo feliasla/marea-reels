@@ -9,7 +9,7 @@ permissions: {contents: write}
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35   # Blender (3D) tarda ~8–10 min en renderizar; el resto 1–3 min
     steps:
       - uses: actions/checkout@v4
         with: {ref: '${{ github.event.repository.default_branch }}'}   # lo último de main, no el commit del momento del disparo
@@ -22,14 +22,33 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
       - if: steps.chk.outputs.due == '1'
         uses: actions/setup-python@v5
-        with: {python-version: '3.12', cache: pip}
+        with: {python-version: '3.13', cache: pip}   # 3.13: lo pide bpy (Blender como módulo)
       - if: steps.chk.outputs.due == '1'
         run: pip install -q -r requirements.txt
+      # herramientas de video (rotación de config/herramientas.json): solo se instala la que toca en este turno
+      - if: steps.chk.outputs.due == '1' && steps.chk.outputs.herramienta != 'motor'
+        uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - if: steps.chk.outputs.due == '1' && steps.chk.outputs.herramienta != 'motor'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/marea
+            ~/.cache/hyperframes
+            ~/.cache/ms-playwright
+            herramientas/hyperframes/node_modules
+          key: herramientas-${{ steps.chk.outputs.herramienta }}-${{ hashFiles('herramientas/instalar.sh', 'herramientas/hyperframes/package-lock.json') }}
+      - if: steps.chk.outputs.due == '1' && steps.chk.outputs.herramienta != 'motor'
+        continue-on-error: true   # si no se puede instalar, publish.py usa el motor de siempre
+        env: {DO_NOT_TRACK: '1'}
+        run: bash herramientas/instalar.sh "${{ steps.chk.outputs.herramienta }}"
       - if: steps.chk.outputs.due == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+          DO_NOT_TRACK: '1'
+          HYPERFRAMES_NO_UPDATE_CHECK: '1'
         run: python engine/publish.py run
       - if: steps.chk.outputs.due == '1' && github.event.inputs.dry_run == '1'
         uses: actions/upload-artifact@v4

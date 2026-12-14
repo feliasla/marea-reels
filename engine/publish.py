@@ -32,7 +32,7 @@ def main():
     it = due_item(Q)
     if mode == 'check':
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
-        print(f'due={1 if it else 0}'); return
+        print(f'due={1 if it else 0}'); print(f"herramienta={(it or {}).get('herramienta') or 'motor'}"); return
     if not it:
         print('nada para publicar'); json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1); return
     d = f'{ROOT}/library/{it["id"]}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
@@ -41,7 +41,12 @@ def main():
     if it.get('kind') == 'remix' and V.get('remix_style'):
         spec_path = f'{d}/_remix_{it["time"].replace(":", "")}.json'
         subprocess.run([sys.executable, f'{ROOT}/engine/remix.py', f'{d}/spec.json', spec_path, '--style', V['remix_style'], '--seed', str(V.get('remix_seed', 1))], check=True, cwd=ROOT)
-    r = subprocess.run([sys.executable, f'{ROOT}/engine/render.py', spec_path, out, '--variant', json.dumps(V)], cwd=ROOT)
+    her = it.get('herramienta') or 'motor'; r = None
+    if her != 'motor' and it.get('kind') != 'remix':
+        r = subprocess.run([sys.executable, f'{ROOT}/herramientas/render.py', d, out, '--herramienta', her], cwd=ROOT)
+        if r.returncode != 0: it['herramienta_fallo'] = her; it['herramienta'] = 'motor'; r = None; print('falló', her, '→ motor de siempre')
+    if r is None:
+        r = subprocess.run([sys.executable, f'{ROOT}/engine/render.py', spec_path, out, '--variant', json.dumps(V)], cwd=ROOT) if r is None else r
     if spec_path.endswith('.json') and '/_remix_' in spec_path and os.path.exists(spec_path): os.remove(spec_path)
     if r.returncode != 0:
         it['status'] = 'error'; it['error'] = 'render'

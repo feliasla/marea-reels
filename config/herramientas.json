@@ -1,0 +1,12 @@
+{
+ "activo": true,
+ "nota": "Rotación pareja de herramientas de video (state/mix.json reparte ~70% a las que ganan y ~30% parejo cuando hay datos). 'motor' = el motor de siempre (engine/render.py). Poner false en una para sacarla de la rotación.",
+ "herramientas": {
+  "motor":           {"activo": true,  "nombre": "Motor Marea (engine/render.py)"},
+  "hyperframes":     {"activo": true,  "nombre": "HyperFrames · manual de pasos con motion graphics"},
+  "animate-recorte": {"activo": true,  "nombre": "Animate · recortes de papel"},
+  "animate-pixel":   {"activo": true,  "nombre": "Animate · pixel art arcade"},
+  "ffmpeg":          {"activo": true,  "nombre": "FFmpeg Skill · POV cámara en mano"},
+  "blender":         {"activo": true,  "nombre": "Blender · diorama 3D low-poly"}
+ }
+}

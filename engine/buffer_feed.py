@@ -33,7 +33,7 @@ DEC_MIX = {'alcance': .30, 'confianza': .30, 'conversion': .40}
 NORMAL_MIX = {'alcance': .50, 'confianza': .30, 'conversion': .20}
 TAGS = {'tiktok': '#pileta #piletainflable #verano #mercadolibre #regalo #parati',
         'youtube': '#shorts #pileta #piletainflable #verano #mercadolibre'}
-ML_LINE = '🛒 Buscá MAREA en Mercado Libre (con Flex te llega rápido). También en la web: link en el perfil.'
+ML_LINE = '🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil.'
 
 
 def J(p, d=None):
