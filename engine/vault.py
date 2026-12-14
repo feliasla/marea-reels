@@ -6,7 +6,7 @@ lock:   vuelve a cifrar SOLO lo que cambió desde el unlock. Lo que no cambió c
 """
 import os, sys, glob, json, hashlib, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FILES = ['state/metrics.json', 'state/posts_last10d.json', 'state/usage.json', 'state/ml_token.json', 'state/buffer/metrics.json',
+FILES = ['state/dm_enviados.json', 'state/metrics.json', 'state/posts_last10d.json', 'state/usage.json', 'state/ml_token.json', 'state/buffer/metrics.json',
          'state/report_history.json',
          'state/gasto_ia.json', 'state/formatos_estado.json']
 GLOBS = ['reports/*.md']   # reportes de los viernes (traen ventas): nunca en claro en el repo

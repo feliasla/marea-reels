@@ -14,3 +14,7 @@ state/buffer/metrics.json
 reports/*.md
 .vault_base.json
 node_modules/
+!state/gpu_gratis.json
+# personajes IA: los cuadros recortados se regeneran (solo se guardan imagen base y movimientos)
+assets/personajes_ia/*/rgba_*/
+assets/voces_piper/

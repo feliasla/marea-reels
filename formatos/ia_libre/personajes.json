@@ -1,0 +1,49 @@
+{
+ "nota": "Personajes con IA libre (pesos abiertos) en GPU gratis. Imagen base: FLUX.1-schnell (Apache/MIT). Movimiento: Wan 2.2 imagen→video (Apache 2.0). Boca: LatentSync (Apache 2.0) solo en caras humanas. Recorte: rembg (u2net, CPU) sobre fondo gris liso. Personajes originales: nada de marcas ni estilos con nombre de estudio. Siempre con malla/remera de agua y gorrito; de 2 años para arriba (la pileta se recomienda desde los 2, con un adulto).",
+ "fondo": "plain solid light gray studio background, full body, centered, facing the camera, soft even lighting, no text, no logo",
+ "acciones": {
+  "habla": "the character talks happily to the camera with expressive face and natural small hand gestures, mouth moving, static camera, plain gray background stays still",
+  "festeja": "the character jumps with joy and raises both arms, celebrating, static camera, plain gray background stays still",
+  "saluda": "the character waves hello at the camera with one hand and smiles, static camera, plain gray background stays still"
+ },
+ "personajes": {
+  "nico": {
+   "estilo": "bebe_semi",
+   "voz": "bebe",
+   "labios": true,
+   "prompt": "semi-realistic 3D animated film style toddler boy, 2 years old, chubby cheeks, big expressive eyes, wearing a light blue long-sleeve UV swim shirt, navy swim shorts and orange armband floaties, cheerful smile, standing"
+  },
+  "mia": {
+   "estilo": "bebe_semi",
+   "voz": "beba",
+   "labios": true,
+   "prompt": "semi-realistic 3D animated film style toddler girl, 2 years old, curly brown hair with a small bow, big expressive eyes, wearing a pink long-sleeve swimsuit with ruffles and a white sun hat, happy smile, standing"
+  },
+  "benja": {
+   "estilo": "bebe_real",
+   "voz": "bebe",
+   "labios": true,
+   "ia_visible": true,
+   "prompt": "photorealistic photo of a happy toddler boy, 2 years old, wearing a yellow long-sleeve UV swim shirt, blue swim shorts and a bucket sun hat, standing, natural skin, sharp focus, 85mm photo"
+  },
+  "sofi": {
+   "estilo": "bebe_real",
+   "voz": "beba",
+   "labios": true,
+   "ia_visible": true,
+   "prompt": "photorealistic photo of a smiling toddler girl, 2 years old, wearing a coral long-sleeve UV swimsuit with ruffles and a small sun hat, standing, natural skin, sharp focus, 85mm photo"
+  },
+  "lobito": {
+   "estilo": "animal_3d",
+   "voz": "nene",
+   "labios": false,
+   "prompt": "cute 3D cartoon sea lion pup character with big shiny eyes and blue swim goggles on its head, sitting upright on its flippers, glossy 3D render, original character design"
+  },
+  "rana": {
+   "estilo": "animal_3d",
+   "voz": "rana",
+   "labios": false,
+   "prompt": "cute 3D cartoon green frog character with big round eyes wearing a red and white inflatable swim ring around its waist, standing upright, glossy 3D render, original character design"
+  }
+ }
+}

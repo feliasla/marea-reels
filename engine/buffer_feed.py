@@ -181,6 +181,7 @@ def pick(service, slots, lib, log, sc, extra_hist):
 # ---------- render ----------
 
 def render(sid, is_remix, seed):
+    os.environ['MAREA_RED'] = 'buffer'          # TikTok/Shorts: config/musica.json
     from plan import speed_for
     d = f'{ROOT}/library/{sid}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
     V = {}; sp = speed_for(d)

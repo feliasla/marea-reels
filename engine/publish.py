@@ -4,6 +4,7 @@
 `python engine/publish.py run`    -> render + publish one item (DRY_RUN=1: render only)
 """
 import os, sys, json, subprocess, datetime as dt
+os.environ.setdefault('MAREA_RED', 'ig')            # destino para config/musica.json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'engine'))
 ART = dt.timezone(dt.timedelta(hours=-3))

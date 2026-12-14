@@ -1,5 +1,5 @@
 """Real-photo reels toolkit: blurred cover bg + photo cards w/ Ken Burns + whisper-synced karaoke captions."""
-import os, json, math, functools, subprocess, random
+import sys, os, json, math, functools, subprocess, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from lib import (W, H, FPS, NAVY, YEL, WHITE, INK, GRN, RED, text_img, emoji, paste, rrect, pill, prog, eo, eio, back, lerp, clamp, A, asset)
@@ -111,6 +111,9 @@ def render(name, frame, dur, audio, accents, music_gain=.14):
     for f in range(n): p.stdin.write(frame(f / FPS).convert('RGB').tobytes())
     p.stdin.close(); p.wait(); assert p.returncode == 0
     music(dur, f'out/{name}_bed.wav', accents=accents)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'herramientas'))
+    import comun
+    if not comun.con_musica(): music_gain = 0.0          # Instagram: sin música (el tema se pone en la app)
     out = f'out/{name}.mp4'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-i', audio, '-i', f'out/{name}_bed.wav',
                     '-filter_complex', f'[1:a]aresample=44100,apad[v];[2:a]volume={music_gain}[m];[v][m]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.95[a]',

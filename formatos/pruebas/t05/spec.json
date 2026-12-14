@@ -1,0 +1,24 @@
+{
+ "id": "t05",
+ "title": "Pixi: El Verano En 3 Niveles",
+ "familia": "personajes",
+ "ficha": "titeres-pixel",
+ "producto": "parque",
+ "personaje": {
+  "estilo": "pixel",
+  "quien": "pixi"
+ },
+ "viral": "pasos",
+ "gancho": "EL VERANO EN 3 NIVELES",
+ "cta": "ml",
+ "rol": "alcance",
+ "voice_text": "Nivel uno: patio con calor. Mirá hasta el nivel tres. Nivel dos: llega el Parque acuático, con aro de básquet y arco. Nivel tres: ¡me tiro! Ganaste el verano. Encontralo en Mercado Libre como Marea.",
+ "post": [
+  "¿En qué nivel está tu patio? 🎮👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #pileta #chicos #patio"
+ ],
+ "pasos": [
+  "Patio con calor",
+  "Llega el Parque",
+  "¡Al agua!"
+ ]
+}

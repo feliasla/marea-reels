@@ -1,0 +1,24 @@
+{
+ "id": "ia02",
+ "title": "Mia: Mis 3 Reglas",
+ "familia": "personajes",
+ "ficha": "titeres-ia",
+ "producto": "parque",
+ "personaje": {
+  "estilo": "ia",
+  "quien": "mia"
+ },
+ "viral": "pasos",
+ "gancho": "MIS 3 REGLAS",
+ "cta": "ml",
+ "rol": "alcance",
+ "voice_text": "Mis tres reglas del verano. Mirá. Uno: protector. Dos: gorrito. Tres: un grande mirando siempre. ¡Y ahora sí, al agua! El Parque acuático tiene aro de básquet y arco. Encontralo en Mercado Libre como Marea.",
+ "post": [
+  "Las reglas de Mía ✅👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #pileta #chicos #patio"
+ ],
+ "pasos": [
+  "Protector",
+  "Gorrito",
+  "Un grande mirando"
+ ]
+}

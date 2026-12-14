@@ -1,0 +1,19 @@
+{
+ "id": "t03",
+ "title": "Burbu: ¿Viste Esto?",
+ "familia": "personajes",
+ "ficha": "titeres-bola",
+ "producto": "rip",
+ "personaje": {
+  "estilo": "bola",
+  "quien": "burbu"
+ },
+ "viral": "reaccion",
+ "gancho": "¿VISTE ESTO?",
+ "cta": "comentario",
+ "rol": "alcance",
+ "voice_text": "¿Viste esto? ¡Un tobogán que dobla! Esperá, que te lo muestro bien. Soy una burbuja y nunca vi algo así. Los chicos se tiran de panza, toman la curva y terminan en el agua. ¡Me tiro yo también! Es la Rip Curve, de Marea. Comentá PILETA y te paso el link.",
+ "post": [
+  "¿Tu hijo bajaría de panza? 👇\n\n💬 Comentá PILETA y te mando el link de Mercado Libre por DM\n#verano #pileta #chicos #patio"
+ ]
+}

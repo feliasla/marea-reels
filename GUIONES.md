@@ -41,3 +41,10 @@ Objetivo: tráfico frío en Instagram/TikTok/Shorts que termine en ventas, sobre
 ```
 Para una ficha del laboratorio, sumar `"ficha": "tres-antes-de-inflar"` (y `"familia"` la completa el sistema). Revisalo con `python formatos/reglas.py guion specs/<fecha>/<id>/spec.json` antes de pushear.
 Después: sumar una línea a `HOOKS.md` con los 30 ganchos del día y commitear/pushear a `main` antes de las 00:30 (a las 00:40 se generan las voces).
+
+## Personajes animados (fichas `titeres-*`)
+`"ficha": "titeres-cubo"` (o `-bola`, `-pixel`, `-animal`, `-bebe`, `-ia`) + `"personaje": {"estilo": "cubo", "quien": "cubi"}`.
+- Habla el personaje en primera persona (es un personaje, **nunca** dice que la compró ni opina como cliente). 40–60 palabras.
+- Para que se tire al agua: una frase con "¡Me tiro!" / "al agua" / "chapuzón". Cuando nombra el producto, se corre y lo señala.
+- Bebés: siempre de 2 años o más y con un grande mirando.
+- `"viral"`: `problema` | `pasos` (+ `"pasos": ["…","…","…"]`, frases que empiezan con "Uno:", "Dos:", "Tres:") | `reaccion`. Cierre `"cta": "comentario"` + "Comentá PILETA y te paso el link." (solo si `config/dm.json` está activo).

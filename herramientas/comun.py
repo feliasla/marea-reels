@@ -204,6 +204,18 @@ def frames_jpg(c, w, h, t, carpeta, fps=FPS, ss=0.0):
 
 # ------------------------------------------------------------------ cierre común
 
+def con_musica(red=None):
+    """¿Lleva cama musical este destino? config/musica.json; el destino sale de MAREA_RED (ig / buffer)."""
+    red = red or os.environ.get('MAREA_RED', 'ig')
+    try: return bool(json.load(open(f'{ROOT}/config/musica.json')).get(red, True))
+    except Exception: return True
+
+
+def silencio(d, path):
+    sh('ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', f'{d:.3f}', path)
+    return path
+
+
 def musica(d, path, seed=1, bpm=None):
     """Cama musical sintetizada (la misma que usa el motor), sin licencias."""
     import sys; sys.path.insert(0, f'{ROOT}/engine')
@@ -217,7 +229,7 @@ def cerrar(video, voz_wav, words, out, sub_y=1340, sub_size=66, musica_db=-17, u
     tmp = tmp or os.path.dirname(out)
     D = dur(video)
     ass = subs_ass(words, f'{tmp}/subs.ass', y=sub_y, size=sub_size, upper=upper, hasta=sin_subs_desde)
-    mus = musica_path or musica(D, f'{tmp}/musica.wav')
+    mus = (musica_path or musica(D, f'{tmp}/musica.wav')) if con_musica() else silencio(D, f'{tmp}/musica.wav')
     fc = (f'[1:a]aresample=48000,apad,atrim=0:{D:.3f},asplit[v][vs];[2:a]aresample=48000,aformat=channel_layouts=mono,apad,volume={musica_db}dB,atrim=0:{D:.3f}[m];'
           f'[m][vs]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[md];[v][md]amix=inputs=2:normalize=0,'
           f'loudnorm=I=-14:TP=-1.2:LRA=9[a];'

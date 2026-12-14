@@ -53,6 +53,12 @@ jobs:
           DO_NOT_TRACK: '1'
           HYPERFRAMES_NO_UPDATE_CHECK: '1'
         run: python engine/publish.py run
+      - name: Comentá PILETA → link por DM
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 engine/dm_pileta.py
       - if: steps.chk.outputs.due == '1' && github.event.inputs.dry_run == '1'
         uses: actions/upload-artifact@v4
         with: {name: prueba, path: out/*.mp4, retention-days: 3}

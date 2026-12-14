@@ -1,0 +1,19 @@
+{
+ "id": "ia05",
+ "title": "Sofi: ¿Viste Esto?",
+ "familia": "personajes",
+ "ficha": "titeres-ia",
+ "producto": "parque",
+ "personaje": {
+  "estilo": "ia",
+  "quien": "sofi"
+ },
+ "viral": "reaccion",
+ "gancho": "¿VISTE ESTO?",
+ "cta": "comentario",
+ "rol": "alcance",
+ "voice_text": "¿Viste esto? ¡Un aro de básquet adentro de la pileta! Esperá, que tiro. El Parque acuático también trae arco, para jugar en el agua. Siempre con un grande mirando. ¡Me tiro! Comentá PILETA y te paso el link.",
+ "post": [
+  "¿Básquet o arco? 🏀👇\n\n💬 Comentá PILETA y te mando el link de Mercado Libre por DM\n#verano #pileta #chicos #patio"
+ ]
+}

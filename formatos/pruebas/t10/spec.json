@@ -1,0 +1,24 @@
+{
+ "id": "t10",
+ "title": "Lola: Las Reglas De Lola",
+ "familia": "personajes",
+ "ficha": "titeres-bebe",
+ "producto": "parque",
+ "personaje": {
+  "estilo": "bebe",
+  "quien": "lola"
+ },
+ "viral": "pasos",
+ "gancho": "LAS REGLAS DE LOLA",
+ "cta": "ml",
+ "rol": "alcance",
+ "voice_text": "Las reglas de Lola. Son tres pasos, mirá. Uno: protector. Dos: gorrito. Tres: un grande mirando siempre. ¡Y ahora sí, al agua! El Parque acuático tiene aro de básquet y arco. Encontralo en Mercado Libre como Marea.",
+ "post": [
+  "Las reglas de Lola ✅👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #pileta #chicos #patio"
+ ],
+ "pasos": [
+  "Protector",
+  "Gorrito",
+  "Un grande mirando"
+ ]
+}

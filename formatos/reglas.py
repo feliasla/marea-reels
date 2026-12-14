@@ -43,7 +43,7 @@ def verificar_guion(spec):
     if spec.get('familia') != 'comentarios' and TESTIMONIO.search(t):
         fallas.append(f'testimonio inventado: "{TESTIMONIO.search(t).group(0)}"')
     if INVENTO.search(t): fallas.append(f'dato o urgencia inventada: "{INVENTO.search(t).group(0)}"')
-    if 'mercado libre' not in t.lower(): avisos.append('la voz no dice el CTA (se agrega solo: voices.py usa cta_voz)')
+    if 'mercado libre' not in t.lower() and not re.search(r'coment[aá]\s+pileta', t.lower()): avisos.append('la voz no dice el CTA (se agrega solo: voices.py usa cta_voz)')
     if fr and spec.get('familia') not in ('asmr',):
         if len(fr[0].split()) > 6: avisos.append(f'gancho largo ({len(fr[0].split())} palabras): para 1,5 s conviene ≤5')
         if not LOOP.search(' '.join(fr[:2])): avisos.append('no se ve el loop abierto en las dos primeras frases')

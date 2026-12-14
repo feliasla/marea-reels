@@ -1,0 +1,5 @@
+{
+ "ig": false,
+ "buffer": true,
+ "nota": "Música de fondo por destino. ig: false = los reels de Instagram salen con voz + efectos, sin cama musical (el tema se elige en Instagram). buffer = TikTok y Shorts (Buffer no deja sumar música después: ahí queda la cama sintetizada propia). El destino lo marca MAREA_RED (publish.py: ig · buffer_feed.py: buffer)."
+}

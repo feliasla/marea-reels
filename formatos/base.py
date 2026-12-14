@@ -83,6 +83,10 @@ def cta_corto(wav, words, D, tmp, objetivo=CTA_MAX):
     return out, words[:i] + out_w, out_w[-1][2] + .05
 
 
+def cama_red(red, cama):
+    return cama if C.con_musica('buffer' if red in ('tiktok', 'youtube', 'buffer') else 'ig') else None
+
+
 def frases(words):
     return C.frases_escena(words, maxd=2.6)
 
@@ -241,6 +245,7 @@ def cerrar(video, voz_wav, words, out, tmp, cama='pop', cama_db=-16, sfx=(), sub
     D = C.dur(video)
     sub_y = min(sub_y, SUB_Y_MAX)
     if cama and AJUSTE.get('cama'): cama = AJUSTE['cama']
+    if not C.con_musica(): cama = None                       # Instagram: sin música (config/musica.json)
     musica = sonido.cama(cama, D, f'{tmp}/cama.wav') if cama else None
     fx = sonido.pista(list(sfx), D, f'{tmp}/sfx.wav')
     ins = ['-i', video, '-i', voz_wav, '-i', fx]

@@ -1,0 +1,10 @@
+{
+ "activo": false,
+ "nota": "Respuesta automática a 'Comentá PILETA': a quien comenta la palabra PILETA en un reel de los últimos 7 días le llega por DM (respuesta privada de Instagram) el link de Mercado Libre, y en el comentario una respuesta pública corta. Se prende con activo: true cuando haya un link cargado. Necesita que el token de Instagram tenga el permiso instagram_manage_messages (además de instagram_manage_comments).",
+ "palabra": "pileta",
+ "link_tienda": "",
+ "links": {"jirafa": "", "ballena": "", "soak": "", "rip": "", "parque": ""},
+ "dm": "¡Hola! 💙 Acá tenés {que} en Mercado Libre: {link}\nCualquier duda nos escribís por acá.",
+ "respuesta_publica": ["¡Te lo mandé por DM! 📩", "¡Listo, revisá tus mensajes! 💙", "¡Va por DM! 📩"],
+ "max_por_corrida": 30
+}

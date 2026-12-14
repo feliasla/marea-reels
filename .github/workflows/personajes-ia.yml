@@ -1,0 +1,58 @@
+name: personajes-ia
+# Pruebas de personajes con IA libre (FLUX schnell → Wan 2.2 → LatentSync) en GPU gratis de Hugging Face (ZeroGPU).
+# Necesita el secret HF_TOKEN (token gratis "read"). Cuenta gratis = 5 min de GPU por día: lo que no entra hoy, sale mañana.
+# Los videos quedan en la rama `pruebas-ia`; la imagen base y los movimientos (reusables) en main, assets/personajes_ia/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['formatos/ia_libre/pedido.txt']
+  schedule:
+    - cron: '23 15 * * *'
+concurrency: {group: personajes-ia, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  ia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      MAREA_RED: ig
+      DO_NOT_TRACK: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - run: python3 engine/vault.py unlock
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+      - name: videos ya hechos (rama pruebas-ia)
+        run: |
+          mkdir -p out/pruebas_ia
+          git fetch --depth 1 origin pruebas-ia 2>/dev/null && git --work-tree=out/pruebas_ia checkout origin/pruebas-ia -- . 2>/dev/null || echo "rama nueva"
+          git reset -q; ls out/pruebas_ia || true
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.u2net
+            ~/.rembg
+            assets/voces_piper
+          key: ia-libre-v1
+      - run: |
+          for i in 1 2 3; do command -v ffmpeg >/dev/null && dpkg -s libcairo2-dev >/dev/null 2>&1 && break; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config > /dev/null || sleep 20; done
+          pip install -q -r requirements-titeres.txt gradio_client "rembg[cpu]"
+      - name: pruebas (hasta donde alcance la GPU gratis de hoy)
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "::warning::Falta el secret HF_TOKEN (token gratis de huggingface.co/settings/tokens)"; fi
+          python formatos/ia_libre/pruebas.py
+      - name: videos a la rama pruebas-ia
+        run: |
+          cd out/pruebas_ia && ls -la
+          git init -q -b pruebas-ia && git add -A
+          git -c user.name=marea-bot -c user.email=bot@users.noreply.github.com commit -qm "pruebas IA $(date -u +%FT%H%M)" || exit 0
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pruebas-ia
+      - name: guardar movimientos y gasto de GPU en main
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python3 engine/guardar.py "personajes IA $(date -u +%FT%H%M)" assets/personajes_ia state/gpu_gratis.json

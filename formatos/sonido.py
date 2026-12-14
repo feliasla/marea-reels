@@ -85,6 +85,14 @@ def sfx(tipo):
         L = .5; t = _t(L); ph = np.cumsum(220 * (1 + .9 * np.sin(2 * np.pi * 9 * t))) / SR
         s = np.sign(np.sin(2 * np.pi * ph)) * .3 + _bp(RNG.normal(0, 1, len(t)), 800, 5000) * .5
         return _norm(s * _env(L, .005, .35), .5)
+    if tipo == 'boing':                         # resorte de dibujito: tono que sube con vibrato
+        L = .42; t = _t(L); f = 170 + 520 * (t / L) ** .6 + 60 * np.sin(2 * np.pi * 22 * t) * np.exp(-t * 4)
+        return _norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(L, .003, .2), .5)
+    if tipo == 'bip':                           # pixel: onda cuadrada corta
+        L = .09; t = _t(L); return np.sign(np.sin(2 * np.pi * 988 * t)) * _env(L, .001, .03) * .22
+    if tipo == 'moneda':                        # pixel: dos notas cuadradas
+        L = .28; t = _t(L); f = np.where(t < .07, 988, 1319)
+        return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * _env(L, .001, .2) * .2
     if tipo == 'click':
         L = .03; t = _t(L); return _bp(RNG.normal(0, 1, len(t)), 2000, 9000) * _env(L, .0005, .006) * .7
     if tipo == 'tick':

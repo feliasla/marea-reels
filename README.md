@@ -64,6 +64,29 @@ Además de los 5 estilos del motor, el sistema prueba **familias de formato**. C
 - **Referencias**: subí videos o un `.txt` con links a `referencias/` (ver `referencias/README.md`). El workflow `formatos` mide cada una (cortes, gancho, voz, colores, texto en pantalla), y escribe una ficha `ref-…` + parámetros de plantilla. El video original se borra después de medirlo: el repo es público.
 - **Generadores IA** (`formatos/generadores.py`, `config/generadores.json`): siempre image-to-video desde fotos reales del producto (la pileta nunca se inventa; sin personas generadas), con tope de gasto diario (`tope_diario_usd`, o la variable `IA_TOPE_DIARIO_USD`). Sin clave o sin presupuesto, la plantilla usa la foto real animada y lo dice en pantalla.
 
+## Personajes animados (`formatos/titeres/`, `formatos/ia_libre/`)
+
+Dependencias aparte: `requirements-titeres.txt` (pycairo + piper; en Ubuntu necesita `libcairo2-dev`), así los workflows de publicación no cambian.
+
+Personajes **originales** de Marea compuestos **arriba de las tomas reales** de nuestras piletas (el producto siempre es video real). Todo gratis y con código del repo.
+
+| estilo | personajes | cómo se hace | costo |
+|---|---|---|---|
+| `cubo` | Cubi, Cuqui | dibujo por código (pycairo), contorno grueso | CPU, ~2–3 min por video |
+| `bola` | Burbu, Soli | idem, cuerpo circular con brillo / rayos | CPU |
+| `pixel` | Pixi, Patito | pixel art real: grilla de 14 px sin suavizado, 12 cuadros/s, sonidos 8-bit | CPU |
+| `animal` | Carpi (carpincho), Pingo (pingüino) | cartoon plano sin contorno | CPU |
+| `bebe` | Tomi, Lola | bebés dibujito (2 años, siempre con un grande mirando) | CPU |
+| `ia` | Nico, Mía (semirrealistas) · Benja, Sofi (más reales) · Lobito, Rana (3D) | FLUX schnell → Wan 2.2 imagen→video → LatentSync (boca) → rembg, en GPU gratis de Hugging Face | ver `state/gpu_gratis.json` |
+
+- **Voz:** Piper (TTS libre, CPU) con timbre por personaje (`formatos/titeres/voz.py`); la boca sigue la vocal que suena.
+- **Actúa el guion:** cambia de lado, se agacha y se tira al agua ("¡me tiro!") con salpicón y sale flotando con salvavidas y antiparras (mitad abajo del agua), se corre a la esquina y señala cuando se nombra el producto, transpira con el calor, levanta la ceja en las preguntas.
+- **Formatos virales** (`"viral"` en el spec): `problema` (gancho del problema en los 2 primeros segundos: toma apagada + "EL PROBLEMA" → color + "LA SOLUCIÓN"), `pasos` (+ `"pasos": [3 textos]`, tarjetas numeradas), `reaccion` (zoom de golpe + líneas de impacto), y `"cta": "comentario"` = cierre **Comentá PILETA** (burbuja que se escribe sola + "te lo mando por DM").
+- **Comentá PILETA → DM:** `engine/dm_pileta.py` corre en cada turno de publicar: a quien comenta PILETA le manda por respuesta privada el link de Mercado Libre del producto de ese reel. Se prende en `config/dm.json` (`activo: true` + los links). El token de IG tiene que tener `instagram_manage_messages`.
+- **IA libre:** los movimientos de cada personaje (habla / festeja / saluda) se generan **una sola vez** y quedan en `assets/personajes_ia/`; por video solo se gasta GPU en la boca (bebés). Cuenta gratis de Hugging Face = 5 min de GPU por día → secret `HF_TOKEN`. Workflow `personajes-ia` (lo que no entra hoy sale mañana; videos en la rama `pruebas-ia`). Los fotorealistas llevan el cartel "Personaje creado con IA".
+- **Sin música en Instagram:** `config/musica.json` (`ig: false`): los reels salen con voz + efectos y el tema se elige en la app. TikTok/Shorts (Buffer) mantienen la cama propia.
+- Las fichas `titeres-*` arrancan `apagada`: se prenden las que se elijan después de las pruebas.
+
 ## Banco de tomas reales
 `python engine/clips.py <carpeta>` corta los videos del editor y las filmaciones crudas en tomas de 1,5–6 s (720x1280, sin audio) a `assets/clips/` y las etiqueta por el nombre del archivo (`jirafa`, `ballena`, `parque`, `rip`, `soak`, `combo`, `chicos`, `caja`, `inflado`). Desde ahí las escenas "reales" de cada formato usan esas tomas de fondo en lugar de fotos. Mejor sin subtítulos quemados.
 
@@ -115,6 +138,7 @@ En el repo: **Settings → Secrets and variables → Actions → New repository 
 | `ML_CLIENT_ID`, `ML_CLIENT_SECRET` | Mercado Libre Developers → tu aplicación |
 | `ML_REFRESH_TOKEN` | El refresh token de la autorización de tu cuenta vendedora (una sola vez: después se renueva solo, encriptado en el repo) |
 | `SHOPIFY_STORE`, `SHOPIFY_TOKEN` | `tutienda.myshopify.com` y un token de Admin API con `read_orders` (app personalizada) |
+| `HF_TOKEN` | opcional: token gratis de huggingface.co (personajes IA en ZeroGPU, 5 min/día) |
 | `GEMINI_API_KEY` | Opcional (clips IA): Google AI Studio → Get API key, en un proyecto con facturación. Lo gasta con tope diario |
 | `FAL_KEY` | Opcional: fal.ai → Keys (para Kling / Seedance / Kling Avatar) |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Opcional: para recibir el reporte por Telegram |

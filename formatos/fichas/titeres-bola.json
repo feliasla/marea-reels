@@ -1,0 +1,90 @@
+{
+ "id": "titeres-bola",
+ "familia": "personajes",
+ "nombre": "Burbu y Soli (circulares)",
+ "plantilla": "titeres",
+ "herramienta": "motor",
+ "variante": {
+  "estilo": "bola"
+ },
+ "descripcion": "Personajes redondos: una burbuja brillante y un solcito con rayos que gira; rebotan con cada palabra. Siempre sobre tomas REALES de nuestras piletas; personajes originales (nada de marcas conocidas).",
+ "duracion": [
+  15,
+  30
+ ],
+ "gancho": {
+  "dur": 1.5,
+  "visual": "el personaje entra rebotando desde abajo; con 'reaccion' hace zoom de golpe y líneas de impacto",
+  "texto": "pregunta o problema ≤5 palabras",
+  "sonido": "pop / boing"
+ },
+ "beats": [
+  {
+   "id": "gancho",
+   "dur": 1.5,
+   "que": "problema o reacción"
+  },
+  {
+   "id": "cuerpo",
+   "dur": 15,
+   "que": "habla a cámara, cambia de lado, se tira al agua, señala el producto"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.6,
+   "que": "CTA con el personaje saludando"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "personaje abajo hablando sobre toma real",
+   "toma real limpia con el personaje chico en la esquina",
+   "personaje flotando en el agua"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   40,
+   62
+  ],
+  "estructura": "primera persona del personaje (es un personaje, no un cliente). Formatos: viral=problema | pasos (+ pasos: [3 textos]) | reaccion | comenta",
+  "prohibido": "que el personaje diga que la compró u opine como cliente; datos inventados"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco, palabra activa en verde, caja negra sutil",
+  "zona": "arriba de la cabeza del personaje (y≈1150)"
+ },
+ "sonido": {
+  "cama": "sin música en IG (config/musica.json)",
+  "efectos": [
+   "pop",
+   "boing",
+   "splash",
+   "swish",
+   "ding"
+  ],
+  "voz": "Piper (gratis, CPU): una voz por personaje"
+ },
+ "cierre": {
+  "dur": 2.6,
+  "cta": "Encontralo en Mercado Libre (Marea) o en la web · o Comentá PILETA",
+  "voz": "Encontralo en Mercado Libre como Marea."
+ },
+ "loop_abierto": "el personaje queda flotando / saludando y el último plano vuelve al primero",
+ "requiere": {
+  "voz": false,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "catalogo",
+ "estado": "apagada",
+ "nota_estado": "Se prende cuando elijas el estilo después de las pruebas.",
+ "version": 1
+}
