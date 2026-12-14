@@ -26,7 +26,7 @@ def ig_user_id(token):
 
 def publish_reel(path, caption, ig_id=None, token=None, thumb_ms=None):
     token = token or os.environ['IG_TOKEN']; ig_id = ig_id or ig_user_id(token)
-    params = {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true', 'access_token': token}
+    params = {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'false', 'access_token': token}
     if thumb_ms is not None: params['thumb_offset'] = str(int(thumb_ms))
     cid = _req(f'{G}/{ig_id}/media', params)['id']
     size = os.path.getsize(path)
