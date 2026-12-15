@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-16-18",
+ "title": "Una más y nos vamos",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "UNA MÁS Y NOS VAMOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche): escalada de 'la última' y estreno antes de Nochebuena.",
+ "voice_text": "Una más y nos vamos. Eso dijo papá, antes de dormir. Mirá cuánto le duró. Minuto uno: la última del tobogán. Minuto cinco: la última, pero de verdad. Minuto diez: la última, con papá aplaudiendo. Minuto quince: papá pidiendo una más, para él. La Jirafa, para estrenar antes de Nochebuena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa también existe 'la última de la última'? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papas #humor #navidad #pileta #tobogan"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "chat_nombres": [
+  "Hija",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🌙",
+ "valid_until": "2026-12-24"
+}

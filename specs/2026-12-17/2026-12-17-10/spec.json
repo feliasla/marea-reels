@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-17-10",
+ "title": "Pa, ¿Papá Noel usa Flex?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿PAPÁ NOEL USA FLEX?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá a 7 días: el envío Flex explicado como ayudante de Papá Noel.",
+ "voice_text": "Pa, ¿cómo llega Papá Noel a todas las casas? Tiene ayudantes. ¿Y a los que piden tarde? Usa algo que se llama Flex. ¿Qué es? Que según la zona, llega rapidísimo. ¿Y la Soak N Splash entra en el trineo? Viene en caja, entra seguro. Entonces todavía estamos a tiempo. Siete días, campeón. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el regalo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #flex #pileta #regalo"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🎅",
+ "valid_until": "2026-12-24"
+}

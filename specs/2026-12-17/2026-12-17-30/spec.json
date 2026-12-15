@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-17-30",
+ "title": "¿De mar o de laguna?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿DE MAR O DE LAGUNA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo por temperamento de playa: Soak N Splash para el de olas, Ballena para el de agua quieta.",
+ "voice_text": "¿Tu hijo es de mar o de laguna? Si en la costa corre a las olas y se tira de panza, la Soak N Splash: tobogán recto para llegar al agua de un panzazo. Si prefiere el agua quieta, los baldes y el chapoteo, la Ballena. Las dos, con un grande al lado. ¿Cuál es el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Mar o laguna? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #playa #pileta #verano #elegir"
+ ],
+ "vs": [
+  "soak",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Ballena"
+ ]
+}

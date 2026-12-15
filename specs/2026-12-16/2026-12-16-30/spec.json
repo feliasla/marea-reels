@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-16-30",
+ "title": "¿Hijo único o banda?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿HIJO ÚNICO O BANDA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo según cuántos chicos hay en casa: Jirafa para uno, Parque para la banda.",
+ "voice_text": "¿En tu casa hay un hijo único o una banda? Si es uno solo, la Jirafa: un tobogán para tirarse cien veces sin hacer fila. Si es una banda de hermanos y primos, el Parque acuático: aro de básquet y arco para armar equipos. En las dos, siempre un grande al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Uno o banda? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #hermanos #pileta #verano #elegir"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ]
+}

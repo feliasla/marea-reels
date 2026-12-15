@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-16-4",
+ "title": "Papá Noel, ¿me leíste?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "PAPÁ NOEL, ¿ME LEÍSTE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de un chico con Papá Noel que confirma el pedido y las reglas (de a uno, con un grande).",
+ "voice_text": "Papá Noel, ¿leíste mi carta? Sí, la tengo arriba de la pila. ¿Y? Pediste un tobogán para tirarte de panza. Exacto, la Soak N Splash. ¿Prometés esperar a un grande para usarla? Prometo. ¿Y tirarte de a uno? De a uno. Entonces queda anotado. ¡Gracias! Mandale saludos a tus papás. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron tus hijos a Papá Noel? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #regalo #pileta #tobogan"
+ ],
+ "chat_nombres": [
+  "Nene",
+  "Papá Noel"
+ ],
+ "chat_grupo": "Papá Noel 🎅",
+ "valid_until": "2026-12-24"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-17-11",
+ "title": "¿Y si llueve el 24?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿Y SI LLUEVE EL 24?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja: la objeción 'y si no la usamos en Navidad' resuelta con el verano entero por delante.",
+ "voice_text": "¿Y si llueve el 24 y no se puede estrenar? La estrenamos el 25. ¿Y si llueve el 25? El 26. ¿Y si llueve toda la semana? El verano dura hasta marzo. Bueno, ¿entonces? Buscá la Jirafa, la del tobogán. ¿Y si llega antes? La escondemos en el lavadero. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Dónde escondés los regalos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #pareja #regalo #pileta #humor"
+ ],
+ "chat_nombres": [
+  "Él",
+  "Ella"
+ ],
+ "chat_grupo": "Nosotros 🌧️",
+ "valid_until": "2026-12-24"
+}

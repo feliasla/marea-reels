@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-16-2",
+ "title": "Pa, ¿a qué hora volvés?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "PA, ¿A QUÉ HORA VOLVÉS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá: la pileta espera al grande que mira, dicho por el chico.",
+ "voice_text": "Pa, ¿a qué hora volvés del trabajo? Seis y media, ¿por? Porque mamá dice que la pileta se usa cuando hay un grande mirando. Tiene razón. Y hoy la abuela no vino. Entonces me esperan. ¿Traés la pelota del aro? La dejé al lado del arco. Seis y media en punto, pa. Llego, me cambio y miro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa también esperan al que mira? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #papas #pileta #verano #familia"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🏀"
+}
