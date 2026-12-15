@@ -1291,5 +1291,53 @@
   "due": "2026-12-17T10:00:00-03:00",
   "asset": "6b2197cf961699ae074c747d",
   "created": "2026-12-15T16:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b21c221807eb274112c8003",
+  "src": "2026-12-13-9",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T12:30:00-03:00",
+  "asset": "6b21c220c4f6fb0302f77f1d",
+  "created": "2026-12-15T19:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b21c245fd8f7c921cd37992",
+  "src": "2026-12-13-3",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "jirafa",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T15:00:00-03:00",
+  "asset": "6b21c2441312a8bce37c60ae",
+  "created": "2026-12-15T19:42-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b21c26dfd8f7c921cd38189",
+  "src": "2026-12-13-16",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-21T12:30:00-03:00",
+  "asset": "6b21c26cfccfee3254bfc328",
+  "created": "2026-12-15T19:42-03:00"
  }
 ]
