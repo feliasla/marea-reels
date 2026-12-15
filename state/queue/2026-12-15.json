@@ -460,12 +460,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "variant": {},
    "caption": "¿Cuál tenés ya? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#verano #familia #pileta #chicos #checklist",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "hyperframes",
+   "media_id": "17930816775204405",
+   "posted_at": "2026-12-15T20:02-03:00"
   },
   {
    "time": "20:40",
