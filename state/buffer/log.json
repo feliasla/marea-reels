@@ -1275,5 +1275,21 @@
   "due": "2026-12-20T12:30:00-03:00",
   "asset": "6b21670d4a64cb109b8888c5",
   "created": "2026-12-15T13:13-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2197d0c91e8ca822405f5b",
+  "src": "2026-12-13-5",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-C",
+  "producto": "parque",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T10:00:00-03:00",
+  "asset": "6b2197cf961699ae074c747d",
+  "created": "2026-12-15T16:41-03:00"
  }
 ]
