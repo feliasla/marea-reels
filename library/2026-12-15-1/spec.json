@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-15-1",
+ "title": "Abu, ¿nos mirás?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "ABU, ¿NOS MIRÁS?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat nieto-abuelo (mecanismo del top 'La abuela de guardavidas'): el abuelo relata y mira.",
+ "voice_text": "Abu, ¿nos mirás en la pileta? Sí, pero con una condición. ¿Cuál? Que me dejen relatar cada bajada. ¿Como en la tele? Como en la radio, con gol y todo. ¿Y si nos tiramos de panza? Panzazo de media cancha. ¡Trato! Y yo no me muevo de la reposera, eh. Ni un minuto. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Tu papá también relata todo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#abuelos #humor #pileta #verano #tobogan"
+ ],
+ "chat_nombres": [
+  "Nieto",
+  "Abuelo"
+ ],
+ "chat_grupo": "Abu ⚽",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Abu ⚽",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ABU, ¿NOS",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRÁS?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Abu, ¿nos mirás en la pileta?",
+     "side": "left",
+     "name": "Nieto",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, pero con una condición.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.19
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál?",
+     "side": "left",
+     "name": "Nieto",
+     "y": 1030,
+     "at": 4.94
+    },
+    {
+     "type": "bubble",
+     "text": "Que me dejen relatar cada bajada.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.11
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Como en la tele?",
+     "side": "left",
+     "name": "Nieto",
+     "y": 600,
+     "at": 7.55
+    },
+    {
+     "type": "bubble",
+     "text": "Como en la radio, con gol y todo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.52
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y si nos tiramos de panza?",
+     "side": "left",
+     "name": "Nieto",
+     "y": 1040,
+     "at": 11.87
+    },
+    {
+     "type": "bubble",
+     "text": "Panzazo de media cancha.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 13.38
+    }
+   ],
+   "at": 7.55
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¡Trato!",
+     "side": "left",
+     "name": "Nieto",
+     "y": 600,
+     "at": 14.75
+    },
+    {
+     "type": "bubble",
+     "text": "Y yo no me muevo de la reposera, eh.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.09
+    },
+    {
+     "type": "bubble",
+     "text": "Ni un minuto.",
+     "side": "left",
+     "name": "Nieto",
+     "y": 1040,
+     "at": 17.78
+    }
+   ],
+   "at": 14.75
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.15",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.79
+  }
+ ]
+}

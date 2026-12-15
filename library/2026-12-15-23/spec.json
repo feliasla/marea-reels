@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-15-23",
+ "title": "Querido diario",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "QUERIDO DIARIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el día de pileta escrito como diario íntimo de un chico.",
+ "voice_text": "Imaginate que tu hijo escribe un diario. Querido diario: hoy hizo mucho calor. Papá infló la pileta y dijo que no se iba a mojar. Se mojó. Me tiré de panza nueve veces por el tobogán recto. Mamá las contó todas, desde el borde. Comí sandía con los pies en el agua. Mañana quiero lo mismo. Fin. La Soak N Splash, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué escribiría tu hijo hoy? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#infancia #diario #pileta #verano #familia"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.0",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "QUERIDO",
+     "y": 444,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DIARIO",
+     "y": 595,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "Querido diario: hoy",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Hizo mucho calor.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.23
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.29",
+   "items": [
+    {
+     "type": "text",
+     "text": "Papá infló la pileta",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Y dijo que no se",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Iba…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.88
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "Se mojó.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.43
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.87",
+   "items": [
+    {
+     "type": "text",
+     "text": "Me tiré de panza",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Nueve veces por el",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tobogán recto.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.89
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mamá las contó",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Todas, desde el",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Borde.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.88
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.07",
+   "items": [
+    {
+     "type": "text",
+     "text": "Comí sandía con los",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Pies en el agua.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.61
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.51",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mañana quiero lo",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mismo.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.86
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.13",
+   "items": [
+    {
+     "type": "text",
+     "text": "Fin.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.29
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.25",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.7
+  }
+ ]
+}

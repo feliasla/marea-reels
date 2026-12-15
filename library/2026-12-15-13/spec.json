@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-15-13",
+ "title": "22 días para Reyes",
+ "formato": "dato",
+ "producto": "parque",
+ "gancho": "22 DÍAS PARA REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuenta regresiva a Reyes con modelo puntual para chicos de pelota.",
+ "voice_text": "22 días para Reyes y los camellos ya preguntan por el patio. Si en tu casa se juega a la pelota hasta en el pasillo, el Parque acuático: aro de básquet y arco, todo en el agua. Se infla con el inflador que tengas. Y llega en pleno enero, cuando el verano está en lo mejor. Buscá Marea en Mercado Libre, o en la web.",
+ "post": [
+  "¿Los Reyes pasan por tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyes #regalo #pileta #verano #futbol"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "22",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "22 DÍAS PARA",
+     "y": 1051,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES",
+     "y": 1188,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-03.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "zoom"
+    },
+    {
+     "type": "pill",
+     "text": "Si en tu casa se juega…",
+     "y": 1340,
+     "size": 50,
+     "icon": "✅"
+    }
+   ],
+   "at": 4.43
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO: ARO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE BÁSQUET Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.73
+  },
+  {
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "zoom"
+    },
+    {
+     "type": "pill",
+     "text": "Todo en el agua.",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 11.19
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE INFLA CON",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL INFLADOR",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE TENGAS.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.85
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Llega en pleno enero, cuando el…",
+     "y": 1340,
+     "size": 50,
+     "icon": "☀️"
+    }
+   ],
+   "at": 14.92
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.49
+  }
+ ]
+}

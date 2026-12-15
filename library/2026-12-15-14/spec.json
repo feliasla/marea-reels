@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-15-14",
+ "title": "1 lona debajo",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "1 LONA DEBAJO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Consejo general de armado: algo debajo para cuidar la base de piedritas y ramas.",
+ "voice_text": "1 lona o una manta vieja debajo de la pileta, y te ahorrás sorpresas. Antes de inflarla, buscá el lugar más plano del patio. Sacá piedritas, ramas y todo lo que pinche. Poné la lona y arriba la pileta. Que se vea desde donde vas a estar sentado. Recién ahí, a llenarla. La Jirafa, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Dónde la armás vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tips #armado #pileta #verano #patio"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 LONA DEBAJO",
+     "y": 1120,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.38",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Antes de inflarla, buscá el lugar…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.67
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SACÁ",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PIEDRITAS,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "RAMAS Y TODO",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    }
+   ],
+   "at": 9.16
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.38",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Poné la lona y arriba la…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 12.53
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE VEA DESDE",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DONDE VAS A",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESTAR…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 14.54
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.54",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Recién ahí, a llenarla.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 18.79
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.75",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.66
+  }
+ ]
+}

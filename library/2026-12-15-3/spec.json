@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-15-3",
+ "title": "¿Lola puede venir a la pileta?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿LOLA PUEDE VENIR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat entre mamás: invitar a un amiguito y acordar quién mira (confianza de supervisión).",
+ "voice_text": "¿Lola puede venir mañana a la pileta? ¡Sí! ¿Quién va a estar mirando? Yo, toda la tarde, sin celular. ¿Le mando protector? Mandale, y una toalla. Nada poco, eh. Tranquila, no sale de mi vista. ¿Es honda? Es una pileta inflable de patio, pero igual miro. Mil gracias. Es el Parque acuático, buscalo como Marea en Mercado Libre.",
+ "post": [
+  "¿Qué preguntás antes de mandar a tu hijo a otra casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#mamas #amigos #cuidado #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Mamá de Lola",
+  "Yo"
+ ],
+ "chat_grupo": "Mamá de Lola",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá de Lola",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LOLA PUEDE",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VENIR?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Lola puede venir mañana a la pileta?",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¡Sí!",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.07
+    },
+    {
+     "type": "bubble",
+     "text": "¿Quién va a estar mirando?",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 1030,
+     "at": 3.42
+    },
+    {
+     "type": "bubble",
+     "text": "Yo, toda la tarde, sin celular.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.58
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Le mando protector?",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 600,
+     "at": 9.65
+    },
+    {
+     "type": "bubble",
+     "text": "Mandale, y una toalla.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.71
+    },
+    {
+     "type": "bubble",
+     "text": "Nada poco, eh.",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 980,
+     "at": 12.6
+    },
+    {
+     "type": "bubble",
+     "text": "Tranquila, no sale de mi vista.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 13.98
+    }
+   ],
+   "at": 9.65
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Es honda?",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 600,
+     "at": 16.91
+    },
+    {
+     "type": "bubble",
+     "text": "Es una pileta inflable de patio, pero igual miro.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.44
+    },
+    {
+     "type": "bubble",
+     "text": "Mil gracias.",
+     "side": "left",
+     "name": "Mamá de Lola",
+     "y": 1040,
+     "at": 21.1
+    }
+   ],
+   "at": 16.91
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.92
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-15-28",
+ "title": "Cartel para los Reyes",
+ "formato": "cartel",
+ "producto": "ballena",
+ "gancho": "CARTEL PARA LOS REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cartel en la ventana para los Reyes con modelo puntual.",
+ "voice_text": "Cartel en la ventana, para los Reyes. Queridos Reyes: el pasto para los camellos está al lado de la ventana. El agua también. Ya que pasan, traigan una pileta para el más chico, que quiere chapotear. Se llama Ballena. Se busca como Marea en Mercado Libre. Gracias, y cuidado con el perro. Firmado, la familia del patio.",
+ "post": [
+  "¿Qué le pedís vos a los Reyes? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#reyes #regalo #pileta #verano #chicos"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CARTEL PARA",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS REYES",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "QUERIDOS",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES: EL",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PASTO PARA",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 2.67
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL AGUA",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TAMBIÉN.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.82
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "YA QUE PASAN,",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TRAIGAN UNA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA PARA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.74
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE LLAMA",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🐳",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.55
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 13.56
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "GRACIAS, Y",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUIDADO CON",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PERRO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 16.1
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "FIRMADO, LA",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "FAMILIA DEL",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PATIO.",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 18.39
+  }
+ ]
+}

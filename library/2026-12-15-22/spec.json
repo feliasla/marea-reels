@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-15-22",
+ "title": "POV: once de la noche",
+ "formato": "pov",
+ "producto": "rip",
+ "gancho": "POV: ONCE DE LA NOCHE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "POV de compra nocturna desde el celular con Flex, a 9 días.",
+ "voice_text": "POV: once de la noche, los chicos dormidos y vos con el celular buscando regalo. Abrís Mercado Libre. Escribís Marea. Aparecen las piletas. Te decidís por la Rip Curve, la del tobogán que dobla. Te fijás si sale envío Flex. Apretás comprar. Cerrás el celular con cara de genio. Faltan nueve días y ya está. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿A qué hora comprás vos los regalos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #papas #pileta #humor"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.19",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: ONCE DE",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA NOCHE",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 4.77
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.81",
+   "items": [
+    {
+     "type": "text",
+     "text": "ESCRIBÍS MAREA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 6.68
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.95",
+   "items": [
+    {
+     "type": "text",
+     "text": "APARECEN LAS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETAS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.4
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE DECIDÍS POR LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RIP CURVE, LA DEL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN QUE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.79
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.57",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE FIJÁS SI SALE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ENVÍO FLEX.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.23
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.65",
+   "items": [
+    {
+     "type": "text",
+     "text": "APRETÁS COMPRAR.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 15.02
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "CERRÁS EL CELULAR",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CON CARA DE GENIO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 15.82
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.13",
+   "items": [
+    {
+     "type": "text",
+     "text": "FALTAN NUEVE DÍAS Y",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "YA ESTÁ.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.09
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.32",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.9
+  }
+ ]
+}

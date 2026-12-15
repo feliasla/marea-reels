@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-15-21",
+ "title": "POV: trajiste un libro",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "POV: TRAJISTE UN LIBRO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: la tarde 'tranquila' que no fue, con remate de supervisión.",
+ "voice_text": "POV: llevaste un libro al patio porque hoy iba a ser una tarde tranquila. Los chicos en la Ballena, vos al borde. Abrís el libro. Te llaman: ¡mirá! Lo cerrás. Te salpican. Lo dejás en la silla. Pasan tres horas y el señalador sigue en la página uno. Mejor así: la pileta se mira, no se lee. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿En qué página quedó tu libro? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#mamas #humor #pileta #verano #libros"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.08",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: TRAJISTE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN LIBRO",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS CHICOS EN LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA, VOS AL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BORDE.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.37
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.05",
+   "items": [
+    {
+     "type": "text",
+     "text": "ABRÍS EL LIBRO.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 6.78
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.63",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE LLAMAN: ¡MIRÁ!",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 7.9
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO CERRÁS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 9.53
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE SALPICAN.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 10.24
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.05",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO DEJÁS EN LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SILLA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 11.54
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.56",
+   "items": [
+    {
+     "type": "text",
+     "text": "PASAN TRES HORAS Y",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL SEÑALADOR SIGUE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EN LA PÁGINA…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.13
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.4",
+   "items": [
+    {
+     "type": "text",
+     "text": "MEJOR ASÍ: LA PILETA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SE MIRA, NO SE LEE.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.0
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.38",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.57
+  }
+ ]
+}

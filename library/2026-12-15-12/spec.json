@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-15-12",
+ "title": "No entra en el baúl",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "NO ENTRA EN EL BAÚL",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Noticiero del regalo grande que no entra en el auto: compra online que llega a casa.",
+ "voice_text": "Flash informativo desde un estacionamiento. Un papá intenta meter una pileta en el baúl, entre el pan dulce y la sidra. No entra. Los especialistas recomiendan otra estrategia: buscar Marea en Mercado Libre desde el sillón y que llegue a casa. Si aparece envío Flex, mejor. Faltan nueve días para Nochebuena. Seguiremos informando. Buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Te pasó con algún regalo? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#navidad #regalo #humor #pileta #mercadolibre"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "No entra en el baúl",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "NO ENTRA EN EL BAÚL",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.55",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "UN PAPÁ INTENTA METER UNA PILETA…"
+    },
+    {
+     "type": "headline",
+     "text": "UN PAPÁ INTENTA METE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 4.95
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "NO ENTRA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 11.52
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.01",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS ESPECIALISTAS RECOMIENDAN OTRA ESTRATEGIA:"
+    },
+    {
+     "type": "headline",
+     "text": "LOS ESPECIALISTAS RE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 12.18
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.8",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.88
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.06",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SI APARECE ENVÍO FLEX, MEJOR."
+    },
+    {
+     "type": "headline",
+     "text": "SI APARECE ENVÍO FLE",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 21.09
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FALTAN NUEVE DÍAS PARA NOCHEBUENA."
+    },
+    {
+     "type": "photo",
+     "img": "rip_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      215,
+      150,
+      640,
+      400
+     ]
+    }
+   ],
+   "at": 23.4
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.28",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGUIREMOS INFORMANDO."
+    },
+    {
+     "type": "headline",
+     "text": "SEGUIREMOS INFORMAND",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 25.65
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.21",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.2
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-15-24",
+ "title": "Imaginate que cuidás a tu sobrino",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "IMAGINATE QUE TE LO DEJAN",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Historia de tío/tía a cargo: las reglas de la hermana, cumplidas.",
+ "voice_text": "Imaginate que tu hermana te deja a tu sobrino toda la tarde. Antes de irse, te pide tres cosas. Si está en el agua, vos mirás, sin celular. Protector cada vez que sale. Y cuando terminan, la vaciás. Vos te reís. A las seis, cuando vuelve, encuentra todo eso hecho. Y al sobrino, feliz y con sueño. La Ballena, buscala como Marea en Mercado Libre.",
+ "post": [
+  "Etiquetá al tío o tía que cuida mejor 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tios #cuidado #pileta #verano #familia"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.05",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TE LO DEJAN",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "Antes de irse, te",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Pide tres cosas.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.99
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.3",
+   "items": [
+    {
+     "type": "text",
+     "text": "Si está en el agua,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vos mirás, sin",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Celular.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.62
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "Protector cada vez",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que sale.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.53
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.04",
+   "items": [
+    {
+     "type": "text",
+     "text": "Cuando terminan, la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vaciás.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.86
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.62",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos te reís.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.42",
+   "items": [
+    {
+     "type": "text",
+     "text": "A las seis, cuando",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vuelve, encuentra",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Todo eso hecho.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.55
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "Al sobrino, feliz y",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Con sueño.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.92
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.17",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.17
+  }
+ ]
+}

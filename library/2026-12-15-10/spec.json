@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-15-10",
+ "title": "Conferencia de prensa post partido",
+ "formato": "noticia",
+ "producto": "parque",
+ "gancho": "CONFERENCIA DE PRENSA POST PARTIDO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: conferencia de prensa de un 'DT' de seis años después del partido en la pileta.",
+ "voice_text": "Conferencia de prensa después del partido en la pileta. El técnico, de seis años, declara: el equipo dejó todo en el agua. ¿Y el gol en contra? Fue culpa del perro. ¿El arquero? Papá, otra vez, no atajó ninguna. ¿Hay revancha? Mañana a las cinco, mismo patio. Árbitro: mamá, desde el borde, como siempre. El Parque acuático, buscá Marea en Mercado Libre.",
+ "post": [
+  "¿Qué declararía el DT de tu casa? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#futbol #humor #pileta #verano #chicos"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Conferencia de prensa post partido",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "CONFERENCIA DE PRENSA PO",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL TÉCNICO, DE SEIS AÑOS, DECLARA…"
+    },
+    {
+     "type": "headline",
+     "text": "EL TÉCNICO, DE SEIS…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.73
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "EL GOL EN CONTRA?"
+    },
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 8.7
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FUE CULPA DEL PERRO."
+    },
+    {
+     "type": "headline",
+     "text": "FUE CULPA DEL PERRO.",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 10.15
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿EL ARQUERO?"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-04.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 13.02
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PAPÁ, OTRA VEZ, NO ATAJÓ NINGUNA."
+    },
+    {
+     "type": "headline",
+     "text": "PAPÁ, OTRA VEZ, NO…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 14.08
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "¿HAY REVANCHA?"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 17.99
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "MAÑANA A LAS CINCO, MISMO PATIO."
+    },
+    {
+     "type": "headline",
+     "text": "MAÑANA A LAS CINCO…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 19.13
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ÁRBITRO: MAMÁ, DESDE EL BORDE, COMO…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 22.8
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.93
+  }
+ ]
+}
