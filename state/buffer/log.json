@@ -1225,5 +1225,55 @@
   "due": "2026-12-16T18:30:00-03:00",
   "asset": "6b210453d0fe3eb54c24b328",
   "created": "2026-12-15T06:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2166cb2b8294be757ce414",
+  "src": "2026-12-13-19",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {
+   "speed": 1.03
+  },
+  "due": "2026-12-16T19:30:00-03:00",
+  "asset": "6b2166c849f831f550dd413b",
+  "created": "2026-12-15T13:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2166ea0d561e904c0ced99",
+  "src": "2026-12-13-17",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "ballena",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-16T21:00:00-03:00",
+  "asset": "6b2166e87b70e4bd577d04bf",
+  "created": "2026-12-15T13:12-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b2167102b8294be757cf9f6",
+  "src": "2026-12-13-18",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "rip",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-20T12:30:00-03:00",
+  "asset": "6b21670d4a64cb109b8888c5",
+  "created": "2026-12-15T13:13-03:00"
  }
 ]
