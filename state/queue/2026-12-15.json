@@ -192,8 +192,10 @@
    "ficha": "motor",
    "variant": {},
    "caption": "¿Con qué inflás vos? 👇\n\n🛒 Mercado Libre: buscá MAREA · 🌐 Web: link en el perfil\n#tips #inflador #pileta #verano #papas",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131802289920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131802289920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18102648569446868",
+   "posted_at": "2026-12-15T12:45-03:00"
   },
   {
    "time": "12:40",
