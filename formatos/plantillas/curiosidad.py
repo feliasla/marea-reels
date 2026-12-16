@@ -34,8 +34,8 @@ def termo(p, x, y, alto=360, nivel=.3, color=ROJO, etiqueta=None):
     r = 34; base = y + alto
     lab = f'<text x="{x}" y="{base + r + 74}" text-anchor="middle" class="lb">{etiqueta}</text>' if etiqueta else ''
     return (f'<g><rect x="{x - 26}" y="{y}" width="52" height="{alto}" rx="26" fill="#fff" stroke="{INK}" stroke-width="8"/>'
-            f'<rect id="{p}m" x="{x - 12}" y="{y + 14}" width="24" height="{alto - 14}" rx="12" fill="{color}" '
-            f'style="transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY({nivel})"/>'
+            f'<rect id="{p}m" x="{x - 12}" y="{base - (alto - 14) * nivel:.0f}" width="24" height="{(alto - 14) * nivel:.0f}" rx="12" fill="{color}" '
+            f'data-base="{base}" data-alto="{alto - 14}"/>'
             f'<circle cx="{x}" cy="{base}" r="{r + 8}" fill="{INK}"/><circle cx="{x}" cy="{base}" r="{r}" fill="{color}"/>'
             + ''.join(f'<path d="M{x + 30} {y + 40 + k * (alto - 80) / 5:.0f} h18" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>' for k in range(6))
             + f'{lab}</g>')
@@ -108,6 +108,12 @@ def defs():
 # Cada escena: f(p, v) -> dict(bg=css, svg=marcado (viewBox 1080x1920), focos=[(cx, cy, zoom)…], js=f(a, b) -> [líneas GSAP])
 # Todo lo importante va entre y=180 y y=1380 (abajo van los subtítulos).
 
+def merc(n, base, alto):
+    """Nivel del mercurio (0–1) como atributos del rect (y, height) del termómetro con esa base y alto."""
+    h = (alto - 14) * n
+    return '{y: %.0f, height: %.0f}' % (base - h, h)
+
+
 def _rep(a, b, d): return max(1, int((b - a) / d))
 
 
@@ -135,7 +141,7 @@ def e_barco_corte(p, v):
     xs = [230, 370, 510, 650, 790]
     comp = ''.join(f'<rect x="{x}" y="740" width="130" height="250" fill="{"#C98A5A" if i % 2 else "#D49A6A"}"/>' for i, x in enumerate(xs))
     mamp = ''.join(f'<rect x="{x - 8}" y="730" width="16" height="270" fill="#5A3418"/>' for x in xs[1:])
-    agua = (f'<rect id="{p}w" x="370" y="740" width="130" height="250" fill="{AGUA}" opacity=".9" style="transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0)"/>'
+    agua = (f'<rect id="{p}w" x="370" y="1015" width="130" height="0" fill="{AGUA}" opacity=".95"/>'
             f'<path id="{p}grieta" d="M420 1000 l 14 -26 l -10 -14 l 18 -24" stroke="{INK}" stroke-width="7" fill="none" opacity="0"/>') if inunda else ''
     nums = ''.join(f'<text x="{x + 65}" y="900" text-anchor="middle" font-family="Anton" font-size="70" fill="rgba(27,36,64,.35)">{i + 1}</text>' for i, x in enumerate(xs))
     casco = (f'<g id="{p}c"><path d="M150 730 L 930 730 C 900 960, 780 1040, 540 1040 C 300 1040, 180 960, 150 730 Z" fill="{MADERA}"/>'
@@ -150,7 +156,7 @@ def e_barco_corte(p, v):
         L = [f'tl.fromTo("#{p}lab", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1, duration: .4, ease: "back.out(2.2)"}}, {a + .5:.2f});']
         if inunda:
             L += [f'tl.to("#{p}grieta", {{opacity: 1, duration: .1}}, {a + .2:.2f});',
-                  f'tl.to("#{p}w", {{scaleY: 1, duration: 1.4, ease: "power1.inOut"}}, {a + .3:.2f});',
+                  f'tl.to("#{p}w", {{attr: {{y: 760, height: 255}}, duration: 1.4, ease: "power1.inOut"}}, {a + .3:.2f});',
                   f'tl.to("#{p}c", {{rotation: 3, y: 26, duration: 1.2, ease: "sine.inOut", svgOrigin: "540 900"}}, {a + .4:.2f});',
                   f'tl.fromTo("#{p}ok", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1.1, duration: .4, ease: "back.out(2.6)"}}, {a + 1.6:.2f});']
         else:
@@ -227,8 +233,8 @@ def e_experimento(p, v):
     def js(a, b):
         n = _rep(a, b, .22)
         return [f'tl.fromTo("#{p}f300, #{p}f780", {{scaleY: .9}}, {{scaleY: 1.15, duration: .22, yoyo: true, repeat: {n}, ease: "sine.inOut", transformOrigin: "50% 0%"}}, {a:.2f});',
-                f'tl.to("#{p}Am", {{scaleY: .92, duration: {max(1.0, b - a - .4):.2f}, ease: "power2.out"}}, {a + .2:.2f});',
-                f'tl.to("#{p}Bm", {{scaleY: .3, duration: {max(1.0, b - a - .4):.2f}, ease: "power1.in"}}, {a + .2:.2f});',
+                f'tl.to("#{p}Am", {{attr: {merc(.92, 960, 400)}, duration: {max(1.0, b - a - .4):.2f}, ease: "power2.out"}}, {a + .2:.2f});',
+                f'tl.to("#{p}Bm", {{attr: {merc(.3, 960, 400)}, duration: {max(1.0, b - a - .4):.2f}, ease: "power1.in"}}, {a + .2:.2f});',
                 f'tl.fromTo("#{p}lab", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1, duration: .4, ease: "back.out(2.2)"}}, {a + .3:.2f});']
     return dict(bg='#E8F1F6', svg=svg, ui=ui, focos=[(540, 860, 1.0), (360, 820, 1.45), (840, 820, 1.45), (540, 900, 1.15)], js=js)
 
@@ -243,8 +249,8 @@ def e_playa(p, v):
     def js(a, b):
         return [f'tl.fromTo("#{p}rayos", {{rotation: 0}}, {{rotation: 60, duration: {b - a:.2f}, ease: "none", svgOrigin: "860 300"}}, {a:.2f});',
                 f'tl.fromTo("[id^={p}o]", {{y: 0, opacity: .9}}, {{y: -50, opacity: 0, duration: .9, stagger: .2, repeat: {_rep(a, b, 1.0)}, ease: "sine.out"}}, {a:.2f});',
-                f'tl.to("#{p}Am", {{scaleY: .95, duration: 1.2, ease: "power2.out"}}, {a + .3:.2f});',
-                f'tl.to("#{p}Bm", {{scaleY: .32, duration: 1.2, ease: "power2.out"}}, {a + .3:.2f});']
+                f'tl.to("#{p}Am", {{attr: {merc(.95, 920, 320)}, duration: 1.2, ease: "power2.out"}}, {a + .3:.2f});',
+                f'tl.to("#{p}Bm", {{attr: {merc(.32, 920, 320)}, duration: 1.2, ease: "power2.out"}}, {a + .3:.2f});']
     return dict(bg='#9AD7FF', svg=svg, focos=[(540, 820, 1.0), (260, 860, 1.4), (820, 860, 1.4), (860, 420, 1.3)], js=js)
 
 
@@ -259,8 +265,8 @@ def e_cantidad(p, v):
     def js(a, b):
         d = max(1.2, b - a - .5)
         return [f'tl.fromTo("#{p}rayos", {{rotation: 0}}, {{rotation: 45, duration: {b - a:.2f}, ease: "none", svgOrigin: "540 300"}}, {a:.2f});',
-                f'tl.to("#{p}Am", {{scaleY: .9, duration: {d:.2f}, ease: "power2.out"}}, {a + .2:.2f});',
-                f'tl.to("#{p}Bm", {{scaleY: .34, duration: {d:.2f}, ease: "power1.in"}}, {a + .2:.2f});']
+                f'tl.to("#{p}Am", {{attr: {merc(.9, 780, 220)}, duration: {d:.2f}, ease: "power2.out"}}, {a + .2:.2f});',
+                f'tl.to("#{p}Bm", {{attr: {merc(.34, 640, 220)}, duration: {d:.2f}, ease: "power1.in"}}, {a + .2:.2f});']
     return dict(bg='#9AD7FF', svg=svg, focos=[(540, 820, 1.0), (290, 900, 1.45), (760, 860, 1.35), (540, 500, 1.2)], js=js)
 
 
@@ -383,12 +389,13 @@ def e_ojo(p, v):
     svg = (f'<rect width="1080" height="1920" fill="#FFE9E2"/>'
            f'<path d="M180 800 C 340 560, 740 560, 900 800 C 740 1040, 340 1040, 180 800 Z" fill="#fff" stroke="{INK}" stroke-width="12"/>{venas}'
            f'<g id="{p}iris"><circle cx="540" cy="800" r="150" fill="#5B8C5A"/><circle cx="540" cy="800" r="70" fill="{INK}"/><circle cx="590" cy="750" r="26" fill="#fff"/></g>'
-           f'<path id="{p}par" d="M170 800 C 340 560, 740 560, 910 800 L 910 520 L 170 520 Z" fill="#F2B892" style="transform: scaleY(0); transform-origin: 540px 520px"/>'
+           f'<path id="{p}par" d="M170 800 C 340 560, 740 560, 910 800 L 910 520 L 170 520 Z" fill="#F2B892" opacity="0"/>'
            )
     ui = cartel(540, 1270, "¿LA CULPA ES DEL CLORO?", INK, id_=f"{p}lab")
     def js(a, b):
         return [f'tl.fromTo(".{p}v", {{opacity: 0}}, {{opacity: 1, duration: .5, stagger: .1}}, {a + .3:.2f});',
-                f'tl.fromTo("#{p}par", {{scaleY: 0}}, {{scaleY: 1, duration: .12, yoyo: true, repeat: 1, ease: "power2.in"}}, {a + 1.2:.2f});',
+                f'tl.set("#{p}par", {{opacity: 1, scaleY: 0, svgOrigin: "540 520"}}, {a + 1.19:.2f});',
+                f'tl.to("#{p}par", {{scaleY: 1, duration: .12, yoyo: true, repeat: 1, ease: "power2.in", svgOrigin: "540 520"}}, {a + 1.2:.2f});',
                 f'tl.fromTo("#{p}iris", {{x: -40}}, {{x: 40, duration: .9, yoyo: true, repeat: {_rep(a, b, .9)}, ease: "sine.inOut"}}, {a:.2f});',
                 f'tl.fromTo("#{p}lab", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1, duration: .4, ease: "back.out(2.2)"}}, {a + .4:.2f});']
     return dict(bg='#FFE9E2', svg=svg, ui=ui, focos=[(540, 760, 1.0), (540, 800, 1.45), (300, 790, 1.6), (540, 600, 1.2)], js=js)
@@ -411,22 +418,22 @@ def e_cloramina(p, v):
 
 
 def e_mezcla(p, v):
-    tubo = (f'<g id="{p}i1"><rect x="420" y="560" width="110" height="230" rx="24" fill="#fff" stroke="{INK}" stroke-width="8"/><rect x="440" y="520" width="70" height="50" rx="10" fill="{NAR}"/>'
-            f'{sol("x", 475, 680, 30, False)}</g>')
+    tubo = (f'<rect x="485" y="560" width="110" height="230" rx="24" fill="#fff" stroke="{INK}" stroke-width="8"/><rect x="505" y="520" width="70" height="50" rx="10" fill="{NAR}"/>'
+            f'{sol("x", 540, 680, 30, False)}')
     svg = (f'<rect width="1080" height="1920" fill="{CREMA}"/>'
-           f'<g id="{p}i0">{gota(240, 690, 1.6, "#BFE8FF")}<text x="240" y="860" text-anchor="middle" class="lb">TRANSPIRACIÓN</text></g>'
-           f'{tubo}<text x="475" y="860" text-anchor="middle" class="lb">PROTECTOR</text>'
-           f'<g id="{p}i2">{gota(780, 690, 1.6, AMA)}<text x="780" y="860" text-anchor="middle" class="lb">PIS</text></g>'
+           f'<g id="{p}i0">{gota(190, 690, 1.6, "#BFE8FF")}<text x="190" y="860" text-anchor="middle" class="lb3">TRANSPIRACIÓN</text></g>'
+           f'<g id="{p}i1">{tubo}<text x="540" y="860" text-anchor="middle" class="lb3">PROTECTOR</text></g>'
+           f'<g id="{p}i2">{gota(890, 690, 1.6, AMA)}<text x="890" y="860" text-anchor="middle" class="lb3">PIS</text></g>'
            f'<text x="540" y="1000" text-anchor="middle" font-family="Anton" font-size="110" fill="{INK}">+</text>'
            f'<g id="{p}cl"><circle cx="540" cy="1150" r="90" fill="{VERDE}"/><text x="540" y="1182" text-anchor="middle" font-family="Anton" font-size="90" fill="#fff">Cl</text></g>'
            )
-    ui = cartel(540, 1330, "= OJOS ROJOS", ROJO, id_=f"{p}lab")
+    ui = cartel(540, 330, "= OJOS ROJOS", ROJO, size=60, id_=f"{p}lab")
     def js(a, b):
         L = [f'tl.fromTo("#{p}i{k}", {{y: -300, opacity: 0}}, {{y: 0, opacity: 1, duration: .45, ease: "back.out(1.8)"}}, {a + .15 + k * .25:.2f});' for k in range(3)]
         L += [f'tl.fromTo("#{p}cl", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1, duration: .4, ease: "back.out(2.4)"}}, {a + .95:.2f});',
               f'tl.fromTo("#{p}lab", {{scale: 0, transformOrigin: "50% 50%"}}, {{scale: 1, duration: .4, ease: "back.out(2.2)"}}, {a + 1.3:.2f});']
         return L
-    return dict(bg=CREMA, svg=svg, ui=ui, focos=[(540, 860, 1.0), (360, 700, 1.4), (700, 720, 1.4), (540, 1150, 1.3)], js=js)
+    return dict(bg=CREMA, svg=svg, ui=ui, focos=[(540, 900, 1.0), (330, 760, 1.3), (760, 760, 1.3), (540, 1080, 1.25)], js=js)
 
 
 def e_barco_vapor(p, v):
@@ -632,7 +639,7 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
                 if j == 0: x = a
                 c = clips[ci % len(clips)]; ci += 1
                 fw, fh = (900, 1130) if card else (W, H)
-                src = B.toma(c, fw, fh, y - x + .9, rnd)
+                src = B.toma(c, fw, fh, y - x + .9, rnd, modo='recorte' if card else 'completo')   # pantalla entera: se ve la pileta (franja vieja desenfocada)
                 rel = B.hf_video(proj, f'v{ci:02d}.mp4', src)
                 vv.append(f'<video id="v{ci:02d}" class="clip vid" src="{rel}" muted playsinline data-start="{x:.2f}" data-duration="{min(y + .75, TOT) - x:.2f}" data-track-index="{2 + (ci % 2)}"></video>')
                 js.append(f'tl.fromTo("#{p}cam", {{scale: 1.0}}, {{scale: {1.06 if card else 1.1}, duration: {y - x:.2f}, ease: "none"}}, {x:.2f});')
