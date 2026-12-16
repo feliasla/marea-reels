@@ -1339,5 +1339,21 @@
   "due": "2026-12-21T12:30:00-03:00",
   "asset": "6b21c26cfccfee3254bfc328",
   "created": "2026-12-15T19:42-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2255dd3f3ab6712132d41c",
+  "src": "2026-12-13-8",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-C",
+  "producto": "rip",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T18:30:00-03:00",
+  "asset": "6b2255dcb79f752437819ac0",
+  "created": "2026-12-16T06:11-03:00"
  }
 ]
