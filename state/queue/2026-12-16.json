@@ -209,9 +209,11 @@
    "ficha": "motor",
    "variant": {},
    "caption": "¿Qué letra pasa en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #papas #pileta #verano #quiz",
-   "status": "retry",
+   "status": "posted",
    "herramienta_fallo": "blender",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131982160920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18131982160920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18197125837408125",
+   "posted_at": "2026-12-16T13:25-03:00"
   },
   {
    "time": "13:20",
