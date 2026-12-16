@@ -33,13 +33,17 @@ def ficha_de(spec, fid=None):
 
 def render(spec_dir, out, fid=None, red='ig', seed=None):
     spec = json.load(open(f'{spec_dir}/spec.json'))
-    f = ficha_de(spec, fid)
+    import cruces
+    if spec.get('visual') and spec['visual'] != 'motor':          # cruce: guion de una ficha, visual de otra
+        cruces.adaptar(spec, spec['visual']); json.dump(spec, open(f'{spec_dir}/spec.json', 'w'), ensure_ascii=False, indent=1)
+    fx, cruzado = cruces.ficha_render(spec)
+    f = fx if cruzado else ficha_de(spec, fid if fid != spec.get('visual') else None)
     seed = seed if seed is not None else int(hashlib.md5(os.path.basename(spec_dir.rstrip('/')).encode()).hexdigest()[:6], 16) % 1000
     if f.get('parametros') and os.path.exists(f'{ROOT}/{f["parametros"]}'):      # ficha nacida de una referencia
         import base; base.AJUSTE.clear(); base.AJUSTE.update(json.load(open(f'{ROOT}/{f["parametros"]}')))
     mod = importlib.import_module(f.get('plantilla_base') or f['plantilla'])
     rep = mod.render(spec_dir, f, out, seed=seed, red=red)
-    print(json.dumps({'ficha': f['id'], 'familia': f['familia'], **(rep or {})}, ensure_ascii=False))
+    print(json.dumps({'ficha': f['id'], 'familia': f['familia'], 'guion_de': f.get('guion_de'), **(rep or {})}, ensure_ascii=False))
     return rep
 
 

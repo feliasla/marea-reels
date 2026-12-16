@@ -56,6 +56,11 @@
    "nombre": "¿Por qué…? Curiosidad explicada",
    "descripcion": "pregunta de curiosidad + historia con dato real + respuesta, en animación 2D plana; CTA para compartir",
    "activo": true
+  },
+  "historia": {
+   "nombre": "Historia en maqueta 3D",
+   "descripcion": "historias reales con misterio y giro, en un mundo 3D de juguete; la pileta solo en video real; cierre para compartir",
+   "activo": true
   }
  }
 }

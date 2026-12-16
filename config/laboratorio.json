@@ -13,7 +13,10 @@
   "meme": 1,
   "comentarios": 1,
   "ugc_ia": 0,
-  "curiosidad": 3
+  "curiosidad": 3,
+  "historia": 3
  },
- "nota_prioridad": "Multiplica el peso de cada familia (y de cada una de sus fichas) en el reparto del laboratorio. 0 = fuera de la rotación (ugc_ia hasta que haya GEMINI_API_KEY). El 70/30 por resultados se aplica encima."
+ "nota_prioridad": "Multiplica el peso de cada familia (y de cada una de sus fichas) en el reparto del laboratorio. 0 = fuera de la rotación (ugc_ia hasta que haya GEMINI_API_KEY). El 70/30 por resultados se aplica encima.",
+ "cruces_por_dia": 6,
+ "nota_cruces": "De los guiones del motor, cuántos se escriben como cruce (guion de un formato + visual de otro, formatos/cruces.py). ~70% repite cruces que ganan, ~30% prueba nuevos."
 }

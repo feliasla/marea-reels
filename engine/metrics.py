@@ -26,6 +26,10 @@ def main():
                 tags['ficha'] = it.get('ficha') or 'motor'; tags['familia'] = it.get('familia') or 'motor'   # laboratorio de formatos
                 if tags['herramienta'] != 'motor': tags.update(estilo=None, apertura=None, ritmo=None)   # esas dimensiones son del motor
                 if tags['ficha'] != 'motor' and sp.get('estilo_lab'): tags['estilo'] = sp['estilo_lab']   # estilo propio de la ficha (curiosidad-2D)
+                try:                                                                 # guion × visual (cruces) y cierre compartir/venta
+                    sys.path.insert(0, f'{ROOT}/formatos'); import cruces
+                    tags.update(cruces.tags({**sp, 'ficha': tags['ficha'], 'visual': it.get('visual') or sp.get('visual')}))
+                except Exception as e: print('cruces.tags', e)
                 posts.append({'date': Q['date'], 'time': it['time'], 'id': it['id'], 'kind': it['kind'], 'variant': it.get('variant'), **tags, **m})
                 if isinstance(m.get('views'), (int, float)): per.setdefault(it['id'], []).append(m['views'])
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)

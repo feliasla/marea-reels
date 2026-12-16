@@ -34,8 +34,9 @@ def main():
     if mode == 'check':
         json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1)
         her = (it or {}).get('herramienta') or 'motor'
-        if (it or {}).get('ficha', 'motor') != 'motor':
-            sys.path.insert(0, f'{ROOT}/formatos'); import rotacion; her = rotacion.instalar(it['ficha'])
+        lab = (it or {}).get('visual') or (it or {}).get('ficha', 'motor')
+        if lab and lab != 'motor':
+            sys.path.insert(0, f'{ROOT}/formatos'); import rotacion; her = rotacion.instalar(lab)
         print(f'due={1 if it else 0}'); print(f"herramienta={her}"); return
     if not it:
         print('nada para publicar'); json.dump(Q, open(p, 'w'), ensure_ascii=False, indent=1); return
@@ -46,10 +47,12 @@ def main():
         spec_path = f'{d}/_remix_{it["time"].replace(":", "")}.json'
         subprocess.run([sys.executable, f'{ROOT}/engine/remix.py', f'{d}/spec.json', spec_path, '--style', V['remix_style'], '--seed', str(V.get('remix_seed', 1))], check=True, cwd=ROOT)
     her = it.get('herramienta') or 'motor'; r = None
-    if it.get('ficha', 'motor') != 'motor' and it.get('kind') != 'remix':   # laboratorio de formatos: plantilla de la ficha
+    vis = it.get('visual') or (json.load(open(spec_path)).get('visual') if os.path.exists(spec_path) else None)
+    lab_id = vis if vis and vis != 'motor' else (None if vis == 'motor' else (it.get('ficha') if it.get('ficha', 'motor') != 'motor' else None))
+    if lab_id and it.get('kind') != 'remix':   # laboratorio de formatos: plantilla de la ficha (o del visual, si es un cruce)
         sys.path.insert(0, f'{ROOT}/formatos'); import rotacion
-        if rotacion.render(d, out, it['ficha'], 'ig'): r = subprocess.CompletedProcess([], 0); her = 'motor'
-        else: it['ficha_fallo'] = it['ficha']; it['ficha'] = it['familia'] = 'motor'; it['herramienta'] = 'motor'; her = 'motor'; print('falló la ficha → motor de siempre')
+        if rotacion.render(d, out, lab_id, 'ig'): r = subprocess.CompletedProcess([], 0); her = 'motor'
+        else: it['ficha_fallo'] = lab_id; it['visual'] = 'motor'; it['herramienta'] = 'motor'; her = 'motor'; print('falló la ficha → motor de siempre')
     if r is None and her != 'motor' and it.get('kind') != 'remix':
         r = subprocess.run([sys.executable, f'{ROOT}/herramientas/render.py', d, out, '--herramienta', her], cwd=ROOT)
         if r.returncode != 0: it['herramienta_fallo'] = her; it['herramienta'] = 'motor'; r = None; print('falló', her, '→ motor de siempre')

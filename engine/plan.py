@@ -63,13 +63,24 @@ def ingest_new(date):
             else:
                 alerts.append(f"{sid}: ficha {spec['ficha']} apagada o inexistente → motor"); spec['ficha'] = 'motor'
         spec.setdefault('ficha', 'motor'); spec.setdefault('familia', 'motor')
+        if spec.get('visual'):                                        # cruce: guion de un formato con el visual de otro (formatos/cruces.py)
+            sys.path.insert(0, os.path.join(ROOT, 'formatos')); import cruces
+            if spec['visual'] != 'motor' and spec['visual'] not in cruces.visuales():
+                alerts.append(f"{sid}: visual {spec['visual']} apagado → su visual de siempre"); spec.pop('visual')
+            else:
+                if spec['visual'] != 'motor':
+                    cruces.adaptar(spec, spec['visual']); fv = rotacion_ficha(spec['visual'])
+                    spec['herramienta'] = fv.get('herramienta') or 'ffmpeg'
+                    if fv.get('estilo'): spec['estilo_lab'] = fv['estilo']
+                    else: spec.pop('estilo_lab', None)
+                else: spec.pop('estilo_lab', None); spec['herramienta'] = hers[k]
         spec.setdefault('herramienta', hers[k])
         if spec.get('scenes') and estilos.get(spec['estilo']):     # guion con escenas a mano: igual se le aplica el estilo
             import random as _r
             cl_ = compose.assets_for(spec, _r.Random(sid))[3]
             spec['scenes'] = estilos.skin(spec, spec['scenes'], _r.Random(sid + spec['estilo']), cl_)
             import puesta; spec['scenes'] = puesta.arrange(spec, spec['scenes'], _r.Random(sid + 'puesta'), cl_)
-        if not spec.get('scenes') and spec['ficha'] == 'motor':
+        if not spec.get('scenes') and (spec['ficha'] == 'motor' or spec.get('visual') == 'motor'):   # también es el plan B si el visual falla
             try: spec['scenes'] = compose.build(spec, J(f'{d}/words.json'))
             except Exception as e:
                 alerts.append(f'{sid}: no se pudo armar ({str(e)[:120]})'); shutil.rmtree(d, ignore_errors=True); continue
@@ -85,12 +96,17 @@ def spread(n, grid):
     return [grid[int(i * step + step / 2)] for i in range(n)]
 
 
+def rotacion_ficha(fid):
+    sys.path.insert(0, os.path.join(ROOT, 'formatos')); import rotacion
+    return rotacion.fichas().get(fid) or {}
+
+
 def item(sid, slot):
     d = f'{ROOT}/library/{sid}'; spec = J(f'{d}/spec.json', {}); sp = speed_for(d)
     return {'time': slot, 'id': sid, 'kind': 'repeat' if spec.get('repite_de') else 'new', 'voz': spec.get('voz'),
             'estilo': spec.get('estilo'), 'formato': spec.get('formato'), 'producto': spec.get('producto'),
             'apertura': spec.get('apertura'), 'ritmo': spec.get('ritmo'), 'herramienta': spec.get('herramienta') or 'motor',
-            'familia': spec.get('familia') or 'motor', 'ficha': spec.get('ficha') or 'motor',
+            'familia': spec.get('familia') or 'motor', 'ficha': spec.get('ficha') or 'motor', 'visual': spec.get('visual'),
             'variant': {'speed': sp} if sp != 1.0 else {}, 'caption': (spec.get('post') or [spec.get('title', '')])[0], 'status': 'pending'}
 
 

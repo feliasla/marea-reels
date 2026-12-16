@@ -29,7 +29,7 @@ CTA_VOZ = 'Encontralo en Mercado Libre como Marea, o en la web.'
 TESTIMONIO = re.compile(r'\b(lo|la|los|las) (compr[eé]|compramos|ped[ií]|pedimos)\b|\bme lleg[oó]\b|\bnos lleg[oó]\b|\blo recomiendo\b|'
                         r'\bnos encant[oó]\b|\bme encant[oó]\b|\bexcelente (producto|compra)\b|\b(cinco|5) estrellas\b|\bmi rese[nñ]a\b|'
                         r'\bsoy cliente\b|\bcomo cliente\b|\byo (la|lo) tengo\b|\bla tenemos hace\b', re.I)
-LOOP = re.compile(r'\b(la (última|tercera|segunda|cuarta)|el (último|tercero|final)|al final|hasta el final|mirá|esperá|te cuento|'
+LOOP = re.compile(r'\b(la vez que|por qué|la (última|tercera|segunda|cuarta)|el (último|tercero|final)|al final|hasta el final|mirá|esperá|te cuento|'
                   r'cap[ií]tulo|lo que pas[oó]|nadie|casi nadie|cuánto (le )?dur[oó]|adiviná|spoiler|ojo con|lo único)\b|\?', re.I)
 INVENTO = re.compile(r'\bquedan pocas\b|\bstock limitado\b|\búltimas unidades\b|\b\d+ ?(litros|minutos de inflado)\b', re.I)
 

@@ -36,7 +36,13 @@ def opciones(dim=None):
         def g():
             sys.path.insert(0, os.path.join(ROOT, 'formatos')); import rotacion; return rotacion.opciones(d)
         return g
-    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt, 'herramienta': her, 'familia': lab('familia'), 'ficha': lab('ficha')}
+    def cru(d):
+        def g():
+            sys.path.insert(0, os.path.join(ROOT, 'formatos')); import cruces
+            return {'guion': cruces.guiones, 'visual': cruces.visuales}[d]()
+        return g
+    f = {'estilo': est, 'voz': voz, 'formato': fmt, 'apertura': ap, 'ritmo': rt, 'herramienta': her, 'familia': lab('familia'), 'ficha': lab('ficha'),
+         'cierre': lambda: ['compartir', 'venta'], 'guion': cru('guion'), 'visual': cru('visual')}
     return f[dim]() if dim else {k: v() for k, v in f.items()}
 
 
@@ -54,8 +60,14 @@ def puntaje(p):
     return s
 
 
+def puntaje_venta(p):
+    """Para el cierre de venta: además del alcance, cuentan las visitas al perfil (de ahí sale al link) y los seguidores."""
+    return puntaje(p) + 60 * float(p.get('profile_visits') or 0)
+
+
 def pesos(dim, ops, posts):
-    by = {o: [puntaje(p) for p in posts if p.get(dim) == o] for o in ops}
+    pt = puntaje_venta if dim == 'cierre' else puntaje
+    by = {o: [pt(p) for p in posts if p.get(dim) == o] for o in ops}
     medibles = {o: med(v) for o, v in by.items() if len(v) >= MIN_N}
     base = {o: EXPLORE / len(ops) for o in ops}
     if len(medibles) < 2 or not any(medibles.values()):
@@ -96,6 +108,16 @@ def update():
         for k in q:                                   # toda ficha prendida sigue en prueba: al menos 1 por día
             if k != 'motor' and q[k] == 0 and q.get('motor', 0) > 1: q[k] = 1; q['motor'] -= 1
         st['fichas_por_dia'] = q
+    # curiosidad-2d: qué parte cierra vendiendo (al menos 1 de cada uno por día mientras se prueba)
+    st['cierre_curiosidad'] = {'venta': round(st['cierre']['pesos'].get('venta', .5), 2), 'compartir': round(st['cierre']['pesos'].get('compartir', .5), 2),
+                               'nota': 'de los guiones de curiosidad-2d del día, esta parte lleva "cta": "venta"; al menos uno de cada uno'}
+    # cruces: guion de un formato con el visual de otro (formatos/cruces.py); salen del cupo del motor
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'formatos')); import cruces
+        n = int((J(f'{ROOT}/config/laboratorio.json', {}) or {}).get('cruces_por_dia', 6))
+        st['cruces_del_dia'] = cruces.elegir(n, dt.date.today().isoformat(), posts)
+    except Exception as e:
+        st['cruces_del_dia'] = []; print('cruces:', e)
     json.dump(st, open(P, 'w'), ensure_ascii=False, indent=1)
     print('mix:', {d: st[d]['criterio'] for d in ops})
     return st

@@ -159,3 +159,15 @@ Actions → **publicar-reel** → Run workflow → `dry_run = 1`: arma el próxi
 
 ## Pausar todo
 Actions → **reloj** → **⋯ → Disable workflow** y cancelá el turno que esté corriendo: sin reloj no se dispara nada.
+
+## Cruces: el guion de un formato con el visual de otro
+Cada formato es un visual; el texto se puede mover. `formatos/cruces.py` arma el catálogo (hoy 253 cruces posibles: guiones de las fichas activas + los 12 formatos del motor × visuales de las fichas que dibujan cualquier guion + el motor) y cada día elige `cruces_por_dia` (config/laboratorio.json, 6): ~70% cruces que ganan, ~30% nuevos (primero los nunca probados). Los ganadores además se re-renderizan con otro visual y la misma voz (sin gastar GPU). Los viernes: ranking por cruce y por visual.
+
+## Cierre de venta en curiosidad (y en historia en maqueta)
+`"cta": "venta"`: la penúltima oración ata la respuesta al producto y la última es "Pedila hoy: buscá MAREA en Mercado Libre." (≤3 s), con placa de la pileta real + sello "PEDILA HOY". Dimensión `cierre` del reparto: compartir vs venta; venta suma visitas al perfil (×60) y seguidores (×200), porque busca ventas y no envíos.
+
+## Tomas nítidas
+`herramientas/nitidez.py` mide cada toma real (varianza del laplaciano en 8 cuadros) y marca `borrosa` las fuera de foco o movidas; `comun.indice()` las deja afuera para todos los formatos. Correrlo cada vez que se suman clips.
+
+## Historia en maqueta 3D
+Ficha `historia-3d-maqueta` (estilo `historia-3D-maqueta`, 30% de pruebas, no se apaga sola). Mundo de juguete en three.js dentro de HyperFrames (gratis), Tito como personaje fijo, portada de 2–3 palabras, cartel de lugar + fecha, lupa amarilla en el detalle, la pileta solo en video real. Historias con datos verificados en `config/curiosidades.json` → `historias`.

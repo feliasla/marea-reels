@@ -58,6 +58,9 @@ def voz(spec_dir, tmp):
     words = [list(w) for w in json.load(open(f'{spec_dir}/words.json'))]
     txt = ' '.join(w[0] for w in words)
     dijo = 'encontralo en mercado libre' in txt.lower() and 'web' in txt.lower()[-60:]
+    try: cta = json.load(open(f'{spec_dir}/spec.json')).get('cta')
+    except Exception: cta = None
+    if cta in ('venta', 'compartir', 'comentario'): dijo = True      # cierre propio del formato ("Pedila hoy: buscá MAREA…"): no se corta
     cut = None
     if not dijo:
         idx = [i for i, w in enumerate(words) if re.search(r'mercado|marea', w[0], re.I) and i > len(words) - 14]
@@ -146,8 +149,10 @@ def subs_ass(words, path, y=1340, size=66, maxw=3, upper=False, hasta=None):
 
 # ------------------------------------------------------------------ clips reales
 
-def indice():
-    return json.load(open(f'{CLIPS}/index.json'))
+def indice(todas=False):
+    """Tomas reales. Sin las borrosas o movidas (herramientas/nitidez.py): ningún video sale con el producto fuera de foco."""
+    idx = json.load(open(f'{CLIPS}/index.json'))
+    return idx if todas else [c for c in idx if not c.get('borrosa')]
 
 
 def zona_limpia(c):

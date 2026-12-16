@@ -1,0 +1,109 @@
+{
+ "id": "historia-3d-maqueta",
+ "familia": "historia",
+ "nombre": "Historia en maqueta 3D",
+ "estilo": "historia-3D-maqueta",
+ "plantilla": "maqueta",
+ "herramienta": "hyperframes",
+ "estado": "prueba",
+ "apagado_auto": false,
+ "duracion": [
+  30,
+  45
+ ],
+ "referencia": "@laparterara: historias reales con giro (585k–816k) contra curiosidades sueltas (3k–60k): explota la historia con misterio, no el dato",
+ "reglas": {
+  "dur_min": 30,
+  "dur_max": 45,
+  "cta": "compartir",
+  "cta_variantes": [
+   "compartir",
+   "venta"
+  ],
+  "palabras_max": 120,
+  "gancho_palabras": 14,
+  "nota": "la portada (2–3 palabras) está en pantalla desde el cuadro 0: la voz puede tardar más en decir el gancho"
+ },
+ "gancho": {
+  "dur": 1.2,
+  "visual": "portada: 2–3 palabras enormes en blanco y amarillo sobre el mundo en maqueta",
+  "texto": "\"La vez que…\" / \"Por qué X hizo Y\"",
+  "sonido": "whoosh"
+ },
+ "beats": [
+  {
+   "n": "portada + hook con tensión",
+   "s": "0–2"
+  },
+  {
+   "n": "cartel de lugar y fecha",
+   "s": "1.5–4.5"
+  },
+  {
+   "n": "relato tipo cuento",
+   "s": "4–25"
+  },
+  {
+   "n": "giro",
+   "s": "en la mitad o en el último tercio, con lupa sobre el detalle"
+  },
+  {
+   "n": "remate que resuelve el misterio",
+   "s": "sobre el video real"
+  },
+  {
+   "n": "cierre para compartir",
+   "s": "≤3"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "escena plana con cámara que se mueve a otro encuadre cada 1–2 s",
+   "toma real en tarjeta (VIDEO REAL)",
+   "transición barrido / círculo / zoom entre escenas"
+  ],
+  "nota": "mundo 3D estilo maqueta/juguete, colores cálidos, desenfoque de maqueta arriba y abajo; la cámara sigue la acción y cambia de tiro cada 1–2 s"
+ },
+ "personaje": "Tito: nene chibi de Marea con piluso amarillo y remera turquesa con raya blanca; aparece en todas (testigo de la historia, nunca cliente)",
+ "guion": {
+  "palabras": [
+   95,
+   120
+  ],
+  "temas": "config/curiosidades.json → historias",
+  "estructura": "hook con tensión → fecha y lugar → relato en presente con detalles concretos → giro → remate → \"Mandáselo a alguien que…\"",
+  "prohibido": [
+   "datos, cifras, nombres o fechas que no estén en el banco",
+   "ficción sin marcar (\"ficcion\": true)",
+   "dibujar la pileta: el producto va solo en \"real\"",
+   "muertes o morbo explícito"
+  ]
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco bold, la palabra que se dice con caja amarilla",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "lofi",
+  "sfx": "whoosh en cambios, ding en la lupa, boom en el cartel"
+ },
+ "cierre": {
+  "dur": 2.6,
+  "voz": "Mandáselo a alguien que no lo sabía.",
+  "visual": "avión de papel + \"¿Vos ya lo sabías? Te leo en comentarios\""
+ },
+ "cierres": {
+  "compartir": {
+   "voz": "Mandáselo a alguien que no lo sabía."
+  },
+  "venta": {
+   "voz": "Pedila hoy: buscá MAREA en Mercado Libre."
+  }
+ },
+ "post": "el hook + 2 líneas de la historia + \"Enviáselo a ese amigo que no lo sabía 📩\" + 3–4 hashtags",
+ "loop_abierto": "el hook promete un final (\"La vez que…\") que llega recién en el remate",
+ "medicion": "estilo historia-3D-maqueta en el ranking de los viernes (vistas, envíos, guardados); arranca en el 30% de pruebas y no se apaga solo"
+}

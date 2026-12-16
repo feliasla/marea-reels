@@ -10,7 +10,7 @@ Cada guion se genera por frases cortas (1–2 oraciones), se recorta el silencio
 words.json sale del texto del guion (no de un reconocedor): el tiempo de cada frase es exacto y adentro de la frase
 se reparte por sílabas, así los subtítulos muestran exactamente lo que dice el guion.
 """
-import os, sys, re, json, glob, random, subprocess, argparse, datetime as dt
+import os, shutil, sys, re, json, glob, random, subprocess, argparse, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VDIR = f'{ROOT}/voices'
 CFG = json.load(open(f'{VDIR}/voces.json'))['voces']
@@ -198,6 +198,17 @@ def prep(date, shards):
         if os.path.exists(d): continue
         os.makedirs(d, exist_ok=True)
         viejo = s.get('voz') or 'mujer'
+        otro = None
+        if n % 2 == 1:                     # repeticiones impares: misma voz, OTRO visual (formatos/cruces.py) -> no gasta GPU
+            try:
+                sys.path.insert(0, f'{ROOT}/formatos'); import cruces
+                if cruces.tags(s)['guion'] in cruces.guiones(): otro = cruces.otro_visual(s, sid)
+            except Exception as e: print('cruces', e, file=sys.stderr)
+        if otro and os.path.exists(f'{ROOT}/library/{r}/voice.mp3'):
+            s.update({'id': sid, 'repite_de': r, 'visual': otro})
+            for nm in ('voice.mp3', 'words.json'): shutil.copy(f'{ROOT}/library/{r}/{nm}', f'{d}/{nm}')
+            json.dump(s, open(f'{d}/spec.json', 'w'), ensure_ascii=False, indent=1)
+            print('repite ganador', r, 'con otro visual:', otro, file=sys.stderr); continue
         s.update({'id': sid, 'repite_de': r, 'voz': ORDER[(ORDER.index(viejo) + 1 + n) % len(ORDER)] if viejo in ORDER else 'hombre-A'})
         json.dump(s, open(f'{d}/spec.json', 'w'), ensure_ascii=False, indent=1)
         print('repite ganador', r, 'con voz', s['voz'], file=sys.stderr)

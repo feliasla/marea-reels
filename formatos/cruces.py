@@ -21,7 +21,7 @@ sys.path.insert(0, AQUI)
 import rotacion
 
 # plantillas que necesitan material propio y no dibujan un guion ajeno
-NO_VISUAL = {'comentarios', 'titeres', 'asmr', 'personajes', 'ugc_ia'}
+NO_VISUAL = {'comentarios', 'titeres', 'asmr', 'personajes', 'ugc_ia', 'maqueta'}   # maqueta: sus sets 3D son de cada historia
 # guiones que solo tienen sentido con su visual (personaje en primera persona, comentario real, solo sonido)
 NO_GUION = {'comentarios', 'titeres', 'asmr', 'personajes', 'ugc_ia'}
 MIN_N = int(os.environ.get('CRUCE_MIN_N', 3)); EXPLORA = .3
@@ -66,8 +66,9 @@ def tags(spec):
     g = fi if fi != 'motor' else f"motor:{(spec.get('formato') or 'cartel').lower()}"
     v = spec.get('visual') or nativo(g)
     t = {'guion': g, 'visual': v, 'cruce': clave(g, v) if v != nativo(g) else None}
-    if spec.get('cta') in ('compartir', 'venta') and 'curiosidad' in (fi, v, spec.get('visual'), 'x') or spec.get('cta') in ('compartir', 'venta') and fi == 'curiosidad-2d':
-        t['cierre'] = spec['cta']
+    F = rotacion.fichas()
+    if spec.get('cta') in ('compartir', 'venta') and any(((F.get(x) or {}).get('reglas') or {}).get('cta_variantes') for x in (fi, v)):
+        t['cierre'] = spec['cta']                          # formatos con dos cierres (curiosidad-2d, historia-3d-maqueta)
     return t
 
 
@@ -87,9 +88,18 @@ def _frases(t): return [x for x in re.split(r'(?<=[.?!…])\s+', (t or '').strip
 STOP = set('el la los las un una unos unas de del al a y o que en con por para es son se su sus lo le les tu te mi me ya más mas muy como pero si no qué cuál cuando eso esto esta este hay tiene tenés vos'.split())
 
 
-def _clave_frase(f, n=4):
-    ws = [w for w in re.findall(r'[\wáéíóúñü0-9]+', f) if w.lower() not in STOP]
-    return ' '.join(ws[:n]).upper()
+def _clave_frase(f, n=6):
+    """Texto de pantalla para una escena 'dato': la frase si es corta; si no, hasta la primera coma (máx. n palabras)."""
+    f = re.sub(r'^(uno|dos|tres|cuatro|cinco|primero|último|mito|verdad)\s*:\s*', '', f.strip(), flags=re.I)
+    corto = re.split(r'[,;:]', f)[0] if len(f.split()) > n else f
+    ws = re.findall(r'[\wáéíóúñü0-9%°$]+', corto)[:n]
+    while ws and ws[-1].lower() in STOP: ws.pop()
+    return ' '.join(ws).upper()
+
+
+def _rotulo(f):
+    m = re.match(r'^(uno|dos|tres|cuatro|cinco|primero|último|mito|verdad)\b', f.strip(), re.I)
+    return m.group(1).upper() if m else None
 
 
 def adaptar(spec, visual_id):
@@ -103,7 +113,9 @@ def adaptar(spec, visual_id):
         if not spec.get('escenas'):
             esc = ['pregunta']
             for i, x in enumerate(cuerpo[1:], 1):
-                esc.append('real' if i % 2 == 0 or i == len(cuerpo) - 1 else {'e': 'dato', 'texto': _clave_frase(x)})
+                d = {'e': 'dato', 'texto': _clave_frase(x)}
+                if _rotulo(x): d['rotulo'] = _rotulo(x)
+                esc.append('real' if (i % 2 == 0 and not _rotulo(x)) or i == len(cuerpo) - 1 else d)
             if len(esc) > 1 and esc[-1] != 'real': esc[-1] = 'real'
             spec['escenas'] = esc
         if not spec.get('remate') and len(cuerpo) > 2:

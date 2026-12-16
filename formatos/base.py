@@ -47,7 +47,7 @@ CTA_MAX = 2.55   # voz del CTA; + .3 s de cola = cierre ≤ 3 s (regla)
 def cta_corto(wav, words, D, tmp, objetivo=CTA_MAX):
     """Achica el CTA final a ≤ objetivo: primero acorta las pausas entre palabras (a 0,07 s), después acelera
     lo que falte (hasta 1,22x, sin cambiar el tono). El resto de la voz no se toca."""
-    i = next((k for k, w in enumerate(words) if 'ncontralo' in w[0].lower()), None)
+    i = next((k for k, w in enumerate(words) if 'ncontralo' in w[0].lower() or (re.match(r'¿?pedil[ao]', w[0].lower()) and k > len(words) - 10)), None)
     if i is None or D - words[i][1] <= objetivo: return wav, words, D
     t0 = max(0.0, words[i][1] - .03); fin = D + .05
     r = subprocess.run(['ffmpeg', '-hide_banner', '-ss', f'{t0:.3f}', '-i', wav, '-af', 'silencedetect=noise=-36dB:d=0.09', '-f', 'null', '-'], capture_output=True, text=True)

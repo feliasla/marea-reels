@@ -111,10 +111,10 @@ def laboratorio_md():
         warn = [f"{x['id']} ({x['semanas_sin_rendir']} sem.)" for x in R.get(dim, []) if x['semanas_sin_rendir'] == 1]
         if off: L.append(f'- Se apaga ({dim}): ' + ', '.join(off) + ' — 2 semanas seguidas debajo del 70% de la mediana.')
         if warn: L.append(f'- En capilla ({dim}): ' + ', '.join(warn) + ' — si la semana que viene tampoco rinde, se apaga.')
-    return L + [''] + estilo_lab_md()
+    return L + [''] + estilo_lab_md() + estilo_lab_md('historia-3D-maqueta', 'historia-3d-maqueta') + cierres_md() + cruces_md()
 
 
-def estilo_lab_md(estilo='curiosidad-2D'):
+def estilo_lab_md(estilo='curiosidad-2D', fid='curiosidad-2d'):
     """Viernes: cómo le fue al estilo de una ficha (vistas, envíos y guardados) contra el resto, y si sube al 70% o sigue en pruebas."""
     P = [p for p in J(f'{ROOT}/state/posts_last10d.json', []) or [] if not p.get('error')]
     yo = [p for p in P if p.get('estilo') == estilo]
@@ -126,12 +126,42 @@ def estilo_lab_md(estilo='curiosidad-2D'):
     a, o = fila(yo), fila(otros)
     rel = lambda k: f" ({a[k] / o[k]:.1f}x el resto)" if o[k] else ''
     st = J(f'{ROOT}/state/mix.json', {}) or {}
-    w = ((st.get('ficha') or {}).get('pesos') or {}).get('curiosidad-2d')
+    w = ((st.get('ficha') or {}).get('pesos') or {}).get(fid)
     crit = (st.get('ficha') or {}).get('criterio', '')
-    gana = 'curiosidad-2d' in crit
+    gana = fid in crit
     return [f'### Estilo {estilo}', '',
             f'- {len(yo)} publicaciones · mediana: {int(a["views"])} vistas{rel("views")}, {int(a["shares"])} envíos{rel("shares")}, {int(a["saved"])} guardados{rel("saved")}.',
             f'- Reparto: ' + ('**sube con los ganadores (70%)**' if gana else 'sigue en el 30% de pruebas (no se apaga solo)') + (f' · peso de hoy {w:.0%}.' if isinstance(w, (int, float)) else '.'), '']
+
+
+def _grupos_md(titulo, dim, P, extra=()):
+    med = lambda v: sorted(v)[len(v) // 2] if v else 0
+    by = {}
+    for p in P:
+        if p.get(dim): by.setdefault(p[dim], []).append(p)
+    if not by: return [f'_{titulo}: todavía sin publicaciones medidas._', '']
+    k_ = ('views', 'shares', 'saved') + tuple(extra)
+    filas = sorted(by.items(), key=lambda kv: -med([float(p.get('views') or 0) for p in kv[1]]))
+    L = [f'### {titulo}', '', '| | n | vistas | envíos | guardados' + ''.join(f' | {x}' for x in extra) + ' |', '|---|---|---|---|---' + '|---' * len(extra) + '|']
+    for k, G in filas[:12]:
+        L.append(f'| {k} | {len(G)} | ' + ' | '.join(str(int(med([float(p.get(x) or (p.get("saves") if x == "saved" else 0) or 0) for p in G]))) for x in k_) + ' |')
+    return L + ['']
+
+
+def cierres_md():
+    """curiosidad-2d: cierre para compartir vs cierre de venta (venta suma visitas al perfil y seguidores)."""
+    P = [p for p in J(f'{ROOT}/state/posts_last10d.json', []) or [] if not p.get('error')]
+    return _grupos_md('Cierre: compartir vs venta', 'cierre', P, extra=('profile_visits', 'follows'))
+
+
+def cruces_md():
+    """Guion de un formato con el visual de otro: qué cruces rinden (los que ganan vuelven más seguido; formatos/cruces.py)."""
+    P = [p for p in J(f'{ROOT}/state/posts_last10d.json', []) or [] if not p.get('error')]
+    st = J(f'{ROOT}/state/mix.json', {}) or {}
+    hoy = st.get('cruces_del_dia') or []
+    L = _grupos_md('Cruces (guion × visual)', 'cruce', P) + _grupos_md('Por visual', 'visual', P)
+    if hoy: L += ['Cruces de hoy: ' + ', '.join(f"{c['guion']} × {c['visual']} ({c['por']})" for c in hoy), '']
+    return L
 
 
 def buffer_posts(start, end, notes):

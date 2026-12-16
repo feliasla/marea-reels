@@ -101,5 +101,112 @@
    "ojo": "reserva: el 30/11 ya salió 'No está pinchada: es física' (mismo ángulo). Usar después de que pase un mes.",
    "usado": null
   }
- ]
+ ],
+ "historias": {
+  "nota": "Banco de la ficha historia-3d-maqueta. Solo se cuenta lo que está en \"datos\". Cada historia lleva lugar+fecha para el cartel, escenas 3D sugeridas y fuentes. \"ficcion\": true = inventada (va marcada en pantalla).",
+  "temas": [
+   {
+    "tema": "calor1957",
+    "titulo": "El día más caluroso de Buenos Aires",
+    "hook": "La vez que Buenos Aires casi se derrite",
+    "lugar": "BUENOS AIRES · 29 de enero de 1957",
+    "producto": "jirafa",
+    "prueba": "h01",
+    "datos": [
+     "El 29 de enero de 1957 se midieron 43,3 °C en Buenos Aires: el récord de la ciudad (serie desde 1906).",
+     "La mínima de ese día fue 26,6 °C; el pico llegó a media tarde.",
+     "Ese récord no se volvió a superar."
+    ],
+    "ojo": "no inventar cómo lo vivió la gente más allá de lo general (calor, sombra, persianas)",
+    "fuentes": [
+     "https://www.meteored.com.ar/noticias/actualidad/a-62-anos-del-dia-mas-caluroso-de-la-historia-en-buenos-aires.html",
+     "https://billiken.lat/interesante/29-de-enero-de-1957-el-dia-mas-caluroso-en-la-ciudad-de-buenos-aires/"
+    ],
+    "escenas": [
+     "ciudad_manana",
+     "calle_calor",
+     "persianas",
+     "sombra",
+     "observatorio",
+     "termometro",
+     "record"
+    ],
+    "usado": null
+   },
+   {
+    "tema": "costanera",
+    "titulo": "Cómo se veraneaba sin pileta: el balneario de la Costanera Sur",
+    "hook": "Por qué los porteños dejaron de meterse al río",
+    "lugar": "COSTANERA SUR · diciembre de 1918",
+    "producto": "ballena",
+    "prueba": "h02",
+    "datos": [
+     "El 11 de diciembre de 1918 abrió el Balneario Municipal de la Costanera Sur.",
+     "En los años 20, hombres y mujeres se bañaban separados y no se podía estar en el agua más de media hora.",
+     "Hasta los años 50 miles de porteños iban a bañarse; la contaminación del agua lo fue vaciando.",
+     "En 1975 se prohibió bañarse en esa costa del Río de la Plata."
+    ],
+    "fuentes": [
+     "https://www.buenosaires.gob.ar/noticias/historias-de-mi-comuna-reserva-ecologica-costanera-sur",
+     "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/"
+    ],
+    "escenas": [
+     "costanera",
+     "balneario",
+     "reglas",
+     "agua_turbia",
+     "vacio",
+     "prohibido"
+    ],
+    "usado": null
+   },
+   {
+    "tema": "loop",
+    "titulo": "El tobogán de agua con rulo (y por qué fue polémico)",
+    "hook": "La vez que un parque pagaba cien dólares por probar un tobogán",
+    "lugar": "NUEVA JERSEY · años 80",
+    "producto": "jirafa",
+    "prueba": "h03",
+    "datos": [
+     "En los 80, Action Park (Nueva Jersey) armó un tobogán de agua con un rulo completo.",
+     "El dueño ofrecía 100 dólares a empleados para probar los juegos nuevos; los que lo probaron salieron con moretones y la nariz sangrando.",
+     "Funcionó poco y de a ratos; quedó como uno de los toboganes más peligrosos de la historia."
+    ],
+    "ojo": "no es \"el primer tobogán de agua\": es el más polémico. Lo de los muñecos de prueba sin cabeza es rumor: no usarlo. Sin muertes en el relato.",
+    "fuentes": [
+     "https://www.history.com/articles/the-rise-and-fall-of-action-park-new-jerseys-most-dangerous-water-park",
+     "https://www.mentalfloss.com/fun/amusement-parks/action-park-water-park-oral-history"
+    ],
+    "escenas": [
+     "parque",
+     "rulo",
+     "billete",
+     "bajada",
+     "golpe",
+     "abierto",
+     "cerrado"
+    ],
+    "usado": null
+   },
+   {
+    "tema": "vecino",
+    "titulo": "El verano que Tito espió la pileta del vecino",
+    "hook": "La vez que Tito trepó la medianera",
+    "lugar": "UN BARRIO DEL CONURBANO · enero",
+    "producto": "parque",
+    "ficcion": true,
+    "datos": [
+     "Historia inventada (ficción): se marca \"FICCIÓN\" en pantalla. Ningún dato real, ninguna reseña ni cliente."
+    ],
+    "ojo": "en la ficción Tito nunca compra ni opina como cliente; el final es en el patio propio con un adulto mirando",
+    "escenas": [
+     "ciudad_manana",
+     "calle_calor",
+     "sombra"
+    ],
+    "usado": null,
+    "reserva": "faltan escenas propias (medianera, patio): se suman cuando salga"
+   }
+  ]
+ }
 }

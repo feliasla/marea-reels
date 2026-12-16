@@ -4,6 +4,7 @@
   "description": "HyperFrames (Apache-2.0) para renderizar las plantillas de motion graphics en local / GitHub Actions",
   "dependencies": {
     "gsap": "3.13.0",
-    "hyperframes": "0.10.42"
+    "hyperframes": "0.10.42",
+    "three": "^0.170.0"
   }
 }
