@@ -146,12 +146,14 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
-   "familia": "informativo",
-   "ficha": "tres-antes-de-inflar",
+   "herramienta": "motor",
+   "familia": "motor",
+   "ficha": "motor",
    "variant": {},
    "caption": "¿Cuál de las tres te olvidás siempre? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #seguridad #pileta #verano #tips",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "tres-antes-de-inflar",
+   "error": "render"
   },
   {
    "time": "11:40",
