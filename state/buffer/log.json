@@ -1355,5 +1355,55 @@
   "due": "2026-12-17T18:30:00-03:00",
   "asset": "6b2255dcb79f752437819ac0",
   "created": "2026-12-16T06:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b22bbe15ddaeb3d8c4a5dc3",
+  "src": "2026-12-14-27",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T19:30:00-03:00",
+  "asset": "6b22bbe088478382e6dfbe05",
+  "created": "2026-12-16T13:27-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b22bbfff209b1738cd4222d",
+  "src": "2026-12-15-16",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "ballena",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-17T21:00:00-03:00",
+  "asset": "6b22bbfe25477c30a3fd59e8",
+  "created": "2026-12-16T13:27-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b22bc3e8bb4fda19cb5ffcb",
+  "src": "2026-12-13-19",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {
+   "speed": 1.03
+  },
+  "due": "2026-12-22T12:30:00-03:00",
+  "asset": "6b22bc3caaa6734fff1c8e40",
+  "created": "2026-12-16T13:28-03:00"
  }
 ]
