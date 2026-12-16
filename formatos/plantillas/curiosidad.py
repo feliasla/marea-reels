@@ -600,7 +600,8 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     proj = B.hf_proyecto(); tmp = proj
     wav, words, D = B.voz(spec_dir, tmp, min(lim.get('dur_max', B.R.DUR_MAX[red]), B.R.DUR_MAX['youtube']), cierre=.4)
     S = oraciones(words)
-    cta_i = next((i for i, s in enumerate(S) if re.search(r'(mand|envi)[aá]selo a', ' '.join(w[0] for w in s), re.I)), len(S))
+    venta = (spec.get('cta') == 'venta')
+    cta_i = next((i for i, s in enumerate(S) if i >= len(S) - 2 and re.search(CTA_RE, ' '.join(w[0] for w in s), re.I)), len(S))
     cta_t = (S[cta_i][0][1] - .08) if cta_i < len(S) else D
     TOT = round(max(D + .35, cta_t + 2.4), 2)
     TOT = min(TOT, cta_t + 3.0)                                   # cierre ≤ 3 s (regla)
@@ -683,15 +684,31 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
         if trans:
             js.append(transicion(trans, f'{p}in', a))
             fx.append((a, 'whoosh', .45))
-    # cierre: compartir
-    body.append(f'<div id="cta" class="clip esc" data-start="{cta_t:.2f}" data-duration="{TOT - cta_t:.2f}" data-track-index="90" style="z-index:90">'
-                f'<div class="in" id="ctain">{cierre_html()}</div></div>')
-    js.append(transicion('circulo', 'ctain', cta_t))
-    js.append(f'tl.fromTo("#avion", {{x: -700, y: 300, rotation: 20}}, {{x: 0, y: 0, rotation: -8, duration: .6, ease: "power3.out"}}, {cta_t + .05:.2f});')
-    js.append(f'tl.fromTo("#cta .c1", {{scale: .6, opacity: 0}}, {{scale: 1, opacity: 1, duration: .35, ease: "back.out(2)"}}, {cta_t + .15:.2f});')
-    js.append(f'tl.fromTo("#cta .c2", {{y: 80, opacity: 0}}, {{y: 0, opacity: 1, duration: .35, ease: "back.out(1.6)"}}, {cta_t + .55:.2f});')
-    js.append(f'tl.fromTo("#cta .flecha", {{y: -20}}, {{y: 20, duration: .35, yoyo: true, repeat: 5, ease: "sine.inOut"}}, {cta_t + .7:.2f});')
-    fx += [(cta_t, 'whoosh', .5), (cta_t + .15, 'pop', .5)]
+    if venta:      # cierre de venta: la pileta real + "Pedila hoy" + Mercado Libre
+        c = clips[ci % len(clips)]
+        src = B.toma(c, 760, 600, TOT - cta_t + .5, rnd, modo='recorte')
+        rel = B.hf_video(proj, 'vcta.mp4', src)
+        vid = f'<video id="vcta" class="clip vid" src="{rel}" muted playsinline data-start="{cta_t:.2f}" data-duration="{TOT - cta_t:.2f}" data-track-index="91"></video>'
+        body.append(f'<div id="cta" class="clip esc" data-start="{cta_t:.2f}" data-duration="{TOT - cta_t:.2f}" data-track-index="90" style="z-index:90">'
+                    f'<div class="in" id="ctain">{cierre_venta_html(nombre, vid)}</div></div>')
+        js.append(transicion('circulo', 'ctain', cta_t))
+        js.append(f'tl.fromTo("#cta .vv", {{y: -700, rotation: -6}}, {{y: 0, rotation: -2, duration: .45, ease: "back.out(1.4)"}}, {cta_t + .02:.2f});')
+        js.append(f'tl.fromTo("#cta .sello", {{scale: 3, rotation: -30, opacity: 0}}, {{scale: 1, rotation: -12, opacity: 1, duration: .28, ease: "power4.in"}}, {cta_t + .35:.2f});')
+        js.append(f'tl.fromTo("#cta .v1", {{scale: .6, opacity: 0}}, {{scale: 1, opacity: 1, duration: .3, ease: "back.out(2)"}}, {cta_t + .3:.2f});')
+        js.append(f'tl.fromTo("#cta .ml", {{y: 120, opacity: 0}}, {{y: 0, opacity: 1, duration: .32, ease: "back.out(1.8)"}}, {cta_t + .55:.2f});')
+        js.append(f'tl.fromTo("#cta .ml", {{scale: 1}}, {{scale: 1.06, duration: .28, yoyo: true, repeat: 5, ease: "sine.inOut"}}, {cta_t + .9:.2f});')
+        js.append(f'tl.fromTo("#cta .v3", {{opacity: 0}}, {{opacity: 1, duration: .3}}, {cta_t + .8:.2f});')
+        js.append(f'tl.fromTo("#cta .dedo", {{y: -18}}, {{y: 18, duration: .3, yoyo: true, repeat: 5, ease: "sine.inOut"}}, {cta_t + .9:.2f});')
+        fx += [(cta_t, 'whoosh', .5), (cta_t + .4, 'boom', .45), (cta_t + .6, 'pop', .5)]
+    else:          # cierre: compartir
+        body.append(f'<div id="cta" class="clip esc" data-start="{cta_t:.2f}" data-duration="{TOT - cta_t:.2f}" data-track-index="90" style="z-index:90">'
+                    f'<div class="in" id="ctain">{cierre_html()}</div></div>')
+        js.append(transicion('circulo', 'ctain', cta_t))
+    if not venta: js.append(f'tl.fromTo("#avion", {{x: -700, y: 300, rotation: 20}}, {{x: 0, y: 0, rotation: -8, duration: .6, ease: "power3.out"}}, {cta_t + .05:.2f});')
+    if not venta: js.append(f'tl.fromTo("#cta .c1", {{scale: .6, opacity: 0}}, {{scale: 1, opacity: 1, duration: .35, ease: "back.out(2)"}}, {cta_t + .15:.2f});')
+    if not venta: js.append(f'tl.fromTo("#cta .c2", {{y: 80, opacity: 0}}, {{y: 0, opacity: 1, duration: .35, ease: "back.out(1.6)"}}, {cta_t + .55:.2f});')
+    if not venta: js.append(f'tl.fromTo("#cta .flecha", {{y: -20}}, {{y: 20, duration: .35, yoyo: true, repeat: 5, ease: "sine.inOut"}}, {cta_t + .7:.2f});')
+    if not venta: fx += [(cta_t, 'whoosh', .5), (cta_t + .15, 'pop', .5)]
     # subtítulos palabra por palabra (1–2 palabras por renglón; la activa con caja)
     body.append(subtitulos(words, cta_t, js))
     css = CSS
@@ -699,7 +716,7 @@ def render(spec_dir, ficha, out, seed=1, red='ig'):
     B.cerrar(mudo, wav, words, out, tmp, cama=B.cama_red(red, 'lofi'), cama_db=-20, sfx=fx, subs=False)
     cortes = sorted(set([0.0] + [a for a, _ in cuerpo] + [cta_t, TOT]))
     rep = B.informe(out, ficha, words, cortes, gancho_hasta=min(1.2, cortes[1] if len(cortes) > 1 else 1.2), red=red,
-                    extra={'estilo': ficha.get('estilo'), 'escenas': [t['esc']['e'] for t in tramos]})
+                    extra={'estilo': ficha.get('estilo'), 'cierre': 'venta' if venta else 'compartir', 'escenas': [t['esc']['e'] for t in tramos]})
     return rep
 
 
@@ -725,6 +742,19 @@ def transicion(tipo, el, a):
     if tipo == 'circulo':
         return f'tl.fromTo("#{el}", {{clipPath: "circle(0% at 50% 42%)"}}, {{clipPath: "circle(75% at 50% 42%)", duration: .5, ease: "power3.out"}}, {a:.2f});'
     return f'tl.fromTo("#{el}", {{scale: 1.6, opacity: 0}}, {{scale: 1, opacity: 1, duration: .45, ease: "expo.out"}}, {a:.2f});'
+
+
+CTA_RE = r'(mand|envi)[aá]selo a|busc[aá]\s+marea|mercado\s+libre|pedil[ao] hoy'
+
+
+def cierre_venta_html(nombre, vid):
+    """Cierre de venta (≤3 s): la pileta real en una tarjeta, sello "PEDILA HOY" y la pastilla de Mercado Libre."""
+    return ('<div class="vbg"></div>'
+            f'<div class="vv"><div class="vph">{vid}</div><div class="pill vp">VIDEO REAL · {B.esc(nombre.upper())}</div></div>'
+            '<div class="sello">PEDILA<br>HOY</div>'
+            f'<div class="v1">¿Querés la <span class="k">{B.esc(nombre)}</span>?</div>'
+            '<div class="ml"><span class="mlb">Buscá</span> MAREA <span class="mlb">en</span><br>Mercado Libre</div>'
+            '<div class="v3"><span class="dedo">↑</span> o en la web · link en el perfil</div>')
 
 
 def cierre_html():
@@ -795,5 +825,19 @@ CSS = f'''
 .burb {{ display: inline-block; background: #fff; color: {INK}; font-family: MareaBlack; font-size: 64px; padding: 22px 40px; border-radius: 40px; position: relative; }}
 .c3 {{ font-family: MareaXB; font-size: 58px; color: #fff; margin-top: 30px; }}
 .flecha {{ font-family: MareaBlack; font-size: 90px; color: {AMA}; margin-top: 4px; }}
+.vbg {{ position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, #FFE15A, {AMA} 55%, #F2B705); }}
+.vv {{ position: absolute; left: 160px; top: 150px; width: 760px; height: 600px; border-radius: 40px; border: 12px solid #fff; overflow: hidden; box-shadow: 0 30px 60px rgba(27,36,64,.35); background: {INK}; }}
+.vph {{ position: absolute; inset: 0; }}
+.vph video {{ width: 760px; height: 600px; object-fit: cover; }}
+.vp {{ left: 24px; top: 24px; bottom: auto; transform: none; }}
+.sello {{ position: absolute; right: 70px; top: 640px; width: 250px; height: 250px; border-radius: 50%; background: {ROJO}; color: #fff; border: 8px solid #fff;
+  font-family: Anton, MareaBlack; font-size: 64px; line-height: 1.0; display: flex; align-items: center; justify-content: center; text-align: center; box-shadow: 0 14px 30px rgba(0,0,0,.25); }}
+#cta .v1 {{ position: absolute; left: 60px; right: 60px; top: 840px; text-align: center; font-family: MareaBlack; font-size: 84px; line-height: 1.1; color: {INK}; }}
+#cta .v1 .k {{ background: {INK}; color: #fff; }}
+#cta .ml {{ position: absolute; left: 110px; right: 110px; top: 1010px; text-align: center; background: #fff; color: {INK}; border-radius: 46px; padding: 30px 20px;
+  font-family: MareaBlack; font-size: 92px; line-height: 1.05; box-shadow: 0 18px 0 {INK}; }}
+.mlb {{ font-family: MareaXB; font-size: 64px; }}
+#cta .v3 {{ position: absolute; left: 0; right: 0; top: 1300px; text-align: center; font-family: MareaXB; font-size: 48px; color: {INK}; }}
+.dedo {{ display: inline-block; }}
 .marca {{ position: absolute; left: 0; right: 0; top: 1330px; text-align: center; font-family: MareaBlack; font-size: 40px; letter-spacing: 10px; color: rgba(255,255,255,.75); }}
 '''

@@ -1,0 +1,45 @@
+{
+ "familia": "historia",
+ "ficha": "historia-3d-maqueta",
+ "rol": "alcance",
+ "cta": "compartir",
+ "id": "h02",
+ "producto": "ballena",
+ "voz": "mujer-E",
+ "tema": "costanera",
+ "title": "Por qué los porteños dejaron de meterse al río",
+ "gancho": "POR QUÉ DEJAMOS EL RÍO",
+ "portada": [
+  "¿AL RÍO?",
+  "EN SERIO"
+ ],
+ "lugar": "COSTANERA SUR · diciembre de 1918",
+ "voice_text": "Por qué los porteños dejaron de meterse al río. Diciembre de mil novecientos dieciocho. En la Costanera Sur abre el Balneario Municipal. Cada verano, miles de personas van a refrescarse al Río de la Plata. Y había reglas raras: hombres y mujeres se bañaban separados, y no podías quedarte en el agua más de media hora. Durante años fue la playa de la ciudad. Pero algo empezó a cambiar en el agua. Hacia los años cincuenta, la contaminación fue vaciando el balneario. Y en mil novecientos setenta y cinco se prohibió bañarse en esa costa. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "portada",
+  "costanera",
+  "balneario",
+  {
+   "e": "reglas",
+   "lupa": "cartel"
+  },
+  "balneario",
+  "agua_turbia",
+  "vacio",
+  {
+   "e": "prohibido",
+   "lupa": "cartel"
+  },
+  "real"
+ ],
+ "remate": "La contaminación vació el balneario; desde 1975, prohibido bañarse.",
+ "hipotesis": "misterio local porteño (por qué ya no nadamos en el río) con giro de la contaminación",
+ "fuentes": [
+  "buenosaires.gob.ar: balneario de 1918 a 1950, decadencia por contaminación",
+  "La Nación: veda de 1975",
+  "sitio de la Ciudad: en los años 20, separados y no más de media hora"
+ ],
+ "post": [
+  "¿Por qué los porteños dejaron de meterse al río? 🌊\nEn 1918 abrió el Balneario Municipal de la Costanera Sur: separados por sexo y máximo media hora en el agua.\nLa contaminación lo vació y en 1975 se prohibió bañarse.\nEnviáselo a ese amigo que no lo sabía 📩\n#buenosaires #historia #costanerasur #verano"
+ ]
+}

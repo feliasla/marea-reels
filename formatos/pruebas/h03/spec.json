@@ -1,0 +1,45 @@
+{
+ "familia": "historia",
+ "ficha": "historia-3d-maqueta",
+ "rol": "alcance",
+ "cta": "compartir",
+ "id": "h03",
+ "producto": "jirafa",
+ "voz": "hombre-C",
+ "tema": "loop",
+ "title": "El tobogán que pagaban por probar",
+ "gancho": "EL TOBOGÁN QUE NADIE QUERÍA PROBAR",
+ "portada": [
+  "¿UN RULO?",
+  "EN UN TOBOGÁN"
+ ],
+ "lugar": "NUEVA JERSEY · años 80",
+ "voice_text": "La vez que un parque pagaba cien dólares por probar un tobogán. Nueva Jersey, años ochenta. En un parque llamado Action Park arman algo que no se había visto: un tobogán de agua con un rulo completo, como una montaña rusa. Antes de abrirlo, el dueño les ofrece cien dólares a sus empleados para que lo prueben. Bajan. Y salen con moretones y la nariz sangrando. Igual lo abren. Funcionó muy poco, de a ratos, y quedó como uno de los toboganes más peligrosos de la historia. Por eso un tobogán para chicos va al revés: bajito, con agua y un grande mirando. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "portada",
+  "parque",
+  "rulo",
+  {
+   "e": "billete",
+   "lupa": "billete"
+  },
+  "bajada",
+  {
+   "e": "golpe",
+   "lupa": "nariz"
+  },
+  "abierto",
+  "cerrado",
+  "real",
+  "real"
+ ],
+ "remate": "Tan peligroso que pagaban 100 dólares por probarlo.",
+ "hipotesis": "historia con giro y algo de morbo seguro (no hay muertes en el relato) que termina en seguridad",
+ "fuentes": [
+  "History.com: Mulvihill ofrecía 100 dólares a empleados para probar el Cannonball Loop; narices sangrando y moretones",
+  "Mental Floss: abierto de a ratos"
+ ],
+ "post": [
+  "La vez que un parque pagaba 100 dólares por probar un tobogán 😳\nAños 80, Action Park (Nueva Jersey): un tobogán de agua con rulo completo.\nLos que lo probaron salieron con moretones y la nariz sangrando.\nEnviáselo a ese amigo que no lo sabía 📩\n#tobogan #historia #parqueacuatico #verano"
+ ]
+}

@@ -17,7 +17,12 @@
   "cta": "compartir",
   "palabras_max": 105,
   "gancho_palabras": 16,
-  "nota": "la pregunta completa está en pantalla desde el cuadro 0: la voz puede tardar más en decirla"
+  "nota": "la pregunta completa está en pantalla desde el cuadro 0: la voz puede tardar más en decirla",
+  "cta_variantes": [
+   "compartir",
+   "venta"
+  ],
+  "nota_cta": "\"cta\" del guion: \"compartir\" (busca envíos) o \"venta\" (busca ventas). Cuántos de cada uno: state/mix.json → cierre_curiosidad."
  },
  "apagado_auto": false,
  "nota_apagado": "No se apaga sola: si no rinde se queda en el 30% de pruebas (pedido 16/12).",
@@ -110,5 +115,22 @@
  "origen": "referencia",
  "estado": "prueba",
  "version": 1,
- "medicion": "estilo curiosidad-2D: vistas + envíos + guardados en el ranking de los viernes"
+ "medicion": "estilo curiosidad-2D: vistas + envíos + guardados en el ranking de los viernes; la dimensión \"cierre\" compara compartir vs venta (venta suma visitas al perfil y seguidores)",
+ "cierres": {
+  "compartir": {
+   "dur": 2.6,
+   "cta": "Mandáselo a alguien que no lo sabía · ¿Vos ya lo sabías? Te leo en comentarios",
+   "voz": "Mandáselo a alguien que no lo sabía.",
+   "visual": "avión de papel + \"¿Vos ya lo sabías? Te leo en comentarios\"",
+   "nota": "CTA para compartir, sin Mercado Libre (excepción pedida: el formato busca envíos)"
+  },
+  "venta": {
+   "dur": 2.8,
+   "cta": "Pedila hoy · Buscá MAREA en Mercado Libre",
+   "voz": "Pedila hoy: buscá MAREA en Mercado Libre.",
+   "antes": "la oración anterior ata la respuesta al producto con un dato SEGURO de la tabla (ej. \"Por eso la Ballena de Marea tiene anillos separados.\")",
+   "visual": "tarjeta con la pileta REAL + sello rojo \"PEDILA HOY\" + pastilla blanca \"Buscá MAREA en Mercado Libre\" + \"o en la web · link en el perfil\"",
+   "post": "la pregunta + 2 líneas del dato + \"🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\" + 3–4 hashtags"
+  }
+ }
 }

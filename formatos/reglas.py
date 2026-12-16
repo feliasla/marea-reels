@@ -7,7 +7,8 @@
   4. Duración: 15–30 s en Instagram y TikTok; hasta 60 s en YouTube Shorts.
   5. Loop abierto: el gancho promete algo que se paga al final (la tercera, el final, el capítulo dos, mirá…).
   6. CTA: "Encontralo en Mercado Libre (Marea) o en la web".
-     Excepción por ficha (campo "reglas"): curiosidad-2d dura 25–40 s y cierra para compartir ("Mandáselo a alguien que no lo sabía").
+     Excepción por ficha (campo "reglas"): curiosidad-2d dura 25–40 s y cierra para compartir ("Mandáselo a alguien que no lo sabía")
+     o, en la variante "cta": "venta", con un cierre corto de venta ("Pedila hoy: buscá MAREA en Mercado Libre.").
   7. Nada de testimonios inventados: ni "lo compré", ni "me llegó", ni reseñas o comentarios que no sean reales.
   8. La pileta nunca inventada: el producto sale de tomas o fotos reales; la IA solo anima o pone fondo/efectos.
 
@@ -50,7 +51,13 @@ def verificar_guion(spec):
     if spec.get('familia') != 'comentarios' and TESTIMONIO.search(t):
         fallas.append(f'testimonio inventado: "{TESTIMONIO.search(t).group(0)}"')
     if INVENTO.search(t): fallas.append(f'dato o urgencia inventada: "{INVENTO.search(t).group(0)}"')
-    if ex.get('cta') == 'compartir' or spec.get('cta') == 'compartir':
+    cta = spec.get('cta') or ex.get('cta')
+    if cta == 'venta' and ex.get('cta_variantes'):        # curiosidad-2d con cierre de venta: Mercado Libre en la última frase, corta (≤3 s)
+        ult = (fr or [''])[-1]
+        if not re.search(r'mercado\s*libre', ult, re.I): avisos.append('cierre de venta: la última frase tiene que nombrar Mercado Libre ("Pedila hoy: buscá MAREA en Mercado Libre.")')
+        if len(ult.split()) > 9: avisos.append(f'cierre de venta de {len(ult.split())} palabras: para ≤3 s conviene ≤8')
+        if re.search(r'(mand|envi)[aá]selo a', t, re.I): avisos.append('cierre de venta: sin "Mandáselo a…" (eso es la otra variante)')
+    elif cta == 'compartir':
         if not re.search(r'(mand|envi)[aá]selo a', t[-120:], re.I): avisos.append('falta el cierre "Mandáselo a alguien que no lo sabía."')
         if re.search(r'mercado\s*libre', t, re.I): avisos.append('este formato cierra para compartir: sin Mercado Libre en la voz')
     elif 'mercado libre' not in t.lower() and not re.search(r'coment[aá]\s+pileta', t.lower()): avisos.append('la voz no dice el CTA (se agrega solo: voices.py usa cta_voz)')
@@ -95,7 +102,7 @@ def verificar_ficha(f):
     if f.get('subtitulos', {}).get('palabras', 2) > SUB_MAX_PALABRAS: fallas.append('subtítulos de más de 2 palabras')
     p = f.get('planos', {})
     if p and not (CORTE_MIN <= p.get('corte_min', 1) and p.get('corte_max', 2) <= CORTE_MAX): fallas.append('cortes fuera de 1–2 s')
-    if (f.get('reglas') or {}).get('cta') == 'compartir':
+    if (f.get('reglas') or {}).get('cta') == 'compartir' and 'compartir' in (f.get('cierres') or {'compartir': f.get('cierre', {})}):
         if not re.search(r'(mand|envi)[aá]selo', json.dumps(f.get('cierre', {}), ensure_ascii=False), re.I): fallas.append('el cierre no pide compartir')
     elif 'mercado libre' not in json.dumps(f.get('cierre', {}), ensure_ascii=False).lower(): fallas.append('el cierre no tiene el CTA')
     if not f.get('loop_abierto'): fallas.append('falta "loop_abierto"')

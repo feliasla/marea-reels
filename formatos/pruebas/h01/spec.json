@@ -1,0 +1,45 @@
+{
+ "familia": "historia",
+ "ficha": "historia-3d-maqueta",
+ "rol": "alcance",
+ "cta": "compartir",
+ "id": "h01",
+ "producto": "jirafa",
+ "voz": "hombre-A",
+ "tema": "calor1957",
+ "title": "El día más caluroso de Buenos Aires",
+ "gancho": "LA VEZ QUE BUENOS AIRES SE DERRITIÓ",
+ "portada": [
+  "43,3°",
+  "¿EN SERIO?"
+ ],
+ "lugar": "BUENOS AIRES · 29 de enero de 1957",
+ "voice_text": "La vez que Buenos Aires casi se derrite. Veintinueve de enero de mil novecientos cincuenta y siete. A la mañana ya hace más de veintiséis grados. Al mediodía, la calle quema y no corre ni una gota de viento. Las persianas, bajas. La gente, buscando sombra. A eso de las cuatro de la tarde, en el Observatorio, alguien mira el termómetro y no lo puede creer. Cuarenta y tres coma tres grados. Es el día más caluroso que se midió en la ciudad. Y lo más raro: casi setenta años después, nadie le pudo ganar a ese número. Mandáselo a alguien que vive quejándose del calor.",
+ "escenas": [
+  "portada",
+  "ciudad_manana",
+  "calle_calor",
+  "persianas",
+  "sombra",
+  {
+   "e": "observatorio",
+   "lupa": "termometro"
+  },
+  {
+   "e": "termometro",
+   "lupa": "termometro"
+  },
+  "real",
+  "record",
+  "real"
+ ],
+ "remate": "43,3 °C: el récord de la ciudad desde 1957.",
+ "hipotesis": "historia real con tensión y un número que da envíos (calor = tema del verano)",
+ "fuentes": [
+  "Meteored: 29/1/1957, 43,3 °C, mínima 26,6 °C",
+  "Billiken / Cronista: récord de la serie que empieza en 1906"
+ ],
+ "post": [
+  "La vez que Buenos Aires casi se derrite 🥵\n29 de enero de 1957: el Observatorio marcó 43,3 °C.\nCasi 70 años después, sigue siendo el récord de la ciudad.\nEnviáselo a ese amigo que vive quejándose del calor 📩\n#calor #buenosaires #historia #verano"
+ ]
+}

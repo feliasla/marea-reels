@@ -1,0 +1,33 @@
+{
+ "id": "c06",
+ "title": "¿Por qué las piletas inflables tienen anillos separados?",
+ "familia": "curiosidad",
+ "ficha": "curiosidad-2d",
+ "producto": "ballena",
+ "voz": "hombre-A",
+ "pregunta": "¿Por qué las piletas inflables tienen anillos separados?",
+ "gancho": "¿POR QUÉ ANILLOS SEPARADOS?",
+ "tema": "anillos",
+ "rol": "alcance",
+ "cta": "venta",
+ "hipotesis": "mismo guion que c01 con cierre de venta: ¿cuánto se pierde en envíos y cuánto se gana en visitas al perfil?",
+ "voice_text": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo contó algo raro de los barcos chinos. Por dentro, estaban divididos en compartimentos, como cajitas separadas. Si uno se llenaba de agua, los demás mantenían el barco a flote. Con las piletas inflables pasa lo mismo. Cada anillo es una cámara de aire aparte, que se infla por separado. Si uno se pincha, los otros siguen sosteniendo el agua. Por eso la Ballena de Marea tiene anillos separados. Pedila hoy: buscá MAREA en Mercado Libre.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "barco_chino",
+   "rotulo": "AÑO 1298"
+  },
+  "barco_corte",
+  "barco_inunda",
+  "real",
+  "anillos",
+  "anillos_pinchado",
+  "real",
+  "real"
+ ],
+ "remate": "Cámaras separadas: si un anillo se pincha, los otros aguantan.",
+ "post": [
+  "¿Por qué las piletas inflables tienen anillos separados? 🤔\n\nEs la idea de los barcos chinos que contó Marco Polo: compartimentos separados.\nSi un anillo se pincha, los otros siguen sosteniendo el agua.\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#piletas #verano #sabiasque #marea"
+ ]
+}
