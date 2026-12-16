@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-16-10",
+ "title": "Pa, ¿me filmás?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "PA, ¿ME FILMÁS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá: mirar en vez de filmar, la atención sin pantalla dicha con ternura.",
+ "voice_text": "Pa, ¿me filmás cuando me tiro de panza? Te miro, que es mejor. ¿Pero no lo vas a subir? Si querés, mañana filma mamá y yo miro. ¿Por qué no los dos a la vez? Porque uno mira la pileta, no la pantalla. ¿Siempre? Siempre. Bueno, mirame bien. Diez puntos ese panzazo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Filmás o mirás? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #papas #pileta #verano #tobogan"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 📱",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 📱",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, ¿ME",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FILMÁS?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿me filmás cuando me tiro de panza?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Te miro, que es mejor.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.61
+    },
+    {
+     "type": "bubble",
+     "text": "¿Pero no lo vas a subir?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 6.42
+    },
+    {
+     "type": "bubble",
+     "text": "Si querés, mañana filma mamá y yo miro.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 7.81
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Por qué no los dos a la vez?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 10.92
+    },
+    {
+     "type": "bubble",
+     "text": "Porque uno mira la pileta, no la pantalla.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 12.37
+    },
+    {
+     "type": "bubble",
+     "text": "¿Siempre?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1100,
+     "at": 14.7
+    },
+    {
+     "type": "bubble",
+     "text": "Siempre.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 15.14
+    }
+   ],
+   "at": 10.92
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Bueno, mirame bien.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 15.57
+    },
+    {
+     "type": "bubble",
+     "text": "Diez puntos ese panzazo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.39
+    }
+   ],
+   "at": 15.57
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.16",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.16
+  }
+ ]
+}

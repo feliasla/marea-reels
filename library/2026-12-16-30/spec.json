@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-16-30",
+ "title": "¿Hijo único o banda?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿HIJO ÚNICO O BANDA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo según cuántos chicos hay en casa: Jirafa para uno, Parque para la banda.",
+ "voice_text": "¿En tu casa hay un hijo único o una banda? Si es uno solo, la Jirafa: un tobogán para tirarse cien veces sin hacer fila. Si es una banda de hermanos y primos, el Parque acuático: aro de básquet y arco para armar equipos. En las dos, siempre un grande al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Uno o banda? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #hermanos #pileta #verano #elegir"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿HIJO ÚNICO O BANDA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.83",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es uno solo, la jirafa…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 3.49
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES UNA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BANDA DE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HERMANOS Y…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.3",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El parque acuático: aro de…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 10.49
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LAS DOS,",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE UN",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE AL…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 14.88
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.53
+  }
+ ]
+}

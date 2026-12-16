@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-16-27",
+ "title": "¿Quién pone las reglas?",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "¿QUIÉN PONE LAS REGLAS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado con ángulo nuevo: las reglas se arman juntos antes de entrar.",
+ "voice_text": "¿Quién pone las reglas de la pileta en tu casa? A) los chicos, que son los dueños, B) el grande que mira, sobre la marcha, C) todos juntos, antes de meterse al agua. La respuesta correcta es la C. De a uno en la Rip Curve, sin empujar y con un grande al lado. Si las arman juntos, las cumplen. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #reglas #pileta #verano #quiz"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUIÉN PONE",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LAS REGLAS?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.92",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) los chicos,",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 3.65
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SON LOS",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DUEÑOS,",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.54
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.6",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) el grande que mira,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.62
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SOBRE LA",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MARCHA,",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 7.09
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) todos juntos,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.52
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "ANTES DE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "METERSE AL",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AGUA.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.54
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.49
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "DE A UNO EN",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA RIP CURVE…",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.38
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si las arman juntos, las cumplen.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 18.59
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.39",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.12
+  }
+ ]
+}

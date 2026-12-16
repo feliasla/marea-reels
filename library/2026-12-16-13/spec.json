@@ -1,0 +1,154 @@
+{
+ "id": "2026-12-16-13",
+ "title": "¿Cuál me conviene, amiga?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "¿CUÁL ME CONVIENE, AMIGA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre amigas: elegir modelo según el juego de cada chico, sin reseñas inventadas.",
+ "voice_text": "Amiga, ¿qué pileta me conviene para tres chicos? ¿Qué les gusta? Uno vive tirándose, otro con la pelota y la más chiquita chapotea. Para tirarse, Jirafa o Rip Curve. ¿Y la pelota? Parque acuático, con aro y arco. ¿Y la chiquita? La Ballena, agua tranquila y un grande al lado. Las ves todas buscando Marea. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál le toca a cada uno de tus hijos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #mamas #pileta #verano #elegir"
+ ],
+ "chat_nombres": [
+  "Yo",
+  "Amiga"
+ ],
+ "chat_grupo": "Amiga 💬",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Amiga 💬",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿CUÁL ME",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CONVIENE,",
+     "y": 360,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Amiga, ¿qué pileta me conviene para tres chicos?",
+     "side": "left",
+     "name": "Yo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué les gusta?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 4.19
+    },
+    {
+     "type": "bubble",
+     "text": "Uno vive tirándose, otro con la pelota y la más chiquita chapotea.",
+     "side": "left",
+     "name": "Yo",
+     "y": 1030,
+     "at": 4.83
+    },
+    {
+     "type": "bubble",
+     "text": "Para tirarse, Jirafa o Rip Curve.",
+     "side": "right",
+     "name": "",
+     "y": 1340,
+     "at": 9.1
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y la pelota?",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 12.15
+    },
+    {
+     "type": "bubble",
+     "text": "Parque acuático, con aro y arco.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 12.93
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y la chiquita?",
+     "side": "left",
+     "name": "Yo",
+     "y": 1040,
+     "at": 15.28
+    },
+    {
+     "type": "bubble",
+     "text": "La Ballena, agua tranquila y un grande al lado.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 16.18
+    }
+   ],
+   "at": 12.15
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Las ves todas buscando Marea.",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 19.55
+    }
+   ],
+   "at": 19.55
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.65",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.42
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": "2026-12-16-29",
+ "title": "Mitos de veranear en casa",
+ "formato": "mito",
+ "producto": "ballena",
+ "gancho": "MITOS DE VERANEAR EN CASA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Mitos que derriban la objeción 'este año no viajamos' (mecanismo top de mitos).",
+ "voice_text": "Mitos de veranear en casa. Mito: si no viajás, no hay vacaciones. Verdad: los chicos cuentan días de pileta, no kilómetros. Mito: en casa se aburren a la semana. Verdad, a medias: se aburren hasta que alguien abre la canilla. Mito: el patio no es la playa. Verdad: no hay arena en el auto. La Ballena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Este verano se veranea en casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vacaciones #verano #pileta #patio #mitos"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DE",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VERANEAR EN",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CASA",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: SI NO",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VIAJÁS, NO",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HAY",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 3.01
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: LOS",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUENTAN DÍAS",
+     "y": 1087,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.36
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EN CASA",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE ABURREN A",
+     "y": 950,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA…",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 11.33
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: SE",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABURREN HASTA",
+     "y": 1078,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 17.2
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EL",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PATIO NO ES",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA PLAYA.",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 22.25
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: NO",
+     "y": 813,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HAY ARENA EN",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL AUTO.",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 24.88
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.24",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La ballena.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 28.89
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 29.55
+  }
+ ]
+}

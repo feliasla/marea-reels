@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-16-2",
+ "title": "Pa, ¿a qué hora volvés?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "PA, ¿A QUÉ HORA VOLVÉS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá: la pileta espera al grande que mira, dicho por el chico.",
+ "voice_text": "Pa, ¿a qué hora volvés del trabajo? Seis y media, ¿por? Porque mamá dice que la pileta se usa cuando hay un grande mirando. Tiene razón. Y hoy la abuela no vino. Entonces me esperan. ¿Traés la pelota del aro? La dejé al lado del arco. Seis y media en punto, pa. Llego, me cambio y miro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa también esperan al que mira? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #papas #pileta #verano #familia"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🏀",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 🏀",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, ¿A QUÉ",
+     "y": 291,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HORA VOLVÉS?",
+     "y": 428,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿a qué hora volvés del trabajo?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Seis y media, ¿por?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.95
+    },
+    {
+     "type": "bubble",
+     "text": "Porque mamá dice que la pileta se usa cuando hay un grande mirando.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 3.44
+    },
+    {
+     "type": "bubble",
+     "text": "Tiene razón.",
+     "side": "right",
+     "name": "",
+     "y": 1340,
+     "at": 7.89
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Y hoy la abuela no vino.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 8.61
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces me esperan.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.58
+    },
+    {
+     "type": "bubble",
+     "text": "¿Traés la pelota del aro?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 11.76
+    },
+    {
+     "type": "bubble",
+     "text": "La dejé al lado del arco.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 13.47
+    }
+   ],
+   "at": 8.61
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Seis y media en punto, pa.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 15.08
+    },
+    {
+     "type": "bubble",
+     "text": "Llego, me cambio y miro.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.03
+    }
+   ],
+   "at": 15.08
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.88
+  }
+ ]
+}

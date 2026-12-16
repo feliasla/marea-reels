@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-16-7",
+ "title": "Ma, ¿puedo ser guardavidas?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "MA, ¿PUEDO SER GUARDAVIDAS?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el hermano grande quiere cuidar y recibe un rol de 'ayudante' sin reemplazar al adulto.",
+ "voice_text": "Ma, ¿puedo ser el guardavidas de mi hermanito? Sos un genio, pero no. ¿Por qué? Porque el guardavidas tiene que ser un grande. ¿Y yo qué soy? Ayudante de guardavidas. ¿Y qué hace el ayudante? Me avisa si ve algo y juega con él en la Ballena. ¿Me das un silbato? Silbato sí, y yo no me muevo de acá. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu hijo grande también quiere cuidar al chiquito? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #cuidado #pileta #verano #familia"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 💙",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá 💙",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MA, ¿PUEDO",
+     "y": 223,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SER",
+     "y": 360,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, ¿puedo ser el guardavidas de mi hermanito?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sos un genio, pero no.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.65
+    },
+    {
+     "type": "bubble",
+     "text": "¿Por qué?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 4.92
+    },
+    {
+     "type": "bubble",
+     "text": "Porque el guardavidas tiene que ser un grande.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.42
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y yo qué soy?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 9.29
+    },
+    {
+     "type": "bubble",
+     "text": "Ayudante de guardavidas.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 11.48
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y qué hace el ayudante?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 13.27
+    },
+    {
+     "type": "bubble",
+     "text": "Me avisa si ve algo y juega con él en la Ballena.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 15.41
+    }
+   ],
+   "at": 9.29
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Me das un silbato?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 19.98
+    },
+    {
+     "type": "bubble",
+     "text": "Silbato sí, y yo no me muevo de acá.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 22.33
+    }
+   ],
+   "at": 19.98
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.51",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.78
+  }
+ ]
+}

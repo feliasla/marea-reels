@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-16-28",
+ "title": "¿A qué hora se termina?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿A QUÉ HORA SE TERMINA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación (mecanismo top '¿Quién se moja primero?') que cierra con quién decide: el que mira.",
+ "voice_text": "¿A qué hora se termina la pileta en tu casa? A) cuando baja el sol, B) cuando llaman a comer, C) cuando a alguien se le arrugan los dedos. La respuesta correcta es: cuando lo dice el grande que mira. Y siempre con pataleo incluido. Contame tu letra en los comentarios. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra pasa en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #papas #pileta #verano #quiz"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿A QUÉ HORA",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE TERMINA?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) cuando baja el sol,",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 2.19
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) CUANDO",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLAMAN A",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMER,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 3.55
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) cuando a alguien se le…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.44
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.83
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre con pataleo incluido.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.76
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTAME TU",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LETRA EN LOS",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMENTARIOS.",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.75
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.15",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.82
+  }
+ ]
+}

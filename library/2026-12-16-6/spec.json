@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-16-6",
+ "title": "Vecina, perdón el griterío",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "VECINA, PERDÓN EL GRITERÍO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat con la vecina (mecanismo de 'La pelota en lo del vecino'): nostalgia y producto al pasar.",
+ "voice_text": "Vecina, perdón por el griterío de la tarde. Tranquila, ¿qué era? Un partido de básquet en la pileta. ¿En la pileta hay aro? Sí, y arco, es el Parque acuático. Con razón gritaban gol. ¿Le molestó? Para nada, me hizo acordar a mis veranos. ¿Quiere pasar mañana a mirar? Llevo la reposera y el mate. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Etiquetá a tu vecina 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #pileta #verano #barrio"
+ ],
+ "chat_nombres": [
+  "Yo",
+  "Vecina"
+ ],
+ "chat_grupo": "Vecina Marta 🌿",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vecina Marta 🌿",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "VECINA,",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PERDÓN EL",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Vecina, perdón por el griterío de la tarde.",
+     "side": "left",
+     "name": "Yo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Tranquila, ¿qué era?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.87
+    },
+    {
+     "type": "bubble",
+     "text": "Un partido de básquet en la pileta.",
+     "side": "left",
+     "name": "Yo",
+     "y": 1030,
+     "at": 4.07
+    },
+    {
+     "type": "bubble",
+     "text": "¿En la pileta hay aro?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.56
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sí, y arco, es el Parque acuático.",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 9.01
+    },
+    {
+     "type": "bubble",
+     "text": "Con razón gritaban gol.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 11.34
+    },
+    {
+     "type": "bubble",
+     "text": "¿Le molestó?",
+     "side": "left",
+     "name": "Yo",
+     "y": 1040,
+     "at": 12.89
+    },
+    {
+     "type": "bubble",
+     "text": "Para nada, me hizo acordar a mis veranos.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 13.41
+    }
+   ],
+   "at": 9.01
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Quiere pasar mañana a mirar?",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 15.8
+    },
+    {
+     "type": "bubble",
+     "text": "Llevo la reposera y el mate.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 18.97
+    }
+   ],
+   "at": 15.8
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.6
+  }
+ ]
+}

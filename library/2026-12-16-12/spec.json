@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-16-12",
+ "title": "Melchor, ¿entra en el camello?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "MELCHOR, ¿ENTRA EN EL CAMELLO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de un chico con un Rey Mago, Reyes como segunda fecha de regalo.",
+ "voice_text": "Melchor, ¿una pileta entra en el camello? Viene desinflada, en una caja. ¿Y quién la infla? Un grande, con el inflador que tenga. ¿Puede ser el Parque acuático? ¿El del aro y el arco? Ese. Anotado para el 6. ¿Y el pasto para el camello? Dejalo al lado de los zapatos, como siempre. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Los Reyes pasan por tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyes #reyesmagos #regalo #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Nene",
+  "Melchor"
+ ],
+ "chat_grupo": "Melchor 🐪",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Melchor 🐪",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MELCHOR,",
+     "y": 223,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "¿ENTRA EN EL",
+     "y": 360,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Melchor, ¿una pileta entra en el camello?",
+     "side": "left",
+     "name": "Nene",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Viene desinflada, en una caja.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.37
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién la infla?",
+     "side": "left",
+     "name": "Nene",
+     "y": 1090,
+     "at": 4.4
+    },
+    {
+     "type": "bubble",
+     "text": "Un grande, con el inflador que tenga.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.49
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Puede ser el Parque acuático?",
+     "side": "left",
+     "name": "Nene",
+     "y": 600,
+     "at": 9.0
+    },
+    {
+     "type": "bubble",
+     "text": "¿El del aro y el arco?",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 11.91
+    },
+    {
+     "type": "bubble",
+     "text": "Ese.",
+     "side": "left",
+     "name": "Nene",
+     "y": 1040,
+     "at": 14.24
+    },
+    {
+     "type": "bubble",
+     "text": "Anotado para el 6.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 14.44
+    }
+   ],
+   "at": 9.0
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y el pasto para el camello?",
+     "side": "left",
+     "name": "Nene",
+     "y": 600,
+     "at": 15.61
+    },
+    {
+     "type": "bubble",
+     "text": "Dejalo al lado de los zapatos, como siempre.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 17.14
+    }
+   ],
+   "at": 15.61
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.91
+  }
+ ]
+}

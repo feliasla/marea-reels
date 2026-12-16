@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-16-26",
+ "title": "Enero, en 20 segundos",
+ "formato": "ranking",
+ "producto": "soak",
+ "gancho": "ENERO, EN 20 SEGUNDOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha enero-en-20): narración en presente del verano en orden, Reyes como fecha.",
+ "voice_text": "Enero, en 20 segundos. Se abre la caja de Reyes. Se conecta el inflador. El plástico empieza a brillar. Corre la manguera. Primer panzazo en la Soak N Splash. Gritos. La fila del tobogán. Sandía en el borde. Un grande mirando desde la sombra. El sol que baja. ¿Cuánto falta para mañana? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo sería tu enero en 20 segundos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyes #enero #pileta #verano #tobogan"
+ ],
+ "ficha": "enero-en-20",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "familia": "broll",
+ "herramienta": "ffmpeg"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-16-25",
+ "title": "Mirá la fila",
+ "formato": "cartel",
+ "producto": "rip",
+ "gancho": "MIRÁ LA FILA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): 'Mirá…' en tono de amigo, con la fila de a uno y el grande sin celular.",
+ "voice_text": "Mirá la fila. Mirá cómo esperan, uno atrás del otro, sin empujarse. Mirá al más chiquito contando los turnos con los dedos. Mirá la curva del tobogán de la Rip Curve. Mirá al grande en la reposera, sin celular, mirando todo. Y mirá al que decía que hoy hacía frío: primero en la fila. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es el primero en la fila en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #verano #tobogan #chicos #cuidado"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "hombre-A",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

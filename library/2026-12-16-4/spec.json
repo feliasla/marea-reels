@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-16-4",
+ "title": "Papá Noel, ¿me leíste?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "PAPÁ NOEL, ¿ME LEÍSTE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de un chico con Papá Noel que confirma el pedido y las reglas (de a uno, con un grande).",
+ "voice_text": "Papá Noel, ¿leíste mi carta? Sí, la tengo arriba de la pila. ¿Y? Pediste un tobogán para tirarte de panza. Exacto, la Soak N Splash. ¿Prometés esperar a un grande para usarla? Prometo. ¿Y tirarte de a uno? De a uno. Entonces queda anotado. ¡Gracias! Mandale saludos a tus papás. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron tus hijos a Papá Noel? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #regalo #pileta #tobogan"
+ ],
+ "chat_nombres": [
+  "Nene",
+  "Papá Noel"
+ ],
+ "chat_grupo": "Papá Noel 🎅",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá Noel 🎅",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PAPÁ NOEL,",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "¿ME LEÍSTE?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Papá Noel, ¿leíste mi carta?",
+     "side": "left",
+     "name": "Nene",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, la tengo arriba de la pila.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.85
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y?",
+     "side": "left",
+     "name": "Nene",
+     "y": 1090,
+     "at": 4.12
+    },
+    {
+     "type": "bubble",
+     "text": "Pediste un tobogán para tirarte de panza.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 4.27
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Exacto, la Soak N Splash.",
+     "side": "left",
+     "name": "Nene",
+     "y": 600,
+     "at": 6.89
+    },
+    {
+     "type": "bubble",
+     "text": "¿Prometés esperar a un grande para usarla?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.18
+    },
+    {
+     "type": "bubble",
+     "text": "Prometo.",
+     "side": "left",
+     "name": "Nene",
+     "y": 1040,
+     "at": 11.27
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y tirarte de a uno?",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 12.06
+    }
+   ],
+   "at": 6.89
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "De a uno.",
+     "side": "left",
+     "name": "Nene",
+     "y": 600,
+     "at": 14.52
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces queda anotado.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.3
+    },
+    {
+     "type": "bubble",
+     "text": "¡Gracias!",
+     "side": "left",
+     "name": "Nene",
+     "y": 980,
+     "at": 17.41
+    },
+    {
+     "type": "bubble",
+     "text": "Mandale saludos a tus papás.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 18.01
+    }
+   ],
+   "at": 14.52
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.09",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.38
+  }
+ ]
+}

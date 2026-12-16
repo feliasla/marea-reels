@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-16-11",
+ "title": "¿Traés malla el 24?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿TRAÉS MALLA EL 24?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre primos: estrenar la pileta en Nochebuena como plan familiar.",
+ "voice_text": "Primo, ¿traés malla el 24? ¿Para qué? Mi mamá dice que la pileta se estrena en Nochebuena. ¿Cuál es? La Jirafa, la del tobogán. ¿Ya la tienen? Todavía no, la está mirando en la web. ¿Y llega? Dice que se fija si sale con Flex. Entonces llevo malla y ojotas. Y yo pido el primer turno. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu familia hay pileta el 24? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #primos #pileta #verano #nochebuena"
+ ],
+ "chat_nombres": [
+  "Primo",
+  "Prima"
+ ],
+ "chat_grupo": "Primos 🎄",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🎄",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿TRAÉS MALLA",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL 24?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Primo, ¿traés malla el 24?",
+     "side": "left",
+     "name": "Primo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Para qué?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.51
+    },
+    {
+     "type": "bubble",
+     "text": "Mi mamá dice que la pileta se estrena en Nochebuena.",
+     "side": "left",
+     "name": "Primo",
+     "y": 1030,
+     "at": 3.0
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál es?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.42
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "La Jirafa, la del tobogán.",
+     "side": "left",
+     "name": "Primo",
+     "y": 600,
+     "at": 6.82
+    },
+    {
+     "type": "bubble",
+     "text": "¿Ya la tienen?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.13
+    }
+   ],
+   "at": 6.82
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.79",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y llega?",
+     "side": "left",
+     "name": "Primo",
+     "y": 980,
+     "at": 12.58
+    },
+    {
+     "type": "bubble",
+     "text": "Dice que se fija si sale con Flex.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 13.16
+    }
+   ],
+   "at": 9.83
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Entonces llevo malla y ojotas.",
+     "side": "left",
+     "name": "Primo",
+     "y": 600,
+     "at": 15.65
+    },
+    {
+     "type": "bubble",
+     "text": "Y yo pido el primer turno.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 18.52
+    }
+   ],
+   "at": 15.65
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.59",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.17
+  }
+ ]
+}

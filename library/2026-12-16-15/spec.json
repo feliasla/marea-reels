@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-16-15",
+ "title": "Ni loco me pongo la malla",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "NI LOCO ME PONGO LA MALLA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que termina atajando en el arco.",
+ "voice_text": "Ni loco me pongo la malla. Eso dijo el abuelo. Mirá cuánto le duró. Minuto uno: abu, ¿atajás? Desde la silla, con zapatillas. Minuto cinco: se sacó las zapatillas. Minuto diez: se arremangó el pantalón para atajar mejor. Minuto quince: el abuelo, en malla, discutiendo un penal en el Parque acuático. Ni loco, decía. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Etiquetá al abuelo que no se mete 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelos #humor #pileta #futbol #verano"
+ ],
+ "ficha": "abuelo-ni-loco",
+ "chat_nombres": [
+  "Nieto",
+  "Abuelo"
+ ],
+ "chat_grupo": "Abuelo ⚽",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

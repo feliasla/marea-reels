@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-16-3",
+ "title": "¿Lo comprás vos o yo?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿LO COMPRÁS VOS O YO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja a 8 días de Nochebuena: decisión rápida con Rip Curve y Flex.",
+ "voice_text": "¿El regalo de los chicos lo comprás vos o yo? Vos, yo compré el del año pasado. Ok, ¿qué les compro? La Rip Curve, la del tobogán que dobla. ¿Llega a tiempo? Fijate si te sale envío Flex. Listo, ¿la busco como Marea? Sí. ¿Tan rápido? Ocho días para Nochebuena, no hay tiempo de discutir. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién compra los regalos en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pareja #pileta #humor"
+ ],
+ "chat_nombres": [
+  "Ella",
+  "Él"
+ ],
+ "chat_grupo": "Nosotros 🎄",
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Nosotros 🎄",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LO COMPRÁS",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VOS O YO?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿El regalo de los chicos lo comprás vos o yo?",
+     "side": "left",
+     "name": "Ella",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Vos, yo compré el del año pasado.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.75
+    },
+    {
+     "type": "bubble",
+     "text": "Ok, ¿qué les compro?",
+     "side": "left",
+     "name": "Ella",
+     "y": 1090,
+     "at": 6.96
+    },
+    {
+     "type": "bubble",
+     "text": "La Rip Curve, la del tobogán que dobla.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 8.53
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Llega a tiempo?",
+     "side": "left",
+     "name": "Ella",
+     "y": 600,
+     "at": 12.68
+    },
+    {
+     "type": "bubble",
+     "text": "Fijate si te sale envío Flex.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 13.68
+    },
+    {
+     "type": "bubble",
+     "text": "Listo, ¿la busco como Marea?",
+     "side": "left",
+     "name": "Ella",
+     "y": 1040,
+     "at": 16.03
+    },
+    {
+     "type": "bubble",
+     "text": "Sí.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 18.0
+    }
+   ],
+   "at": 12.68
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Tan rápido?",
+     "side": "left",
+     "name": "Ella",
+     "y": 600,
+     "at": 18.34
+    },
+    {
+     "type": "bubble",
+     "text": "Ocho días para Nochebuena, no hay tiempo de discutir.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 19.68
+    }
+   ],
+   "at": 18.34
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.97
+  }
+ ]
+}

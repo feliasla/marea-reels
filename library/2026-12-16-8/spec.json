@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-16-8",
+ "title": "Soy el perro, ¿puedo entrar?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "SOY EL PERRO, ¿PUEDO ENTRAR?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat escrito por el perro de la casa, humor compartible con el producto al pasar.",
+ "voice_text": "Humana, soy el perro, ¿puedo entrar a la pileta? No. ¿Y si me porto bien? Tampoco, es de los chicos. ¿Puedo mirar desde el borde? Eso sí. ¿Puedo ladrarle al tobogán que dobla? Un poquito. ¿Y si me salpican? No es mi culpa. Te traigo una toalla. Que sea la de los chicos, que es más suave. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu perro también se cree dueño de la pileta? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#perros #humor #pileta #verano #mascotas"
+ ],
+ "chat_nombres": [
+  "Perro",
+  "Humana"
+ ],
+ "chat_grupo": "Firulais 🐶",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Firulais 🐶",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SOY EL PERRO,",
+     "y": 232,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "¿PUEDO",
+     "y": 360,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Humana, soy el perro, ¿puedo entrar a la pileta?",
+     "side": "left",
+     "name": "Perro",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "No.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.63
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y si me porto bien?",
+     "side": "left",
+     "name": "Perro",
+     "y": 1030,
+     "at": 4.02
+    },
+    {
+     "type": "bubble",
+     "text": "Tampoco, es de los chicos.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.68
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Puedo mirar desde el borde?",
+     "side": "left",
+     "name": "Perro",
+     "y": 600,
+     "at": 8.35
+    },
+    {
+     "type": "bubble",
+     "text": "Eso sí.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 10.42
+    },
+    {
+     "type": "bubble",
+     "text": "¿Puedo ladrarle al tobogán que dobla?",
+     "side": "left",
+     "name": "Perro",
+     "y": 1040,
+     "at": 11.34
+    },
+    {
+     "type": "bubble",
+     "text": "Un poquito.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 15.39
+    }
+   ],
+   "at": 8.35
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si me salpican?",
+     "side": "left",
+     "name": "Perro",
+     "y": 600,
+     "at": 16.12
+    },
+    {
+     "type": "bubble",
+     "text": "No es mi culpa.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 17.56
+    },
+    {
+     "type": "bubble",
+     "text": "Te traigo una toalla.",
+     "side": "left",
+     "name": "Perro",
+     "y": 980,
+     "at": 18.69
+    },
+    {
+     "type": "bubble",
+     "text": "Que sea la de los chicos, que es más suave.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 20.0
+    }
+   ],
+   "at": 16.12
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.53
+  }
+ ]
+}

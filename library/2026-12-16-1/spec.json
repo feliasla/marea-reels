@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-16-1",
+ "title": "¿La tuya tiene tobogán?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿LA TUYA TIENE TOBOGÁN?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat entre dos chicos (mecanismo del top '¿Hoy hay pileta en tu casa?') con intercambio de patios y adulto mirando.",
+ "voice_text": "¿La pileta de tu casa tiene tobogán? Sí, la Jirafa, con tobogán. La mía tiene aro de básquet. ¡Qué envidia! ¿Hacemos intercambio el sábado? Vos venís a tirarte, yo voy al aro. ¿Y nuestras mamás? Que miren las dos, como siempre. Trato hecho. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tobogán o aro? ¿Cuál querría tu hijo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #verano #chicos #humor #tobogan"
+ ],
+ "chat_nombres": [
+  "Tomi",
+  "Juana"
+ ],
+ "chat_grupo": "Tomi y Juana 💦",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Tomi y Juana 💦",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LA TUYA",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIENE",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿La pileta de tu casa tiene tobogán?",
+     "side": "left",
+     "name": "Tomi",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, la Jirafa, con tobogán.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.05
+    },
+    {
+     "type": "bubble",
+     "text": "La mía tiene aro de básquet.",
+     "side": "left",
+     "name": "Tomi",
+     "y": 1030,
+     "at": 4.24
+    },
+    {
+     "type": "bubble",
+     "text": "¡Qué envidia!",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.89
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Hacemos intercambio el sábado?",
+     "side": "left",
+     "name": "Tomi",
+     "y": 600,
+     "at": 6.69
+    },
+    {
+     "type": "bubble",
+     "text": "Vos venís a tirarte, yo voy al aro.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 9.22
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y nuestras mamás?",
+     "side": "left",
+     "name": "Tomi",
+     "y": 1100,
+     "at": 11.47
+    },
+    {
+     "type": "bubble",
+     "text": "Que miren las dos, como siempre.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 13.04
+    }
+   ],
+   "at": 6.69
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Trato hecho.",
+     "side": "left",
+     "name": "Tomi",
+     "y": 600,
+     "at": 16.42
+    }
+   ],
+   "at": 16.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.63",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.03
+  }
+ ]
+}

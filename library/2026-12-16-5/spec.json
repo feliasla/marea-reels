@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-16-5",
+ "title": "Te cambio el turno",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "TE CAMBIO EL TURNO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat entre hermanos: el trueque de turnos que esconde la regla de a uno en el tobogán.",
+ "voice_text": "¿Te cambio el turno del tobogán por mi helado? ¿De qué gusto? Frutilla. Hecho, pero esperás a que baje. ¿Y si me tiro atrás tuyo? No, de a uno, dijo mamá. Bueno. ¿Me cambiás el próximo por la toalla seca? Esa vale dos turnos. Sos peor que el almacenero. Aprendí de vos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tus hijos también negocian todo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #humor #pileta #verano #tobogan"
+ ],
+ "chat_nombres": [
+  "Hermana",
+  "Hermano"
+ ],
+ "chat_grupo": "Hermanos 🍦",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermanos 🍦",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TE CAMBIO EL",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TURNO",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Te cambio el turno del tobogán por mi helado?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿De qué gusto?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.19
+    },
+    {
+     "type": "bubble",
+     "text": "Frutilla.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 1030,
+     "at": 3.06
+    },
+    {
+     "type": "bubble",
+     "text": "Hecho, pero esperás a que baje.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.06
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si me tiro atrás tuyo?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 8.01
+    },
+    {
+     "type": "bubble",
+     "text": "No, de a uno, dijo mamá.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.6
+    },
+    {
+     "type": "bubble",
+     "text": "Bueno.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 980,
+     "at": 11.83
+    },
+    {
+     "type": "bubble",
+     "text": "¿Me cambiás el próximo por la toalla seca?",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 12.27
+    }
+   ],
+   "at": 8.01
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Esa vale dos turnos.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 15.46
+    },
+    {
+     "type": "bubble",
+     "text": "Sos peor que el almacenero.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 16.85
+    },
+    {
+     "type": "bubble",
+     "text": "Aprendí de vos.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 980,
+     "at": 19.58
+    }
+   ],
+   "at": 15.46
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.01",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.41
+  }
+ ]
+}
