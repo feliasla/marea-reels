@@ -165,12 +165,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "animate-pixel",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "variant": {},
    "caption": "¿Cuál le toca a cada uno de tus hijos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #mamas #pileta #verano #elegir",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "animate-pixel",
+   "media_id": "18156065341558556",
+   "posted_at": "2026-12-16T11:43-03:00"
   },
   {
    "time": "12:20",
