@@ -14,10 +14,11 @@
   "EN SERIO"
  ],
  "lugar": "COSTANERA SUR · diciembre de 1918",
- "voice_text": "Por qué los porteños dejaron de meterse al río. Diciembre de mil novecientos dieciocho. En la Costanera Sur abre el Balneario Municipal. Cada verano, miles de personas van a refrescarse al Río de la Plata. Y había reglas raras: hombres y mujeres se bañaban separados, y no podías quedarte en el agua más de media hora. Durante años fue la playa de la ciudad. Pero algo empezó a cambiar en el agua. Hacia los años cincuenta, la contaminación fue vaciando el balneario. Y en mil novecientos setenta y cinco se prohibió bañarse en esa costa. Mandáselo a alguien que no lo sabía.",
+ "voice_text": "Por qué los porteños dejaron de meterse al río. Diciembre de mil novecientos dieciocho. En la Costanera Sur abre el Balneario Municipal. Cada verano, miles de personas van a refrescarse al Río de la Plata. Y había reglas raras: hombres y mujeres se bañaban separados, y no podías quedarte en el agua más de media hora. Durante años fue la playa de la ciudad. Pero algo empezó a cambiar en el agua. Hacia los años cincuenta, la contaminación fue vaciando el balneario. Y en mil novecientos setenta y cinco se prohibió bañarse en esa costa. Hoy, el chapuzón del verano se arma en el patio. Mandáselo a alguien que no lo sabía.",
  "escenas": [
   "portada",
   "costanera",
+  "balneario",
   "balneario",
   {
    "e": "reglas",

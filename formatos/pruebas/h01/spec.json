@@ -18,6 +18,7 @@
  "escenas": [
   "portada",
   "ciudad_manana",
+  "ciudad_manana",
   "calle_calor",
   "persianas",
   "sombra",
@@ -29,7 +30,6 @@
    "e": "termometro",
    "lupa": "termometro"
   },
-  "real",
   "record",
   "real"
  ],
