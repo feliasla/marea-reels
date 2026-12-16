@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
  "estilo": {
   "pesos": {
@@ -23,27 +23,27 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.2275,
-   "hombre-A": 0.3537,
-   "mujer-E": 0.1808,
-   "hombre-C": 0.238
+   "mujer": 0.2197,
+   "hombre-A": 0.3192,
+   "mujer-E": 0.2037,
+   "hombre-C": 0.2573
   },
   "criterio": "ganadores: hombre-A, hombre-C, mujer"
  },
  "formato": {
   "pesos": {
-   "lista": 0.0361,
-   "mito": 0.0558,
-   "vs": 0.0354,
-   "pov": 0.0285,
-   "noticia": 0.033,
-   "quiz": 0.0741,
-   "dato": 0.0322,
-   "chat": 0.5972,
-   "checklist": 0.0255,
-   "historia": 0.0292,
-   "ranking": 0.0276,
-   "cartel": 0.0254
+   "lista": 0.0335,
+   "mito": 0.0448,
+   "vs": 0.0326,
+   "pov": 0.0298,
+   "noticia": 0.0341,
+   "quiz": 0.0675,
+   "dato": 0.0324,
+   "chat": 0.6142,
+   "checklist": 0.0257,
+   "historia": 0.0311,
+   "ranking": 0.028,
+   "cartel": 0.0262
   },
   "criterio": "ganadores: chat, quiz, mito"
  },
