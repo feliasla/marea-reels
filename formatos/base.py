@@ -124,11 +124,41 @@ def tomas(producto, n, seed, evitar=()):
     return cl[:n]
 
 
+NITIDEZ_TOMA = float(os.environ.get('NITIDEZ_TOMA', 150))   # peor cuadro del corte ya recortado (varianza del laplaciano a 480 px)
+_BLANDAS = set()
+
+
+def nitidez_corte(path, dur, n=6, alto=1.0):
+    """Peor cuadro del corte (para no publicar tomas blandas o movidas del producto). alto: parte de arriba que se mide."""
+    try:
+        import nitidez as N
+        fr = N._cuadros(path, max(.2, dur), n)
+        return min(N.lap_var(f[:max(10, int(f.shape[0] * alto))]) for f in fr) if fr else 1e9
+    except Exception: return 1e9
+
+
 def toma(c, w, h, dur, rnd, speed=1.0, extra='', modo='recorte', ss=None):   # recorte: nunca se ve la franja desenfocada
-    if ss is None:
-        span = c['dur'] - dur * speed - .2
-        ss = rnd.uniform(0, span) if span > 0 else 0
-    return C.clip_limpio(c, w, h, t=dur, ss=ss, speed=speed, extra=extra, modo=modo)
+    """Corte de una toma real. Si sale blando o movido (nitidez_corte < NITIDEZ_TOMA), prueba otro momento de la misma toma
+    y después otra toma del mismo producto: ningún video sale con el producto fuera de foco."""
+    fijo = ss is not None
+    prods = {'soak', 'jirafa', 'ballena', 'rip', 'parque'} & set(c.get('tags', []))
+    cands = [c] + ([] if fijo else [x for x in C.indice() if x['file'] != c['file'] and prods and prods == ({'soak', 'jirafa', 'ballena', 'rip', 'parque'} & set(x['tags']))
+                                    and not ({'cara', 'sinproducto'} & set(x['tags'])) and x.get('revisada', True) is not False and x['dur'] >= dur * speed + .3])
+    resto = cands[1:]; rnd.shuffle(resto); cands = [c] + resto
+    mejor = None
+    for k, cc in enumerate(cands[:5]):
+        if cc['file'] in _BLANDAS and k: continue
+        for intento in range(1 if fijo else (3 if k == 0 else 2)):
+            s0 = ss
+            if s0 is None:
+                span = cc['dur'] - dur * speed - .2
+                s0 = rnd.uniform(0, span) if span > 0 else 0
+            out = C.clip_limpio(cc, w, h, t=dur, ss=s0, speed=speed, extra=extra, modo=modo)
+            n = nitidez_corte(out, dur, alto=.55 if modo == 'completo' and 'editor' in cc['tags'] else 1.0)
+            if mejor is None or n > mejor[0]: mejor = (n, out)
+            if n >= NITIDEZ_TOMA or fijo: return out
+        _BLANDAS.add(cc['file'])
+    return mejor[1]
 
 
 def concat(partes, out, fps=FPS):

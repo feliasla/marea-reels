@@ -223,8 +223,8 @@ function setCiudad(v) {
   for (let i = 0; i < 7; i++) {
     const w = 1.5 + hash(i) * .5, h = 1.6 + hash(i + 3) * 2.2; const c = casa(w, h, 1.6, PAL.casas[i % 8], i, { techo: i % 3 === 1 ? '#C8553D' : null, persiana: ['#3E6E4A', '#8C4A3A', '#4A5E8C'][i % 3] });
     at(c, -6 + i * 2, .07, -3.6); g.add(c); casas.push(c);
-    const c2 = casa(1.4 + hash(i + 7) * .5, 1.4 + hash(i + 11) * 1.6, 1.5, PAL.casas[(i + 3) % 8], i + 20, { techo: i % 2 ? '#B84A3A' : null });
-    c2.rotation.y = Math.PI; at(c2, -6 + i * 2 + .6, .07, 3.6); g.add(c2); casas.push(c2);
+    const c2 = casa(1.4 + hash(i + 7) * .4, .95 + hash(i + 11) * .25, 1.4, PAL.casas[(i + 3) % 8], i + 20, { techo: i % 2 ? '#B84A3A' : '#D9774F' });   // fila de adelante baja: la cámara ve por arriba
+    c2.rotation.y = Math.PI; at(c2, -6 + i * 2 + .6, .07, 4.4); g.add(c2); casas.push(c2);
   }
   for (let i = 0; i < 5; i++) { g.add(at(arbol(.9 + hash(i) * .3, ['#5FA84F', '#6DB85A', '#4E9A44'][i % 3]), -5 + i * 2.6, .07, -2.1)); g.add(at(farol(), -4 + i * 2.6, .07, 2.1)); }
   const a1 = auto('#5B8BD9'); at(a1, -2, .07, .7); g.add(a1); const a2 = auto('#E86A5A'); a2.rotation.y = Math.PI; at(a2, 3, .07, -.7); g.add(a2);
@@ -240,11 +240,11 @@ function setCiudad(v) {
   const termo = termometro(2.2); at(termo, 4.6, .07, -2.3); termo.rotation.y = -.2; termo.visible = v === 'record'; g.add(termo);
   const fac = casas[2];
   const tiros = {
-    manana: [orb([0, 1, 0], 19, -35, 38), orb([1.2, 1, 1.9], 8, -20, 20), orb([0, 1, 0], 17, 25, 45)],
-    calle_calor: [orb([0, 1, 0], 16, 30, 30), orb([.6, 1.2, 1.9], 6.5, 12, 14), orb([0, 1, 0], 18, -20, 55)],
-    persianas: [orb([-2, 2, -3.6], 7.5, 0, 12), orb([-2, 2.4, -3.6], 9.5, -25, 20), orb([-1.2, 1.7, -3.4], 6.5, 20, 8)],
-    sombra: [orb([-5, 1, -1.6], 8.5, 25, 25), orb([-5, 1, -1.4], 6, -15, 15), orb([-4, 1, -1], 12, 40, 40)],
-    record: [orb([4.4, 1.6, -2], 8.5, -20, 18), orb([4.6, 2, -2.2], 6, 10, 10), orb([2, 1, -1], 18, -30, 45)],
+    manana: [orb([0, 1, 0], 19, -35, 40), orb([1.2, 1, 1.9], 8, -20, 30), orb([0, 1, 0], 17, 25, 46)],
+    calle_calor: [orb([0, 1, 0], 16, 30, 36), orb([.6, 1.2, 1.9], 6.5, 12, 26), orb([0, 1, 0], 18, -20, 55)],
+    persianas: [orb([-2, 2, -3.6], 7.5, 0, 16), orb([-2, 2.4, -3.6], 9.5, -25, 22), orb([-1.2, 1.7, -3.4], 6.5, 20, 14)],
+    sombra: [orb([-5, 1, -1.6], 8.5, 25, 30), orb([-5, 1, -1.4], 6, -15, 24), orb([-4, 1, -1], 12, 40, 42)],
+    record: [orb([4.4, 1.6, -2.1], 9.5, -20, 24), orb([4.6, 2, -2.2], 7, 18, 16), orb([3, 1, -1.5], 16, -30, 44)],
   }[v] || [{ p: [-7, 6, 9], m: [0, 1, 0] }];
   const upd = (t) => {
     tito.userData.anim(t, v === 'manana' ? 'camina' : v === 'record' ? 'sorpresa' : v === 'persianas' ? 'mira' : 'calor', 0);
@@ -252,6 +252,8 @@ function setCiudad(v) {
     gente.forEach((p, i) => p.userData.anim(t, v === 'manana' ? 'camina' : v === 'sombra' ? 'abanico' : v === 'record' ? (i % 2 ? 'sorpresa' : 'calor') : 'calor', i));
     if (v === 'manana') gente.forEach((p, i) => p.position.x = -5 + i * 2.3 + hash(i) * .6 + (i % 2 ? -1 : 1) * t * .3);
     if (v === 'sombra') gente.forEach((p, i) => { p.position.set(-5.6 + (i % 3) * .55, .07, -1.5 + Math.floor(i / 3) * .6); p.rotation.y = .3; });
+    if (v === 'record') { gente.forEach((p, i) => { const a = [1.3, 1.95, 2.6, -1.3, -1.95][i]; p.position.set(4.6 + Math.sin(a) * 1.7, .07, -2.3 + Math.cos(a) * 1.7); p.rotation.y = a + Math.PI; });
+      tito.position.set(3.4, .07, -1.0); tito.rotation.y = -2.5; }
     if (on.visible) animarOndas(on, t);
     casas.forEach((c, i) => c.traverse(o => { if (o.name === 'persiana') o.scale.y = v === 'persianas' ? clamp((t - i * .12) * 1.3, .001, 1) : v === 'manana' ? .001 : v === 'sombra' || v === 'calle_calor' || v === 'record' ? 1 : .001; }));
     a1.position.x = v === 'manana' ? -2 + t * 1.2 : -2; a2.position.x = v === 'manana' ? 3 - t * 1 : 3;

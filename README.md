@@ -167,7 +167,7 @@ Cada formato es un visual; el texto se puede mover. `formatos/cruces.py` arma el
 `"cta": "venta"`: la penúltima oración ata la respuesta al producto y la última es "Pedila hoy: buscá MAREA en Mercado Libre." (≤3 s), con placa de la pileta real + sello "PEDILA HOY". Dimensión `cierre` del reparto: compartir vs venta; venta suma visitas al perfil (×60) y seguidores (×200), porque busca ventas y no envíos.
 
 ## Tomas nítidas
-`herramientas/nitidez.py` mide cada toma real (varianza del laplaciano en 8 cuadros) y marca `borrosa` las fuera de foco o movidas; `comun.indice()` las deja afuera para todos los formatos. Correrlo cada vez que se suman clips.
+`herramientas/nitidez.py` mide cada toma real (varianza del laplaciano en 8 cuadros) y marca `borrosa` las fuera de foco o movidas; `comun.indice()` las deja afuera para todos los formatos. Además `base.toma()` mide cada corte ya recortado: si sale blando o movido, prueba otro momento de la toma y después otra toma del mismo producto. Correr `nitidez.py` cada vez que se suman clips.
 
 ## Historia en maqueta 3D
 Ficha `historia-3d-maqueta` (estilo `historia-3D-maqueta`, 30% de pruebas, no se apaga sola). Mundo de juguete en three.js dentro de HyperFrames (gratis), Tito como personaje fijo, portada de 2–3 palabras, cartel de lugar + fecha, lupa amarilla en el detalle, la pileta solo en video real. Historias con datos verificados en `config/curiosidades.json` → `historias`.
