@@ -46,5 +46,53 @@
   "seg": 0.0,
   "ok": false,
   "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:06Z",
+  "paso": "imagen",
+  "personaje": "nico",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:10Z",
+  "paso": "imagen",
+  "personaje": "mia",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:15Z",
+  "paso": "imagen",
+  "personaje": "benja",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:18Z",
+  "paso": "imagen",
+  "personaje": "lobito",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:22Z",
+  "paso": "imagen",
+  "personaje": "sofi",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
+ },
+ {
+  "fecha": "2026-12-16T22:43:24Z",
+  "paso": "imagen",
+  "personaje": "rana",
+  "seg": 0.0,
+  "ok": false,
+  "error": "Client.__init__() got an unexpected keyword argument 'hf_token'"
  }
 ]
