@@ -327,8 +327,10 @@
    "ficha": "enero-en-20",
    "variant": {},
    "caption": "¿Cómo sería tu enero en 20 segundos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyes #enero #pileta #verano #tobogan",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132008764920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132008764920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "17927281953459130",
+   "posted_at": "2026-12-16T16:44-03:00"
   },
   {
    "time": "16:40",
