@@ -102,6 +102,8 @@ def base_text(spec):
 def caption(spec, service, remix):
     custom = spec.get(f'post_{service}')
     if custom: return custom
+    if spec.get('cta') == 'compartir':                 # curiosidad-2d: el post pide compartir, sin la línea de Mercado Libre
+        return ((spec.get('post') or [spec.get('title', '')])[0])[:2150]
     txt = base_text(spec)
     if remix and service == 'tiktok': txt = random.choice(['', '👀 ', '☀️ ', '💦 ']) + txt
     return f'{txt}\n\n{ML_LINE}\n{TAGS[service]}'[:2150]

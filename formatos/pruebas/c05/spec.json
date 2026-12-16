@@ -1,0 +1,30 @@
+{
+ "id": "c05",
+ "title": "¿Por qué el agua de la pileta se ve azul?",
+ "familia": "curiosidad",
+ "ficha": "curiosidad-2d",
+ "producto": "parque",
+ "voz": "mujer",
+ "pregunta": "¿Por qué el agua de la pileta se ve azul?",
+ "gancho": "¿POR QUÉ SE VE AZUL?",
+ "tema": "azul",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "una curiosidad con dato real y CTA de compartir suma envíos y guardados",
+ "voice_text": "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente? En 1921, un científico indio llamado Raman cruzaba el Mediterráneo en barco. Se decía que el mar era azul porque reflejaba el cielo, y él no se lo creyó. Hoy sabemos que el agua se come un poquito de la luz roja, y lo que queda se ve azul. Pero eso se nota con varios metros de agua, no con un vaso. En una pileta de patio, el azul te lo pone el fondo: el plástico de la pileta. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "barco_vapor",
+   "rotulo": "1921"
+  },
+  "cielo_espejo",
+  "luz",
+  "profundidad",
+  "real"
+ ],
+ "remate": "Con poca agua, el azul es el del fondo de la pileta.",
+ "post": [
+  "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente? 💙\n\nEl agua se come un poquito de la luz roja, pero eso se nota recién con varios metros.\nEn una pileta de patio, el azul te lo pone el fondo.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #ciencia #verano"
+ ]
+}

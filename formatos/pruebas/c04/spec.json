@@ -1,0 +1,31 @@
+{
+ "id": "c04",
+ "title": "¿Por qué la pileta te pone los ojos rojos?",
+ "familia": "curiosidad",
+ "ficha": "curiosidad-2d",
+ "producto": "soak",
+ "voz": "hombre-C",
+ "pregunta": "¿Por qué la pileta te pone los ojos rojos?",
+ "gancho": "¿POR QUÉ LOS OJOS ROJOS?",
+ "tema": "ojos",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "una curiosidad con dato real y CTA de compartir suma envíos y guardados",
+ "voice_text": "¿Por qué la pileta te pone los ojos rojos? En 1908, una ciudad de Estados Unidos empezó a ponerle cloro al agua de la canilla. Fue un golazo: bajaron muchísimo las enfermedades que viajaban en el agua. Desde ahí, al cloro le echamos la culpa de todo, también de los ojos rojos. Pero lo que más irrita no es el cloro solo: son las cloraminas. Se forman cuando el cloro se mezcla con transpiración, protector solar y pis. Por eso, antes de meterse: una ducha rápida, y al baño, afuera. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "ciudad",
+   "rotulo": "1908"
+  },
+  "microbios",
+  "ojo",
+  "cloramina",
+  "mezcla",
+  "real"
+ ],
+ "remate": "No es el cloro solo: son las cloraminas (cloro + pis y transpiración).",
+ "post": [
+  "¿Por qué la pileta te pone los ojos rojos? 👀\n\nNo es el cloro solo: son las cloraminas, que se forman cuando el cloro se mezcla con transpiración, protector y pis.\nDucha antes de meterse y al baño, afuera.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #ciencia #pileta"
+ ]
+}

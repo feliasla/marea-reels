@@ -1,0 +1,105 @@
+{
+ "nota": "Banco de temas de la ficha curiosidad-2d (\"¿Por qué…?\"). Cada tema trae el dato ya verificado y de dónde sale: el guion NO puede sumar datos que no estén acá. Se toma el primero con \"usado\": null y se le pone la fecha al publicarlo. Para sumar un tema nuevo: dato real con fuente, nada sobre medidas o características de los productos que no estén en content/EDITOR.md.",
+ "temas": [
+  {
+   "id": "anillos",
+   "pregunta": "¿Por qué las piletas inflables tienen anillos separados?",
+   "dato": "Marco Polo (fines del siglo XIII, ~1298) describió que los barcos chinos estaban divididos por dentro en compartimentos estancos: si uno se llenaba de agua, el barco seguía a flote.",
+   "respuesta": "Cada anillo es una cámara de aire aparte que se infla por separado: si uno se pincha, los otros siguen sosteniendo el agua.",
+   "fuente": "Il Milione (Marco Polo); historia de los mamparos estancos en juncos chinos",
+   "escenas": [
+    "barco_chino",
+    "barco_corte",
+    "barco_inunda",
+    "anillos",
+    "anillos_pinchado"
+   ],
+   "producto": "ballena",
+   "usado": null,
+   "prueba": "c01"
+  },
+  {
+   "id": "calor",
+   "pregunta": "¿Por qué el agua de una pileta chica se calienta más rápido?",
+   "dato": "Hacia 1760, el escocés Joseph Black (profesor en Glasgow) mostró que, con el mismo calor, no todas las sustancias suben de temperatura igual (calor específico); el agua necesita mucha energía para calentarse.",
+   "respuesta": "Menos agua necesita menos energía: con el mismo sol, poca agua se entibia en un rato.",
+   "fuente": "Joseph Black, calor específico y calor latente (c. 1760)",
+   "escenas": [
+    "cientifico",
+    "experimento",
+    "playa",
+    "cantidad"
+   ],
+   "producto": "jirafa",
+   "usado": null,
+   "prueba": "c02"
+  },
+  {
+   "id": "rociador",
+   "pregunta": "¿Por qué los toboganes de agua llevan rociador?",
+   "dato": "En una pintura de la tumba de Djehutihotep (Egipto, ~1900 a. C.) se ve a alguien echando agua delante del trineo que arrastra una estatua. En 2014, físicos de la Universidad de Ámsterdam midieron que la arena mojada justa reduce a la mitad la fuerza para arrastrar.",
+   "respuesta": "El agua hace una capa finita entre la piel y el plástico: casi no hay roce y se baja de un tirón.",
+   "fuente": "Fall et al., Physical Review Letters (2014)",
+   "escenas": [
+    "egipto",
+    "egipto_pintura",
+    "laboratorio",
+    "friccion",
+    "friccion_seco"
+   ],
+   "producto": "rip",
+   "ojo": "no decir que un producto de Marea trae rociador si no está en content/EDITOR.md",
+   "usado": null,
+   "prueba": "c03"
+  },
+  {
+   "id": "ojos",
+   "pregunta": "¿Por qué la pileta te pone los ojos rojos?",
+   "dato": "En 1908 Jersey City (EE. UU.) empezó a clorar el agua de red de forma continua y bajaron las enfermedades que viajan en el agua. Lo que irrita los ojos son sobre todo las cloraminas: cloro combinado con transpiración, pis y productos como el protector.",
+   "respuesta": "No es el cloro solo: son las cloraminas. Ducha antes de meterse y al baño, afuera.",
+   "fuente": "CDC, Healthy Swimming (cloraminas); historia de la cloración de Jersey City (1908)",
+   "escenas": [
+    "ciudad",
+    "microbios",
+    "ojo",
+    "cloramina",
+    "mezcla"
+   ],
+   "producto": "soak",
+   "ojo": "no recomendar poner cloro ni dosis (ver 29/11 'Dejá de ponerle cloro')",
+   "usado": null,
+   "prueba": "c04"
+  },
+  {
+   "id": "azul",
+   "pregunta": "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente?",
+   "dato": "En 1921 el físico indio C. V. Raman, cruzando el Mediterráneo en barco, no aceptó que el mar fuera azul solo por reflejar el cielo. Hoy se sabe que el agua absorbe un poco de luz roja, y se nota recién con varios metros.",
+   "respuesta": "En una pileta de patio hay poca agua: el azul lo pone el fondo de la pileta.",
+   "fuente": "C. V. Raman, 'On the molecular scattering of light in water and the colour of the sea' (1922); absorción del agua en el rojo",
+   "escenas": [
+    "barco_vapor",
+    "cielo_espejo",
+    "luz",
+    "profundidad"
+   ],
+   "producto": "parque",
+   "ojo": "usar una pileta con fondo azul en las tomas (Parque o Jirafa)",
+   "usado": null,
+   "prueba": "c05"
+  },
+  {
+   "id": "noche",
+   "pregunta": "¿Por qué el inflable amanece más blando, aunque no tenga agujero?",
+   "dato": "En 1783 Jacques Charles hizo volar en París el primer globo de hidrógeno; años después describió que un gas ocupa menos lugar cuando se enfría (ley de Charles).",
+   "respuesta": "De noche el aire de adentro se enfría, ocupa menos y la pileta se ablanda; al sol vuelve a estar firme. No está pinchada.",
+   "fuente": "Ley de Charles (Gay-Lussac, 1802, a partir de trabajos de Charles c. 1787)",
+   "escenas": [
+    "aire_calor",
+    "aire_frio"
+   ],
+   "producto": "ballena",
+   "ojo": "reserva: el 30/11 ya salió 'No está pinchada: es física' (mismo ángulo). Usar después de que pase un mes.",
+   "usado": null
+  }
+ ]
+}

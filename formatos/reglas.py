@@ -7,6 +7,7 @@
   4. Duración: 15–30 s en Instagram y TikTok; hasta 60 s en YouTube Shorts.
   5. Loop abierto: el gancho promete algo que se paga al final (la tercera, el final, el capítulo dos, mirá…).
   6. CTA: "Encontralo en Mercado Libre (Marea) o en la web".
+     Excepción por ficha (campo "reglas"): curiosidad-2d dura 25–40 s y cierra para compartir ("Mandáselo a alguien que no lo sabía").
   7. Nada de testimonios inventados: ni "lo compré", ni "me llegó", ni reseñas o comentarios que no sean reales.
   8. La pileta nunca inventada: el producto sale de tomas o fotos reales; la IA solo anima o pone fondo/efectos.
 
@@ -35,20 +36,29 @@ INVENTO = re.compile(r'\bquedan pocas\b|\bstock limitado\b|\búltimas unidades\b
 def frases(t): return [p.strip() for p in re.split(r'(?<=[.?!…])\s+', (t or '').strip()) if p.strip()]
 
 
+def _ficha(spec):
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fichas', f"{spec.get('ficha')}.json")))
+    except Exception: return {}
+
+
 def verificar_guion(spec):
     """Fallas (duras) y avisos de un guion antes de generar la voz."""
     fallas, avisos = [], []
+    ex = _ficha(spec).get('reglas') or {}           # excepciones pedidas para una ficha (ej. curiosidad-2d: 25–40 s, CTA para compartir)
     t = spec.get('voice_text', '')
     fr = frases(t)
     if spec.get('familia') != 'comentarios' and TESTIMONIO.search(t):
         fallas.append(f'testimonio inventado: "{TESTIMONIO.search(t).group(0)}"')
     if INVENTO.search(t): fallas.append(f'dato o urgencia inventada: "{INVENTO.search(t).group(0)}"')
-    if 'mercado libre' not in t.lower() and not re.search(r'coment[aá]\s+pileta', t.lower()): avisos.append('la voz no dice el CTA (se agrega solo: voices.py usa cta_voz)')
+    if ex.get('cta') == 'compartir' or spec.get('cta') == 'compartir':
+        if not re.search(r'(mand|envi)[aá]selo a', t[-120:], re.I): avisos.append('falta el cierre "Mandáselo a alguien que no lo sabía."')
+        if re.search(r'mercado\s*libre', t, re.I): avisos.append('este formato cierra para compartir: sin Mercado Libre en la voz')
+    elif 'mercado libre' not in t.lower() and not re.search(r'coment[aá]\s+pileta', t.lower()): avisos.append('la voz no dice el CTA (se agrega solo: voices.py usa cta_voz)')
     if fr and spec.get('familia') not in ('asmr',):
-        if len(fr[0].split()) > 6: avisos.append(f'gancho largo ({len(fr[0].split())} palabras): para 1,5 s conviene ≤5')
+        if len(fr[0].split()) > ex.get('gancho_palabras', 6): avisos.append(f'gancho largo ({len(fr[0].split())} palabras): para 1,5 s conviene ≤5')
         if not LOOP.search(' '.join(fr[:2])): avisos.append('no se ve el loop abierto en las dos primeras frases')
     n = len(t.split())
-    if n > 75: avisos.append(f'{n} palabras: se va de 30 s')
+    if n > ex.get('palabras_max', 75): avisos.append(f'{n} palabras: se va de {ex.get("dur_max", 30)} s')
     if len((spec.get('gancho') or '').split()) > 6: avisos.append('gancho en pantalla de más de 6 palabras')
     return {'fallas': fallas, 'avisos': avisos}
 
@@ -56,8 +66,10 @@ def verificar_guion(spec):
 def verificar_video(D, cortes, words, gancho_hasta, red='ig', ficha=None):
     """Mide un render terminado. cortes = tiempos de corte (incluye 0 y D)."""
     fallas, avisos = [], []
-    if D < DUR_MIN[red] - .3: fallas.append(f'dura {D:.1f} s (mínimo {DUR_MIN[red]})')
-    if D > DUR_MAX[red] + .3: fallas.append(f'dura {D:.1f} s (máximo {DUR_MAX[red]})')
+    ex = (ficha or {}).get('reglas') or {} if isinstance(ficha, dict) else {}
+    lo, hi = ex.get('dur_min', DUR_MIN[red]), max(DUR_MAX[red], min(ex.get('dur_max', 0), DUR_MAX['youtube']))
+    if D < lo - .3: fallas.append(f'dura {D:.1f} s (mínimo {lo})')
+    if D > hi + .3: fallas.append(f'dura {D:.1f} s (máximo {hi})')
     gaps = [round(b - a, 2) for a, b in zip(cortes, cortes[1:])]
     cuerpo = gaps[:-1] if len(gaps) > 1 else gaps
     largos = [g for g in cuerpo if g > CORTE_MAX + .25]
@@ -83,7 +95,9 @@ def verificar_ficha(f):
     if f.get('subtitulos', {}).get('palabras', 2) > SUB_MAX_PALABRAS: fallas.append('subtítulos de más de 2 palabras')
     p = f.get('planos', {})
     if p and not (CORTE_MIN <= p.get('corte_min', 1) and p.get('corte_max', 2) <= CORTE_MAX): fallas.append('cortes fuera de 1–2 s')
-    if 'mercado libre' not in json.dumps(f.get('cierre', {}), ensure_ascii=False).lower(): fallas.append('el cierre no tiene el CTA')
+    if (f.get('reglas') or {}).get('cta') == 'compartir':
+        if not re.search(r'(mand|envi)[aá]selo', json.dumps(f.get('cierre', {}), ensure_ascii=False), re.I): fallas.append('el cierre no pide compartir')
+    elif 'mercado libre' not in json.dumps(f.get('cierre', {}), ensure_ascii=False).lower(): fallas.append('el cierre no tiene el CTA')
     if not f.get('loop_abierto'): fallas.append('falta "loop_abierto"')
     return fallas
 

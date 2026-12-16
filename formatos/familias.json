@@ -51,6 +51,11 @@
    "nombre": "Respuesta a comentarios",
    "descripcion": "comentarios y preguntas reales respondidos con tomas reales",
    "activo": true
+  },
+  "curiosidad": {
+   "nombre": "¿Por qué…? Curiosidad explicada",
+   "descripcion": "pregunta de curiosidad + historia con dato real + respuesta, en animación 2D plana; CTA para compartir",
+   "activo": true
   }
  }
 }

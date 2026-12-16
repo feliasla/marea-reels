@@ -1,0 +1,114 @@
+{
+ "id": "curiosidad-2d",
+ "familia": "curiosidad",
+ "estilo": "curiosidad-2D",
+ "nombre": "¿Por qué…? Curiosidad explicada (animación 2D plana)",
+ "plantilla": "curiosidad",
+ "herramienta": "hyperframes",
+ "descripcion": "Una pregunta que la gente se hizo y no sabe responder, una historia corta con un dato real contada como relato, el remate con la respuesta y un CTA para compartir. Escenas en vector plano con cámara (zoom/paneo); la pileta aparece solo en tomas reales de Marea.",
+ "referencia": "https://www.instagram.com/reel/Dg-n6S_iPgU/ (@vkalatol: se comparte mucho)",
+ "duracion": [
+  25,
+  40
+ ],
+ "reglas": {
+  "dur_min": 25,
+  "dur_max": 40,
+  "cta": "compartir",
+  "palabras_max": 105,
+  "gancho_palabras": 16,
+  "nota": "la pregunta completa está en pantalla desde el cuadro 0: la voz puede tardar más en decirla"
+ },
+ "apagado_auto": false,
+ "nota_apagado": "No se apaga sola: si no rinde se queda en el 30% de pruebas (pedido 16/12).",
+ "gancho": {
+  "dur": 1.2,
+  "visual": "la pregunta en grande sobre una toma real de la pileta, palabra clave en caja amarilla",
+  "texto": "la pregunta completa (\"¿Por qué…?\")",
+  "sonido": "whoosh"
+ },
+ "beats": [
+  {
+   "id": "pregunta",
+   "dur": 3,
+   "que": "la pregunta en pantalla y en la voz desde el cuadro 0"
+  },
+  {
+   "id": "historia",
+   "dur": 14,
+   "que": "relato con un dato real y fechado (\"Hace 700 años…\", \"En 1908…\"), escenas dibujadas con rótulo de año"
+  },
+  {
+   "id": "puente",
+   "dur": 6,
+   "que": "\"Con la pileta pasa lo mismo\": la explicación aplicada, escenas dibujadas + toma real"
+  },
+  {
+   "id": "remate",
+   "dur": 5,
+   "que": "la respuesta clara: tarjeta LA RESPUESTA arriba de la toma real"
+  },
+  {
+   "id": "cierre",
+   "dur": 2.6,
+   "que": "CTA para compartir"
+  }
+ ],
+ "planos": {
+  "corte_min": 1.0,
+  "corte_max": 2.0,
+  "tipos": [
+   "escena plana con cámara que se mueve a otro encuadre cada 1–2 s",
+   "toma real en tarjeta (VIDEO REAL)",
+   "transición barrido / círculo / zoom entre escenas"
+  ]
+ },
+ "guion": {
+  "palabras": [
+   75,
+   100
+  ],
+  "estructura": "1) la pregunta (\"¿Por qué…?\") 2) historia con un dato real y verificable, con fecha o lugar 3) \"con la pileta pasa lo mismo\" 4) la respuesta clara 5) \"Mandáselo a alguien que no lo sabía.\"",
+  "ejemplo": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo contó algo raro de los barcos chinos…",
+  "temas": "config/curiosidades.json (banco con los datos ya verificados; tomar el primero sin usar)",
+  "prohibido": "datos sin fuente, fechas inventadas, nombrar marcas o personajes conocidos, dibujar una pileta (el producto va solo en tomas reales), vender en el cierre"
+ },
+ "subtitulos": {
+  "palabras": 2,
+  "estilo": "blanco bold, la palabra que se dice con caja amarilla",
+  "zona": "arriba del 15% inferior"
+ },
+ "sonido": {
+  "cama": "lofi",
+  "efectos": [
+   "whoosh",
+   "swish",
+   "boom",
+   "ding",
+   "pop"
+  ],
+  "voz": "narradora tranquila: rota las 4 voces de siempre"
+ },
+ "cierre": {
+  "dur": 2.6,
+  "cta": "Mandáselo a alguien que no lo sabía · ¿Vos ya lo sabías? Te leo en comentarios",
+  "voz": "Mandáselo a alguien que no lo sabía.",
+  "visual": "avión de papel + \"¿Vos ya lo sabías? Te leo en comentarios\"",
+  "nota": "CTA para compartir, sin Mercado Libre (excepción pedida: el formato busca envíos)"
+ },
+ "post": "la pregunta + 2 líneas del dato + \"Enviáselo a ese amigo que no lo sabía 📩\" + 3–4 hashtags del tema (sin la línea de Mercado Libre)",
+ "loop_abierto": "la pregunta: la respuesta llega recién en el remate",
+ "requiere": {
+  "voz": true,
+  "ia": null
+ },
+ "redes": [
+  "ig",
+  "tiktok",
+  "youtube"
+ ],
+ "origen": "referencia",
+ "estado": "prueba",
+ "version": 1,
+ "medicion": "estilo curiosidad-2D: vistas + envíos + guardados en el ranking de los viernes"
+}

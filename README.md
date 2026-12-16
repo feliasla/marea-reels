@@ -64,6 +64,15 @@ Además de los 5 estilos del motor, el sistema prueba **familias de formato**. C
 - **Referencias**: subí videos o un `.txt` con links a `referencias/` (ver `referencias/README.md`). El workflow `formatos` mide cada una (cortes, gancho, voz, colores, texto en pantalla), y escribe una ficha `ref-…` + parámetros de plantilla. El video original se borra después de medirlo: el repo es público.
 - **Generadores IA** (`formatos/generadores.py`, `config/generadores.json`): siempre image-to-video desde fotos reales del producto (la pileta nunca se inventa; sin personas generadas), con tope de gasto diario (`tope_diario_usd`, o la variable `IA_TOPE_DIARIO_USD`). Sin clave o sin presupuesto, la plantilla usa la foto real animada y lo dice en pantalla.
 
+## "¿Por qué…?" curiosidad explicada (`formatos/plantillas/curiosidad.py`)
+
+Formato que busca que se comparta (referencia: @vkalatol). Pregunta en el cuadro 0 sobre una toma real → historia con un dato real en animación 2D plana (escenas en SVG con cámara que hace zoom y paneo cada 1–2 s) → la respuesta en una tarjeta arriba de la toma real → "Mandáselo a alguien que no lo sabía · ¿Vos ya lo sabías? Te leo en comentarios". Subtítulos de a 1–2 palabras, la que se dice con caja amarilla.
+
+- Ficha `curiosidad-2d` (familia `curiosidad`, prioridad 3 en `config/laboratorio.json`). Excepciones a las reglas fijas, en la ficha (`"reglas"`): 25–40 s y CTA para compartir.
+- Medición: cada publicación lleva `estilo: curiosidad-2D`. El puntaje del 70/30 suma envíos (x30 vistas) y guardados (x15) para todos los formatos. El reporte de los viernes trae un bloque con las vistas, envíos y guardados medianos de este estilo contra el resto. Si gana, sube con los ganadores; si no, **no se apaga sola** (`"apagado_auto": false`) y sigue en el 30% de pruebas.
+- Temas con datos ya verificados: `config/curiosidades.json`. Cómo escribir el guion: `GUIONES.md`.
+- Herramientas gratis: HyperFrames (HTML/SVG + GSAP), ffmpeg y las voces Chatterbox de siempre (rotan las 4).
+
 ## Personajes animados (`formatos/titeres/`, `formatos/ia_libre/`)
 
 Dependencias aparte: `requirements-titeres.txt` (pycairo + piper; en Ubuntu necesita `libcairo2-dev`), así los workflows de publicación no cambian.

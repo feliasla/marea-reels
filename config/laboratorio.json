@@ -12,7 +12,8 @@
   "ugc": 1,
   "meme": 1,
   "comentarios": 1,
-  "ugc_ia": 0
+  "ugc_ia": 0,
+  "curiosidad": 3
  },
  "nota_prioridad": "Multiplica el peso de cada familia (y de cada una de sus fichas) en el reparto del laboratorio. 0 = fuera de la rotación (ugc_ia hasta que haya GEMINI_API_KEY). El 70/30 por resultados se aplica encima."
 }

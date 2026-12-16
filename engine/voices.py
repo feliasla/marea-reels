@@ -115,7 +115,7 @@ def generar(d, voz, seed=1):
     sr = m.sr; parts, words, t = [], [], 0.0
     sys.path.insert(0, f'{os.path.dirname(os.path.dirname(os.path.abspath(__file__)))}/herramientas')
     from comun import cta_voz
-    for k, fr in enumerate(frases(cta_voz(spec['voice_text']))):
+    for k, fr in enumerate(frases(cta_voz(spec['voice_text'], spec.get('cta')))):
         x = gen_frase(m, fr, ref, c['exaggeration'], c['cfg_weight'], seed * 101 + k)
         dur = len(x) / sr
         toks = fr.split()
@@ -227,7 +227,8 @@ if __name__ == '__main__':
     if a.cmd == 'prep': prep(a.arg, a.shards)
     elif a.cmd == 'gen': gen(a.arg, a.shard, a.of)
     elif a.cmd == 'dir':          # carpeta con subcarpetas <id>/spec.json (pruebas de formatos): genera las que no tienen voz
-        todo = sorted(os.path.dirname(p) for p in glob.glob(f'{os.path.abspath(a.arg)}/*/spec.json') if not os.path.exists(os.path.join(os.path.dirname(p), 'voice.mp3')))
+        todo = sorted(os.path.dirname(p) for p in glob.glob(f'{os.path.abspath(a.arg)}/*/spec.json') if not os.path.exists(os.path.join(os.path.dirname(p), 'voice.mp3'))
+                      and not (J(p, {}) or {}).get('personaje'))      # los títeres usan su propia voz (Piper, formatos/titeres/voz.py)
         if a.cmd == 'dir' and a.shard < 0: print(json.dumps(list(range(len(todo))))); sys.exit(0)
         for i, d in enumerate(todo):
             if i % a.of != a.shard: continue

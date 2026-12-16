@@ -111,7 +111,27 @@ def laboratorio_md():
         warn = [f"{x['id']} ({x['semanas_sin_rendir']} sem.)" for x in R.get(dim, []) if x['semanas_sin_rendir'] == 1]
         if off: L.append(f'- Se apaga ({dim}): ' + ', '.join(off) + ' — 2 semanas seguidas debajo del 70% de la mediana.')
         if warn: L.append(f'- En capilla ({dim}): ' + ', '.join(warn) + ' — si la semana que viene tampoco rinde, se apaga.')
-    return L + ['']
+    return L + [''] + estilo_lab_md()
+
+
+def estilo_lab_md(estilo='curiosidad-2D'):
+    """Viernes: cómo le fue al estilo de una ficha (vistas, envíos y guardados) contra el resto, y si sube al 70% o sigue en pruebas."""
+    P = [p for p in J(f'{ROOT}/state/posts_last10d.json', []) or [] if not p.get('error')]
+    yo = [p for p in P if p.get('estilo') == estilo]
+    if not yo: return [f'_{estilo}: todavía sin publicaciones medidas._', '']
+    otros = [p for p in P if p.get('estilo') != estilo]
+    med = lambda v: sorted(v)[len(v) // 2] if v else 0
+    def fila(G):
+        return {k: med([float(p.get(k) or (p.get('saves') if k == 'saved' else 0) or 0) for p in G]) for k in ('views', 'shares', 'saved')}
+    a, o = fila(yo), fila(otros)
+    rel = lambda k: f" ({a[k] / o[k]:.1f}x el resto)" if o[k] else ''
+    st = J(f'{ROOT}/state/mix.json', {}) or {}
+    w = ((st.get('ficha') or {}).get('pesos') or {}).get('curiosidad-2d')
+    crit = (st.get('ficha') or {}).get('criterio', '')
+    gana = 'curiosidad-2d' in crit
+    return [f'### Estilo {estilo}', '',
+            f'- {len(yo)} publicaciones · mediana: {int(a["views"])} vistas{rel("views")}, {int(a["shares"])} envíos{rel("shares")}, {int(a["saved"])} guardados{rel("saved")}.',
+            f'- Reparto: ' + ('**sube con los ganadores (70%)**' if gana else 'sigue en el 30% de pruebas (no se apaga solo)') + (f' · peso de hoy {w:.0%}.' if isinstance(w, (int, float)) else '.'), '']
 
 
 def buffer_posts(start, end, notes):

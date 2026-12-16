@@ -1,0 +1,35 @@
+{
+ "id": "c03",
+ "title": "¿Por qué los toboganes de agua llevan rociador?",
+ "familia": "curiosidad",
+ "ficha": "curiosidad-2d",
+ "producto": "rip",
+ "voz": "mujer-E",
+ "pregunta": "¿Por qué los toboganes de agua llevan rociador?",
+ "gancho": "¿POR QUÉ LLEVAN ROCIADOR?",
+ "tema": "rociador",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "una curiosidad con dato real y CTA de compartir suma envíos y guardados",
+ "voice_text": "¿Por qué los toboganes de agua llevan rociador? Hace unos cuatro mil años, en Egipto, arrastraban piedras gigantes sobre la arena. En una pintura de esa época se ve a alguien tirando agua delante del trineo. En 2014, unos científicos lo probaron: con la arena mojada, hacía falta la mitad de fuerza. Con el tobogán pasa algo parecido. El agua hace una capa finita entre la piel y el plástico. Sin agua, frenás a mitad de camino y el plástico tira de la piel. Con agua, bajás de un tirón hasta el chapuzón. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "egipto",
+   "rotulo": "EGIPTO · HACE 4.000 AÑOS"
+  },
+  "egipto_pintura",
+  {
+   "e": "laboratorio",
+   "rotulo": "2014"
+  },
+  "real",
+  "friccion",
+  "friccion_seco",
+  "real"
+ ],
+ "remate": "El agua hace de capa entre la piel y el plástico: casi no hay roce.",
+ "post": [
+  "¿Por qué los toboganes de agua llevan rociador? 💦\n\nLos egipcios ya mojaban la arena para arrastrar piedras gigantes: en 2014 midieron que hacía falta la mitad de fuerza.\nEn el tobogán, el agua hace una capa entre la piel y el plástico.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #historia #tobogán"
+ ]
+}

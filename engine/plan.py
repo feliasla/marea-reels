@@ -59,6 +59,7 @@ def ingest_new(date):
             fi = rotacion.fichas().get(spec['ficha'])
             if fi and fi['id'] in rotacion.opciones('ficha'):
                 spec['familia'] = fi['familia']; spec['herramienta'] = fi.get('herramienta') or 'ffmpeg'; spec.pop('estilo', None)
+                if fi.get('estilo'): spec['estilo_lab'] = fi['estilo']      # ej. curiosidad-2D: así entra al ranking de los viernes
             else:
                 alerts.append(f"{sid}: ficha {spec['ficha']} apagada o inexistente → motor"); spec['ficha'] = 'motor'
         spec.setdefault('ficha', 'motor'); spec.setdefault('familia', 'motor')

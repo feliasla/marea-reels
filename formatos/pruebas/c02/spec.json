@@ -1,0 +1,31 @@
+{
+ "id": "c02",
+ "title": "¿Por qué el agua de una pileta chica se calienta más rápido?",
+ "familia": "curiosidad",
+ "ficha": "curiosidad-2d",
+ "producto": "jirafa",
+ "voz": "hombre-A",
+ "pregunta": "¿Por qué el agua de una pileta chica se calienta más rápido?",
+ "gancho": "¿POR QUÉ SE CALIENTA RÁPIDO?",
+ "tema": "calor",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "una curiosidad con dato real y CTA de compartir suma envíos y guardados",
+ "voice_text": "¿Por qué el agua de una pileta chica se calienta más rápido? Hace unos doscientos sesenta años, en Escocia, un profesor llamado Joseph Black notó algo. Con el mismo fuego, no todas las cosas se calentaban igual. El agua era de las más lentas: necesita muchísima energía para entibiarse. Por eso, con el mismo sol, la arena quema y el mar sigue fresco. Y la cantidad importa: menos agua, menos energía para calentarla. En una pileta de patio, el sol calienta poquita agua, y en un rato está tibia. Mandáselo a alguien que no lo sabía.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "cientifico",
+   "rotulo": "ESCOCIA · 1760"
+  },
+  "experimento",
+  "experimento",
+  "playa",
+  "cantidad",
+  "real"
+ ],
+ "remate": "Poca agua + el mismo sol = se entibia rápido.",
+ "post": [
+  "¿Por qué el agua de una pileta chica se calienta más rápido? ☀️\n\nEl agua necesita muchísima energía para calentarse: por eso la arena quema y el mar sigue fresco.\nCon poquita agua, el mismo sol la entibia en un rato.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #ciencia #verano"
+ ]
+}

@@ -36,8 +36,10 @@ def dur(p):
 
 # ------------------------------------------------------------------ voz y CTA
 
-def cta_voz(texto):
-    """Reemplaza la última frase que nombra Mercado Libre por el CTA fijo (la usa voices.py antes de generar)."""
+def cta_voz(texto, cta=None):
+    """Reemplaza la última frase que nombra Mercado Libre por el CTA fijo (la usa voices.py antes de generar).
+    Los cierres que no venden (cta "compartir" o "comentario": "Mandáselo a…", "Comentá PILETA…") quedan como están."""
+    if cta in ('compartir', 'comentario') or re.search(r'(mand|envi)[aá]selo a|coment[aá]\s+pileta', texto[-140:], re.I): return texto.strip()
     fr = re.split(r'(?<=[.?!…])\s+', texto.strip())
     for i in range(len(fr) - 1, max(-1, len(fr) - 3), -1):
         if re.search(r'mercado\s*libre|buscá\s+marea', fr[i], re.I):

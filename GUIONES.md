@@ -48,3 +48,11 @@ Después: sumar una línea a `HOOKS.md` con los 30 ganchos del día y commitear/
 - Para que se tire al agua: una frase con "¡Me tiro!" / "al agua" / "chapuzón". Cuando nombra el producto, se corre y lo señala.
 - Bebés: siempre de 2 años o más y con un grande mirando.
 - `"viral"`: `problema` | `pasos` (+ `"pasos": ["…","…","…"]`, frases que empiezan con "Uno:", "Dos:", "Tres:") | `reaccion`. Cierre `"cta": "comentario"` + "Comentá PILETA y te paso el link." (solo si `config/dm.json` está activo).
+
+## "¿Por qué…?" curiosidad explicada (ficha `curiosidad-2d`, estilo `curiosidad-2D`)
+Busca **envíos**: cierra para compartir, no para vender. 25–40 s, 75–100 palabras, voz tranquila de narrador.
+- Tema: el primero de `config/curiosidades.json` con `"usado": null` (y anotarle la fecha). **Solo los datos de ese tema**: nada de fechas, nombres o cifras que no estén ahí. Para sumar temas: dato real con fuente.
+- Estructura: 1) la pregunta tal cual ("¿Por qué…?") 2) historia corta con el dato, contada como relato ("Hace más de setecientos años…", "En 1908…") 3) "Con la pileta pasa lo mismo" 4) la respuesta clara 5) **"Mandáselo a alguien que no lo sabía."** (sin Mercado Libre).
+- Campos: `"ficha": "curiosidad-2d"`, `"cta": "compartir"`, `"pregunta"` (se ve en el cuadro 0), `"gancho"` (≤6 palabras), `"remate"` (tarjeta LA RESPUESTA, ≤12 palabras), `"escenas"`: una por oración sin contar el CTA, en orden. La primera es la pregunta (va sola sobre una toma real). Escenas dibujadas: las que lista el tema en el banco (`barco_chino`, `barco_corte`, `barco_inunda`, `anillos`, `anillos_pinchado`, `cientifico`, `experimento`, `playa`, `cantidad`, `egipto`, `egipto_pintura`, `laboratorio`, `friccion`, `friccion_seco`, `ciudad`, `microbios`, `ojo`, `cloramina`, `mezcla`, `barco_vapor`, `cielo_espejo`, `luz`, `profundidad`, `aire_calor`, `aire_frio`) o `{"e": "dato", "texto": "…"}`. Con rótulo de año: `{"e": "barco_chino", "rotulo": "AÑO 1298"}`. La pileta va **solo** en `"real"` (al menos una antes del remate y la última oración).
+- `post`: la pregunta + 2 líneas del dato + "Enviáselo a ese amigo que no lo sabía 📩" + 3–4 hashtags del tema (sin la línea de Mercado Libre).
+- Ejemplos listos: `formatos/pruebas/c01`…`c05`.

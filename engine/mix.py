@@ -45,8 +45,10 @@ def med(v):
 
 
 def puntaje(p):
-    """Vistas, ajustadas un poco por retención y seguidores ganados (si hay)."""
+    """Vistas, ajustadas un poco por retención y seguidores ganados (si hay), más envíos y guardados
+    (cada envío trae gente nueva y cada guardado dice que sirvió: pesan como 30 y 15 vistas)."""
     s = float(p.get('views') or 0)
+    s += 30 * float(p.get('shares') or 0) + 15 * float(p.get('saved') or p.get('saves') or 0)
     if isinstance(p.get('retencion'), (int, float)): s *= .75 + .5 * p['retencion']
     if isinstance(p.get('follows'), (int, float)): s += 200 * p['follows']
     return s

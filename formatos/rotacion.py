@@ -6,7 +6,8 @@
   state/formatos_estado.json   (privado, en el vault) historial semanal por familia/ficha y apagados automáticos
 
 Reglas del viernes (semana()):
-  * puntaje = vistas medianas por publicación (con retención y seguidores como desempate, igual que mix.py)
+  * puntaje = vistas medianas por publicación + envíos (x30) y guardados (x15), con retención y seguidores (igual que mix.py)
+  * fichas con "apagado_auto": false (curiosidad-2d) nunca se apagan solas: si no rinden se quedan en el 30% de pruebas
   * "no rinde" = queda debajo del 70% de la mediana de todo lo publicado esa semana, con al menos MIN_N publicaciones
   * 2 semanas seguidas sin rendir -> la ficha (o la familia entera) pasa a apagada; la persona la puede volver a prender
   * el reparto 70/30 lo hace mix.py con las dimensiones 'familia' y 'ficha'
@@ -116,7 +117,8 @@ def semana(posts, hoy=None):
             for x in reversed(h):
                 if not x['malo']: break
                 seguidas += 1
-            apagar = seguidas >= SEMANAS_APAGAR and k not in ap[clave]
+            fija = dim == 'ficha' and (fichas().get(k) or {}).get('apagado_auto') is False or dim == 'familia' and k in {f['familia'] for f in fichas().values() if f.get('apagado_auto') is False}
+            apagar = seguidas >= SEMANAS_APAGAR and k not in ap[clave] and not fija      # las fijas no se apagan: se quedan en el 30% de pruebas
             if apagar: ap[clave][k] = hoy.isoformat()
             filas.append({'id': k, 'n': len(v), 'mediana': m, 'vs_mediana': round(m / ref, 2) if ref else None,
                           'semanas_sin_rendir': seguidas, 'apagada': k in ap[clave], 'apagada_hoy': apagar})
