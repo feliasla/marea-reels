@@ -290,8 +290,8 @@
    "ficha": "motor",
    "variant": {},
    "caption": "¿Uno o banda? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #hermanos #pileta #verano #elegir",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132000532920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "error",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132002533920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "15:40",
