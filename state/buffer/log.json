@@ -1503,5 +1503,21 @@
   "due": "2026-12-18T21:00:00-03:00",
   "asset": "6b240a097450a1c40d386647",
   "created": "2026-12-17T13:12-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b243aca80d995fd03b0a81c",
+  "src": "2026-12-16-9",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-19T10:00:00-03:00",
+  "asset": "6b243ac9d525b102d3579245",
+  "created": "2026-12-17T16:40-03:00"
  }
 ]
