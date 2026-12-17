@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
  "estilo": {
   "pesos": {
@@ -23,29 +23,29 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.2197,
-   "hombre-A": 0.3192,
-   "mujer-E": 0.2037,
-   "hombre-C": 0.2573
+   "mujer": 0.2672,
+   "hombre-A": 0.2335,
+   "mujer-E": 0.1965,
+   "hombre-C": 0.3028
   },
-  "criterio": "ganadores: hombre-A, hombre-C, mujer"
+  "criterio": "ganadores: hombre-C, mujer, hombre-A"
  },
  "formato": {
   "pesos": {
-   "lista": 0.0335,
-   "mito": 0.0448,
-   "vs": 0.0326,
-   "pov": 0.0298,
-   "noticia": 0.0341,
-   "quiz": 0.0675,
-   "dato": 0.0324,
-   "chat": 0.6142,
-   "checklist": 0.0257,
-   "historia": 0.0311,
-   "ranking": 0.028,
-   "cartel": 0.0262
+   "lista": 0.0871,
+   "mito": 0.0683,
+   "vs": 0.058,
+   "pov": 0.0887,
+   "noticia": 0.048,
+   "quiz": 0.1988,
+   "dato": 0.0571,
+   "chat": 0.2395,
+   "checklist": 0.0276,
+   "historia": 0.0608,
+   "ranking": 0.0376,
+   "cartel": 0.0286
   },
-  "criterio": "ganadores: chat, quiz, mito"
+  "criterio": "ganadores: chat, quiz, pov"
  },
  "apertura": {
   "pesos": {
@@ -68,56 +68,113 @@
  },
  "herramienta": {
   "pesos": {
-   "motor": 0.1667,
-   "hyperframes": 0.1667,
-   "animate-recorte": 0.1667,
-   "animate-pixel": 0.1667,
-   "ffmpeg": 0.1667,
-   "blender": 0.1667
+   "motor": 0.2012,
+   "hyperframes": 0.3755,
+   "animate-recorte": 0.05,
+   "animate-pixel": 0.1023,
+   "ffmpeg": 0.1323,
+   "blender": 0.1387
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: hyperframes, motor, blender"
  },
  "familia": {
   "pesos": {
-   "personajes": 0.1067,
-   "animacion": 0.08,
-   "informativo": 0.1067,
-   "tipografia": 0.0267,
-   "broll": 0.0267,
-   "ugc": 0.0267,
-   "meme": 0.0267,
+   "personajes": 0.0762,
+   "animacion": 0.0571,
+   "informativo": 0.0762,
+   "tipografia": 0.019,
+   "broll": 0.019,
+   "ugc": 0.019,
+   "meme": 0.019,
+   "curiosidad": 0.0571,
+   "historia": 0.0571,
    "motor": 0.6
   },
   "criterio": "parejo (faltan datos)"
  },
  "ficha": {
   "pesos": {
-   "abuela-en-mis-tiempos": 0.0444,
-   "abuelo-ni-loco": 0.0444,
-   "cinco-formas": 0.0148,
-   "enero-en-20": 0.0148,
-   "gotita-serie": 0.0593,
-   "mama-cinco-minutitos": 0.0444,
-   "mira-la-fila": 0.0148,
-   "nadie-mi-hijo": 0.0148,
-   "papa-no-me-meto": 0.0444,
-   "papa-una-mas-noche": 0.0444,
-   "tres-antes-de-inflar": 0.0593,
+   "abuela-en-mis-tiempos": 0.0364,
+   "abuelo-ni-loco": 0.0364,
+   "cinco-formas": 0.0121,
+   "curiosidad-2d": 0.0364,
+   "enero-en-20": 0.0121,
+   "gotita-serie": 0.0485,
+   "historia-3d-maqueta": 0.0364,
+   "mama-cinco-minutitos": 0.0364,
+   "mira-la-fila": 0.0121,
+   "nadie-mi-hijo": 0.0121,
+   "papa-no-me-meto": 0.0364,
+   "papa-una-mas-noche": 0.0364,
+   "tres-antes-de-inflar": 0.0485,
    "motor": 0.6
   },
   "criterio": "parejo (faltan datos)"
  },
+ "cierre": {
+  "pesos": {
+   "compartir": 0.5,
+   "venta": 0.5
+  },
+  "criterio": "parejo (faltan datos)"
+ },
+ "guion": {
+  "pesos": {
+   "abuela-en-mis-tiempos": 0.0125,
+   "abuelo-ni-loco": 0.0125,
+   "cinco-formas": 0.0125,
+   "curiosidad-2d": 0.0125,
+   "enero-en-20": 0.0125,
+   "historia-3d-maqueta": 0.0125,
+   "mama-cinco-minutitos": 0.0125,
+   "mira-la-fila": 0.0125,
+   "nadie-mi-hijo": 0.0125,
+   "papa-no-me-meto": 0.0125,
+   "papa-una-mas-noche": 0.0125,
+   "tres-antes-de-inflar": 0.0125,
+   "motor:lista": 0.0746,
+   "motor:mito": 0.0558,
+   "motor:vs": 0.0455,
+   "motor:pov": 0.0762,
+   "motor:noticia": 0.0355,
+   "motor:quiz": 0.1863,
+   "motor:dato": 0.0446,
+   "motor:chat": 0.227,
+   "motor:checklist": 0.0151,
+   "motor:historia": 0.0483,
+   "motor:ranking": 0.0251,
+   "motor:cartel": 0.0161
+  },
+  "criterio": "ganadores: motor:chat, motor:quiz, motor:pov"
+ },
+ "visual": {
+  "pesos": {
+   "abuela-en-mis-tiempos": 0.0833,
+   "abuelo-ni-loco": 0.0833,
+   "cinco-formas": 0.0833,
+   "curiosidad-2d": 0.0833,
+   "enero-en-20": 0.0833,
+   "mama-cinco-minutitos": 0.0833,
+   "mira-la-fila": 0.0833,
+   "nadie-mi-hijo": 0.0833,
+   "papa-no-me-meto": 0.0833,
+   "papa-una-mas-noche": 0.0833,
+   "tres-antes-de-inflar": 0.0833,
+   "motor": 0.0833
+  },
+  "criterio": "parejo (faltan datos)"
+ },
  "formatos_por_dia": {
-  "lista": 1,
-  "mito": 1,
-  "vs": 1,
-  "pov": 1,
+  "lista": 2,
+  "mito": 2,
+  "vs": 2,
+  "pov": 3,
   "noticia": 1,
-  "quiz": 2,
-  "dato": 1,
-  "chat": 18,
+  "quiz": 6,
+  "dato": 2,
+  "chat": 7,
   "checklist": 1,
-  "historia": 1,
+  "historia": 2,
   "ranking": 1,
   "cartel": 1
  },
@@ -125,14 +182,53 @@
   "abuela-en-mis-tiempos": 1,
   "abuelo-ni-loco": 1,
   "cinco-formas": 1,
+  "curiosidad-2d": 1,
   "enero-en-20": 1,
   "gotita-serie": 2,
+  "historia-3d-maqueta": 1,
   "mama-cinco-minutitos": 1,
   "mira-la-fila": 1,
   "nadie-mi-hijo": 1,
   "papa-no-me-meto": 1,
   "papa-una-mas-noche": 1,
   "tres-antes-de-inflar": 2,
-  "motor": 17
- }
+  "motor": 15
+ },
+ "cierre_curiosidad": {
+  "venta": 0.5,
+  "compartir": 0.5,
+  "nota": "de los guiones de curiosidad-2d del día, esta parte lleva \"cta\": \"venta\"; al menos uno de cada uno"
+ },
+ "cruces_del_dia": [
+  {
+   "guion": "papa-una-mas-noche",
+   "visual": "enero-en-20",
+   "por": "nuevo"
+  },
+  {
+   "guion": "papa-no-me-meto",
+   "visual": "mama-cinco-minutitos",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:cartel",
+   "visual": "papa-no-me-meto",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:noticia",
+   "visual": "abuela-en-mis-tiempos",
+   "por": "nuevo"
+  },
+  {
+   "guion": "historia-3d-maqueta",
+   "visual": "mira-la-fila",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:historia",
+   "visual": "curiosidad-2d",
+   "por": "nuevo"
+  }
+ ]
 }
