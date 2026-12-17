@@ -1469,5 +1469,39 @@
   "due": "2026-12-23T12:30:00-03:00",
   "asset": "6b23a7348047a5c5c6b9e43b",
   "created": "2026-12-17T06:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2409f043faec031b7d000b",
+  "src": "2026-12-13-24",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-18T19:30:00-03:00",
+  "asset": "6b2409efa2b42edd6b8b0f4e",
+  "created": "2026-12-17T13:12-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b240a0a3cc45767922f1a0c",
+  "src": "2026-12-13-10",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {
+   "speed": 1.03
+  },
+  "due": "2026-12-18T21:00:00-03:00",
+  "asset": "6b240a097450a1c40d386647",
+  "created": "2026-12-17T13:12-03:00"
  }
 ]
