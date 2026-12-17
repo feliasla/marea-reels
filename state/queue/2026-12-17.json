@@ -217,9 +217,11 @@
    "visual": "motor",
    "variant": {},
    "caption": "¿Mar o laguna? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #playa #pileta #verano #elegir",
-   "status": "retry",
+   "status": "posted",
    "ficha_fallo": "enero-en-20",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132133663920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132133663920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18095519300304208",
+   "posted_at": "2026-12-17T13:03-03:00"
   },
   {
    "time": "13:20",
