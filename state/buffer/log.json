@@ -1453,5 +1453,21 @@
   "due": "2026-12-18T15:00:00-03:00",
   "asset": "6b2313a3449dd6505baf0296",
   "created": "2026-12-16T19:41-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b23a73539c237793f9ed8e0",
+  "src": "2026-12-16-9",
+  "rol": "alcance",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-23T12:30:00-03:00",
+  "asset": "6b23a7348047a5c5c6b9e43b",
+  "created": "2026-12-17T06:11-03:00"
  }
 ]
