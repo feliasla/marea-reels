@@ -191,13 +191,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "informativo",
    "ficha": "tres-antes-de-inflar",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Qué le sumás a la lista del 24? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #nochebuena #cuidado #pileta #checklist",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "tres-antes-de-inflar",
+   "error": "render"
   },
   {
    "time": "12:40",
