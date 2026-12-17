@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-19-10",
+ "title": "¿Cuándo dejan los regalos los Reyes?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿CUÁNDO LLEGAN LOS REYES?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de tradición para empujar el regalo de Reyes (pasto y agua para los camellos).",
+ "voice_text": "¿Cuándo dejan los regalos los Reyes Magos? A) la noche del 24, B) la noche del 5 de enero, C) el 31, con los fuegos. La respuesta correcta es la B: los chicos dejan agua y pasto para los camellos. Y si los Reyes traen el Parque acuático, enero tiene partido en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa dejan agua y pasto? 🐪\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #enero #parqueacuatico"
+ ],
+ "valid_until": "2027-01-05"
+}

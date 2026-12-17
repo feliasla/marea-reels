@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-18-27",
+ "title": "¿Primos de grito o de chapoteo?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿PRIMOS DE GRITO O CHAPOTEO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para Navidad según cómo juegan los primos: tobogán recto de panza contra rociador.",
+ "voice_text": "En Navidad, ¿tus primos gritan o chapotean? Si se tiran de panza y gritan, Soak N Splash: tobogán recto, para bajar de panza. Si prefieren chapotear y mojarse de a poco, la Ballena, con su rociador. ¿Y si hay de los dos? Bienvenido a la familia. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tus primos son de grito o de chapoteo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #navidad #pileta #tobogan #verano"
+ ],
+ "vs": [
+  "soak",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Ballena"
+ ],
+ "valid_until": "2026-12-24"
+}

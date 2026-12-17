@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-19-27",
+ "title": "¿Compiten o comparten?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿COMPITEN O COMPARTEN?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por el tipo de hermanos: competencia (aro y arco) contra turnos (tobogán y rociador).",
+ "voice_text": "Tus hijos, ¿compiten por todo o comparten todo? Si compiten, el Parque acuático: aro de básquet y arco, para que el partido no termine nunca. Si comparten, la Jirafa: tobogán por turnos y rociador para todos. ¿Y si hacen las dos cosas en el mismo minuto? Bienvenido a tener hermanos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Los tuyos, ¿compiten o comparten? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #pileta #verano #regalo #tobogan"
+ ],
+ "vs": [
+  "parque",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Jirafa"
+ ]
+}

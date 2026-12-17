@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-18-30",
+ "title": "¿Mirás o jugás?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿MIRÁS O JUGÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por el rol del adulto: mirar con rociador (Ballena) o jugar de arquero desde afuera (Parque).",
+ "voice_text": "Vos, en la pileta de los chicos, ¿mirás o jugás? Si mirás desde la silla, la Ballena: el rociador te va a encontrar igual. Si jugás, el Parque acuático: aro y arco, y vos de arquero desde afuera. En los dos casos, los ojos en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos mirás o jugás? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papas #pileta #verano #juegos #parqueacuatico"
+ ],
+ "vs": [
+  "parque",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Ballena"
+ ]
+}

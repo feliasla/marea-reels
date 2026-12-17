@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-19-30",
+ "title": "¿Foto o video?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿FOTO O VIDEO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: VS según cómo guardás el verano (foto con rociador vs video de la curva) + quien filma no mira.",
+ "voice_text": "Este verano, ¿vas a sacar fotos o videos? Si son fotos, la Ballena: el rociador arma la foto solo, con gotas y sonrisas. Si son videos, la Rip Curve: la bajada con curva pide cámara lenta. Eso sí: el que filma no es el que mira. Siempre otro grande, con los ojos en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sos de fotos o de videos? 📸\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#fotos #video #pileta #verano #ripcurve"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ]
+}

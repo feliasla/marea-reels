@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-19-3",
+ "title": "Abu, ¿cómo se compra?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "ABU, ¿CÓMO SE COMPRA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el abuelo que quiere regalar y no sabe comprar por internet; la nieta le explica.",
+ "voice_text": "Nieta, quiero regalarle una pileta a tu hermano, ¿cómo se compra? Abu, abrí Mercado Libre. Listo. Buscá Marea. Aparecen varias. ¿Cuál le gusta a él? La del arco y el aro, el Parque acuático. ¿Y cómo pago? Ahí te muestra las opciones, o lo vemos juntos. ¿Y el inflador? El que tengas. Sos un genio. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Etiquetá al abuelo que necesita este tutorial 👴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #regalo #pileta #navidad #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Abuelo",
+  "Yo"
+ ],
+ "chat_grupo": "Abuelo 💚"
+}
