@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-17-27",
+ "title": "¿El mejor juguete de pileta?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿EL MEJOR JUGUETE DE PILETA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado: el mejor juguete es un grande que juega al lado (respuesta tierna, no advertencia).",
+ "voice_text": "¿Cuál es el mejor juguete para la pileta? A) la pelota de colores, B) el balde y la regadera, C) un grande que se sienta al lado y juega. La respuesta correcta es la C. No se pincha, no se pierde en el pasto y además los cuida. Los otros también suman. En la Ballena, más. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #juegos #pileta #verano #quiz"
+ ],
+ "visual": "tres-antes-de-inflar",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿EL MEJOR",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JUGUETE DE",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA?",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.08",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la pelota de colores,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.21
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) EL BALDE Y",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA REGADERA,",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.14
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.29",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) un grande que se sienta…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.62
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.73
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.15",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No se pincha, no se pierde…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.72
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS OTROS",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TAMBIÉN",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SUMAN.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 15.35
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.76",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En la ballena, más.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 17.96
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.59
+  }
+ ]
+}

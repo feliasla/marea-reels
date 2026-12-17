@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-17-13",
+ "title": "¿Cumple en enero?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿CUMPLE EN ENERO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: regalo de cumpleaños de verano (cumples de enero), no solo fiestas.",
+ "voice_text": "¿Qué le regalo a Mati? Cumple el diez de enero. ¿Cuántos cumple? Seis. ¿Qué le gusta? Tirarse de panza a todo lo que tenga agua. Entonces la Soak N Splash, tobogán recto de panza. ¿Y festeja en el patio? Con pileta y un grande mirando. Regalo y fiesta en uno. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Alguien en tu casa cumple en verano? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cumpleaños #regalo #pileta #verano #enero"
+ ],
+ "chat_nombres": [
+  "Tía",
+  "Mamá"
+ ],
+ "chat_grupo": "Hermana 🎂",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermana 🎂",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿CUMPLE EN",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ENERO?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué le regalo a Mati?",
+     "side": "left",
+     "name": "Tía",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Cumple el diez de enero.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.11
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuántos cumple?",
+     "side": "left",
+     "name": "Tía",
+     "y": 1030,
+     "at": 3.8
+    },
+    {
+     "type": "bubble",
+     "text": "Seis.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.74
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Qué le gusta?",
+     "side": "left",
+     "name": "Tía",
+     "y": 600,
+     "at": 4.98
+    },
+    {
+     "type": "bubble",
+     "text": "Tirarse de panza a todo lo que tenga agua.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 6.27
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces la Soak N Splash, tobogán recto de panza.",
+     "side": "left",
+     "name": "Tía",
+     "y": 1040,
+     "at": 8.92
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y festeja en el patio?",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 12.87
+    }
+   ],
+   "at": 4.98
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Con pileta y un grande mirando.",
+     "side": "left",
+     "name": "Tía",
+     "y": 600,
+     "at": 14.36
+    },
+    {
+     "type": "bubble",
+     "text": "Regalo y fiesta en uno.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 18.17
+    }
+   ],
+   "at": 14.36
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.17",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.14
+  }
+ ]
+}

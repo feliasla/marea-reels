@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-17-7",
+ "title": "¿Y si vivo en un PH?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿Y SI VIVO EN UN PH?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre amigas: duda de espacio resuelta mandando a las medidas de la publicación (sin inventar).",
+ "voice_text": "Amiga, ¿una pileta entra en un patio de PH? Depende del modelo. ¿Y cómo sé? Mirás las medidas en la publicación de Mercado Libre y medís tu patio. ¿Con qué? Con un metro, antes de elegir. ¿Y cuál es para chapotear tranquilo? La Ballena. ¿Y el piso? Plano y sin piedras. Hoy mismo mido. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tenés patio chico? Contame 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ph #patio #pileta #verano #elegir"
+ ],
+ "chat_nombres": [
+  "Yo",
+  "Amiga"
+ ],
+ "chat_grupo": "Amiga 🏠",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Amiga 🏠",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SI VIVO EN UN",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PH?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Amiga, ¿una pileta entra en un patio de PH?",
+     "side": "left",
+     "name": "Yo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Depende del modelo.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.99
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cómo sé?",
+     "side": "left",
+     "name": "Yo",
+     "y": 1030,
+     "at": 4.26
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "¿Con qué?",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 10.87
+    }
+   ],
+   "at": 5.34
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Con un metro, antes de elegir.",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 11.24
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cuál es para chapotear tranquilo?",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 13.56
+    },
+    {
+     "type": "bubble",
+     "text": "La Ballena.",
+     "side": "left",
+     "name": "Yo",
+     "y": 1100,
+     "at": 16.39
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y el piso?",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 17.18
+    }
+   ],
+   "at": 11.24
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Plano y sin piedras.",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 18.32
+    },
+    {
+     "type": "bubble",
+     "text": "Hoy mismo mido.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 21.11
+    }
+   ],
+   "at": 18.32
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.95
+  }
+ ]
+}

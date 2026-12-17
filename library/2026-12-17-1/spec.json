@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-17-1",
+ "title": "¿Venís vos o voy yo?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿VENÍS VOS O VOY YO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat entre dos chicos (mecanismo top): turnarse las casas y los grandes que miran.",
+ "voice_text": "¿Venís a mi casa o voy a la tuya? En la mía hay pileta. En la mía también. ¿La tuya tiene arco? Sí, el Parque acuático. La mía tiene tobogán con curva. Uf, difícil. Mañana en la tuya, pasado en la mía. ¿Y quién mira? Tu mamá mañana, la mía pasado. Cerrado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En qué casa se juntan tus hijos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#amigos #chicos #pileta #verano #humor"
+ ],
+ "chat_nombres": [
+  "Lucas",
+  "Mora"
+ ],
+ "chat_grupo": "Lucas y Mora 💦",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Lucas y Mora 💦",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿VENÍS VOS O",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VOY YO?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Venís a mi casa o voy a la tuya?",
+     "side": "left",
+     "name": "Lucas",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "En la mía hay pileta.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.91
+    },
+    {
+     "type": "bubble",
+     "text": "En la mía también.",
+     "side": "left",
+     "name": "Lucas",
+     "y": 1030,
+     "at": 3.46
+    },
+    {
+     "type": "bubble",
+     "text": "¿La tuya tiene arco?",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.61
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sí, el Parque acuático.",
+     "side": "left",
+     "name": "Lucas",
+     "y": 600,
+     "at": 6.16
+    },
+    {
+     "type": "bubble",
+     "text": "La mía tiene tobogán con curva.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.01
+    },
+    {
+     "type": "bubble",
+     "text": "Uf, difícil.",
+     "side": "left",
+     "name": "Lucas",
+     "y": 1040,
+     "at": 10.18
+    },
+    {
+     "type": "bubble",
+     "text": "Mañana en la tuya, pasado en la mía.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 10.85
+    }
+   ],
+   "at": 6.16
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y quién mira?",
+     "side": "left",
+     "name": "Lucas",
+     "y": 600,
+     "at": 13.17
+    },
+    {
+     "type": "bubble",
+     "text": "Tu mamá mañana, la mía pasado.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 13.84
+    },
+    {
+     "type": "bubble",
+     "text": "Cerrado.",
+     "side": "left",
+     "name": "Lucas",
+     "y": 1040,
+     "at": 16.16
+    }
+   ],
+   "at": 13.17
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.6
+  }
+ ]
+}

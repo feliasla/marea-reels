@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-17-10",
+ "title": "Pa, ¿Papá Noel usa Flex?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿PAPÁ NOEL USA FLEX?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá a 7 días: el envío Flex explicado como ayudante de Papá Noel.",
+ "voice_text": "Pa, ¿cómo llega Papá Noel a todas las casas? Tiene ayudantes. ¿Y a los que piden tarde? Usa algo que se llama Flex. ¿Qué es? Que según la zona, llega rapidísimo. ¿Y la Soak N Splash entra en el trineo? Viene en caja, entra seguro. Entonces todavía estamos a tiempo. Siete días, campeón. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el regalo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #flex #pileta #regalo"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🎅",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 🎅",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿PAPÁ NOEL",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "USA FLEX?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿cómo llega Papá Noel a todas las casas?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Tiene ayudantes.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.71
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a los que piden tarde?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 4.14
+    },
+    {
+     "type": "bubble",
+     "text": "Usa algo que se llama Flex.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.4
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Qué es?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 8.43
+    },
+    {
+     "type": "bubble",
+     "text": "Que según la zona, llega rapidísimo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.95
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y la Soak N Splash entra en el trineo?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 12.88
+    },
+    {
+     "type": "bubble",
+     "text": "Viene en caja, entra seguro.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 17.51
+    }
+   ],
+   "at": 8.43
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Entonces todavía estamos a tiempo.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 21.16
+    },
+    {
+     "type": "bubble",
+     "text": "Siete días, campeón.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 25.01
+    }
+   ],
+   "at": 21.16
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.55",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.13
+  }
+ ]
+}

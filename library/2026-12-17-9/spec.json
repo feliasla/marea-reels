@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-17-9",
+ "title": "¿Le ponemos nombre?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿LE PONEMOS NOMBRE?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el chico bautiza la pileta y todo el patio; invita a comentar nombres.",
+ "voice_text": "Ma, ¿le puedo poner nombre a la pileta? ¿Cuál? Curvita, porque el tobogán dobla. Me gusta. ¿Y al inflador? Señor Soplido. ¿Y a la manguera? Serpiente. ¿Y a vos cómo te digo cuando mirás? Guardavidas oficial. Me encanta. Entonces Curvita abre a las cuatro. La Rip Curve, digo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué nombre le pondrías a tu pileta? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#chicos #humor #pileta #verano #tobogan"
+ ],
+ "chat_nombres": [
+  "Hija",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 🛝",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá 🛝",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LE PONEMOS",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NOMBRE?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, ¿le puedo poner nombre a la pileta?",
+     "side": "left",
+     "name": "Hija",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.67
+    },
+    {
+     "type": "bubble",
+     "text": "Curvita, porque el tobogán dobla.",
+     "side": "left",
+     "name": "Hija",
+     "y": 1030,
+     "at": 2.88
+    },
+    {
+     "type": "bubble",
+     "text": "Me gusta.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.72
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y al inflador?",
+     "side": "left",
+     "name": "Hija",
+     "y": 600,
+     "at": 6.47
+    },
+    {
+     "type": "bubble",
+     "text": "Señor Soplido.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.07
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a la manguera?",
+     "side": "left",
+     "name": "Hija",
+     "y": 980,
+     "at": 8.98
+    },
+    {
+     "type": "bubble",
+     "text": "Serpiente.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 10.42
+    }
+   ],
+   "at": 6.47
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y a vos cómo te digo cuando mirás?",
+     "side": "left",
+     "name": "Hija",
+     "y": 600,
+     "at": 10.96
+    },
+    {
+     "type": "bubble",
+     "text": "Guardavidas oficial.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 13.47
+    },
+    {
+     "type": "bubble",
+     "text": "Me encanta.",
+     "side": "left",
+     "name": "Hija",
+     "y": 1040,
+     "at": 14.74
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces Curvita abre a las cuatro.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 15.82
+    }
+   ],
+   "at": 10.96
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "La Rip Curve, digo.",
+     "side": "left",
+     "name": "Hija",
+     "y": 600,
+     "at": 19.75
+    }
+   ],
+   "at": 19.75
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.4",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.46
+  }
+ ]
+}

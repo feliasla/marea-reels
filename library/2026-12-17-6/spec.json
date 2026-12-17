@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-17-6",
+ "title": "Revancha a las seis",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "REVANCHA A LAS SEIS",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-papá con desafío deportivo (mecanismo top 'Pa, ¿jugamos un partido?').",
+ "voice_text": "Pa, ayer ganaste de casualidad. ¿Casualidad? Metí tres al aro. Revancha a las seis. ¿Básquet o fútbol? Los dos, en el Parque acuático. ¿Y el árbitro? Mamá, desde la reposera. ¿Y si cobra para vos? Ya le pedí que sea justa. Seis en punto, traé la pelota. Andá calentando, campeón. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién gana en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papas #futbol #basquet #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 🏆",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 🏆",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "REVANCHA A",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LAS SEIS",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ayer ganaste de casualidad.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Casualidad?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.03
+    },
+    {
+     "type": "bubble",
+     "text": "Metí tres al aro.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 3.85
+    },
+    {
+     "type": "bubble",
+     "text": "Revancha a las seis.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.44
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Básquet o fútbol?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 7.01
+    },
+    {
+     "type": "bubble",
+     "text": "Los dos, en el Parque acuático.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.05
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y el árbitro?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 10.64
+    },
+    {
+     "type": "bubble",
+     "text": "Mamá, desde la reposera.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 11.49
+    }
+   ],
+   "at": 7.01
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si cobra para vos?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 13.49
+    },
+    {
+     "type": "bubble",
+     "text": "Ya le pedí que sea justa.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 14.96
+    },
+    {
+     "type": "bubble",
+     "text": "Seis en punto, traé la pelota.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 16.79
+    },
+    {
+     "type": "bubble",
+     "text": "Andá calentando, campeón.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 19.14
+    }
+   ],
+   "at": 13.49
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.56
+  }
+ ]
+}

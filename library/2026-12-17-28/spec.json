@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-17-28",
+ "title": "¿Qué hace al salir?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿QUÉ HACE AL SALIR?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación (mecanismo top) sobre la salida del agua, para comentar la letra.",
+ "voice_text": "Tu hijo sale de la pileta. ¿Qué hace primero? A) pide la toalla tiritando con treinta grados, B) corre a la cocina con hambre de león, C) se tira en el pasto y vuelve verde. La respuesta correcta es: las tres, en ese orden, y después pide volver al agua. Contame tu letra. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra es tu hijo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #chicos #pileta #verano #quiz"
+ ],
+ "visual": "cinco-formas",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ HACE AL",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SALIR?",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.81",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hace primero?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 1.61
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "A) PIDE LA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOALLA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIRITANDO CON",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 2.55
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.8",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) corre a la cocina con…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.36
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) SE TIRA EN",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PASTO Y…",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 9.39
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.82
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTAME TU",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LETRA.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 17.29
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.34
+  }
+ ]
+}

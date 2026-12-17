@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-17-12",
+ "title": "Reyes Magos, grupo de WhatsApp",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "GASPAR, ¿QUIÉN LLEVA CUÁL?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat entre los Reyes Magos repartiéndose los modelos para el 6 de enero.",
+ "voice_text": "Gaspar, ¿quién lleva las piletas este año? Yo llevo el Parque acuático, el del aro y el arco. ¿Y la que dobla? La Rip Curve la lleva Baltasar. ¿Y para los más chiquitos? Le pedí que sume la Ballena. ¿Y el inflador? Cualquiera sirve, tienen válvulas comunes. ¿Y el pasto para los camellos? Eso lo ponen los chicos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le piden tus hijos a los Reyes? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyes #reyesmagos #regalo #pileta #enero"
+ ],
+ "chat_nombres": [
+  "Melchor",
+  "Gaspar"
+ ],
+ "chat_grupo": "Reyes Magos 🐪",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Reyes Magos 🐪",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "GASPAR,",
+     "y": 223,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "¿QUIÉN LLEVA",
+     "y": 360,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Gaspar, ¿quién lleva las piletas este año?",
+     "side": "left",
+     "name": "Melchor",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Yo llevo el Parque acuático, el del aro y el arco.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 5.47
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y la que dobla?",
+     "side": "left",
+     "name": "Melchor",
+     "y": 1090,
+     "at": 9.62
+    },
+    {
+     "type": "bubble",
+     "text": "La Rip Curve la lleva Baltasar.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 10.77
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y para los más chiquitos?",
+     "side": "left",
+     "name": "Melchor",
+     "y": 600,
+     "at": 12.88
+    },
+    {
+     "type": "bubble",
+     "text": "Le pedí que sume la Ballena.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.49
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y el inflador?",
+     "side": "left",
+     "name": "Melchor",
+     "y": 1040,
+     "at": 19.68
+    },
+    {
+     "type": "bubble",
+     "text": "Cualquiera sirve, tienen válvulas comunes.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 20.7
+    }
+   ],
+   "at": 12.88
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y el pasto para los camellos?",
+     "side": "left",
+     "name": "Melchor",
+     "y": 600,
+     "at": 23.85
+    },
+    {
+     "type": "bubble",
+     "text": "Eso lo ponen los chicos.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 25.84
+    }
+   ],
+   "at": 23.85
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.21
+  }
+ ]
+}

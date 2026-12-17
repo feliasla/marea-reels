@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-17-21",
+ "title": "3 cosas antes de que entren",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "3 COSAS ANTES DE ENTRAR",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): tres cuidados antes del agua; la tercera, decir quién mira.",
+ "voice_text": "Tres cosas antes del agua. La tercera casi nadie la hace. Uno: protector puesto antes de salir al patio, no adentro de la pileta. Dos: nada de chicles ni caramelos en la boca. Tres: decir en voz alta quién es el grande que mira hoy, para que lo sepan todos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál de las tres hacés? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #seguridad #pileta #verano #tips"
+ ],
+ "ficha": "tres-antes-de-inflar",
+ "visual": "curiosidad-2d",
+ "voz": "hombre-A",
+ "familia": "informativo",
+ "herramienta": "hyperframes",
+ "pregunta": "Tres cosas antes del agua.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "LA TERCERA CASI NADIE LA HACE"
+  },
+  {
+   "e": "dato",
+   "texto": "PROTECTOR PUESTO ANTES DE SALIR",
+   "rotulo": "UNO"
+  },
+  {
+   "e": "dato",
+   "texto": "NADA DE CHICLES NI CARAMELOS",
+   "rotulo": "DOS"
+  },
+  "real"
+ ],
+ "remate": "Dos: nada de chicles ni caramelos en la boca",
+ "estilo_lab": "curiosidad-2D"
+}

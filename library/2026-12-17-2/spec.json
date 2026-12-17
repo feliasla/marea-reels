@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-17-2",
+ "title": "Abu, ¿te tirabas de panza?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "ABU, ¿TE TIRABAS DE PANZA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat nieta-abuela con nostalgia (mecanismo de 'La abuela de guardavidas'): la abuela mira y cuenta.",
+ "voice_text": "Abu, ¿vos te tirabas de panza cuando eras chica? En mi época era la manguera y gracias. ¿No había tobogán? Había un balde y mucha imaginación. ¿Querés ver la Soak N Splash? Yo miro, que es lo mío. ¿Y nos contás cómo eran los veranos? Mientras se tiran, les cuento todo. Trato. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo eran los veranos de tus abuelos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelos #nostalgia #pileta #verano #tobogan"
+ ],
+ "chat_nombres": [
+  "Nieta",
+  "Abuela"
+ ],
+ "chat_grupo": "Abu 💛",
+ "visual": "papa-no-me-meto",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Abu 💛",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ABU, ¿TE",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIRABAS DE",
+     "y": 360,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Abu, ¿vos te tirabas de panza cuando eras chica?",
+     "side": "left",
+     "name": "Nieta",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "En mi época era la manguera y gracias.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.61
+    },
+    {
+     "type": "bubble",
+     "text": "¿No había tobogán?",
+     "side": "left",
+     "name": "Nieta",
+     "y": 1090,
+     "at": 4.86
+    },
+    {
+     "type": "bubble",
+     "text": "Había un balde y mucha imaginación.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.69
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Querés ver la Soak N Splash?",
+     "side": "left",
+     "name": "Nieta",
+     "y": 600,
+     "at": 7.85
+    },
+    {
+     "type": "bubble",
+     "text": "Yo miro, que es lo mío.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 9.48
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y nos contás cómo eran los veranos?",
+     "side": "left",
+     "name": "Nieta",
+     "y": 1040,
+     "at": 10.97
+    },
+    {
+     "type": "bubble",
+     "text": "Mientras se tiran, les cuento todo.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 12.88
+    }
+   ],
+   "at": 7.85
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Trato.",
+     "side": "left",
+     "name": "Nieta",
+     "y": 600,
+     "at": 14.99
+    }
+   ],
+   "at": 14.99
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.32
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-17-18",
+ "title": "La última y a bañarse",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "LA ÚLTIMA Y A BAÑARSE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche): variante con la curva y estreno en Navidad.",
+ "voice_text": "La última y a bañarse. Eso dijo papá. Mirá cuánto le duró. Minuto uno: la última por la curva. Minuto cinco: la última, más despacito. Minuto diez: la última, con aplauso. Minuto quince: papá anunciando la última de la última, con la luz del patio prendida. Rip Curve, para estrenar en Navidad. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas 'últimas' hay en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papas #humor #navidad #pileta #tobogan"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 💡",
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

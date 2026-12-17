@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-17-30",
+ "title": "¿De mar o de laguna?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿DE MAR O DE LAGUNA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo por temperamento de playa: Soak N Splash para el de olas, Ballena para el de agua quieta.",
+ "voice_text": "¿Tu hijo es de mar o de laguna? Si en la costa corre a las olas y se tira de panza, la Soak N Splash: tobogán recto para llegar al agua de un panzazo. Si prefiere el agua quieta, los baldes y el chapoteo, la Ballena. Las dos, con un grande al lado. ¿Cuál es el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Mar o laguna? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #playa #pileta #verano #elegir"
+ ],
+ "vs": [
+  "soak",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Ballena"
+ ],
+ "visual": "enero-en-20",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿DE MAR O DE LAGUNA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.3",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si en la costa corre a…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 3.29
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SOAK N",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH:",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN RECTO",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.26
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.29",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si prefiere el agua quieta, los…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 10.55
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS, CON",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN GRANDE AL",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LADO.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 15.96
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.33",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿cuál es el tuyo?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.33
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.48
+  }
+ ]
+}

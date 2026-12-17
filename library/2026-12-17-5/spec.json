@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-17-5",
+ "title": "Ma, ¿helado en la pileta?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "MA, ¿HELADO EN LA PILETA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Chat hijo-mamá de humor cotidiano: comer afuera del agua, en el borde.",
+ "voice_text": "Ma, ¿puedo comer helado adentro de la pileta? Afuera, en el borde. ¿Por qué? Porque si se cae, es una sopa de frutilla. ¿Y si como rápido? Mejor despacio y con los pies adentro. ¿Y después? Después volvés al tobogán de la Jirafa. ¿Y vos? Yo me como el que dejaste. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿De qué gusto es el helado de pileta en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#helado #humor #pileta #verano #mamas"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 🍦",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá 🍦",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MA, ¿HELADO",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN LA PILETA?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, ¿puedo comer helado adentro de la pileta?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Afuera, en el borde.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.27
+    },
+    {
+     "type": "bubble",
+     "text": "¿Por qué?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 5.1
+    },
+    {
+     "type": "bubble",
+     "text": "Porque si se cae, es una sopa de frutilla.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.5
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si como rápido?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 8.77
+    },
+    {
+     "type": "bubble",
+     "text": "Mejor despacio y con los pies adentro.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.1
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y después?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1040,
+     "at": 14.71
+    },
+    {
+     "type": "bubble",
+     "text": "Después volvés al tobogán de la Jirafa.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 15.27
+    }
+   ],
+   "at": 8.77
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y vos?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 18.06
+    },
+    {
+     "type": "bubble",
+     "text": "Yo me como el que dejaste.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 18.46
+    }
+   ],
+   "at": 18.06
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.41",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.59
+  }
+ ]
+}

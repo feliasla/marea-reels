@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-17-8",
+ "title": "¿La despedida en tu casa?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿LA DESPEDIDA EN TU CASA?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: despedida de fin de año del jardín con pileta y turnos de adultos que miran.",
+ "voice_text": "¿Hacemos la despedida del jardín en mi casa? ¿Con pileta? Con pileta. ¿Y cuántos chicos? Muchos, por eso necesito ayuda. Yo me ofrezco a mirar. Yo también. Hacemos turnos: siempre dos grandes al lado del agua. ¿Y el tobogán? De a uno, con alguien abajo. Perfecto, llevo la torta. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tuvieron la despedida del jardín? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#jardin #mamas #pileta #verano #cuidado"
+ ],
+ "chat_nombres": [
+  "Caro",
+  "Vale"
+ ],
+ "chat_grupo": "Mamás sala verde 🌱",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamás sala verde 🌱",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LA DESPEDIDA",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN TU CASA?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Hacemos la despedida del jardín en mi casa?",
+     "side": "left",
+     "name": "Caro",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Con pileta?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.31
+    },
+    {
+     "type": "bubble",
+     "text": "Con pileta.",
+     "side": "left",
+     "name": "Caro",
+     "y": 1030,
+     "at": 4.0
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cuántos chicos?",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.04
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Muchos, por eso necesito ayuda.",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 6.76
+    },
+    {
+     "type": "bubble",
+     "text": "Yo me ofrezco a mirar.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 8.93
+    },
+    {
+     "type": "bubble",
+     "text": "Yo también.",
+     "side": "left",
+     "name": "Caro",
+     "y": 1040,
+     "at": 10.24
+    },
+    {
+     "type": "bubble",
+     "text": "Hacemos turnos: siempre dos grandes al lado del agua.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 10.95
+    }
+   ],
+   "at": 6.76
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y el tobogán?",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 15.23
+    },
+    {
+     "type": "bubble",
+     "text": "De a uno, con alguien abajo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 16.16
+    },
+    {
+     "type": "bubble",
+     "text": "Perfecto, llevo la torta.",
+     "side": "left",
+     "name": "Caro",
+     "y": 1040,
+     "at": 18.5
+    }
+   ],
+   "at": 15.23
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.33",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.37
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "id": "2026-12-17-29",
+ "title": "Mitos de los abuelos",
+ "formato": "mito",
+ "producto": "jirafa",
+ "gancho": "MITOS DE LOS ABUELOS",
+ "rol": "alcance",
+ "cta": "venta",
+ "hipotesis": "Mitos desde la mirada de los abuelos sobre los chicos de ahora (mecanismo top 'mitos que tus hijos creen de vos').",
+ "voice_text": "Mitos que tienen los abuelos sobre los chicos de ahora. Mito: los chicos de ahora no juegan afuera. Verdad: abrí la canilla y vas a ver. Mito: sin pantalla se aburren. Verdad, a medias: se aburren hasta que aparece un tobogán. Mito: ya no hacen fila para nada. Verdad: mirá la fila de la Jirafa. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué mito diría tu viejo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelos #mitos #pileta #verano #humor"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "Mitos que tienen los abuelos sobre los chicos de ahora.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "LOS CHICOS DE AHORA NO JUEGAN",
+   "rotulo": "MITO"
+  },
+  {
+   "e": "dato",
+   "texto": "ABRÍ LA CANILLA Y VAS",
+   "rotulo": "VERDAD"
+  },
+  {
+   "e": "dato",
+   "texto": "SIN PANTALLA SE ABURREN",
+   "rotulo": "MITO"
+  },
+  {
+   "e": "dato",
+   "texto": "VERDAD",
+   "rotulo": "VERDAD"
+  },
+  {
+   "e": "dato",
+   "texto": "YA NO HACEN FILA PARA NADA",
+   "rotulo": "MITO"
+  },
+  "real"
+ ],
+ "remate": "Verdad: mirá la fila de la Jirafa",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DE LOS",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABUELOS",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: LOS",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS DE",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AHORA NO",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 2.59
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: ABRÍ",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA CANILLA Y",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VAS A…",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 5.02
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: SIN",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANTALLA SE",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ABURREN.",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 7.33
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: SE",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABURREN HASTA",
+     "y": 1078,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 9.54
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: YA NO",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HACEN FILA",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA NADA.",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 13.05
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: MIRÁ",
+     "y": 822,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA FILA DE LA",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA.",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.24
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.12",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.25
+  }
+ ]
+}
