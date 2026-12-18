@@ -453,13 +453,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
-   "visual": "abuela-en-mis-tiempos",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Con qué se refrescaba tu abuela? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #pileta #verano #noticia",
-   "status": "pending"
+   "status": "posted",
+   "ficha_fallo": "abuela-en-mis-tiempos",
+   "media_id": "18081713123742187",
+   "posted_at": "2026-12-18T19:43-03:00"
   },
   {
    "time": "20:00",
