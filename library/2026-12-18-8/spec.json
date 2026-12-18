@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-18-8",
+ "title": "¿Y si suena el celular?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿Y SI SUENA EL CELULAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad (mecanismo top 'hermano grande'): pasar la mirada en voz alta.",
+ "voice_text": "Están en la pileta y suena tu celular. ¿Qué hacés? A) atendés ahí mismo y mirás de reojo, B) lo dejás sonar o le pasás la mirada a otro grande, en voz alta, C) entrás un segundito a buscarlo. La respuesta correcta es la B. El segundito siempre dura más. En la Ballena, la mirada no se presta sin avisar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos qué hacés cuando suena el celular? A, B o C 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #pileta #verano #mamas #ballena"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI SUENA EL",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CELULAR?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.14",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hacés?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.29
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "A) ATENDÉS",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AHÍ MISMO Y",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRÁS DE…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 2.88
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.34",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) lo dejás sonar o le…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.1
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN VOZ ALTA,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.7
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.23",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) entrás un segundito a buscarlo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.67
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.48
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El segundito siempre dura más.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.73
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA, LA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRADA NO SE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 16.02
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.63",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.37
+  }
+ ]
+}

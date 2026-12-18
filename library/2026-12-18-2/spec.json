@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-18-2",
+ "title": "¿Te los dejo el sábado?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿TE LOS DEJO EL SÁBADO?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat de hermanas (mecanismo 'abuela de guardavidas'): las reglas que se pasan con los chicos.",
+ "voice_text": "¿Te puedo dejar a los chicos el sábado? Obvio. ¿Inflo la Jirafa? Sí, pero con tres reglas. Decime. Uno: siempre alguien mirando, sin celular. Dale. Dos: por el tobogán, de a uno. Hecho. Tres: a la noche, la vaciás. ¿Y el rociador? Ese sin reglas, que los moje. Sos la mejor hermana. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué regla le pasás a quien te cuida a los chicos? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tia #pileta #verano #cuidado #jirafa"
+ ],
+ "chat_nombres": [
+  "Vicky",
+  "Yo"
+ ],
+ "chat_grupo": "Hermanas 💛",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermanas 💛",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿TE LOS DEJO",
+     "y": 291,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL SÁBADO?",
+     "y": 428,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Te puedo dejar a los chicos el sábado?",
+     "side": "left",
+     "name": "Vicky",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Obvio.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.35
+    },
+    {
+     "type": "bubble",
+     "text": "¿Inflo la Jirafa?",
+     "side": "left",
+     "name": "Vicky",
+     "y": 1030,
+     "at": 4.04
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, pero con tres reglas.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.44
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Decime.",
+     "side": "left",
+     "name": "Vicky",
+     "y": 600,
+     "at": 8.45
+    },
+    {
+     "type": "bubble",
+     "text": "Uno: siempre alguien mirando, sin celular.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.99
+    },
+    {
+     "type": "bubble",
+     "text": "Dale.",
+     "side": "left",
+     "name": "Vicky",
+     "y": 1040,
+     "at": 11.92
+    },
+    {
+     "type": "bubble",
+     "text": "Dos: por el tobogán, de a uno.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 12.3
+    }
+   ],
+   "at": 8.45
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Hecho.",
+     "side": "left",
+     "name": "Vicky",
+     "y": 600,
+     "at": 14.85
+    },
+    {
+     "type": "bubble",
+     "text": "Tres: a la noche, la vaciás.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.29
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y el rociador?",
+     "side": "left",
+     "name": "Vicky",
+     "y": 1040,
+     "at": 17.68
+    },
+    {
+     "type": "bubble",
+     "text": "Ese sin reglas, que los moje.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 19.01
+    }
+   ],
+   "at": 14.85
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sos la mejor hermana.",
+     "side": "left",
+     "name": "Vicky",
+     "y": 600,
+     "at": 21.95
+    }
+   ],
+   "at": 21.95
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.76",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.1
+  }
+ ]
+}

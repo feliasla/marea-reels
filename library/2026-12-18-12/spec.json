@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-18-12",
+ "title": "¿Para qué sirve el rociador?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿PARA QUÉ SIRVE EL ROCIADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de producto: el rociador como entrada para el más chiquito (tobogán + rociador).",
+ "voice_text": "¿Para qué sirve el rociador de la Jirafa? A) para regar las plantas de paso, B) para que el más chiquito se moje sin tirarse, C) para mojar a papá cuando pasa. La respuesta correcta es la B, aunque la C pasa todas las veces. Tobogán para el que se anima, rociador para el que mira desde el borde. Y vos, al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A quién moja primero el rociador en tu casa? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#rociador #pileta #verano #chicos #jirafa"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PARA QUÉ",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIRVE EL",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ROCIADOR?",
+     "y": 751,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.42",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) para regar las plantas de…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.23
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) PARA QUE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL MÁS",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHIQUITO SE…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.1
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.38",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) para mojar a papá cuando…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 7.53
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.14",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Tobogán para el que se anima…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 14.55
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, AL LADO.",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 18.68
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.33",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.25
+  }
+ ]
+}

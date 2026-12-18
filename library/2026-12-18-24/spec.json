@@ -1,0 +1,250 @@
+{
+ "id": "2026-12-18-24",
+ "title": "Reglamento para las visitas",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "REGLAMENTO PARA LAS VISITAS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: cartel de reglas para las visitas de las fiestas (cruce motor:cartel × visual papa-no-me-meto).",
+ "voice_text": "Reglamento de la pileta para las visitas de las fiestas. Visitas, bienvenidas. Por el tobogán, de a uno. La malla es obligatoria, la vergüenza no. El rociador de la Jirafa moja a todos por igual. Siempre un grande mirando. Y se vuelve a casa sin llorar, o casi. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué regla le agregás? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reglas #visitas #pileta #navidad #jirafa"
+ ],
+ "visual": "papa-no-me-meto",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGLAMENTO",
+     "y": 449,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA LAS",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VISITAS",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "VISITAS,",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BIENVENIDAS.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.09
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "POR EL",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN, DE A",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UNO.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 4.74
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA MALLA ES",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "OBLIGATORIA,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA VERGÜENZA",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 7.16
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL ROCIADOR",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE LA JIRAFA",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJA A…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🦒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.89
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIEMPRE UN",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRANDO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 14.2
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE VUELVE A",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "CASA SIN",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LLORAR, O…",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 15.93
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.38",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.64
+  }
+ ]
+}

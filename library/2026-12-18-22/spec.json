@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-18-22",
+ "title": "Mirá quién se cuela",
+ "formato": "ranking",
+ "producto": "rip",
+ "gancho": "MIRÁ QUIÉN SE COLA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): la fila del tobogán como ranking, cerrando con el grande que mira.",
+ "voice_text": "Mirá quién se cuela. Mirá: primero el más chico, que llegó corriendo. Mirá: segundo el primo, que dice que ya le tocaba. Mirá: tercero el vecino, que pidió permiso por arriba de la medianera. Y mirá al último: el grande que mira, que nunca se cuela. Todos por la curva de la Rip Curve. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién se cuela en tu fila? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#fila #tobogan #pileta #verano #ripcurve"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "hombre-C",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

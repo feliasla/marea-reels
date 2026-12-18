@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-18-9",
+ "title": "¿Agua de ayer?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿AGUA DE AYER?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado: vaciar al final del día (agua quieta y mosquitos) con respuesta simple.",
+ "voice_text": "¿Se puede usar el agua de ayer? A) sí, total nadie se da cuenta, B) mejor vaciarla al final del día y llenarla de nuevo, C) sí, si le sacás las hojas. La respuesta correcta es la B. Agua quieta toda la noche no es buen plan, ni para los chicos ni para los mosquitos. Vaciás, das vuelta y mañana, otra vez. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿La vaciás todas las noches? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #pileta #mosquitos #verano #tobogan"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿AGUA DE",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AYER?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.66",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) sí,",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 1.57
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "TOTAL NADIE",
+     "y": 576,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE DA CUENTA,",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤫",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 1.96
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.04",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) mejor vaciarla al final del…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.58
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) SÍ,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.36
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.16",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si le sacás las hojas.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 7.11
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.62
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Agua quieta toda la noche no…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 11.51
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "NI PARA LOS",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS NI",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA LOS…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🧒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.46
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.05",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vaciás, das vuelta y mañana, otra…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.66
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.08",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.17
+  }
+ ]
+}

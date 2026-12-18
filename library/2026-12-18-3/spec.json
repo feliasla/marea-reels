@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-18-3",
+ "title": "¿Y el regalo del nene?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿Y EL REGALO DEL NENE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja a 6 días de Navidad: la decisión de regalo resuelta con el tobogán que dobla.",
+ "voice_text": "Amor, ¿y el regalo del nene? Pensaba una pileta. ¿Otro juguete con pilas? No, pileta con tobogán. ¿Recto o de esos que doblan? La Rip Curve, la que dobla antes del agua. Le va a encantar. ¿Llega para el 24? Fijate el envío en la publicación. Ya la estoy buscando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el regalo del 24? 🎄\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tobogan #ripcurve"
+ ],
+ "chat_nombres": [
+  "Sofi",
+  "Yo"
+ ],
+ "chat_grupo": "Amor ❤️",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Amor ❤️",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "EL REGALO DEL",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NENE?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Amor, ¿y el regalo del nene?",
+     "side": "left",
+     "name": "Sofi",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Pensaba una pileta.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.25
+    },
+    {
+     "type": "bubble",
+     "text": "¿Otro juguete con pilas?",
+     "side": "left",
+     "name": "Sofi",
+     "y": 1030,
+     "at": 3.45
+    },
+    {
+     "type": "bubble",
+     "text": "No, pileta con tobogán.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.0
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Recto o de esos que doblan?",
+     "side": "left",
+     "name": "Sofi",
+     "y": 600,
+     "at": 8.69
+    },
+    {
+     "type": "bubble",
+     "text": "La Rip Curve, la que dobla antes del agua.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 10.46
+    },
+    {
+     "type": "bubble",
+     "text": "Le va a encantar.",
+     "side": "left",
+     "name": "Sofi",
+     "y": 1100,
+     "at": 15.51
+    },
+    {
+     "type": "bubble",
+     "text": "¿Llega para el 24?",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 16.8
+    }
+   ],
+   "at": 8.69
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Fijate el envío en la publicación.",
+     "side": "left",
+     "name": "Sofi",
+     "y": 600,
+     "at": 18.49
+    },
+    {
+     "type": "bubble",
+     "text": "Ya la estoy buscando.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 20.68
+    }
+   ],
+   "at": 18.49
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.97
+  }
+ ]
+}

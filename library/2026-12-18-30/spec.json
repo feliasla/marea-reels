@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-18-30",
+ "title": "¿Mirás o jugás?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿MIRÁS O JUGÁS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por el rol del adulto: mirar con rociador (Ballena) o jugar de arquero desde afuera (Parque).",
+ "voice_text": "Vos, en la pileta de los chicos, ¿mirás o jugás? Si mirás desde la silla, la Ballena: el rociador te va a encontrar igual. Si jugás, el Parque acuático: aro y arco, y vos de arquero desde afuera. En los dos casos, los ojos en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos mirás o jugás? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papas #pileta #verano #juegos #parqueacuatico"
+ ],
+ "vs": [
+  "parque",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Ballena"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿MIRÁS O JUGÁS?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "par_front.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Parque",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "cover:par_box.jpg",
+   "crop": [
+    225,
+    120,
+    630,
+    330
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "zoom",
+     "crop": [
+      225,
+      120,
+      630,
+      330
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "Si mirás desde la silla, la…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🐳"
+    }
+   ],
+   "at": 3.87
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI JUGÁS, EL",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO: ARO",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.8
+  },
+  {
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "En los dos casos, los ojos…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 14.71
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.06
+  }
+ ]
+}

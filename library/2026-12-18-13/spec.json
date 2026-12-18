@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-18-13",
+ "title": "Gotita, capítulo 5",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "ME MAREÉ EN LA CURVA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha gotita-serie, cap. 5): Gotita conoce el tobogán que dobla, como pregunta con opciones.",
+ "voice_text": "Me mareé en una curva. Soy Gotita, y hoy conocí al tobogán que dobla. Problema: ¿por dónde se baja esto? A) derecho, B) dando vueltas, C) siguiendo la curva hasta el agua. La respuesta correcta es la C: la Rip Curve dobla antes de llegar. Aterrizo en el agua y aplauden. En el capítulo seis, conozco al recto. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Gotita volvió: ¿A, B o C? 💧\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#gotita #serie #pileta #tobogan #ripcurve"
+ ],
+ "ficha": "gotita-serie",
+ "capitulo": 5,
+ "voz": "mujer",
+ "familia": "personajes",
+ "herramienta": "blender-personaje"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-18-25",
+ "title": "Último momento: habló la abuela",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "ÚLTIMO MOMENTO: HABLÓ LA ABUELA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:noticia × visual abuela-en-mis-tiempos: nostalgia de manguera y palangana en tono de noticiero.",
+ "voice_text": "Último momento: la abuela habló. Fuentes de la familia confirman que en sus tiempos el verano era manguera, palangana y mucha paciencia. Consultada por la pileta nueva con tobogán, respondió: está muy linda, pero cuidado. Y se sentó al lado, a mirar. Seguiremos informando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Con qué se refrescaba tu abuela? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #pileta #verano #noticia"
+ ],
+ "visual": "abuela-en-mis-tiempos",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Último momento: habló la abuela",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "ÚLTIMO MOMENTO: HABLÓ LA",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.18",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FUENTES DE LA FAMILIA CONFIRMAN QUE…"
+    },
+    {
+     "type": "headline",
+     "text": "FUENTES DE LA FAMILI",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 2.23
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "PALANGANA Y MUCHA PACIENCIA."
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 5.9
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@1.06",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "CONSULTADA POR LA PILETA NUEVA CON…"
+    },
+    {
+     "type": "headline",
+     "text": "CONSULTADA POR LA PI",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 7.74
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE SENTÓ AL LADO, A MIRAR…"
+    },
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right",
+     "crop": [
+      225,
+      120,
+      630,
+      330
+     ]
+    }
+   ],
+   "at": 12.27
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.02",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGUIREMOS INFORMANDO."
+    },
+    {
+     "type": "headline",
+     "text": "SEGUIREMOS INFORMAND",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 14.2
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.26",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.41
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "id": "2026-12-18-11",
+ "title": "¿Y al que tiene todo?",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "¿Y AL QUE TIENE TODO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de regalo navideño: la opción que se usa en cada tarde de calor.",
+ "voice_text": "¿Qué le regalás al chico que ya tiene todo? A) otro juguete con pilas, B) ropa, que siempre sirve, C) un tobogán que dobla antes de caer al agua. La respuesta correcta es la C. El juguete se olvida en enero; la Rip Curve espera cada tarde de calor. Y se infla con el inflador que tengas. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le regalás al que ya tiene todo? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tobogan #ripcurve"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL QUE TIENE",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TODO?",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.63",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) otro juguete con pilas,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.63
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) ROPA,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 5.18
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.41",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre sirve,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.15
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) UN TOBOGÁN",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE DOBLA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ANTES DE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.0
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.31
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL JUGUETE SE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "OLVIDA EN",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ENERO; LA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.36
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.02",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se infla con el inflador que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🎈"
+    }
+   ],
+   "at": 20.89
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.4
+  }
+ ]
+}

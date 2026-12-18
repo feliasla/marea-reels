@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-18-27",
+ "title": "¿Primos de grito o de chapoteo?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿PRIMOS DE GRITO O CHAPOTEO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para Navidad según cómo juegan los primos: tobogán recto de panza contra rociador.",
+ "voice_text": "En Navidad, ¿tus primos gritan o chapotean? Si se tiran de panza y gritan, Soak N Splash: tobogán recto, para bajar de panza. Si prefieren chapotear y mojarse de a poco, la Ballena, con su rociador. ¿Y si hay de los dos? Bienvenido a la familia. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tus primos son de grito o de chapoteo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #navidad #pileta #tobogan #verano"
+ ],
+ "vs": [
+  "soak",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Ballena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PRIMOS DE GRITO O CHA",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "bal.png"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si se tiran de panza y…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 3.35
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI PREFIEREN",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHAPOTEAR Y",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJARSE DE A…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.52
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.17",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si hay de los dos?",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 13.71
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "BIENVENIDO A",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA FAMILIA.",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 15.14
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.13",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.73
+  }
+ ]
+}

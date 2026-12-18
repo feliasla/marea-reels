@@ -1,0 +1,222 @@
+{
+ "id": "2026-12-18-26",
+ "title": "Dedos de sirena",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "¿POR QUÉ SE ARRUGAN LOS DEDOS?",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Idea nueva: la pregunta de curiosidad de un chico (dedos arrugados) como historia, con pausa de toalla (cruce motor:historia × visual curiosidad-2d).",
+ "voice_text": "Imaginate: tu hija sale de la Ballena y te muestra los dedos. ¿Por qué se me arrugaron, ma? Le decís la verdad: pasa cuando estás mucho rato en el agua, y es normal. Ella decide que son dedos de sirena. Vos decidís que es hora de toalla, fruta y sombra. Media hora después, vuelve la sirena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tus hijos también tienen dedos de sirena? 🧜\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#curiosidad #chicos #pileta #verano #ballena"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "Imaginate: tu hija sale de la Ballena y te muestra los dedos.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "POR QUÉ SE ME ARRUGARON MA"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "ELLA DECIDE QUE SON DEDOS"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "Media hora después, vuelve la sirena",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.81",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "¿POR QUÉ SE",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ARRUGAN LOS",
+     "y": 520,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEDOS?",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.45",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿por qué se me",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Arrugaron, ma?",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.82",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le decís la verdad:",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Pasa cuando estás",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mucho rato en…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.68
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.8",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ella decide que son",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Dedos de sirena.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.21
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.47",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos decidís que es",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Hora de toalla,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Fruta y sombra.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.38
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "Media hora después,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vuelve la sirena.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.75
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.13",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.64
+  }
+ ]
+}

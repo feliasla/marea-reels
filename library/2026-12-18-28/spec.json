@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-18-28",
+ "title": "Regalo sin salir, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "REGALO SIN SALIR, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de compra navideña desde el celular, paso por paso.",
+ "voice_text": "Regalo de Navidad sin salir de casa. Buscar Marea. Elegir el modelo. Tobogán o rociador. Mirar el envío. Pagar sin hacer fila. Esconder la caja. Guardar el secreto. Inflador: el que tengas. Malla lista para el 25. Grande mirando, siempre. Check. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántos tenés tildados? ✅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #checklist #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGALO SIN",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SALIR, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "REGALO SIN SALIR, CH",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Buscar marea.",
+     "y": 580,
+     "keep": true,
+     "at": 2.27
+    },
+    {
+     "type": "check",
+     "text": "Elegir el modelo.",
+     "y": 740,
+     "keep": true,
+     "at": 3.06
+    },
+    {
+     "type": "check",
+     "text": "Tobogán o rociador.",
+     "y": 900,
+     "keep": true,
+     "at": 4.78
+    },
+    {
+     "type": "check",
+     "text": "Mirar el envío.",
+     "y": 1060,
+     "keep": true,
+     "at": 6.63
+    },
+    {
+     "type": "check",
+     "text": "Pagar sin hacer fila.",
+     "y": 1220,
+     "keep": true,
+     "at": 8.31
+    },
+    {
+     "type": "check",
+     "text": "Esconder la caja.",
+     "y": 1380,
+     "keep": true,
+     "at": 9.74
+    },
+    {
+     "type": "check",
+     "text": "Guardar el secreto.",
+     "y": 580,
+     "keep": true,
+     "at": 11.53
+    },
+    {
+     "type": "check",
+     "text": "Inflador: el que tenga",
+     "y": 740,
+     "keep": true,
+     "at": 13.67
+    },
+    {
+     "type": "check",
+     "text": "Malla lista para el…",
+     "y": 900,
+     "keep": true,
+     "at": 15.58
+    },
+    {
+     "type": "check",
+     "text": "Grande mirando, siempr",
+     "y": 1060,
+     "keep": true,
+     "at": 17.81
+    },
+    {
+     "type": "check",
+     "text": "Check.",
+     "y": 1220,
+     "keep": true,
+     "at": 19.6
+    }
+   ],
+   "at": 2.27
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.04",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.18
+  }
+ ]
+}

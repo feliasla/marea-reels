@@ -1,0 +1,192 @@
+{
+ "id": "2026-12-18-1",
+ "title": "¿Pijamada con pileta?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿PIJAMADA CON PILETA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat entre dos chicos (mecanismo top) armando una pijamada con el Parque y el grande que mira.",
+ "voice_text": "¿Hacemos pijamada mañana? Dale, pero en mi casa. ¿Por? Mi papá infló el Parque acuático. ¿El del arco? Arco y aro de básquet. Llevo la pelota. Y la malla, que la pileta es de día. ¿Y a la noche? Pijama, pochoclos y segundo tiempo a la mañana. ¿Quién mira? Mi mamá, ya avisó. Trato hecho. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Pijamada con pileta o pileta sin pijamada? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pijamada #pileta #verano #vacaciones #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Valen",
+  "Tomi"
+ ],
+ "chat_grupo": "Valen y Tomi ⚽",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Valen y Tomi ⚽",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿PIJAMADA CON",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Hacemos pijamada mañana?",
+     "side": "left",
+     "name": "Valen",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Dale, pero en mi casa.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.46
+    },
+    {
+     "type": "bubble",
+     "text": "¿Por?",
+     "side": "left",
+     "name": "Valen",
+     "y": 1030,
+     "at": 4.97
+    },
+    {
+     "type": "bubble",
+     "text": "Mi papá infló el Parque acuático.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.17
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿El del arco?",
+     "side": "left",
+     "name": "Valen",
+     "y": 600,
+     "at": 7.94
+    },
+    {
+     "type": "bubble",
+     "text": "Arco y aro de básquet.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.03
+    },
+    {
+     "type": "bubble",
+     "text": "Llevo la pelota.",
+     "side": "left",
+     "name": "Valen",
+     "y": 980,
+     "at": 11.57
+    },
+    {
+     "type": "bubble",
+     "text": "Y la malla, que la pileta es de día.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 12.87
+    }
+   ],
+   "at": 7.94
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y a la noche?",
+     "side": "left",
+     "name": "Valen",
+     "y": 600,
+     "at": 15.96
+    },
+    {
+     "type": "bubble",
+     "text": "Pijama, pochoclos y segundo tiempo a la mañana.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 16.97
+    },
+    {
+     "type": "bubble",
+     "text": "¿Quién mira?",
+     "side": "left",
+     "name": "Valen",
+     "y": 1040,
+     "at": 21.9
+    },
+    {
+     "type": "bubble",
+     "text": "Mi mamá, ya avisó.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 22.47
+    }
+   ],
+   "at": 15.96
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Trato hecho.",
+     "side": "left",
+     "name": "Valen",
+     "y": 600,
+     "at": 24.29
+    }
+   ],
+   "at": 24.29
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.01
+  }
+ ]
+}
