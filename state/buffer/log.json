@@ -1551,5 +1551,21 @@
   "due": "2026-12-19T15:00:00-03:00",
   "asset": "6b246519cd50b53ade90c290",
   "created": "2026-12-17T19:41-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b24f8ce93eccca857c6470e",
+  "src": "2026-12-14-27",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "soak",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-24T12:30:00-03:00",
+  "asset": "6b24f8ccc2d98545bfc94d9d",
+  "created": "2026-12-18T06:11-03:00"
  }
 ]
