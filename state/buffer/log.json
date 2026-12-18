@@ -1583,5 +1583,21 @@
   "due": "2026-12-20T12:30:00-03:00",
   "asset": "6b258c54ad2d1a26d000648e",
   "created": "2026-12-18T16:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b25b697ce33402916ebead9",
+  "src": "2026-12-15-5",
+  "rol": "confianza",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer",
+  "producto": "ballena",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-20T15:00:00-03:00",
+  "asset": "6b25b6964411738d52adc21c",
+  "created": "2026-12-18T19:41-03:00"
  }
 ]
