@@ -533,13 +533,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
-   "visual": "cinco-formas",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Qué letra es tu hijo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #chicos #pileta #verano #quiz",
-   "status": "pending"
+   "status": "posted",
+   "ficha_fallo": "cinco-formas",
+   "media_id": "18064875353803926",
+   "posted_at": "2026-12-17T22:03-03:00"
   },
   {
    "time": "22:20",
