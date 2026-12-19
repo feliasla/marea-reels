@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-20-22",
+ "title": "Mirá qué dibujó en la carta",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "MIRÁ QUÉ DIBUJÓ EN LA CARTA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: elegir el modelo según el dibujo de la carta a Papá Noel (lista por modelo).",
+ "voice_text": "Mirá qué dibujó en la carta a Papá Noel, porque ahí está la respuesta. Uno: una pelota y un aro: Parque acuático. Dos: un tobogán que dobla: Rip Curve. Tres: una jirafa: la Jirafa, con tobogán y rociador. Cuatro: una ballena: la Ballena, para chapotear. Cinco: él mismo, tirándose de panza: Soak N Splash. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué dibujó tu hijo en la carta? 🎅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #cartaapapanoel #pileta #regalo #verano"
+ ],
+ "valid_until": "2026-12-24"
+}

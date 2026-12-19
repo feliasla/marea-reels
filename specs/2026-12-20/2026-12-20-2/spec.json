@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-20-2",
+ "title": "¿Venís al fútbol?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿VENÍS AL FÚTBOL?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:chat × visual enero-en-20: chat entre amigos del fútbol 5; el Parque acuático como la cancha del domingo.",
+ "voice_text": "¿Venís al fútbol el domingo? No puedo, tengo final en casa. ¿Final de qué? Básquet y penales, en el Parque acuático del patio. ¿Y quién juega? Mis dos hijos contra mí. ¿Y quién mira el agua? Yo, desde el arco, sin celular. Pasame cómo se llama esa cancha. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién juega la final del domingo en tu casa? ⚽\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#futbol #domingo #pileta #verano #parqueacuatico"
+ ],
+ "visual": "enero-en-20",
+ "chat_nombres": [
+  "Juan",
+  "Yo"
+ ],
+ "chat_grupo": "Fútbol 5 ⚽"
+}

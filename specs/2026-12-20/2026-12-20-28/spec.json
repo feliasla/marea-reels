@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-20-28",
+ "title": "¿Ganar o repetir?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿GANAR O REPETIR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Parque vs Jirafa con ángulo nuevo: el chico que juega para ganar contra el que juega para repetir, con Flex antes del 24.",
+ "voice_text": "¿Tu hijo juega para ganar o para repetir? Si juega para ganar, el Parque acuático: aro de básquet, arco y un tanteador que llevás vos desde el borde. Si juega para repetir, la Jirafa: tobogán, rociador, y otra vez, y otra vez. Para Nochebuena, fijate si te sale envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo juega para ganar o para repetir? 🏆\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#parqueacuatico #jirafa #navidad #pileta #regalo"
+ ],
+ "vs": [
+  "parque",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Jirafa"
+ ],
+ "valid_until": "2026-12-24"
+}

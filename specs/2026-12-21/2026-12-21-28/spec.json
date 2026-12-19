@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-21-28",
+ "title": "¿Solista o de equipo?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿SOLISTA O DE EQUIPO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Rip Curve vs Parque con ángulo nuevo: juego individual (turnos) contra juego en equipo (partido).",
+ "voice_text": "¿Tu hijo es solista o de equipo? Si es solista, la Rip Curve: su turno, su curva, su salpicada. Si es de equipo, el Parque acuático: aro de básquet, arco y partido con los primos. En las dos, el árbitro es un grande al lado del agua. Elegí por cómo juega, no por lo que piden los primos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Solista o de equipo? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ripcurve #parqueacuatico #pileta #regalo #verano"
+ ],
+ "vs": [
+  "rip",
+  "parque"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Parque"
+ ]
+}

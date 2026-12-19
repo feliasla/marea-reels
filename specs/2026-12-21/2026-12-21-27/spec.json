@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-21-27",
+ "title": "¿Tímido o mandado?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿TÍMIDO O MANDADO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Ballena vs Soak N Splash con ángulo nuevo: el carácter del chico (tímido o mandado), con Flex para Nochebuena.",
+ "voice_text": "¿Tu hijo es tímido o mandado? Si es tímido, la Ballena: agua tranquila, rociador, y entra cuando quiere. Si es mandado, la Soak N Splash: tobogán recto, de panza, y otra vez. Las dos, con un grande al lado y desde los dos años. Para Nochebuena, fijate si te sale envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tímido o mandado? Comentá 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ballena #soaknsplash #navidad #pileta #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "soak"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Soak N Splash"
+ ],
+ "valid_until": "2026-12-24"
+}
