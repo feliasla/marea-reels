@@ -135,9 +135,11 @@
    "visual": null,
    "variant": {},
    "caption": "Guardalo para el sábado ✅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#sabado #pileta #checklist #verano #cuidado",
-   "status": "retry",
+   "status": "posted",
    "herramienta_fallo": "ffmpeg",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132458617920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132458617920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "17931428931444128",
+   "posted_at": "2026-12-19T11:02-03:00"
   },
   {
    "time": "11:00",
