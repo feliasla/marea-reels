@@ -291,13 +291,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
-   "visual": "papa-no-me-meto",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Qué regla le sumás para el 24? 🎄\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #nochebuena #pileta #reglas #verano",
-   "status": "pending"
+   "status": "posted",
+   "ficha_fallo": "papa-no-me-meto",
+   "media_id": "17964009813011999",
+   "posted_at": "2026-12-19T15:03-03:00"
   },
   {
    "time": "15:40",
