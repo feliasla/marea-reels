@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
  "estilo": {
   "pesos": {
@@ -23,29 +23,29 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.227,
-   "hombre-A": 0.2248,
-   "mujer-E": 0.1922,
-   "hombre-C": 0.356
+   "mujer": 0.2336,
+   "hombre-A": 0.206,
+   "mujer-E": 0.1973,
+   "hombre-C": 0.3632
   },
   "criterio": "ganadores: hombre-C, mujer, hombre-A"
  },
  "formato": {
   "pesos": {
-   "lista": 0.1265,
-   "mito": 0.081,
-   "vs": 0.0504,
-   "pov": 0.109,
-   "noticia": 0.0534,
-   "quiz": 0.1434,
-   "dato": 0.0657,
-   "chat": 0.1961,
-   "checklist": 0.0263,
-   "historia": 0.0783,
-   "ranking": 0.0397,
-   "cartel": 0.03
+   "lista": 0.1836,
+   "mito": 0.0752,
+   "vs": 0.077,
+   "pov": 0.1236,
+   "noticia": 0.0542,
+   "quiz": 0.1266,
+   "dato": 0.0758,
+   "chat": 0.0816,
+   "checklist": 0.0298,
+   "historia": 0.0898,
+   "ranking": 0.0457,
+   "cartel": 0.0371
   },
-  "criterio": "ganadores: chat, quiz, lista"
+  "criterio": "ganadores: lista, quiz, pov"
  },
  "apertura": {
   "pesos": {
@@ -68,29 +68,29 @@
  },
  "herramienta": {
   "pesos": {
-   "motor": 0.2047,
-   "hyperframes": 0.3653,
-   "animate-recorte": 0.0705,
-   "animate-pixel": 0.1455,
-   "ffmpeg": 0.1157,
-   "blender": 0.0982
+   "motor": 0.2767,
+   "hyperframes": 0.2298,
+   "animate-recorte": 0.0872,
+   "animate-pixel": 0.1277,
+   "ffmpeg": 0.1562,
+   "blender": 0.1225
   },
-  "criterio": "ganadores: hyperframes, motor, animate-pixel"
+  "criterio": "ganadores: motor, hyperframes, ffmpeg"
  },
  "familia": {
   "pesos": {
-   "personajes": 0.0762,
-   "animacion": 0.0571,
-   "informativo": 0.0762,
-   "tipografia": 0.019,
-   "broll": 0.019,
-   "ugc": 0.019,
-   "meme": 0.019,
-   "curiosidad": 0.0571,
-   "historia": 0.0571,
+   "personajes": 0.0176,
+   "animacion": 0.3209,
+   "informativo": 0.0176,
+   "tipografia": 0.0044,
+   "broll": 0.0044,
+   "ugc": 0.0044,
+   "meme": 0.0044,
+   "curiosidad": 0.0132,
+   "historia": 0.0132,
    "motor": 0.6
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: animacion, motor"
  },
  "ficha": {
   "pesos": {
@@ -132,20 +132,20 @@
    "papa-no-me-meto": 0.0125,
    "papa-una-mas-noche": 0.0125,
    "tres-antes-de-inflar": 0.0125,
-   "motor:lista": 0.1139,
-   "motor:mito": 0.0685,
-   "motor:vs": 0.0379,
-   "motor:pov": 0.1083,
-   "motor:noticia": 0.0409,
-   "motor:quiz": 0.1308,
-   "motor:dato": 0.0532,
-   "motor:chat": 0.1714,
-   "motor:checklist": 0.0148,
-   "motor:historia": 0.0658,
-   "motor:ranking": 0.0272,
-   "motor:cartel": 0.0175
+   "motor:lista": 0.1696,
+   "motor:mito": 0.0622,
+   "motor:vs": 0.064,
+   "motor:pov": 0.1231,
+   "motor:noticia": 0.0415,
+   "motor:quiz": 0.1132,
+   "motor:dato": 0.0743,
+   "motor:chat": 0.0446,
+   "motor:checklist": 0.0193,
+   "motor:historia": 0.0767,
+   "motor:ranking": 0.0405,
+   "motor:cartel": 0.021
   },
-  "criterio": "ganadores: motor:chat, motor:quiz, motor:lista"
+  "criterio": "ganadores: motor:lista, motor:pov, motor:quiz"
  },
  "visual": {
   "pesos": {
@@ -165,16 +165,16 @@
   "criterio": "parejo (faltan datos)"
  },
  "formatos_por_dia": {
-  "lista": 4,
+  "lista": 6,
   "mito": 2,
   "vs": 2,
-  "pov": 3,
+  "pov": 4,
   "noticia": 2,
   "quiz": 4,
   "dato": 2,
-  "chat": 6,
+  "chat": 2,
   "checklist": 1,
-  "historia": 2,
+  "historia": 3,
   "ranking": 1,
   "cartel": 1
  },
@@ -201,33 +201,33 @@
  },
  "cruces_del_dia": [
   {
+   "guion": "mira-la-fila",
+   "visual": "cinco-formas",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:chat",
+   "visual": "enero-en-20",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:historia",
+   "visual": "abuela-en-mis-tiempos",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:pov",
+   "visual": "papa-no-me-meto",
+   "por": "nuevo"
+  },
+  {
    "guion": "motor:dato",
    "visual": "curiosidad-2d",
    "por": "nuevo"
   },
   {
-   "guion": "motor:chat",
-   "visual": "nadie-mi-hijo",
-   "por": "nuevo"
-  },
-  {
-   "guion": "motor:checklist",
-   "visual": "abuela-en-mis-tiempos",
-   "por": "nuevo"
-  },
-  {
    "guion": "papa-no-me-meto",
    "visual": "papa-una-mas-noche",
-   "por": "nuevo"
-  },
-  {
-   "guion": "motor:cartel",
-   "visual": "cinco-formas",
-   "por": "nuevo"
-  },
-  {
-   "guion": "motor:vs",
-   "visual": "papa-no-me-meto",
    "por": "nuevo"
   }
  ]
