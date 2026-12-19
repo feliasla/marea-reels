@@ -461,8 +461,10 @@
    "visual": null,
    "variant": {},
    "caption": "¿Cuál es tu forma favorita del verano? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#formas #pileta #verano #tobogan #jirafa",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132541675920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132541675920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18114805498898337",
+   "posted_at": "2026-12-19T20:04-03:00"
   },
   {
    "time": "20:00",
