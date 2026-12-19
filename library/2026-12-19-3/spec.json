@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-19-3",
+ "title": "Abu, ¿cómo se compra?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "ABU, ¿CÓMO SE COMPRA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el abuelo que quiere regalar y no sabe comprar por internet; la nieta le explica.",
+ "voice_text": "Nieta, quiero regalarle una pileta a tu hermano, ¿cómo se compra? Abu, abrí Mercado Libre. Listo. Buscá Marea. Aparecen varias. ¿Cuál le gusta a él? La del arco y el aro, el Parque acuático. ¿Y cómo pago? Ahí te muestra las opciones, o lo vemos juntos. ¿Y el inflador? El que tengas. Sos un genio. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Etiquetá al abuelo que necesita este tutorial 👴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #regalo #pileta #navidad #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Abuelo",
+  "Yo"
+ ],
+ "chat_grupo": "Abuelo 💚",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Abuelo 💚",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "ABU, ¿CÓMO SE",
+     "y": 296,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPRA?",
+     "y": 424,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Nieta, quiero regalarle una pileta a tu hermano, ¿cómo se compra?",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Listo.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 5.72
+    },
+    {
+     "type": "bubble",
+     "text": "Buscá Marea.",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 1030,
+     "at": 6.2
+    },
+    {
+     "type": "bubble",
+     "text": "Aparecen varias.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 7.15
+    }
+   ],
+   "at": 3.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Cuál le gusta a él?",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 600,
+     "at": 8.93
+    },
+    {
+     "type": "bubble",
+     "text": "La del arco y el aro, el Parque acuático.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.76
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cómo pago?",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 1040,
+     "at": 16.23
+    },
+    {
+     "type": "bubble",
+     "text": "Ahí te muestra las opciones, o lo vemos juntos.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 16.98
+    }
+   ],
+   "at": 8.93
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y el inflador?",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 600,
+     "at": 19.68
+    },
+    {
+     "type": "bubble",
+     "text": "El que tengas.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 20.91
+    },
+    {
+     "type": "bubble",
+     "text": "Sos un genio.",
+     "side": "left",
+     "name": "Abuelo",
+     "y": 980,
+     "at": 22.25
+    }
+   ],
+   "at": 19.68
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.02
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "id": "2026-12-19-9",
+ "title": "¿Qué cuenta como mirar?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿QUÉ CUENTA COMO MIRAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad: mirar es estar cerca y sin pantalla, no escuchar desde la cocina.",
+ "voice_text": "¿Qué cuenta como mirar la pileta? A) estar en la cocina, con la ventana abierta, B) estar al lado, con los ojos en el agua, C) escuchar si hay ruido. La respuesta correcta es la B. En el agua, los problemas pueden ser silenciosos. Mirar es estar cerca y sin pantalla. Lo demás es esperar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos cuál hacías? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #pileta #verano #seguridad #chicos"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ CUENTA",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "COMO MIRAR?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.41",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) estar en la cocina,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 1.73
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VENTANA",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ABIERTA,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 3.49
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.05",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) estar al lado,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.25
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LOS OJOS",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL AGUA,",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 6.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.3",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) escuchar si hay ruido.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 8.4
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.07
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el agua, los problemas pueden…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 12.12
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIRAR ES",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESTAR CERCA Y",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIN PANTALLA.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.07
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@1.08",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Lo demás es esperar.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.46
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.37",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.79
+  }
+ ]
+}

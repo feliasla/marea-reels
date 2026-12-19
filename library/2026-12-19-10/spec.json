@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-19-10",
+ "title": "¿Cuándo dejan los regalos los Reyes?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿CUÁNDO LLEGAN LOS REYES?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de tradición para empujar el regalo de Reyes (pasto y agua para los camellos).",
+ "voice_text": "¿Cuándo dejan los regalos los Reyes Magos? A) la noche del 24, B) la noche del 5 de enero, C) el 31, con los fuegos. La respuesta correcta es la B: los chicos dejan agua y pasto para los camellos. Y si los Reyes traen el Parque acuático, enero tiene partido en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa dejan agua y pasto? 🐪\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #enero #parqueacuatico"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁNDO",
+     "y": 449,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLEGAN LOS",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES?",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la noche del 24,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.63
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) LA NOCHE",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL 5 DE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ENERO,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 4.66
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) el 31,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 7.11
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LOS",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FUEGOS.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.7
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LOS REYES",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TRAEN EL",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.25
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.5
+  }
+ ]
+}

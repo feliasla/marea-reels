@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-19-30",
+ "title": "¿Foto o video?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿FOTO O VIDEO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: VS según cómo guardás el verano (foto con rociador vs video de la curva) + quien filma no mira.",
+ "voice_text": "Este verano, ¿vas a sacar fotos o videos? Si son fotos, la Ballena: el rociador arma la foto solo, con gotas y sonrisas. Si son videos, la Rip Curve: la bajada con curva pide cámara lenta. Eso sí: el que filma no es el que mira. Siempre otro grande, con los ojos en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sos de fotos o de videos? 📸\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#fotos #video #pileta #verano #ripcurve"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿FOTO O VIDEO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Ballena",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si son fotos, la ballena: el…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 2.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI SON",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VIDEOS, LA",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RIP CURVE:",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.7
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.5",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Eso sí: el que filma no…",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 12.55
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIEMPRE OTRO",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE, CON",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LOS OJOS EN…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 16.96
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.75",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.49
+  }
+ ]
+}

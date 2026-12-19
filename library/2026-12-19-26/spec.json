@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-19-26",
+ "title": "¿Por qué se ve torcida?",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "¿POR QUÉ SE VE TORCIDA?",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Idea nueva: curiosidad infantil (la pierna 'quebrada' bajo el agua) que termina en mirar desde al lado (cruce motor:historia × visual curiosidad-2d).",
+ "voice_text": "Imaginate: tu hijo mete la pierna en la Ballena y grita que se le quebró. ¿Por qué se ve torcida, pa? Le contás que el agua desvía la luz, y por eso lo de abajo se ve corrido y más cerca. Él decide que tiene superpoderes. Vos aprendés algo: desde lejos, el agua engaña. Mejor mirar desde al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sabías por qué pasa? Mandáselo a alguien 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#curiosidad #ciencia #pileta #verano #chicos"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "¿por qué se ve torcida?",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "POR QUÉ SE VE TORCIDA PA"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "ÉL DECIDE QUE TIENE SUPERPODERES"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "Mejor mirar desde al lado",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.58",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "¿POR QUÉ SE",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VE TORCIDA?",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.27",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿por qué se ve",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Torcida, pa?",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.23
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.8",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le contás que el",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Agua desvía la luz,",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.82
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.56",
+   "items": [
+    {
+     "type": "text",
+     "text": "Por eso lo de abajo",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Se ve corrido y más…",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.47
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.28",
+   "items": [
+    {
+     "type": "text",
+     "text": "Él decide que tiene",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Superpoderes.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.2
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.42",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos aprendés algo:",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Desde lejos, el agua",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Engaña.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.93
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.62",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mejor mirar desde al",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Lado.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 27.18
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.51",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 29.95
+  }
+ ]
+}

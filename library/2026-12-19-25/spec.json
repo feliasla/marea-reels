@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-19-25",
+ "title": "Urgente: la abuela pidió turno",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "URGENTE: LA ABUELA PIDIÓ TURNO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:noticia × visual abuela-en-mis-tiempos: la abuela que se moja los pies sin dejar de mirar.",
+ "voice_text": "Urgente desde el patio: la abuela pidió turno en la pileta. La familia confirma que, después de mirar toda la tarde desde la silla, se sacó las zapatillas. Fuentes cercanas aseguran que solo metió los pies. Los nietos festejaron. Ella siguió mirando a todos, como siempre. Seguiremos informando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu abuela se anima a meter los pies? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #noticia #pileta #verano #familia"
+ ],
+ "visual": "abuela-en-mis-tiempos",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Urgente: la abuela pidió turno",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "URGENTE: LA ABUELA PIDIÓ",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.28",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LA FAMILIA CONFIRMA QUE,"
+    },
+    {
+     "type": "headline",
+     "text": "LA FAMILIA CONFIRMA ",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 4.63
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "DESPUÉS DE MIRAR TODA LA TARDE…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-01.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 6.13
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.03",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SE SACÓ LAS ZAPATILLAS."
+    },
+    {
+     "type": "headline",
+     "text": "SE SACÓ LAS ZAPATILL",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 8.83
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "FUENTES CERCANAS ASEGURAN QUE SOLO METIÓ…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-05.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 10.56
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.82",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "LOS NIETOS FESTEJARON."
+    },
+    {
+     "type": "headline",
+     "text": "LOS NIETOS FESTEJARO",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 13.59
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ELLA SIGUIÓ MIRANDO A TODOS, COMO…"
+    },
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 14.94
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.33",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "SEGUIREMOS INFORMANDO."
+    },
+    {
+     "type": "headline",
+     "text": "SEGUIREMOS INFORMAND",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 18.14
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.06",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.45
+  }
+ ]
+}

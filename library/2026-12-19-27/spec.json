@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-19-27",
+ "title": "¿Compiten o comparten?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿COMPITEN O COMPARTEN?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por el tipo de hermanos: competencia (aro y arco) contra turnos (tobogán y rociador).",
+ "voice_text": "Tus hijos, ¿compiten por todo o comparten todo? Si compiten, el Parque acuático: aro de básquet y arco, para que el partido no termine nunca. Si comparten, la Jirafa: tobogán por turnos y rociador para todos. ¿Y si hacen las dos cosas en el mismo minuto? Bienvenido a tener hermanos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Los tuyos, ¿compiten o comparten? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #pileta #verano #regalo #tobogan"
+ ],
+ "vs": [
+  "parque",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Jirafa"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿COMPITEN O COMPARTEN?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "par_front.png",
+      "jir.png"
+     ],
+     "labels": [
+      "Parque",
+      "Jirafa"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-03.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Si compiten,",
+     "y": 1340,
+     "size": 50,
+     "icon": "✅"
+    }
+   ],
+   "at": 3.77
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO: ARO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE BÁSQUET Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.49
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-04.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Para que el partido no termine…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 7.01
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI COMPARTEN,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA JIRAFA:",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN POR",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.36
+  },
+  {
+   "bg": "cover:par_life.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_life.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Si hacen las dos cosas en…",
+     "y": 1340,
+     "size": 50,
+     "icon": "✅"
+    }
+   ],
+   "at": 15.21
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "BIENVENIDO A",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TENER",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HERMANOS.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 19.24
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.89
+  }
+ ]
+}

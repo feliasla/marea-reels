@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19-15",
+ "title": "3 cosas antes de un partido en el agua",
+ "formato": "lista",
+ "producto": "parque",
+ "gancho": "3 COSAS ANTES DEL PARTIDO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): reglas de partido en el Parque, con árbitro que mira.",
+ "voice_text": "Tres cosas antes de jugar un partido en la pileta. La tercera es la que más se olvida. Uno: pelota liviana, nada de la de cuero. Dos: sin empujones cerca del arco ni del aro. Tres: un grande de árbitro, afuera, mirando todo el partido. Con el Parque acuático, el partido sigue en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es el árbitro en tu casa? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#partido #pileta #cuidado #verano #parqueacuatico"
+ ],
+ "ficha": "tres-antes-de-inflar",
+ "voz": "hombre-C",
+ "familia": "informativo",
+ "herramienta": "hyperframes"
+}

@@ -1,0 +1,255 @@
+{
+ "id": "2026-12-19-8",
+ "title": "¿Y si tenés que ir al baño?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿Y SI VAS AL BAÑO?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad (mecanismo top): los 'dos minutos' que nunca son dos.",
+ "voice_text": "Los chicos están en la pileta y tenés que ir al baño. ¿Qué hacés? A) vas rápido, son dos minutos, B) los sacás del agua o dejás a otro grande mirando, avisado, C) le pedís al más grande que mire. La respuesta correcta es la B. Dos minutos en el agua es mucho tiempo. Después, el tobogán los espera. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A, B o C? Contá la verdad 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #pileta #verano #mamas #papas"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI VAS AL",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BAÑO?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.73",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿qué hacés?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.91
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "A) VAS",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RÁPIDO,",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.9
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.13",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Son dos minutos,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.77
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) LOS SACÁS",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL AGUA O",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DEJÁS…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.0
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.96",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Avisado,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.48
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "C) LE PEDÍS",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "AL MÁS GRANDE",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    }
+   ],
+   "at": 13.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 18.64
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "DOS MINUTOS",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL AGUA ES",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MUCHO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 22.49
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.67",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Después, el tobogán los espera.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 25.2
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.51
+  }
+ ]
+}

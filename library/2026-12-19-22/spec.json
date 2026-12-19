@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19-22",
+ "title": "Mirá cómo baja cada uno",
+ "formato": "ranking",
+ "producto": "soak",
+ "gancho": "MIRÁ CÓMO BAJA CADA UNO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de estilos de bajada en el tobogán recto.",
+ "voice_text": "Mirá cómo baja cada uno. Mirá al primero: de panza, perfecto, como un pingüino. Mirá al segundo: frena a la mitad y se ríe. Mirá al tercero: grita antes de arrancar. Y mirá al cuarto, el mejor: el grande que mira desde el borde. Ranking del Soak N Splash. ¿Cuál es el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es el tuyo: pingüino, frenado o gritón? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ranking #tobogan #pileta #verano #panzazo"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "hombre-A",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

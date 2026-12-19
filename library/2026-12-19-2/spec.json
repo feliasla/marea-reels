@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-19-2",
+ "title": "Ma, yo los cuido",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "MA, YO LOS CUIDO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat con la hija adolescente que quiere cuidar; se resuelve con 'vos jugás, yo miro'.",
+ "voice_text": "Ma, hoy yo cuido a los chicos en la pileta. ¿Vos sola? Tengo quince, ma. Ya sé, y sos genial con ellos. ¿Entonces? Vos jugás, yo miro. ¿No confiás? Confío, pero en el agua mira un grande. Bueno, ¿y si me encargo del rociador de la Ballena? Trato hecho, sirena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién mira la pileta en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #cuidado #pileta #verano #ballena"
+ ],
+ "chat_nombres": [
+  "Cami",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 💙",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mamá 💙",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "MA, YO LOS",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUIDO",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Ma, hoy yo cuido a los chicos en la pileta.",
+     "side": "left",
+     "name": "Cami",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Vos sola?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.51
+    },
+    {
+     "type": "bubble",
+     "text": "Tengo quince, ma.",
+     "side": "left",
+     "name": "Cami",
+     "y": 1030,
+     "at": 4.11
+    },
+    {
+     "type": "bubble",
+     "text": "Ya sé, y sos genial con ellos.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.6
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Entonces?",
+     "side": "left",
+     "name": "Cami",
+     "y": 600,
+     "at": 7.65
+    },
+    {
+     "type": "bubble",
+     "text": "Vos jugás, yo miro.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.42
+    },
+    {
+     "type": "bubble",
+     "text": "¿No confiás?",
+     "side": "left",
+     "name": "Cami",
+     "y": 980,
+     "at": 10.48
+    },
+    {
+     "type": "bubble",
+     "text": "Confío, pero en el agua mira un grande.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 11.0
+    }
+   ],
+   "at": 7.65
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Bueno, ¿y si me encargo del rociador de la Ballena?",
+     "side": "left",
+     "name": "Cami",
+     "y": 600,
+     "at": 13.75
+    },
+    {
+     "type": "bubble",
+     "text": "Trato hecho, sirena.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 16.74
+    }
+   ],
+   "at": 13.75
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.89
+  }
+ ]
+}

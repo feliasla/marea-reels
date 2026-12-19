@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-19-19",
+ "title": "Nadie: el desfile de mallas",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "NADIE: / MI HIJA:",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el desfile de mallas de las nueve de la mañana.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hija, a las nueve de la mañana: desfile de mallas. Malla uno: la de flores. Malla dos: la de unicornio. Malla tres: la del año pasado, que le queda chica. Gana la de unicornio. Son las nueve y diez. Pregunta si ya podemos llenar la Ballena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas mallas se prueba en tu casa? 👙\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #chicos #pileta #verano #ballena"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "voz": "mujer",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

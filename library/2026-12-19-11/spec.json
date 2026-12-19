@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-19-11",
+ "title": "¿Quién baja primero?",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "¿QUIÉN BAJA PRIMERO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz de reglas de casa para comentar: quién estrena el tobogán.",
+ "voice_text": "Recién armada la pileta, ¿quién baja primero por el tobogán? A) el más chico, B) el que llegó corriendo, C) el que ayudó a armarla. La respuesta correcta es la C. Si ayudaste, estrenás la curva de la Rip Curve. Los demás, en fila y de a uno. Y el grande, mirando. Comentá qué regla tienen en tu casa. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién estrena el tobogán en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reglas #chicos #pileta #tobogan #ripcurve"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUIÉN BAJA",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMERO?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) el más chico",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "B) el que llegó corriendo",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) el que ayudó a armarla",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    }
+   ],
+   "at": 3.93
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.72
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.93",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si ayudaste, estrenás la curva de…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 11.23
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DEMÁS, EN",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FILA Y DE A…",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 14.78
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El grande, mirando.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.47
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMENTÁ QUÉ",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "REGLA TIENEN",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EN TU CASA.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 19.24
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.27
+  }
+ ]
+}

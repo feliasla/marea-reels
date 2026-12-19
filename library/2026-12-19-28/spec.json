@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-19-28",
+ "title": "Sábado de pileta, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "SÁBADO DE PILETA, CHECK",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist de sábado para guardar: cuidado + diversión en renglones cortos.",
+ "voice_text": "Sábado de pileta. Protector antes. Toallas a mano. Agua para tomar. Sombra cerca. Celular lejos. Un grande mirando. Turnos para el tobogán. Fruta en la heladera. Pelota liviana. Vaciarla a la noche. Darla vuelta. Check. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Guardalo para el sábado ✅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#sabado #pileta #checklist #verano #cuidado"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SÁBADO DE",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA, CHECK",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SÁBADO DE PILETA, CH",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Protector antes.",
+     "y": 580,
+     "keep": true,
+     "at": 1.61
+    },
+    {
+     "type": "check",
+     "text": "Toallas a mano.",
+     "y": 740,
+     "keep": true,
+     "at": 3.13
+    },
+    {
+     "type": "check",
+     "text": "Agua para tomar.",
+     "y": 900,
+     "keep": true,
+     "at": 4.06
+    },
+    {
+     "type": "check",
+     "text": "Sombra cerca.",
+     "y": 1060,
+     "keep": true,
+     "at": 5.52
+    },
+    {
+     "type": "check",
+     "text": "Celular lejos.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.08
+    },
+    {
+     "type": "check",
+     "text": "Un grande mirando.",
+     "y": 1380,
+     "keep": true,
+     "at": 9.37
+    },
+    {
+     "type": "check",
+     "text": "Turnos para el tobogán",
+     "y": 580,
+     "keep": true,
+     "at": 10.37
+    },
+    {
+     "type": "check",
+     "text": "Fruta en la heladera.",
+     "y": 740,
+     "keep": true,
+     "at": 12.06
+    },
+    {
+     "type": "check",
+     "text": "Pelota liviana.",
+     "y": 900,
+     "keep": true,
+     "at": 13.31
+    },
+    {
+     "type": "check",
+     "text": "Vaciarla a la noche.",
+     "y": 1060,
+     "keep": true,
+     "at": 14.76
+    },
+    {
+     "type": "check",
+     "text": "Darla vuelta.",
+     "y": 1220,
+     "keep": true,
+     "at": 16.8
+    },
+    {
+     "type": "check",
+     "text": "Check.",
+     "y": 1380,
+     "keep": true,
+     "at": 17.95
+    }
+   ],
+   "at": 1.61
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.79",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.24
+  }
+ ]
+}

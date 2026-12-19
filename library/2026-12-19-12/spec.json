@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-19-12",
+ "title": "¿Cuándo se estrena?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿CUÁNDO SE ESTRENA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de Navidad: esconderla hasta el 25 y estrenarla con sol y un grande al lado.",
+ "voice_text": "Si la pileta es el regalo de Navidad, ¿cuándo se estrena? A) el 24 a la noche, después del brindis, B) el 25 a la mañana, con sol, C) apenas llega, aunque falten días. La respuesta correcta es la B, con un grande al lado. La C es la que van a pedir. Por eso, la Jirafa, escondida hasta el 25. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos la estrenarías el 24 o el 25? 🎄\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tobogan #jirafa"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁNDO SE",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESTRENA?",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.49",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) el 24 a la noche,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.31
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESPUÉS DEL",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "BRINDIS,",
+     "y": 715,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 4.94
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.78",
+   "items": [
+    {
+     "type": "pill",
+     "text": "B) el 25 a la mañana,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.81
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON SOL,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "☀️",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.94
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.81",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) apenas llega,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.32
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "AUNQUE FALTEN",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DÍAS.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 9.26
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.31
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA C ES LA",
+     "y": 564,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "QUE VAN A…",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 14.16
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Por eso, la jirafa, escondida…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 17.21
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.64",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.44
+  }
+ ]
+}

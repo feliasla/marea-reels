@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-19-1",
+ "title": "¿Qué llevo a tu pile?",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿QUÉ LLEVO A TU PILE?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat entre dos chicos (mecanismo top): la lista de invitado con protector y el grande que mira.",
+ "voice_text": "Mañana voy a tu pile, ¿qué llevo? Malla, toalla y ojotas. ¿Protector? Sí, mi mamá dice que antes de salir. ¿Y flotador? Mi mamá dice que el mejor flotador es un grande mirando. ¿El tobogán es el recto? El Soak N Splash, de panza. Llevo la malla de tiburón. Te espero a las cinco. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué no puede faltar en el bolso de pileta? 🎒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#amigos #pileta #verano #chicos #panzazo"
+ ],
+ "chat_nombres": [
+  "Juli",
+  "Santi"
+ ],
+ "chat_grupo": "Juli y Santi 🦈",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Juli y Santi 🦈",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUÉ LLEVO A",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TU PILE?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Mañana voy a tu pile, ¿qué llevo?",
+     "side": "left",
+     "name": "Juli",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Malla, toalla y ojotas.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.21
+    },
+    {
+     "type": "bubble",
+     "text": "¿Protector?",
+     "side": "left",
+     "name": "Juli",
+     "y": 1030,
+     "at": 4.38
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, mi mamá dice que antes de salir.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.93
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y flotador?",
+     "side": "left",
+     "name": "Juli",
+     "y": 600,
+     "at": 7.63
+    },
+    {
+     "type": "bubble",
+     "text": "Mi mamá dice que el mejor flotador es un grande mirando.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.28
+    },
+    {
+     "type": "bubble",
+     "text": "¿El tobogán es el recto?",
+     "side": "left",
+     "name": "Juli",
+     "y": 1100,
+     "at": 11.74
+    },
+    {
+     "type": "bubble",
+     "text": "El Soak N Splash, de panza.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 14.71
+    }
+   ],
+   "at": 7.63
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Llevo la malla de tiburón.",
+     "side": "left",
+     "name": "Juli",
+     "y": 600,
+     "at": 17.1
+    },
+    {
+     "type": "bubble",
+     "text": "Te espero a las cinco.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 18.77
+    }
+   ],
+   "at": 17.1
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.16",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.6
+  }
+ ]
+}
