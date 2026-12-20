@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-20-13",
+ "title": "Domingo, en 20 segundos",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "DOMINGO, EN 20 SEGUNDOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha enero-en-20): el domingo narrado en presente, frase por toma.",
+ "voice_text": "Domingo, en 20 segundos. La Jirafa, llena. Primer turno en el tobogán. Salpicada. El rociador se prende. Gritos. Una pelota que vuela. Papá, sentado al borde. Segundo turno. Tercer turno. Cuarto. Toallas en el pasto. El sol que baja. Una última bajada. ¿Cómo es un domingo en tu casa? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo es un domingo de pileta en tu casa? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#domingo #jirafa #pileta #verano #familia"
+ ],
+ "ficha": "enero-en-20",
+ "voz": "hombre-C",
+ "familia": "broll",
+ "herramienta": "ffmpeg"
+}

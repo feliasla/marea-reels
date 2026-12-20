@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-20-5",
+ "title": "3 cosas antes de entrar a casa",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "3 COSAS ANTES DE ENTRAR",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): el momento de entrar 'un minuto' a la casa, con la tercera como promesa.",
+ "voice_text": "3 cosas antes de entrar a casa, aunque sea un minuto. La tercera es la que más se olvida. Uno: los chicos salen del agua con vos, y entran con vos. Dos: la toalla, el agua fresca y el protector quedan a mano, afuera. Tres: si la tarde terminó, la pileta se vacía, aunque esté bajita. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es la que más se olvida en tu casa? 🏠\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #chicos #pileta #verano #tips"
+ ],
+ "ficha": "tres-antes-de-inflar",
+ "voz": "hombre-A",
+ "familia": "informativo",
+ "herramienta": "hyperframes"
+}

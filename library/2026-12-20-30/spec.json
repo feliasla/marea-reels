@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-20-30",
+ "title": "¿Qué suena en tu patio?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿QUÉ SUENA EN TU PATIO?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: quiz de identificación sobre la música del patio (participación del top quiz).",
+ "voice_text": "¿Qué suena en tu patio mientras están en la pileta? A) cumbia, B) la lista de canciones del nene, C) el partido por la radio. La respuesta correcta es la D: el grito de mirame, que tapa todo. Y cada vez que suena, alguien levanta la vista. En la Jirafa, desde el primer tobogán. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué suena en tu patio? Comentá la letra 🎶\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#musica #verano #pileta #quiz #jirafa"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ SUENA EN",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TU PATIO?",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) cumbia",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "cumbia"
+    },
+    {
+     "type": "pill",
+     "text": "B) la lista de canciones ",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "C) el partido por la radi",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    }
+   ],
+   "at": 2.29
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.64
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.63",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cada vez que suena, alguien…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.59
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LA JIRAFA,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DESDE EL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.24
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.2",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.07
+  }
+ ]
+}

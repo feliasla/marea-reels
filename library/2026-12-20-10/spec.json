@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-20-10",
+ "title": "POV: sos la manguera",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "POV: SOS LA MANGUERA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:pov × visual papa-no-me-meto): POV de un objeto del patio, la manguera que vuelve a ser estrella.",
+ "voice_text": "POV: sos la manguera del patio. Meses enrollada atrás de la puerta. Y un domingo de diciembre, te buscan como a una estrella. Te llevan hasta la Soak N Splash. Tres chicos te miran como si fueras el mejor juguete del mundo. Nadie te da las gracias. Pero el grande se queda mirando el agua, y eso te alcanza. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué objeto del patio es la estrella del verano en tu casa? 🌟\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pov #humor #pileta #verano #tobogan"
+ ],
+ "visual": "papa-no-me-meto",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS LA",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MANGUERA",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.2",
+   "items": [
+    {
+     "type": "text",
+     "text": "MESES ENROLLADA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ATRÁS DE LA PUERTA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 2.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.81",
+   "items": [
+    {
+     "type": "text",
+     "text": "UN DOMINGO DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DICIEMBRE, TE BUSCAN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMO A UNA ESTRELLA…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.48
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.92",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE LLEVAN HASTA LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOAK N SPLASH.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 10.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.18",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRES CHICOS TE MIRAN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "COMO SI FUERAS EL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MEJOR JUGUETE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.54
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE TE DA LAS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRACIAS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 15.71
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.41",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL GRANDE SE QUEDA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRANDO EL AGUA, Y",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESO TE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.66
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.82",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.89
+  }
+ ]
+}

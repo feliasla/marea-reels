@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-20-25",
+ "title": "4 días: por qué este regalo",
+ "formato": "lista",
+ "producto": "jirafa",
+ "gancho": "4 DÍAS Y TODAVÍA DUDÁS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Razones de regalo a 4 días de Nochebuena, sin inventar datos (pilas, primos, inflador común).",
+ "voice_text": "Faltan 4 días para Nochebuena y todavía dudás. Uno: no lleva pilas. Dos: juegan los primos juntos, de a uno en el tobogán. Tres: se usa todo el verano, no solo el 25. Cuatro: se infla con el inflador que tengas. Cinco: vos mirás sentado al lado, con los pies en el agua. La Jirafa, por ejemplo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el regalo? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #verano #jirafa"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "4 DÍAS Y",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TODAVÍA DUDÁS",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.77",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: no lleva pilas.",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.05
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: JUEGAN",
+     "y": 432,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "LOS PRIMOS",
+     "y": 560,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "JUNTOS, DE A…",
+     "y": 688,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.56",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: se usa todo el verano…",
+     "y": 1340,
+     "size": 50,
+     "icon": "☀️"
+    }
+   ],
+   "at": 9.39
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: SE",
+     "y": 432,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLA CON EL",
+     "y": 560,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLADOR QUE…",
+     "y": 688,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 14.84
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.43",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: vos mirás sentado al lado…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 17.43
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA JIRAFA,",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POR EJEMPLO.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 21.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.91
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-20-24",
+ "title": "Lo que no entra a la pileta",
+ "formato": "lista",
+ "producto": "soak",
+ "gancho": "LO QUE NO ENTRA AL AGUA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: lista de lo que se deja afuera (vidrio, celular, uñas, apuro) con regla de tobogán al final.",
+ "voice_text": "Lo que no entra a la pileta, ni aunque insistan. Uno: el vaso de vidrio, que en el borde se rompe. Dos: el celular de quien mira. Tres: el perro con las uñas largas. Cuatro: los juguetes con punta. Cinco: el apuro. En la Soak N Splash se baja de a uno, de panza y sin empujar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué agregarías a la lista? 🚫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #reglas #pileta #verano #tobogan"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO QUE NO",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ENTRA AL AGUA",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.32",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: el vaso de vidrio, que…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.19
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: EL",
+     "y": 409,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "CELULAR DE",
+     "y": 560,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUIEN MIRA.",
+     "y": 711,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.64
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.24",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: el perro con las uñas…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 9.21
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: LOS",
+     "y": 423,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JUGUETES CON",
+     "y": 560,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PUNTA.",
+     "y": 697,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.84
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.49",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: el apuro.",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 15.17
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LA SOAK N",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH SE",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BAJA…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 16.7
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.22",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.78
+  }
+ ]
+}

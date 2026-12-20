@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-20-14",
+ "title": "¿Por qué tiene anillos separados?",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "¿POR QUÉ TIENE ANILLOS?",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "Laboratorio (ficha curiosidad-2d, tema anillos): curiosidad con dato histórico real y cierre para compartir.",
+ "voice_text": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo volvió de su viaje contando algo raro de los barcos chinos. Por dentro, estaban divididos en compartimentos cerrados, como cajitas separadas. Si uno se llenaba de agua, el barco seguía flotando con los demás. Con la pileta pasa lo mismo. Cada anillo es una cámara de aire aparte, que se infla por separado. Si uno se pincha, los otros siguen sosteniendo el agua. Una idea de barco, en el patio de tu casa. Mandáselo a alguien que no lo sabía.",
+ "post": [
+  "¿Por qué las piletas inflables tienen anillos separados? 🤔\n\nMarco Polo contó que los barcos chinos estaban divididos por dentro en compartimentos: si uno se inundaba, el barco seguía a flote.\nCon los anillos pasa lo mismo: si uno se pincha, los otros siguen sosteniendo el agua.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #historia #pileta"
+ ],
+ "ficha": "curiosidad-2d",
+ "tema": "anillos",
+ "pregunta": "¿Por qué las piletas inflables tienen anillos separados?",
+ "remate": "Anillos separados: si uno se pincha, los otros aguantan.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "barco_chino",
+   "rotulo": "AÑO 1298"
+  },
+  "barco_corte",
+  "barco_inunda",
+  "real",
+  "anillos",
+  "anillos_pinchado",
+  "real"
+ ],
+ "voz": "hombre-A",
+ "familia": "curiosidad",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-20-2",
+ "title": "¿Venís al fútbol?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿VENÍS AL FÚTBOL?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:chat × visual enero-en-20: chat entre amigos del fútbol 5; el Parque acuático como la cancha del domingo.",
+ "voice_text": "¿Venís al fútbol el domingo? No puedo, tengo final en casa. ¿Final de qué? Básquet y penales, en el Parque acuático del patio. ¿Y quién juega? Mis dos hijos contra mí. ¿Y quién mira el agua? Yo, desde el arco, sin celular. Pasame cómo se llama esa cancha. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién juega la final del domingo en tu casa? ⚽\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#futbol #domingo #pileta #verano #parqueacuatico"
+ ],
+ "visual": "enero-en-20",
+ "chat_nombres": [
+  "Juan",
+  "Yo"
+ ],
+ "chat_grupo": "Fútbol 5 ⚽",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Fútbol 5 ⚽",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿VENÍS AL",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FÚTBOL?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Venís al fútbol el domingo?",
+     "side": "left",
+     "name": "Juan",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "No puedo, tengo final en casa.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.71
+    },
+    {
+     "type": "bubble",
+     "text": "¿Final de qué?",
+     "side": "left",
+     "name": "Juan",
+     "y": 1090,
+     "at": 4.58
+    },
+    {
+     "type": "bubble",
+     "text": "Básquet y penales, en el Parque acuático del patio.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.48
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y quién juega?",
+     "side": "left",
+     "name": "Juan",
+     "y": 600,
+     "at": 9.83
+    },
+    {
+     "type": "bubble",
+     "text": "Mis dos hijos contra mí.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.8
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién mira el agua?",
+     "side": "left",
+     "name": "Juan",
+     "y": 980,
+     "at": 12.86
+    },
+    {
+     "type": "bubble",
+     "text": "Yo, desde el arco, sin celular.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 15.93
+    }
+   ],
+   "at": 9.83
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Pasame cómo se llama esa cancha.",
+     "side": "left",
+     "name": "Juan",
+     "y": 600,
+     "at": 18.38
+    }
+   ],
+   "at": 18.38
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.47
+  }
+ ]
+}

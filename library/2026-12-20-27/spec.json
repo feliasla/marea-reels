@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-20-27",
+ "title": "¿Montaña rusa o laguna?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿MONTAÑA RUSA O LAGUNA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS nuevo Rip Curve vs Ballena: elegir por cómo juega (aventura o calma).",
+ "voice_text": "¿Tu hijo es de montaña rusa o de laguna? Si es de montaña rusa, la Rip Curve: un tobogán que dobla antes de llegar al agua. Si es de laguna, la Ballena: agua tranquila y un rociador para chapotear. Las dos, desde los dos años y con un grande al lado. Elegí por cómo juega, no por cómo grita. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Montaña rusa o laguna? Comentá 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ripcurve #ballena #pileta #regalo #verano"
+ ],
+ "vs": [
+  "rip",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Ballena"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿MONTAÑA RUSA O LAGUNA",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "bal.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Ballena"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.59",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es de montaña rusa,",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 2.79
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA RIP CURVE:",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN TOBOGÁN",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE DOBLA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.54
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es de laguna, la ballena…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 8.86
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS,",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "DESDE LOS DOS",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS Y…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "⏳",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 14.29
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.72",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Elegí por cómo juega, no por…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.36
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.11
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-20-15",
+ "title": "Por qué nadie le ganó a 1957",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "NADIE LE GANÓ A 1957",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema calor1957): el récord de calor porteño contado con tensión y giro, cierre para compartir.",
+ "voice_text": "Por qué nadie le pudo ganar a un día de mil novecientos cincuenta y siete. Buenos Aires, veintinueve de enero. La noche casi no refresca: la mínima es de veintiséis coma seis grados. A la mañana, la calle ya quema. Las persianas se bajan, una por una. Todo el mundo busca un pedazo de sombra. A media tarde, el termómetro sigue subiendo. Cuarenta y tres coma tres grados. Es el récord de la ciudad, en una serie que empezó en mil novecientos seis. Y acá viene lo raro: casi setenta años después, ese número sigue invicto. Hoy, cuando aprieta el calor, el plan está más cerca: en el patio. Mandáselo a alguien que dice que nunca hizo tanto calor.",
+ "post": [
+  "Por qué nadie le pudo ganar a un día de 1957 🥵\n29 de enero de 1957: Buenos Aires llegó a 43,3 °C.\nCasi 70 años después, sigue siendo el récord de la ciudad.\nEnviáselo a ese amigo que vive quejándose del calor 📩\n#calor #buenosaires #historia #verano"
+ ],
+ "ficha": "historia-3d-maqueta",
+ "tema": "calor1957",
+ "portada": [
+  "43,3°",
+  "1957"
+ ],
+ "lugar": "BUENOS AIRES · 29 de enero de 1957",
+ "remate": "43,3 °C: el récord porteño sigue invicto desde 1957.",
+ "escenas": [
+  "portada",
+  "ciudad_manana",
+  "ciudad_manana",
+  "calle_calor",
+  "persianas",
+  "sombra",
+  {
+   "e": "observatorio",
+   "lupa": "termometro"
+  },
+  {
+   "e": "termometro",
+   "lupa": "termometro"
+  },
+  "record",
+  "record",
+  "real"
+ ],
+ "voz": "hombre-C",
+ "familia": "historia",
+ "herramienta": "hyperframes",
+ "estilo_lab": "historia-3D-maqueta"
+}

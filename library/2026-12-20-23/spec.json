@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-20-23",
+ "title": "Las 4 etapas de llenarla",
+ "formato": "lista",
+ "producto": "ballena",
+ "gancho": "LAS 4 ETAPAS DE LLENARLA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: las etapas de la espera mientras se llena (mecanismo del top 'Las 5 etapas de salir de la pileta').",
+ "voice_text": "Las 4 etapas de llenar la pileta, según tus hijos. Uno: ansiedad. ¿Falta mucho? Cada dos minutos. Dos: negociación. ¿Y si entro con poquita agua? Tres: control de calidad, con el dedo gordo del pie. Cuatro: chapuzón en la Ballena. Y vos, ahí al lado, desde la primera gota. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En qué etapa está tu hijo ahora? 😂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #chicos #pileta #verano #ballena"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS 4 ETAPAS",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE LLENARLA",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.22",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: ansiedad. ¿falta mucho?",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 4.79
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "CADA DOS",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MINUTOS.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.58
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS:",
+     "y": 423,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "NEGOCIACIÓN.",
+     "y": 560,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "¿Y SI ENTRO",
+     "y": 697,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.72
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.05",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: control de calidad, con el…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 13.3
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 409,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHAPUZÓN EN",
+     "y": 560,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA BALLENA.",
+     "y": 711,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 17.31
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, AHÍ AL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LADO, DESDE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA PRIMERA…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.48
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.2",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.19
+  }
+ ]
+}

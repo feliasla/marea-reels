@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-20-29",
+ "title": "¿Y los juguetes al terminar?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿Y LOS JUGUETES AL TERMINAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado sobre un ángulo no tocado: sacar los juguetes del agua al terminar.",
+ "voice_text": "Terminó la tarde de pileta: ¿qué hacés con los juguetes que quedaron flotando? A) los dejás para mañana, B) los saca el más chico, C) los sacás vos y vaciás la pileta. La respuesta correcta es la C. Un juguete flotando es una invitación a volver al agua solo. Sin juguetes y sin agua, no hay tentación. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #quiz #pileta #verano #chicos"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS JUGUETES",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL TERMINAR?",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.39",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) los dejás para mañana,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.47
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) LOS SACA",
+     "y": 576,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "EL MÁS CHICO,",
+     "y": 704,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 6.0
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.19",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) los sacás vos y vaciás…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 7.72
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.71
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.34",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Un juguete flotando es una…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 12.42
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SIN JUGUETES",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y SIN AGUA,",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NO HAY…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 15.55
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@0.49",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.58
+  }
+ ]
+}

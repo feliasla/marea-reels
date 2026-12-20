@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-20-22",
+ "title": "Mirá qué dibujó en la carta",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "MIRÁ QUÉ DIBUJÓ EN LA CARTA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: elegir el modelo según el dibujo de la carta a Papá Noel (lista por modelo).",
+ "voice_text": "Mirá qué dibujó en la carta a Papá Noel, porque ahí está la respuesta. Uno: una pelota y un aro: Parque acuático. Dos: un tobogán que dobla: Rip Curve. Tres: una jirafa: la Jirafa, con tobogán y rociador. Cuatro: una ballena: la Ballena, para chapotear. Cinco: él mismo, tirándose de panza: Soak N Splash. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué dibujó tu hijo en la carta? 🎅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #cartaapapanoel #pileta #regalo #verano"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIRÁ QUÉ",
+     "y": 463,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DIBUJÓ EN LA",
+     "y": 600,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CARTA",
+     "y": 737,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.14",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: una pelota y un aro…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🏀"
+    }
+   ],
+   "at": 4.39
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: UN",
+     "y": 409,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN QUE",
+     "y": 560,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "DOBLA: RIP",
+     "y": 711,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.88
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.11",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: una jirafa: la jirafa, con…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🦒"
+    }
+   ],
+   "at": 11.21
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: UNA",
+     "y": 432,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA: LA",
+     "y": 560,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA, PARA",
+     "y": 688,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 15.04
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.26",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: él mismo, tirándose de…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💦"
+    }
+   ],
+   "at": 18.71
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.56
+  }
+ ]
+}

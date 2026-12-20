@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-20-12",
+ "title": "A 1 brazo de distancia",
+ "formato": "dato",
+ "producto": "ballena",
+ "gancho": "A 1 BRAZO DE DISTANCIA",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Cruce motor:dato × visual curiosidad-2d: la regla del brazo de distancia explicada como curiosidad (por qué tan cerca).",
+ "voice_text": "1 brazo de distancia: esa es la cercanía recomendada con los más chiquitos en el agua. ¿Por qué tan cerca? Porque en el agua, los sustos no hacen ruido. Un chico que se resbala no siempre grita. Por eso, con la Ballena llena, el grande mira desde al lado, al alcance de la mano. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sabías por qué se mira tan de cerca? Mandáselo a alguien 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #chicos #pileta #verano #seguridad"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "A 1 brazo de distancia",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "POR QUÉ TAN CERCA"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "UN CHICO QUE SE RESBALA"
+  },
+  "real"
+ ],
+ "remate": "Un chico que se resbala no siempre grita",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "A 1 BRAZO DE",
+     "y": 1051,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DISTANCIA",
+     "y": 1188,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.21",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿por qué tan cerca?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 6.69
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PORQUE EN EL",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "AGUA, LOS",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SUSTOS NO…",
+     "y": 777,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 8.1
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Un chico que se resbala no…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.21
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "POR ESO,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.48
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.6",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Con la ballena llena,",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 16.24
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL GRANDE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRA DESDE AL",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LADO,",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 17.83
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Al alcance de la mano.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 20.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.78",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.03
+  }
+ ]
+}

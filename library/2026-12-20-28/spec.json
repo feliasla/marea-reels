@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-20-28",
+ "title": "¿Ganar o repetir?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿GANAR O REPETIR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Parque vs Jirafa con ángulo nuevo: el chico que juega para ganar contra el que juega para repetir, con Flex antes del 24.",
+ "voice_text": "¿Tu hijo juega para ganar o para repetir? Si juega para ganar, el Parque acuático: aro de básquet, arco y un tanteador que llevás vos desde el borde. Si juega para repetir, la Jirafa: tobogán, rociador, y otra vez, y otra vez. Para Nochebuena, fijate si te sale envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo juega para ganar o para repetir? 🏆\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#parqueacuatico #jirafa #navidad #pileta #regalo"
+ ],
+ "vs": [
+  "parque",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Parque",
+  "Jirafa"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿GANAR O REPETIR?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "par_front.png",
+      "jir.png"
+     ],
+     "labels": [
+      "Parque",
+      "Jirafa"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si juega para ganar,",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 3.67
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO: ARO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE BÁSQUET,",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.14
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Arco y un tanteador que llevás…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 8.06
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI JUEGA PARA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REPETIR, LA",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA:",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.97
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Para nochebuena, fijate si te…",
+     "y": 1340,
+     "size": 50,
+     "icon": "✅"
+    }
+   ],
+   "at": 16.28
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.21
+  }
+ ]
+}

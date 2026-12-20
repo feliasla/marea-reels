@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-20-19",
+ "title": "La última, que se enfría la pizza",
+ "formato": "noticia",
+ "producto": "soak",
+ "gancho": "LA ÚLTIMA, QUE SE ENFRÍA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la escalada de 'la última' contada como último momento, con cena al borde.",
+ "voice_text": "Último momento: la última y a cenar, que se enfría la pizza. Minuto uno: la última bajada de panza. Minuto dos: la última de verdad. Minuto cuatro: la última, la del campeonato. Minuto seis: la pizza ya está fría. Minuto siete: la comen al costado de la Soak N Splash, con toalla, y papá mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas 'últimas' hay en tu casa? 🍕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #ultima #pileta #verano #tobogan"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}
