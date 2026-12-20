@@ -1647,5 +1647,21 @@
   "due": "2026-12-21T10:00:00-03:00",
   "asset": "6b26dde54068b6b35bd31974",
   "created": "2026-12-19T16:41-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b279bc1425e7504c4937fd5",
+  "src": "2026-12-08-8",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "todos",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-26T12:30:00-03:00",
+  "asset": "6b279bbf4068b6b35bd3a15c",
+  "created": "2026-12-20T06:11-03:00"
  }
 ]
