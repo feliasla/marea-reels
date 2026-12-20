@@ -119,7 +119,7 @@
    "visual": null,
    "variant": {},
    "caption": "¿Vos dejabas agua para los camellos? 🐪💧\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#gotita #serie #reyes #pileta #verano",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "10:40",
@@ -131,13 +131,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "ffmpeg",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "visual": null,
    "variant": {},
    "caption": "¿Qué dibujó tu hijo en la carta? 🎅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #cartaapapanoel #pileta #regalo #verano",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "ffmpeg",
+   "media_id": "18113820566569538",
+   "posted_at": "2026-12-20T11:23-03:00"
   },
   {
    "time": "11:00",
