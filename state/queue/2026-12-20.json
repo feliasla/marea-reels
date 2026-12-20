@@ -475,13 +475,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "visual": null,
    "variant": {},
    "caption": "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #quiz #pileta #verano #chicos",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "hyperframes",
+   "media_id": "18103565972393689",
+   "posted_at": "2026-12-20T20:23-03:00"
   },
   {
    "time": "20:40",
