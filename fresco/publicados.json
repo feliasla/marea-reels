@@ -44,5 +44,15 @@
   "redes": {
    "instagram": "18125135231137608"
   }
+ },
+ {
+  "id": "20261221-11",
+  "titulo": "FRESCO - Ramón y el ventilador",
+  "formato": "humor-depto",
+  "fecha": "2026-12-21T14:12:20+00:00",
+  "redes": {
+   "facebook": "1153871953951267",
+   "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17874821817676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: container {'id': '17874822030676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+  }
  }
 ]
