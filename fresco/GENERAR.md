@@ -7,6 +7,8 @@ Manta refrescante para perros y gatos (Argentina). Se siente fresca apenas se ac
 No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cifras).
 
 ## Cada día
+0. **Primero** terminar lo que quedó a medias en `fresco/partes/` (cada `.json` dice qué parte falta y su guion); después de unirla, borrar esa parte de `fresco/partes/`.
+   Canva gratis corta después de 1-2 videos seguidos ("uso de IA pausado"): mandá **un video por vez**, esperá ~5 min entre uno y otro, y si dice pausado sin hora, cortá por hoy y dejá guardada la parte hecha en `fresco/partes/`.
 1. Leer `fresco/ideas_usadas.json` y **no repetir** gancho, personaje ni formato de los últimos 10 días.
 2. Escribir **3 reels nuevos** de 30 s, cada uno con un formato distinto y **un gancho visual de la lista de abajo** (rotar):
    perro que habla (raza distinta cada vez) · gata diva / gato que habla · dato curioso "3 señales de calor" · "cómo enfría sin enchufe" · POV del perro · plastilina / claymation · mockumentary / entrevista · humor de depto sin patio · reseña escéptica ("pensé que era humo") · antes/después de la siesta.
