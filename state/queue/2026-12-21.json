@@ -397,13 +397,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "visual": null,
    "variant": {},
    "caption": "¿Qué peli mira tu hijo en loop? 🎬\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pelis #chicos #pileta #regalo #verano",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "hyperframes",
+   "media_id": "17970916907982120",
+   "posted_at": "2026-12-21T18:23-03:00"
   },
   {
    "time": "18:20",
