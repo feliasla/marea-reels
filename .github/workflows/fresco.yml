@@ -29,6 +29,7 @@ jobs:
       - if: steps.chk.outputs.due == '1'
         env:
           FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
           FRESCO_IG_USER_ID: ${{ vars.FRESCO_IG_USER_ID }}
           FRESCO_PAGE_ID: ${{ vars.FRESCO_PAGE_ID }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

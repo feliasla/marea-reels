@@ -8,7 +8,7 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
 
 ## Cada día
 1. Leer `fresco/ideas_usadas.json` y **no repetir** gancho, personaje ni formato de los últimos 10 días.
-2. Escribir **3 reels nuevos** de 30 s, cada uno con un formato distinto (rotar):
+2. Escribir **3 reels nuevos** de 30 s, cada uno con un formato distinto y **un gancho visual de la lista de abajo** (rotar):
    perro que habla (raza distinta cada vez) · gata diva / gato que habla · dato curioso "3 señales de calor" · "cómo enfría sin enchufe" · POV del perro · plastilina / claymation · mockumentary / entrevista · humor de depto sin patio · reseña escéptica ("pensé que era humo") · antes/después de la siesta.
    Gancho en el primer segundo. Lenguaje rioplatense ("vos"), simple, frases cortas. Cierre: "link en la bio".
 3. Cada reel = 2 partes de 15 s en Canva (`create-video`, engine **h3max**, 9:16, 768p, 15 s), mismo personaje, misma escena y misma voz en las dos (la parte B continúa la A).
@@ -21,6 +21,22 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
    (`--lineas` = el guion exacto, en orden: se usa para los subtítulos.)
 5. Sumar cada reel a `fresco/ideas_usadas.json` (fecha, formato, personaje, gancho) y hacer commit + push a `main`.
    Los subtítulos (blanco con la palabra activa en verde) los pone `publicar.py` al publicar.
+
+## Ganchos visuales (el primer segundo manda)
+El primer plano tiene que ser una **imagen que frena el scroll sin sonido**: movimiento fuerte, exageración y el contraste **rojo/naranja = calor → azul = FRESCO**. Nada de arrancar con el perro quieto o con una intro. Rotá estos (y sumá nuevos del mismo estilo):
+- **Perro derretido**: el perro se derrite como un helado sobre el piso caliente; al subirse a la manta vuelve a su forma.
+- **Cámara térmica**: el perro se ve rojo/amarillo en visión térmica; se acuesta en FRESCO y la manta lo vuelve azul.
+- **Huevo frito en la vereda**: un huevo se fríe en la baldosa al sol, la cámara gira y el perro jadea al lado.
+- **Escarcha que se expande**: el gato se acuesta y una escarcha mágica sale de la manta por todo el piso.
+- **Noticiero**: "ALERTA: ola de calor perruna", presentador perro con micrófono, termómetro gigante que explota.
+- **Ventilador que se rinde**: el ventilador tira aire caliente, se cansa y se apaga; el perro lo mira y se va a la manta.
+- **Pelea por el lugar**: perro y gato se disputan la manta en cámara lenta épica, tipo película de acción.
+- **Cae del cielo**: la manta baja flotando como un paracaídas en un living que es un horno; música épica.
+- **Entrevista callejera a perros** (mockumentary): "¿Qué hacés cuando hace 38 grados?", micrófono a cada perro.
+- **Antes/después en pantalla partida**: izquierda perro sufriendo en rojo, derecha el mismo perro dormido en FRESCO en azul.
+- **POV desde el piso**: cámara a la altura del perro, el piso humea, ondas de calor; aparece la manta como un oasis.
+- **Escala imposible**: el perro chiquito en una manta gigante como pista de patinaje, o el perro gigante en un depto mini.
+Ideas nuevas bienvenidas: siempre una sola idea clara por reel, exagerada y entendible sin audio, con la manta real (asset MAHeTiy3enk) en el centro de la resolución.
 
 ## Si algo falla
 - Canva sin cupo de IA o un video que no sale: seguir con los que salieron (mejor 1 bueno que 3 malos) y avisarle a Felipe.

@@ -27,7 +27,9 @@ def pendientes():
 
 
 def token():
-    return os.environ['FRESCO_IG_TOKEN'].strip()
+    # token propio de FRESCO; si no está cargado, prueba con el de Marea (sirve si su usuario del sistema
+    # también tiene asignada la página Frescoarg y @fresco.argentina)
+    return (os.environ.get('FRESCO_IG_TOKEN') or os.environ.get('IG_TOKEN') or '').strip()
 
 
 def cuentas(tok):
@@ -94,7 +96,14 @@ def publicar_uno():
            'fecha': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'redes': {}}
     if DRY:
         print('DRY_RUN: no publico', final); return
-    tok = token(); pid, ptok, igid = pagina(tok)
+    tok = token()
+    try:
+        pid, ptok, igid = pagina(tok)
+    except Exception as e:
+        hist = json.load(open(REG, encoding='utf-8')) if os.path.exists(REG) else []
+        hist.append({**reg, 'redes': {'error_token': str(e)[:300]}})
+        json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('sin acceso a la página de FRESCO:', e); return
     try: reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
     except Exception as e: reg['redes']['instagram'] = f'error: {str(e)[:300]}'
     try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
