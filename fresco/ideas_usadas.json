@@ -23,5 +23,13 @@
   "formato": "pov-perro",
   "personaje": "border collie Luna (voz en off)",
   "gancho": "POV desde el piso"
+ },
+ {
+  "fecha": "2026-12-21",
+  "id": "20261221-12",
+  "titulo": "FRESCO - Perro derretido",
+  "formato": "3d-render",
+  "personaje": "caniche marrón (pañuelo azul)",
+  "gancho": "perro derretido"
  }
 ]
