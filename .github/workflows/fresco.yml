@@ -2,6 +2,9 @@ name: fresco-publicar
 # Publica 1 reel de FRESCO de fresco/cola (subtítulos + IG + Facebook + TikTok/Shorts por Buffer).
 # Lo dispara `reloj` a sus horas (engine/reloj.py); también se puede correr a mano.
 on:
+  push:                      # forzar una publicación ya: cambiar fresco/forzar.txt y hacer push
+    branches: [main]
+    paths: [fresco/forzar.txt]
   workflow_dispatch:
     inputs:
       dry_run: {description: 'Solo armar el video, no publicar', default: '0'}
