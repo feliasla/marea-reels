@@ -61,6 +61,38 @@ def fb_reel(path, texto, pid, ptok):
     return vid
 
 
+def fb_source(path, pid, ptok, vid=None):
+    """URL pública (CDN de Facebook) del video, para que Instagram lo baje con video_url.
+    Si no hay un video ya subido a la página, lo sube sin publicar."""
+    if not vid:
+        import uuid
+        b = uuid.uuid4().hex
+        body = (f'--{b}\r\nContent-Disposition: form-data; name="published"\r\n\r\nfalse\r\n'
+                f'--{b}\r\nContent-Disposition: form-data; name="access_token"\r\n\r\n{ptok}\r\n'
+                f'--{b}\r\nContent-Disposition: form-data; name="source"; filename="v.mp4"\r\nContent-Type: video/mp4\r\n\r\n').encode() \
+               + open(path, 'rb').read() + f'\r\n--{b}--\r\n'.encode()
+        vid = ig._req(f'https://graph-video.facebook.com/{V}/{pid}/videos', raw=body,
+                      headers={'Content-Type': f'multipart/form-data; boundary={b}'})['id']
+    for _ in range(20):
+        src = ig._req(f'{G}/{vid}?fields=source&access_token={ptok}').get('source')
+        if src: return src
+        time.sleep(20)
+    raise RuntimeError('Facebook no devolvió la URL del video')
+
+
+def ig_por_url(url, texto, igid, tok):
+    cid = ig._req(f'{G}/{igid}/media', {'media_type': 'REELS', 'video_url': url, 'caption': texto,
+                                        'share_to_feed': 'true', 'access_token': tok})['id']
+    for _ in range(20):
+        st = ig._req(f'{G}/{cid}?fields=status_code,status&access_token={tok}')
+        if st.get('status_code') == 'FINISHED': break
+        if st.get('status_code') in ('ERROR', 'EXPIRED'): raise RuntimeError(f'container {st}')
+        time.sleep(30)
+    else:
+        raise RuntimeError('timeout procesando el video')
+    return ig._req(f'{G}/{igid}/media_publish', {'creation_id': cid, 'access_token': tok})['id']
+
+
 def buffer_post(path, texto, titulo):
     canales = {k: os.environ.get(f'FRESCO_BUFFER_{k.upper()}', '').strip() for k in ('tiktok', 'youtube')}
     canales = {k: v for k, v in canales.items() if v}
@@ -107,15 +139,20 @@ def publicar_uno():
         json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('sin acceso a la página de FRESCO:', e); return
     solo = set(g.get('solo') or ['instagram', 'facebook', 'buffer'])
-    if 'instagram' in solo:
-        for intento in range(3):                       # el upload de IG a veces falla de una (ProcessingFailedError)
-            try:
-                reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok); break
-            except Exception as e:
-                reg['redes']['instagram'] = f'error: {str(e)[:300]}'; time.sleep(45)
     if 'facebook' in solo:
         try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
         except Exception as e: reg['redes']['facebook'] = f'error: {str(e)[:300]}'
+    if 'instagram' in solo:
+        try:
+            reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
+        except Exception as e:
+            print('IG por subida directa falló, pruebo por URL:', str(e)[:200])
+            try:
+                fbv = reg['redes'].get('facebook')
+                fbv = fbv if fbv and not str(fbv).startswith('error') else None
+                reg['redes']['instagram'] = ig_por_url(fb_source(final, pid, ptok, fbv), texto, igid, tok)
+            except Exception as e2:
+                reg['redes']['instagram'] = f'error: {str(e)[:150]} | url: {str(e2)[:250]}'
     if 'buffer' in solo:
         try: reg['redes'].update(buffer_post(final, texto, g.get('titulo', 'FRESCO')))
         except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
