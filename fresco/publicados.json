@@ -35,5 +35,14 @@
   "redes": {
    "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17874773952676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
+ },
+ {
+  "id": "20261221-00",
+  "titulo": "FRESCO 1 - 3 señales de calor",
+  "formato": "dato-curioso",
+  "fecha": "2026-12-21T10:25:01+00:00",
+  "redes": {
+   "instagram": "18125135231137608"
+  }
  }
 ]
