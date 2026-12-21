@@ -556,13 +556,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "informativo",
    "ficha": "tres-antes-de-inflar",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Cuál es la que más se olvida en tu casa? 🏠\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #chicos #pileta #verano #tips",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "tres-antes-de-inflar",
+   "error": "render"
   },
   {
    "time": "23:00",
