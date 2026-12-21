@@ -64,5 +64,15 @@
    "facebook": "3474927322895790",
    "instagram": "17911883061603709"
   }
+ },
+ {
+  "id": "20261221-13",
+  "titulo": "FRESCO - Pancho el escéptico",
+  "formato": "resena-esceptica",
+  "fecha": "2026-12-21T20:38:03+00:00",
+  "redes": {
+   "facebook": "1191009233482785",
+   "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17874900849676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: container {'id': '17874900975676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+  }
  }
 ]
