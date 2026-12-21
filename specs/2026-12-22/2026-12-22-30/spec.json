@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-22-30",
+ "title": "¿Curva o cancha?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿CURVA O CANCHA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por tipo de casa: Rip Curve (tobogán con curva) contra Parque (aro y arco).",
+ "voice_text": "Rip Curve o Parque, ¿qué va con tu casa? La Rip Curve tiene un tobogán que dobla antes de llegar al agua: para el que vive tirándose. El Parque trae aro de básquet y arco: para la casa donde todo termina en partido. Si son dos, que voten. Si empatan, revancha. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa votan curva o cancha? 🗳️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #ripcurve #parque #verano #regalo"
+ ],
+ "vs": [
+  "rip",
+  "parque"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Parque"
+ ]
+}

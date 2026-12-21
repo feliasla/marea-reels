@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-22-7",
+ "title": "La vez del tobogán con rulo",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "¿100 DÓLARES POR UN RULO?",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema loop, cierre para compartir): misterio del tobogán con rulo, sin morbo, con remate al patio con un grande mirando.",
+ "voice_text": "La vez que un parque pagaba cien dólares por probar un tobogán. Nueva Jersey, años ochenta. Action Park, un parque de agua, arma un tobogán con algo raro: un rulo completo. Imaginate mirar ese rulo desde abajo. Falta alguien que lo pruebe. Entonces el dueño ofrece cien dólares a los que se animen. Algunos se animan. Y salen con moretones y la nariz sangrando. El rulo funciona poco, y de a ratos. Hasta que queda como uno de los toboganes más peligrosos de la historia. Hoy, en el patio, alcanza con un tobogán sin rulo y un grande mirando. Mandáselo a alguien que se tira por cualquier cosa.",
+ "post": [
+  "La vez que un parque pagaba 100 dólares por probar un tobogán 🎢\nEn los 80, Action Park (Nueva Jersey) armó un tobogán de agua con un rulo completo.\nFuncionó poco y de a ratos, y quedó como uno de los más peligrosos de la historia.\nEnviáselo a ese amigo que no lo sabía 📩\n\n#historia #historiasreales #tobogan #verano"
+ ],
+ "ficha": "historia-3d-maqueta",
+ "tema": "loop",
+ "portada": [
+  "100 DÓLARES",
+  "¿POR UN RULO?"
+ ],
+ "lugar": "NUEVA JERSEY · años 80",
+ "remate": "Funcionó poco y quedó entre los más peligrosos de la historia.",
+ "escenas": [
+  "portada",
+  "parque",
+  "rulo",
+  "rulo",
+  "parque",
+  {
+   "e": "billete",
+   "lupa": "billete"
+  },
+  "bajada",
+  {
+   "e": "golpe",
+   "lupa": "nariz"
+  },
+  "abierto",
+  "cerrado",
+  "real"
+ ]
+}

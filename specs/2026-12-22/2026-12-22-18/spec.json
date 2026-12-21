@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-22-18",
+ "title": "Una más: ¿chapuzón o gol?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "UNA MÁS: ¿CHAPUZÓN O GOL?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: qué significa 'una más' en cada modelo.",
+ "voice_text": "Papá dice una más, pero ¿una más de qué? En la Ballena, una más es un chapuzón tranquilo bajo el rociador, para el más chiquito. En el Parque, una más es un tiro al aro o un penal, y nunca es la última. Si tenés uno de cada uno, la pregunta es otra: ¿cuál primero? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa es chapuzón o gol? 💦⚽\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #verano #ballena #parque #regalo"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ]
+}

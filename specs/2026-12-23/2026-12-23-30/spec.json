@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-23-30",
+ "title": "¿Chapoteo o curva?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿CHAPOTEO O CURVA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por etapa del chico: Ballena (rociador, chapoteo) contra Rip Curve (tobogán con curva), siempre con adulto.",
+ "voice_text": "Ballena o Rip Curve, ¿cuál es para el tuyo? Para el que recién se anima, la Ballena: rociador y chapoteo tranquilo. Para el que ya se tira de todo, la Rip Curve: un tobogán que dobla antes del agua. Las dos, desde los dos años y con un grande al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo chapotea o ya se tira? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #ballena #ripcurve #verano #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "rip"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Rip Curve"
+ ]
+}

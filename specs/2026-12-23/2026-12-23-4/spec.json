@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-4",
+ "title": "¿Por qué se ve azul?",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "¿POR QUÉ SE VE AZUL?",
+ "rol": "conversion",
+ "cta": "venta",
+ "hipotesis": "Laboratorio (ficha curiosidad-2d, tema azul, cierre de venta): de Raman en el Mediterráneo al fondo del Parque.",
+ "voice_text": "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente? En mil novecientos veintiuno, un físico indio, C. V. Raman, cruzaba el Mediterráneo en barco. Y no aceptó que el mar fuera azul solo por reflejar el cielo. Hoy se sabe que el agua absorbe un poco de luz roja. Pero eso se nota recién con varios metros de agua. Con la pileta pasa lo mismo: en una pileta de patio hay poca agua. Por eso, en el Parque de Marea, el azul lo pone el fondo. Pedila hoy: buscá MAREA en Mercado Libre.",
+ "post": [
+  "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente? 🤔\n\nEn 1921, C. V. Raman no aceptó que el mar fuera azul solo por reflejar el cielo.\nEl agua absorbe un poco de luz roja, pero se nota recién con varios metros: en una pileta de patio, el azul lo pone el fondo.\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n\n#sabíasque #curiosidades #ciencia #pileta"
+ ],
+ "ficha": "curiosidad-2d",
+ "tema": "azul",
+ "pregunta": "¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente?",
+ "remate": "Con poca agua, el azul lo pone el fondo.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "barco_vapor",
+   "rotulo": "MEDITERRÁNEO · 1921"
+  },
+  "cielo_espejo",
+  "luz",
+  "profundidad",
+  "real",
+  "real"
+ ]
+}

@@ -49,7 +49,7 @@
    ],
    "producto": "rip",
    "ojo": "no decir que un producto de Marea trae rociador si no está en content/EDITOR.md",
-   "usado": null,
+   "usado": "2026-12-22",
    "prueba": "c03"
   },
   {
@@ -67,7 +67,7 @@
    ],
    "producto": "jirafa",
    "ojo": "no recomendar poner cloro ni dosis (ver 29/11 'Dejá de ponerle cloro')",
-   "usado": null,
+   "usado": "2026-12-22",
    "prueba": "c04"
   },
   {
@@ -84,7 +84,7 @@
    ],
    "producto": "parque",
    "ojo": "usar una pileta con fondo azul en las tomas (Parque o Jirafa)",
-   "usado": null,
+   "usado": "2026-12-23",
    "prueba": "c05"
   },
   {
@@ -186,7 +186,7 @@
      "abierto",
      "cerrado"
     ],
-    "usado": null
+    "usado": "2026-12-22"
    },
    {
     "tema": "vecino",

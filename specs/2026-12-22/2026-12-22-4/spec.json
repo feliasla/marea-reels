@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-22-4",
+ "title": "¿Por qué llevan rociador?",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "¿POR QUÉ LLEVAN ROCIADOR?",
+ "rol": "conversion",
+ "cta": "venta",
+ "hipotesis": "Laboratorio (ficha curiosidad-2d, tema rociador, cierre de venta): de la pintura egipcia al tobogán de la Jirafa.",
+ "voice_text": "¿Por qué los toboganes de agua llevan rociador? Hace casi cuatro mil años, en Egipto, alguien pintó una escena en una tumba. Un grupo arrastra una estatua en un trineo, y uno va adelante, echando agua en la arena. En dos mil catorce, físicos de Ámsterdam lo midieron: con la arena mojada justa, arrastrar cuesta la mitad de fuerza. Con la pileta pasa lo mismo. Con agua se hace una capa finita: casi no hay roce, y se baja de un tirón. Por eso la Jirafa de Marea trae tobogán y rociador. Pedila hoy: buscá MAREA en Mercado Libre.",
+ "post": [
+  "¿Por qué los toboganes de agua llevan rociador? 🤔\n\nEn una tumba egipcia de hace casi 4000 años se ve a alguien echando agua delante de un trineo.\nEn 2014, físicos de Ámsterdam midieron que la arena mojada justa reduce a la mitad la fuerza para arrastrar.\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n\n#sabíasque #curiosidades #ciencia #pileta"
+ ],
+ "ficha": "curiosidad-2d",
+ "tema": "rociador",
+ "pregunta": "¿Por qué los toboganes de agua llevan rociador?",
+ "remate": "Una capa de agua: casi no hay roce y bajás de un tirón.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "egipto",
+   "rotulo": "EGIPTO · 1900 A. C."
+  },
+  "egipto_pintura",
+  {
+   "e": "laboratorio",
+   "rotulo": "ÁMSTERDAM · 2014"
+  },
+  "real",
+  "friccion",
+  "real"
+ ]
+}

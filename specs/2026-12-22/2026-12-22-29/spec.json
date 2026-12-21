@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-22-29",
+ "title": "¿Con rociador o de panza?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿CON ROCIADOR O DE PANZA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS de toboganes por cómo juega el chico: Jirafa (tobogán y rociador) contra Soak N Splash (recto, de panza).",
+ "voice_text": "¿Qué tobogán va con tu hijo? La Jirafa trae tobogán y rociador: bajan y se mojan de arriba. La Soak N Splash tiene un tobogán recto, para tirarse de panza. Si se queda mirando el agua caer, Jirafa. Si llega corriendo, Soak. ¿Cuál es el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Rociador o panzazo? Contanos 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #tobogan #jirafa #verano #regalo"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ]
+}
