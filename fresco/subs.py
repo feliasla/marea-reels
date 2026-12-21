@@ -106,7 +106,15 @@ def quemar(entrada, guion, salida):
     grupos = alinear(tiempos(entrada), lineas)
     with tempfile.NamedTemporaryFile('w', suffix='.ass', delete=False, encoding='utf-8') as f:
         f.write(ass(grupos, pr['width'], pr['height'])); a = f.name
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', entrada, '-vf', f"ass={a}:fontsdir={FONTS}",
+    # corta la música muerta del final: termina 1,5 s después de la última palabra (sube la retención)
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', entrada],
+                               capture_output=True, text=True).stdout)
+    ult = max((p[1] for g in grupos for p in g), default=dur)
+    corte = []
+    if dur - ult > 2.5:
+        fin = ult + 1.5
+        corte = ['-t', f'{fin:.2f}', '-af', f'afade=t=out:st={fin - 0.8:.2f}:d=0.8']
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', entrada, *corte, '-vf', f"ass={a}:fontsdir={FONTS}",
                     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', salida],
                    check=True)
     os.unlink(a)

@@ -21,8 +21,16 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
 4. Esperar cada video (`get-video-generation-status`), bajar el mp4 de la URL que devuelve (media.canva.com) y unir:
    `python fresco/armar.py <id-corto> "<título>" <formato> A.mp4 B.mp4 --lineas "frase 1|frase 2|..." --caption "<texto del post, 1-2 líneas + 3-5 hashtags>"`
    (`--lineas` = el guion exacto, en orden: se usa para los subtítulos.)
+4b. **Control de calidad (obligatorio)** antes de dejarlo en la cola:
+   - `python fresco/qa.py fresco/cola/<archivo>.mp4` → si dice REVISAR (frase mal dicha, cortada o que no se entiende), regenerar esa parte una vez; si vuelve a fallar, cambiar la frase por una más simple y regenerar.
+   - Mirar 6 cuadros del video (`ffmpeg ... select ... tile=6x1`): mismo personaje, misma escena y misma manta azul en las dos partes; si la parte B no continúa la A (otro perro, otro lugar, otra manta), regenerar la B.
+   - Al publicar, `subs.py` corta sola la música muerta del final (1,5 s después de la última palabra).
 5. Sumar cada reel a `fresco/ideas_usadas.json` (fecha, formato, personaje, gancho) y hacer commit + push a `main`.
    Los subtítulos (blanco con la palabra activa en verde) los pone `publicar.py` al publicar.
+
+## Guion: reglas que ya aprendimos
+- **El producto aparece recién en el giro** (inicio de la parte B o fin de la A). En la parte A se muestra el problema (calor, perro sufriendo) sin la manta a la vista; si la manta está desde el principio, el "¿qué es esto?" pierde sorpresa.
+- Una sola idea por reel, exagerada y entendible sin sonido.
 
 ## Ganchos visuales (el primer segundo manda)
 El primer plano tiene que ser una **imagen que frena el scroll sin sonido**: movimiento fuerte, exageración y el contraste **rojo/naranja = calor → azul = FRESCO**. Nada de arrancar con el perro quieto o con una intro. Rotá estos (y sumá nuevos del mismo estilo):
