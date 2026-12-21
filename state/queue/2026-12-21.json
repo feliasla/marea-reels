@@ -324,7 +324,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿A quién mojan primero en tu casa? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #rociador #pileta #verano #ballena",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18132867832920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "16:20",
