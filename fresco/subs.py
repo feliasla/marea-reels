@@ -107,7 +107,7 @@ def quemar(entrada, guion, salida):
     with tempfile.NamedTemporaryFile('w', suffix='.ass', delete=False, encoding='utf-8') as f:
         f.write(ass(grupos, pr['width'], pr['height'])); a = f.name
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', entrada, '-vf', f"ass={a}:fontsdir={FONTS}",
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'copy', '-movflags', '+faststart', salida],
+                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', salida],
                    check=True)
     os.unlink(a)
 

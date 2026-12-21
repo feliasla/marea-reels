@@ -106,12 +106,19 @@ def publicar_uno():
         hist.append({**reg, 'redes': {'error_token': str(e)[:300]}})
         json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('sin acceso a la página de FRESCO:', e); return
-    try: reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
-    except Exception as e: reg['redes']['instagram'] = f'error: {str(e)[:300]}'
-    try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
-    except Exception as e: reg['redes']['facebook'] = f'error: {str(e)[:300]}'
-    try: reg['redes'].update(buffer_post(final, texto, g.get('titulo', 'FRESCO')))
-    except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
+    solo = set(g.get('solo') or ['instagram', 'facebook', 'buffer'])
+    if 'instagram' in solo:
+        for intento in range(3):                       # el upload de IG a veces falla de una (ProcessingFailedError)
+            try:
+                reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok); break
+            except Exception as e:
+                reg['redes']['instagram'] = f'error: {str(e)[:300]}'; time.sleep(45)
+    if 'facebook' in solo:
+        try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
+        except Exception as e: reg['redes']['facebook'] = f'error: {str(e)[:300]}'
+    if 'buffer' in solo:
+        try: reg['redes'].update(buffer_post(final, texto, g.get('titulo', 'FRESCO')))
+        except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
     hist = json.load(open(REG, encoding='utf-8')) if os.path.exists(REG) else []
     hist.append(reg); json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if any(not str(v).startswith('error') for v in reg['redes'].values()):
