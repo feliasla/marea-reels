@@ -82,8 +82,11 @@ def publicar_uno():
     mp4 = js[:-5] + '.mp4'
     final = os.path.join('/tmp', os.path.basename(mp4))
     try:
-        import subs
-        subs.quemar(mp4, g.get('lineas') or g.get('guion', ''), final)
+        if g.get('subs', True) is False:
+            final = mp4                      # ya viene con subtítulos (videos del editor)
+        else:
+            import subs
+            subs.quemar(mp4, g.get('lineas') or g.get('guion', ''), final)
     except Exception as e:
         print('subtítulos fallaron, sale sin subtítulos:', e); final = mp4
     texto = (g.get('caption') or g.get('titulo', 'FRESCO')).strip() + CTA
