@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
  "estilo": {
   "pesos": {
@@ -23,29 +23,29 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.2276,
-   "hombre-A": 0.1906,
-   "mujer-E": 0.2074,
-   "hombre-C": 0.3745
+   "mujer": 0.2385,
+   "hombre-A": 0.186,
+   "mujer-E": 0.2255,
+   "hombre-C": 0.35
   },
   "criterio": "ganadores: hombre-C, mujer, mujer-E"
  },
  "formato": {
   "pesos": {
-   "lista": 0.1827,
-   "mito": 0.0777,
-   "vs": 0.0585,
-   "pov": 0.1534,
-   "noticia": 0.0508,
-   "quiz": 0.1058,
-   "dato": 0.0758,
-   "chat": 0.0717,
-   "checklist": 0.0285,
-   "historia": 0.0899,
-   "ranking": 0.0567,
-   "cartel": 0.0486
+   "lista": 0.0969,
+   "mito": 0.0642,
+   "vs": 0.091,
+   "pov": 0.1624,
+   "noticia": 0.0398,
+   "quiz": 0.0854,
+   "dato": 0.0628,
+   "chat": 0.0634,
+   "checklist": 0.03,
+   "historia": 0.1988,
+   "ranking": 0.0512,
+   "cartel": 0.0542
   },
-  "criterio": "ganadores: lista, pov, quiz"
+  "criterio": "ganadores: historia, pov, lista"
  },
  "apertura": {
   "pesos": {
@@ -68,14 +68,14 @@
  },
  "herramienta": {
   "pesos": {
-   "motor": 0.2991,
-   "hyperframes": 0.2195,
-   "animate-recorte": 0.094,
-   "animate-pixel": 0.1284,
-   "ffmpeg": 0.1501,
-   "blender": 0.1089
+   "motor": 0.2646,
+   "hyperframes": 0.3061,
+   "animate-recorte": 0.0833,
+   "animate-pixel": 0.11,
+   "ffmpeg": 0.1296,
+   "blender": 0.1064
   },
-  "criterio": "ganadores: motor, hyperframes, ffmpeg"
+  "criterio": "ganadores: hyperframes, motor, ffmpeg"
  },
  "familia": {
   "pesos": {
@@ -94,22 +94,22 @@
  },
  "ficha": {
   "pesos": {
-   "abuela-en-mis-tiempos": 0.0364,
-   "abuelo-ni-loco": 0.0364,
-   "cinco-formas": 0.0121,
-   "curiosidad-2d": 0.0364,
-   "enero-en-20": 0.0121,
-   "gotita-serie": 0.0485,
-   "historia-3d-maqueta": 0.0364,
-   "mama-cinco-minutitos": 0.0364,
-   "mira-la-fila": 0.0121,
-   "nadie-mi-hijo": 0.0121,
-   "papa-no-me-meto": 0.0364,
-   "papa-una-mas-noche": 0.0364,
-   "tres-antes-de-inflar": 0.0485,
+   "abuela-en-mis-tiempos": 0.0092,
+   "abuelo-ni-loco": 0.0092,
+   "cinco-formas": 0.0031,
+   "curiosidad-2d": 0.0092,
+   "enero-en-20": 0.0031,
+   "gotita-serie": 0.0122,
+   "historia-3d-maqueta": 0.0092,
+   "mama-cinco-minutitos": 0.0092,
+   "mira-la-fila": 0.0031,
+   "nadie-mi-hijo": 0.0031,
+   "papa-no-me-meto": 0.0092,
+   "papa-una-mas-noche": 0.3085,
+   "tres-antes-de-inflar": 0.0122,
    "motor": 0.6
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: papa-una-mas-noche, motor"
  },
  "cierre": {
   "pesos": {
@@ -130,53 +130,53 @@
    "mira-la-fila": 0.0125,
    "nadie-mi-hijo": 0.0125,
    "papa-no-me-meto": 0.0125,
-   "papa-una-mas-noche": 0.0125,
+   "papa-una-mas-noche": 0.6814,
    "tres-antes-de-inflar": 0.0125,
-   "motor:lista": 0.1711,
-   "motor:mito": 0.0649,
-   "motor:vs": 0.0456,
-   "motor:pov": 0.1414,
-   "motor:noticia": 0.0441,
-   "motor:quiz": 0.0932,
-   "motor:dato": 0.0747,
-   "motor:chat": 0.0447,
-   "motor:checklist": 0.0172,
-   "motor:historia": 0.0771,
-   "motor:ranking": 0.0438,
-   "motor:cartel": 0.0322
+   "motor:lista": 0.0185,
+   "motor:mito": 0.0144,
+   "motor:vs": 0.0158,
+   "motor:pov": 0.0194,
+   "motor:noticia": 0.0134,
+   "motor:quiz": 0.0155,
+   "motor:dato": 0.0146,
+   "motor:chat": 0.0138,
+   "motor:checklist": 0.0127,
+   "motor:historia": 0.0159,
+   "motor:ranking": 0.0138,
+   "motor:cartel": 0.0133
   },
-  "criterio": "ganadores: motor:lista, motor:pov, motor:quiz"
+  "criterio": "ganadores: papa-una-mas-noche, motor:pov, motor:lista"
  },
  "visual": {
   "pesos": {
-   "abuela-en-mis-tiempos": 0.0833,
-   "abuelo-ni-loco": 0.0833,
-   "cinco-formas": 0.0833,
-   "curiosidad-2d": 0.0833,
-   "enero-en-20": 0.0833,
-   "mama-cinco-minutitos": 0.0833,
-   "mira-la-fila": 0.0833,
-   "nadie-mi-hijo": 0.0833,
-   "papa-no-me-meto": 0.0833,
-   "papa-una-mas-noche": 0.0833,
-   "tres-antes-de-inflar": 0.0833,
-   "motor": 0.0833
+   "abuela-en-mis-tiempos": 0.025,
+   "abuelo-ni-loco": 0.025,
+   "cinco-formas": 0.025,
+   "curiosidad-2d": 0.025,
+   "enero-en-20": 0.025,
+   "mama-cinco-minutitos": 0.025,
+   "mira-la-fila": 0.025,
+   "nadie-mi-hijo": 0.025,
+   "papa-no-me-meto": 0.725,
+   "papa-una-mas-noche": 0.025,
+   "tres-antes-de-inflar": 0.025,
+   "motor": 0.025
   },
-  "criterio": "parejo (faltan datos)"
+  "criterio": "ganadores: papa-no-me-meto, motor"
  },
  "formatos_por_dia": {
-  "lista": 5,
+  "lista": 3,
   "mito": 2,
-  "vs": 2,
+  "vs": 3,
   "pov": 5,
-  "noticia": 2,
-  "quiz": 3,
+  "noticia": 1,
+  "quiz": 2,
   "dato": 2,
   "chat": 2,
   "checklist": 1,
-  "historia": 3,
-  "ranking": 2,
-  "cartel": 1
+  "historia": 6,
+  "ranking": 1,
+  "cartel": 2
  },
  "fichas_por_dia": {
   "abuela-en-mis-tiempos": 1,
@@ -184,15 +184,15 @@
   "cinco-formas": 1,
   "curiosidad-2d": 1,
   "enero-en-20": 1,
-  "gotita-serie": 2,
+  "gotita-serie": 1,
   "historia-3d-maqueta": 1,
   "mama-cinco-minutitos": 1,
   "mira-la-fila": 1,
   "nadie-mi-hijo": 1,
   "papa-no-me-meto": 1,
-  "papa-una-mas-noche": 1,
-  "tres-antes-de-inflar": 2,
-  "motor": 15
+  "papa-una-mas-noche": 9,
+  "tres-antes-de-inflar": 1,
+  "motor": 9
  },
  "cierre_curiosidad": {
   "venta": 0.5,
@@ -201,33 +201,33 @@
  },
  "cruces_del_dia": [
   {
-   "guion": "papa-una-mas-noche",
-   "visual": "abuela-en-mis-tiempos",
-   "por": "nuevo"
-  },
-  {
-   "guion": "cinco-formas",
-   "visual": "mira-la-fila",
-   "por": "nuevo"
-  },
-  {
-   "guion": "abuelo-ni-loco",
+   "guion": "enero-en-20",
    "visual": "cinco-formas",
    "por": "nuevo"
   },
   {
-   "guion": "mama-cinco-minutitos",
-   "visual": "papa-una-mas-noche",
+   "guion": "curiosidad-2d",
+   "visual": "nadie-mi-hijo",
    "por": "nuevo"
   },
   {
-   "guion": "papa-no-me-meto",
+   "guion": "tres-antes-de-inflar",
    "visual": "abuelo-ni-loco",
    "por": "nuevo"
   },
   {
-   "guion": "motor:historia",
-   "visual": "mama-cinco-minutitos",
+   "guion": "motor:ranking",
+   "visual": "mira-la-fila",
+   "por": "nuevo"
+  },
+  {
+   "guion": "cinco-formas",
+   "visual": "tres-antes-de-inflar",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:dato",
+   "visual": "enero-en-20",
    "por": "nuevo"
   }
  ]
