@@ -20,6 +20,7 @@ def agenda(day):
          ('metrics.yml', '04:00', 50), ('plan.yml', '05:10', 17 * 60)]     # sin plan no sale nada en el día: se recupera hasta las 22
     a += [('buffer.yml', h, 120) for h in ('06:10', '09:40', '13:10', '16:40', '19:40')]
     a += [('publish.yml', f'{h:02d}:{m:02d}', 15) for h in range(7, 24) for m in (1, 21, 41)]
+    a += [('fresco.yml', h, 50) for h in ('11:05', '14:05', '17:05', '19:35', '21:35')]   # reels de FRESCO (1 por turno si hay en fresco/cola)
     if day.weekday() == 4: a.append(('report.yml', '08:40', 12 * 60))   # viernes
     return a
 

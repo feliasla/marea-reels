@@ -1,0 +1,116 @@
+"""Publica el próximo reel de FRESCO de la cola (fresco/cola/<id>.mp4 + <id>.json).
+
+Le quema los subtítulos (fresco/subs.py) y lo sube a:
+  - Instagram @fresco.argentina (Reels, por API)          -> FRESCO_IG_TOKEN (+ FRESCO_IG_USER_ID opcional)
+  - Facebook página Frescoarg (Reels de la página)          -> mismo token (+ FRESCO_PAGE_ID opcional)
+  - TikTok y YouTube Shorts por Buffer (si hay canal)       -> BUFFER_API_KEY + FRESCO_BUFFER_TIKTOK / FRESCO_BUFFER_YOUTUBE
+Cada red es independiente: si una falla, las otras salen igual y queda anotado en fresco/publicados.json.
+
+uso: python fresco/publicar.py          (publica 1)
+     python fresco/publicar.py check    (imprime cuántos hay en cola, para Actions)
+     python fresco/publicar.py cuentas  (muestra qué páginas/IG ve el token, sin publicar)
+"""
+import os, sys, json, glob, time, datetime as dt, urllib.request, urllib.parse
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(AQUI), 'engine')); sys.path.insert(0, AQUI)
+import ig  # noqa: E402
+
+COLA = os.path.join(AQUI, 'cola')
+REG = os.path.join(AQUI, 'publicados.json')
+G, V = ig.G, ig.V
+DRY = os.environ.get('DRY_RUN', '0') == '1'
+CTA = '\n\n🐾 FRESCO · manta refrescante para perros y gatos\nEnvío gratis a todo el país · 30% OFF llevando 2\nComprala en frescoarg.myshopify.com (link en la bio)'
+
+
+def pendientes():
+    return sorted(glob.glob(os.path.join(COLA, '*.json')))
+
+
+def token():
+    return os.environ['FRESCO_IG_TOKEN'].strip()
+
+
+def cuentas(tok):
+    d = ig._req(f'{G}/me/accounts?fields=id,name,access_token,instagram_business_account{{id,username}}&limit=100&access_token={tok}')
+    return d.get('data', [])
+
+
+def pagina(tok):
+    """(page_id, page_token, ig_id) de Frescoarg / fresco.argentina."""
+    pid, igid = os.environ.get('FRESCO_PAGE_ID'), os.environ.get('FRESCO_IG_USER_ID')
+    for p in cuentas(tok):
+        u = (p.get('instagram_business_account') or {}).get('username', '')
+        if (pid and p['id'] == pid) or (not pid and ('fresco' in p.get('name', '').lower() or 'fresco' in u.lower())):
+            return p['id'], p.get('access_token', tok), igid or (p.get('instagram_business_account') or {}).get('id')
+    if pid: return pid, tok, igid
+    raise RuntimeError('el token no ve la página de FRESCO (Frescoarg)')
+
+
+def fb_reel(path, texto, pid, ptok):
+    st = ig._req(f'{G}/{pid}/video_reels', {'upload_phase': 'start', 'access_token': ptok})
+    vid = st['video_id']
+    up = ig._req(f'https://rupload.facebook.com/video-upload/{V}/{vid}', raw=open(path, 'rb').read(),
+                 headers={'Authorization': f'OAuth {ptok}', 'offset': '0', 'file_size': str(os.path.getsize(path))})
+    if not up.get('success'): raise RuntimeError(f'subida FB falló: {up}')
+    ig._req(f'{G}/{pid}/video_reels', {'upload_phase': 'finish', 'video_id': vid, 'video_state': 'PUBLISHED',
+                                       'description': texto, 'access_token': ptok})
+    return vid
+
+
+def buffer_post(path, texto, titulo):
+    canales = {k: os.environ.get(f'FRESCO_BUFFER_{k.upper()}', '').strip() for k in ('tiktok', 'youtube')}
+    canales = {k: v for k, v in canales.items() if v}
+    if not canales or not os.environ.get('BUFFER_API_KEY'): return {}
+    import buffer as B
+    org = os.environ.get('BUFFER_ORG_ID') or B.organizations()[0]['id']
+    asset = B.upload_video(path, org)
+    due = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=10)).isoformat(timespec='seconds').replace('+00:00', 'Z')
+    out = {}
+    for red, ch in canales.items():
+        try:
+            meta = {'youtube': {'title': titulo[:95], 'categoryId': '22'}} if red == 'youtube' else None
+            out[red] = B.create_post(ch, texto, due, asset['id'], metadata=meta)['id']
+        except Exception as e:
+            out[red] = f'error: {str(e)[:200]}'
+    return out
+
+
+def publicar_uno():
+    pend = pendientes()
+    if not pend: print('cola vacía'); return
+    js = pend[0]; g = json.load(open(js, encoding='utf-8'))
+    mp4 = js[:-5] + '.mp4'
+    final = os.path.join('/tmp', os.path.basename(mp4))
+    try:
+        import subs
+        subs.quemar(mp4, g.get('lineas') or g.get('guion', ''), final)
+    except Exception as e:
+        print('subtítulos fallaron, sale sin subtítulos:', e); final = mp4
+    texto = (g.get('caption') or g.get('titulo', 'FRESCO')).strip() + CTA
+    reg = {'id': g.get('id', os.path.basename(js)[:-5]), 'titulo': g.get('titulo'), 'formato': g.get('formato'),
+           'fecha': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'redes': {}}
+    if DRY:
+        print('DRY_RUN: no publico', final); return
+    tok = token(); pid, ptok, igid = pagina(tok)
+    try: reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
+    except Exception as e: reg['redes']['instagram'] = f'error: {str(e)[:300]}'
+    try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
+    except Exception as e: reg['redes']['facebook'] = f'error: {str(e)[:300]}'
+    try: reg['redes'].update(buffer_post(final, texto, g.get('titulo', 'FRESCO')))
+    except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
+    hist = json.load(open(REG, encoding='utf-8')) if os.path.exists(REG) else []
+    hist.append(reg); json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if any(not str(v).startswith('error') for v in reg['redes'].values()):
+        os.remove(js); os.path.exists(mp4) and os.remove(mp4)     # salió en al menos una red: sale de la cola
+    print(json.dumps(reg, ensure_ascii=False))
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'run'
+    if cmd == 'check':
+        print(f'due={1 if pendientes() else 0}')
+    elif cmd == 'cuentas':
+        for p in cuentas(token()):
+            print(p['id'], p.get('name'), (p.get('instagram_business_account') or {}))
+    else:
+        publicar_uno()

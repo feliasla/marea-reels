@@ -1,0 +1,46 @@
+name: fresco-publicar
+# Publica 1 reel de FRESCO de fresco/cola (subtítulos + IG + Facebook + TikTok/Shorts por Buffer).
+# Lo dispara `reloj` a sus horas (engine/reloj.py); también se puede correr a mano.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: 'Solo armar el video, no publicar', default: '0'}
+concurrency: {group: fresco, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}'}
+      - id: chk
+        run: python3 fresco/publicar.py check | tee -a "$GITHUB_OUTPUT"
+      - if: steps.chk.outputs.due == '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - if: steps.chk.outputs.due == '1'
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - if: steps.chk.outputs.due == '1'
+        uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: whisper-small}
+      - if: steps.chk.outputs.due == '1'
+        run: pip install -q numpy faster-whisper
+      - if: steps.chk.outputs.due == '1'
+        env:
+          FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
+          FRESCO_IG_USER_ID: ${{ vars.FRESCO_IG_USER_ID }}
+          FRESCO_PAGE_ID: ${{ vars.FRESCO_PAGE_ID }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          FRESCO_BUFFER_TIKTOK: ${{ vars.FRESCO_BUFFER_TIKTOK }}
+          FRESCO_BUFFER_YOUTUBE: ${{ vars.FRESCO_BUFFER_YOUTUBE }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python fresco/publicar.py
+      - name: guardar (sacar de la cola + registro)
+        if: steps.chk.outputs.due == '1'
+        run: |
+          git config user.name fresco-bot && git config user.email fresco-bot@users.noreply.github.com
+          git add -A fresco/
+          git diff --cached --quiet && exit 0
+          git commit -qm "fresco: publicado $(date -u +%FT%H%M)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done
