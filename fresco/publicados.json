@@ -74,5 +74,15 @@
    "facebook": "1191009233482785",
    "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17874900849676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: container {'id': '17874900975676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
   }
+ },
+ {
+  "id": "20261221-15",
+  "titulo": "FRESCO - POV Luna busca dónde echarse",
+  "formato": "pov-perro",
+  "fecha": "2026-12-21T22:36:47+00:00",
+  "redes": {
+   "facebook": "1105678865817066",
+   "instagram": "18158671264467101"
+  }
  }
 ]
