@@ -158,8 +158,19 @@ def publicar_uno():
         except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
     hist = json.load(open(REG, encoding='utf-8')) if os.path.exists(REG) else []
     hist.append(reg); json.dump(hist, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    if any(not str(v).startswith('error') for v in reg['redes'].values()):
-        os.remove(js); os.path.exists(mp4) and os.remove(mp4)     # salió en al menos una red: sale de la cola
+    ok = [k for k, v in reg['redes'].items() if not str(v).startswith('error')]
+    if ok:
+        fallo_ig = 'instagram' in solo and 'instagram' not in ok
+        if fallo_ig and g.get('intentos_ig', 0) < 2:
+            # Instagram falló pero otra red salió: queda en la cola solo para IG, se reintenta en el próximo horario
+            g['solo'] = ['instagram']; g['intentos_ig'] = g.get('intentos_ig', 0) + 1
+            if final != mp4 and os.path.exists(final):
+                import shutil; shutil.copy(final, mp4); g['subs'] = False
+            nuevo = os.path.join(os.path.dirname(js), 'zz-reintento-' + os.path.basename(js))
+            json.dump(g, open(nuevo, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            os.rename(mp4, nuevo[:-5] + '.mp4'); os.remove(js)
+        else:
+            os.remove(js); os.path.exists(mp4) and os.remove(mp4)     # salió en al menos una red: sale de la cola
     print(json.dumps(reg, ensure_ascii=False))
 
 
