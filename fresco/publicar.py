@@ -37,15 +37,17 @@ def cuentas(tok):
     return d.get('data', [])
 
 
+IG_FRESCO = os.environ.get('FRESCO_IG_USERNAME', 'fresco.argentina')
+
+
 def pagina(tok):
-    """(page_id, page_token, ig_id) de Frescoarg / fresco.argentina."""
-    pid, igid = os.environ.get('FRESCO_PAGE_ID'), os.environ.get('FRESCO_IG_USER_ID')
+    """(page_id, page_token, ig_id) de la página cuyo Instagram es EXACTAMENTE @fresco.argentina.
+    Nunca elige otra cuenta (ojo: el IG de Marea antes se llamaba @frescoarg_)."""
     for p in cuentas(tok):
-        u = (p.get('instagram_business_account') or {}).get('username', '')
-        if (pid and p['id'] == pid) or (not pid and ('fresco' in p.get('name', '').lower() or 'fresco' in u.lower())):
-            return p['id'], p.get('access_token', tok), igid or (p.get('instagram_business_account') or {}).get('id')
-    if pid: return pid, tok, igid
-    raise RuntimeError('el token no ve la página de FRESCO (Frescoarg)')
+        igc = p.get('instagram_business_account') or {}
+        if igc.get('username', '').lower() == IG_FRESCO and 'marea' not in p.get('name', '').lower():
+            return p['id'], p.get('access_token', tok), igc['id']
+    raise RuntimeError(f'el token no ve una página con el Instagram @{IG_FRESCO}; no publico nada')
 
 
 def fb_reel(path, texto, pid, ptok):
