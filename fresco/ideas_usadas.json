@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "fecha": "2026-12-21",
+  "id": "20261221-11",
+  "titulo": "FRESCO - Ramón y el ventilador",
+  "formato": "humor-depto",
+  "estilo": "mockumentary",
+  "personaje": "perro salchicha Ramón (pañuelo mostaza)",
+  "gancho": "ventilador que se rinde"
+ },
+ {
+  "fecha": "2026-12-21",
+  "id": "20261221-13",
+  "titulo": "FRESCO - Pancho el escéptico",
+  "formato": "resena-esceptica",
+  "personaje": "pug Pancho",
+  "gancho": "perro derretido"
+ }
+]
