@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-21-14",
+ "title": "¿Por qué se calienta más rápido?",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "¿POR QUÉ SE CALIENTA MÁS RÁPIDO?",
+ "rol": "conversion",
+ "cta": "venta",
+ "hipotesis": "Laboratorio (ficha curiosidad-2d, tema calor, cierre de venta): curiosidad con dato real que termina en la Jirafa.",
+ "voice_text": "¿Por qué el agua de una pileta chica se calienta más rápido? Hacia mil setecientos sesenta, un profesor escocés de Glasgow, Joseph Black, mostró algo que hoy parece obvio. Con el mismo calor, no todas las sustancias suben de temperatura igual. Y el agua, en especial, necesita mucha energía para calentarse. Con la pileta pasa lo mismo. Menos agua necesita menos energía: con el mismo sol, poca agua se entibia en un rato. Por eso la Jirafa de Marea, llena a la mañana y al sol, se entibia en un rato. Pedila hoy: buscá MAREA en Mercado Libre.",
+ "post": [
+  "¿Por qué el agua de una pileta chica se calienta más rápido? 🤔\n\nHacia 1760, Joseph Black mostró que el agua necesita mucha energía para calentarse.\nMenos agua, menos energía: con el mismo sol, se entibia en un rato.\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#sabíasque #curiosidades #ciencia #pileta"
+ ],
+ "ficha": "curiosidad-2d",
+ "tema": "calor",
+ "pregunta": "¿Por qué el agua de una pileta chica se calienta más rápido?",
+ "remate": "Menos agua, menos energía: con el mismo sol, se entibia antes.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "cientifico",
+   "rotulo": "ESCOCIA · 1760"
+  },
+  "experimento",
+  "experimento",
+  "playa",
+  "cantidad",
+  "real"
+ ],
+ "voz": "hombre-A",
+ "familia": "curiosidad",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D"
+}

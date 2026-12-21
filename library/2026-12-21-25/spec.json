@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-21-25",
+ "title": "Si fueran tu familia",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "SI FUERAN TU FAMILIA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: cada modelo como un integrante de la familia, para elegir y etiquetar.",
+ "voice_text": "Si las piletas fueran tu familia. Uno: la Jirafa es la tía divertida, con tobogán y rociador. Dos: la Ballena es la abuela: agua tranquila. Tres: el Parque acuático es el tío del fútbol, con aro y arco. Cuatro: la Rip Curve es el primo aventurero. Cinco: la Soak N Splash, tu hermano, que se tira de panza. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál sos vos? Etiquetá a tu familia 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#familia #humor #pileta #regalo #verano"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI FUERAN TU",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FAMILIA",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.65",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: la jirafa es la tía…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🦒"
+    }
+   ],
+   "at": 1.87
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: LA",
+     "y": 432,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA ES LA",
+     "y": 560,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "ABUELA: AGUA…",
+     "y": 688,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.68
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.39",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: el parque acuático es el…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🏀"
+    }
+   ],
+   "at": 8.53
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: LA",
+     "y": 423,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RIP CURVE ES",
+     "y": 560,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PRIMO…",
+     "y": 697,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.16
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.41",
+   "items": [
+    {
+     "type": "badge",
+     "n": 5,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Cinco: la soak n splash, tu…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💦"
+    }
+   ],
+   "at": 16.31
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.78",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.76
+  }
+ ]
+}

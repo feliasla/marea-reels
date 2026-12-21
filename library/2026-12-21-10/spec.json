@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-21-10",
+ "title": "POV: sos el primer día del verano",
+ "formato": "pov",
+ "producto": "jirafa",
+ "gancho": "POV: SOS EL PRIMER DÍA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:pov × visual papa-no-me-meto): el primer día del verano (21/12) personificado.",
+ "voice_text": "POV: sos el primer día del verano. Llegás un lunes, sin avisar. Nadie te esperaba tan temprano. Pero en un patio ya te tienen preparada la Jirafa. Te reciben con tobogán, rociador y gritos. Un grande se sienta al lado, mirando, como quien cuida algo que pasa rápido. Vos te quedás hasta tarde. Te vas sabiendo que mañana vuelven. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Hoy empieza el verano: ¿cómo lo recibieron en tu casa? 🌞\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pov #pileta #familia #jirafa"
+ ],
+ "visual": "papa-no-me-meto",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.71",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: SOS EL",
+     "y": 444,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER DÍA",
+     "y": 595,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "LLEGÁS UN LUNES, SIN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AVISAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 3.75
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.66",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE TE ESPERABA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TAN TEMPRANO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.98
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN UN PATIO YA TE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIENEN PREPARADA LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.77
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.82",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE RECIBEN CON",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN, ROCIADOR Y",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRITOS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 10.54
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.69",
+   "items": [
+    {
+     "type": "text",
+     "text": "UN GRANDE SE SIENTA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL LADO, MIRANDO,",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMO QUIEN CUIDA…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 14.87
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS TE QUEDÁS HASTA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TARDE.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 19.1
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.23",
+   "items": [
+    {
+     "type": "text",
+     "text": "TE VAS SABIENDO QUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MAÑANA VUELVEN.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 20.59
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.1
+  }
+ ]
+}

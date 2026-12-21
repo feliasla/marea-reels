@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-21-16",
+ "title": "Imaginate que tenés 80 años",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "IMAGINATE QUE TENÉS 80 AÑOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:historia × visual abuela-en-mis-tiempos: la supervisión desde los ojos de la abuela (mecanismo del top 'Imaginate que tenés…').",
+ "voice_text": "Imaginate que tenés ochenta años. Te sientan en una silla al lado de la Rip Curve. Tu trabajo es uno solo: mirar. Ves bajar a tu nieta por la curva, una vez, diez veces. Cada vez, te busca con la mirada antes de tirarse. Y vos asentís. Nadie te pidió que cuides, pero cuidás. Como siempre. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es la que mira en tu familia? 💛\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nietos #pileta #verano #ripcurve"
+ ],
+ "visual": "abuela-en-mis-tiempos",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.15",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TENÉS 80 AÑOS",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.11",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te sientan en una",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Silla al lado de la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Rip…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.23
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tu trabajo es uno",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Solo: mirar.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.32
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.11",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ves bajar a tu nieta",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Por la curva, una",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Vez…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.39
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.14",
+   "items": [
+    {
+     "type": "text",
+     "text": "Cada vez, te busca",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Con la mirada antes",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De tirarse.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.16
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos asentís.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.45
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.75",
+   "items": [
+    {
+     "type": "text",
+     "text": "Nadie te pidió que",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Cuides, pero cuidás.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.42
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.1",
+   "items": [
+    {
+     "type": "text",
+     "text": "Como siempre.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.24
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.95
+  }
+ ]
+}

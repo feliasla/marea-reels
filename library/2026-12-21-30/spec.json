@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-21-30",
+ "title": "¿Qué pide el primer día?",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "¿QUÉ PIDE EL PRIMER DÍA?",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Quiz de identificación del primer día de verano (mecanismo top quiz para comentar la letra).",
+ "voice_text": "Hoy empieza el verano: ¿qué es lo primero que te pide tu hijo? A) un helado, B) la pileta, C) quedarse despierto hasta tarde. La respuesta correcta es la B, y antes del desayuno. Con la Rip Curve en el patio, el verano arranca en la curva. Vos, con el mate, al lado. Contame tu letra. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué te pidió hoy tu hijo? Comentá la letra 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #quiz #pileta #chicos #ripcurve"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ PIDE EL",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER DÍA?",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) un helado",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "un"
+    },
+    {
+     "type": "pill",
+     "text": "B) la pileta",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "C) quedarse despierto has",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "quedarse"
+    }
+   ],
+   "at": 3.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.16
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Con la rip curve en el…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 12.51
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, CON EL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MATE, AL",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LADO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 15.64
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Contame tu letra.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.01
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.23",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.99
+  }
+ ]
+}

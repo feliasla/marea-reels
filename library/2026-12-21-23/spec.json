@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-21-23",
+ "title": "Según su peli favorita",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "SEGÚN SU PELI FAVORITA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: elegir el modelo según el género de película que mira el chico.",
+ "voice_text": "Qué pileta elegir según su peli favorita. Uno: si mira las de autos, la Rip Curve y su curva. Dos: si mira las de fútbol, el Parque acuático, con arco y aro. Tres: si mira las de animales, la Jirafa o la Ballena, con rociador. Cuatro: si mira las de superhéroes, la Soak N Splash, de panza. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué peli mira tu hijo en loop? 🎬\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pelis #chicos #pileta #regalo #verano"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SEGÚN SU PELI",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FAVORITA",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.13",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: si mira las de autos…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🛝"
+    }
+   ],
+   "at": 3.33
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: SI MIRA",
+     "y": 423,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LAS DE",
+     "y": 560,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "FÚTBOL, EL…",
+     "y": 697,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.5
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.63",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: si mira las de animales…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🦒"
+    }
+   ],
+   "at": 13.11
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: SI",
+     "y": 423,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRA LAS DE",
+     "y": 560,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SUPERHÉROES,",
+     "y": 697,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 17.9
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-01.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.23
+  }
+ ]
+}

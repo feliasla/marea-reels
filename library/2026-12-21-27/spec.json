@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-21-27",
+ "title": "¿Tímido o mandado?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿TÍMIDO O MANDADO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Ballena vs Soak N Splash con ángulo nuevo: el carácter del chico (tímido o mandado), con Flex para Nochebuena.",
+ "voice_text": "¿Tu hijo es tímido o mandado? Si es tímido, la Ballena: agua tranquila, rociador, y entra cuando quiere. Si es mandado, la Soak N Splash: tobogán recto, de panza, y otra vez. Las dos, con un grande al lado y desde los dos años. Para Nochebuena, fijate si te sale envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tímido o mandado? Comentá 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ballena #soaknsplash #navidad #pileta #regalo"
+ ],
+ "vs": [
+  "ballena",
+  "soak"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Soak N Splash"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿TÍMIDO O MANDADO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Soak N Splash"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.66",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es tímido, la ballena: agua…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 1.99
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MANDADO, LA",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOAK N",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.56
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.35",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Las dos, con un grande al…",
+     "y": 1300,
+     "size": 54,
+     "icon": "⏳"
+    }
+   ],
+   "at": 13.63
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NOCHEBUENA,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FIJATE SI TE",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 16.8
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.52",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.63
+  }
+ ]
+}

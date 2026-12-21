@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-21-8",
+ "title": "Cinco minutos, que vamos al súper",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "CINCO MINUTOS, QUE VAMOS AL SÚPER",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la salida al súper que se convierte en pedido y mamá mirando al borde.",
+ "voice_text": "En cinco minutos salen, que vamos al súper. Minuto uno: todos en el agua. Minuto dos: una vuelta más en la Ballena. Minuto tres: alguien pide quedarse. Minuto cuatro: mamá revisa la lista. Minuto cinco: la lista dice protector, agua y helado. Pedido por teléfono. Nadie sale. Mamá tampoco: se sienta al borde, a mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién gana en tu casa: el súper o la pileta? 🛒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mama #humor #pileta #verano #ballena"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

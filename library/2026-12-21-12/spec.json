@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-21-12",
+ "title": "¿Por qué de a 1?",
+ "formato": "dato",
+ "producto": "soak",
+ "gancho": "¿POR QUÉ DE A 1?",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Cruce motor:dato × visual curiosidad-2d: la regla de bajar de a uno explicada como curiosidad.",
+ "voice_text": "1 por vez: es la regla de oro del tobogán, y tiene su porqué. Cuando bajan dos juntos, el de atrás no puede frenar y termina encima del de adelante. Por eso en la Soak N Splash se baja de a uno, y el siguiente espera que abajo quede libre. Un grande da la largada. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sabías por qué es de a uno? Mandáselo a alguien 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tobogan #cuidado #pileta #verano #reglas"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "1 por vez: es la regla de oro del tobogán, y tiene su porqué.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "CUANDO BAJAN DOS JUNTOS"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "Un grande da la largada",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "¿POR QUÉ DE A",
+     "y": 1056,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "1?",
+     "y": 1184,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Cuando bajan dos juntos, el de…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 4.03
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "POR ESO EN LA",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SOAK N",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH…",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.4
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El siguiente espera que abajo…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛒"
+    }
+   ],
+   "at": 12.89
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "UN GRANDE DA",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA LARGADA.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.74
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.16",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.63
+  }
+ ]
+}

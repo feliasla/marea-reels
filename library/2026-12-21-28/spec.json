@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-21-28",
+ "title": "¿Solista o de equipo?",
+ "formato": "vs",
+ "producto": "parque",
+ "gancho": "¿SOLISTA O DE EQUIPO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS Rip Curve vs Parque con ángulo nuevo: juego individual (turnos) contra juego en equipo (partido).",
+ "voice_text": "¿Tu hijo es solista o de equipo? Si es solista, la Rip Curve: su turno, su curva, su salpicada. Si es de equipo, el Parque acuático: aro de básquet, arco y partido con los primos. En las dos, el árbitro es un grande al lado del agua. Elegí por cómo juega, no por lo que piden los primos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Solista o de equipo? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ripcurve #parqueacuatico #pileta #regalo #verano"
+ ],
+ "vs": [
+  "rip",
+  "parque"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Parque"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SOLISTA O DE EQUIPO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "par_front.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si es solista, la rip curve…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 3.91
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES DE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EQUIPO, EL",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.78
+  },
+  {
+   "bg": "cover:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "En las dos, el árbitro es…",
+     "y": 1340,
+     "size": 50,
+     "icon": "💧"
+    }
+   ],
+   "at": 13.85
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "ELEGÍ POR",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CÓMO JUEGA,",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NO POR LO…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 17.64
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.93
+  }
+ ]
+}

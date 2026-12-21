@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-21-2",
+ "title": "¿Ya empezó el verano?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿YA EMPEZÓ EL VERANO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:chat × visual enero-en-20: chat entre hermanas el día que empieza el verano, con Flex para Nochebuena.",
+ "voice_text": "Hoy empieza el verano, ¿te enteraste? Sí, y los chicos ya no saben qué hacer. ¿Y qué vas a hacer con ellos? Tobogán con curva, en el patio. ¿La Rip Curve? Esa. ¿Llega antes de Nochebuena? Fijate si te sale envío Flex. Pasame cómo se busca. Marea. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo arrancó el verano en tu casa? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #hermanas #pileta #navidad #ripcurve"
+ ],
+ "visual": "enero-en-20",
+ "chat_nombres": [
+  "Caro",
+  "Yo"
+ ],
+ "chat_grupo": "Hermanas 👯",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermanas 👯",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿YA EMPEZÓ EL",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VERANO?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Hoy empieza el verano, ¿te enteraste?",
+     "side": "left",
+     "name": "Caro",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, y los chicos ya no saben qué hacer.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.21
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y qué vas a hacer con ellos?",
+     "side": "left",
+     "name": "Caro",
+     "y": 1090,
+     "at": 4.3
+    },
+    {
+     "type": "bubble",
+     "text": "Tobogán con curva, en el patio.",
+     "side": "right",
+     "name": "",
+     "y": 1340,
+     "at": 6.07
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿La Rip Curve?",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 9.34
+    },
+    {
+     "type": "bubble",
+     "text": "Esa.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 10.75
+    },
+    {
+     "type": "bubble",
+     "text": "¿Llega antes de Nochebuena?",
+     "side": "left",
+     "name": "Caro",
+     "y": 980,
+     "at": 11.81
+    },
+    {
+     "type": "bubble",
+     "text": "Fijate si te sale envío Flex.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 14.84
+    }
+   ],
+   "at": 9.34
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Pasame cómo se busca.",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 16.89
+    },
+    {
+     "type": "bubble",
+     "text": "Marea.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 20.4
+    }
+   ],
+   "at": 16.89
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.32",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.79
+  }
+ ]
+}

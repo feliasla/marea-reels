@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-21-15",
+ "title": "Por qué dejaron de meterse al río",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "¿POR QUÉ NO AL RÍO?",
+ "rol": "conversion",
+ "cta": "venta",
+ "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema costanera, cierre de venta): el balneario de la Costanera Sur con giro y cierre a la Ballena.",
+ "voice_text": "Por qué los porteños dejaron de meterse al río. Costanera Sur, once de diciembre de mil novecientos dieciocho. Abre el Balneario Municipal, frente al río. En los años veinte, las reglas son estrictas. Hombres y mujeres se bañan separados, y nadie puede estar en el agua más de media hora. Hasta los años cincuenta, miles de porteños van a refrescarse ahí. Pero el agua se va ensuciando. Y el balneario, de a poco, se vacía. En mil novecientos setenta y cinco llega el cartel final: prohibido bañarse. Hoy, sin límite de media hora, el balneario puede estar en tu patio: la Ballena de Marea, con un grande mirando. Pedila hoy: buscá MAREA en Mercado Libre.",
+ "post": [
+  "Por qué los porteños dejaron de meterse al río 🏖️\nEl 11 de diciembre de 1918 abrió el Balneario Municipal de la Costanera Sur; en los años 20 no se podía estar más de media hora en el agua.\nEn 1975 se prohibió bañarse en esa costa.\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#historia #buenosaires #costanera #verano"
+ ],
+ "ficha": "historia-3d-maqueta",
+ "tema": "costanera",
+ "portada": [
+  "1918",
+  "AL RÍO"
+ ],
+ "lugar": "COSTANERA SUR · diciembre de 1918",
+ "remate": "1975: prohibido bañarse en la Costanera Sur.",
+ "escenas": [
+  "portada",
+  "costanera",
+  "balneario",
+  {
+   "e": "reglas",
+   "lupa": "cartel"
+  },
+  "reglas",
+  "balneario",
+  "agua_turbia",
+  "vacio",
+  {
+   "e": "prohibido",
+   "lupa": "cartel"
+  },
+  "real"
+ ],
+ "voz": "mujer",
+ "familia": "historia",
+ "herramienta": "hyperframes",
+ "estilo_lab": "historia-3D-maqueta"
+}

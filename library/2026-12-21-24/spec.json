@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-21-24",
+ "title": "Cómo sacarlos sin llanto",
+ "formato": "lista",
+ "producto": "parque",
+ "gancho": "CÓMO SACARLOS SIN LLANTO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: jugadas para terminar la tarde sin llanto, con el vaciado como cierre.",
+ "voice_text": "Cómo sacarlos del Parque acuático sin llanto, en cuatro jugadas. Uno: avisás cinco minutos antes, no uno. Dos: el último gol lo patea el más chico. Tres: carrera hasta la toalla, y el que llega primero elige la merienda. Cuatro: vaciás la pileta con ellos mirando, para que sepan que terminó. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es tu jugada para sacarlos? 🏁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tips #chicos #pileta #verano #parqueacuatico"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "CÓMO SACARLOS",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIN LLANTO",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 1,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Uno: avisás cinco minutos antes…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 3.27
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "badge",
+     "n": 2,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "DOS: EL",
+     "y": 432,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ÚLTIMO GOL LO",
+     "y": 560,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "PATEA EL…",
+     "y": 688,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.16
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "badge",
+     "n": 3,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "pill",
+     "text": "Tres: carrera hasta la toalla, y…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 8.87
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "badge",
+     "n": 4,
+     "x": 170,
+     "y": 300
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 409,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VACIÁS LA",
+     "y": 560,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PILETA CON",
+     "y": 711,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.16
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.15
+  }
+ ]
+}

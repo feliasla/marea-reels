@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-21-21",
+ "title": "¿Qué acercó a papá?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿QUÉ ACERCÓ A PAPÁ?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce papa-no-me-meto × visual papa-una-mas-noche: el 'mirame' como lo que rompe la frase, en formato quiz.",
+ "voice_text": "Papá dijo: yo miro desde la ventana. ¿Qué lo hizo acercarse? A) el olor a protector, B) un grito de mirame, C) la última bajada de panza. La respuesta correcta es la B. Un mirame, y papá ya estaba al lado de la Soak N Splash. Después vino la última bajada, y otra última. Y ahí se quedó. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #quiz #pileta #verano #tobogan"
+ ],
+ "ficha": "papa-no-me-meto",
+ "visual": "papa-una-mas-noche",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

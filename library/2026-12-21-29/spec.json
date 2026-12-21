@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-21-29",
+ "title": "¿Se pelean por el tobogán?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿SE PELEAN POR EL TOBOGÁN?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado: los turnos del tobogán los ordena el adulto, no el que grita más.",
+ "voice_text": "Se pelean por el tobogán de la Jirafa: ¿qué hacés? A) que se arreglen solos, B) gana el más grande, C) parás todo y armás turnos. La respuesta correcta es la C. En el tobogán no se empuja y se baja de a uno. La fila la ordena el grande que mira, no el que grita más fuerte. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tobogan #quiz #pileta #verano #hermanos"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿SE PELEAN",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POR EL",
+     "y": 600,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN?",
+     "y": 751,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) que se arreglen solos",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "que"
+    },
+    {
+     "type": "pill",
+     "text": "B) gana el más grande",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "gana"
+    },
+    {
+     "type": "pill",
+     "text": "C) parás todo y armás tur",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "parás"
+    }
+   ],
+   "at": 2.83
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.31",
+   "items": [
+    {
+     "type": "pill",
+     "text": "En el tobogán no se empuja…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 11.23
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA FILA LA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ORDENA EL",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE QUE…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 14.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.46",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.03
+  }
+ ]
+}

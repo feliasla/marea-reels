@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-21-19",
+ "title": "La última del primer día",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "LA ÚLTIMA DEL PRIMER DÍA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada del primer día de verano, como último momento.",
+ "voice_text": "Último momento: la última bajada del primer día de verano. Minuto uno: la última, dice papá. Minuto dos: la última, pero con rociador. Minuto tres: la última de verdad, por el tobogán de la Jirafa. Minuto cinco: la última la elige papá: todos juntos bajo el rociador. Minuto siete: toallas, pijama, y mañana más. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas últimas hubo hoy? 🌙\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #verano #pileta #ultima #jirafa"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}
