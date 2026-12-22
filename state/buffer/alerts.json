@@ -288,5 +288,19 @@
    "2026-12-16-18: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-16-18/spec.json",
    "2026-12-20-1: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-20-1/spec.json'"
   ]
+ },
+ {
+  "at": "2026-12-22T16:41-03:00",
+  "errors": [
+   "2026-12-19-4: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-19-4/spec.json'",
+   "2026-12-18-18: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-18-18/spec.json",
+   "2026-12-19-6: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-19-6/spec.json'",
+   "2026-12-20-8: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-20-8/spec.json'",
+   "2026-12-17-18: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-17-18/spec.json",
+   "2026-12-19-18: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-19-18/spec.json",
+   "2026-12-19-23: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-19-23/spec.json",
+   "2026-12-16-18: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-16-18/spec.json",
+   "2026-12-20-1: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/marea-reels/marea-reels/engine/render.py', '/home/runner/work/marea-reels/marea-reels/library/2026-12-20-1/spec.json'"
+  ]
  }
 ]
