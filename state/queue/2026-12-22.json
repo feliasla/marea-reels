@@ -455,13 +455,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "informativo",
    "ficha": "tres-antes-de-inflar",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Dónde escondés los regalos grandes? 🤫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tips #verano",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "tres-antes-de-inflar",
+   "error": "render"
   },
   {
    "time": "20:00",
