@@ -161,8 +161,10 @@
    "visual": "nadie-mi-hijo",
    "variant": {},
    "caption": "¿Por qué la pileta te pone los ojos rojos? 👀\n\nEn 1908, Jersey City empezó a clorar el agua de red de forma continua.\nLo que irrita los ojos son sobre todo las cloraminas: cloro combinado con transpiración, pis y protector.\nEnviáselo a ese amigo que no lo sabía 📩\n\n#sabíasque #curiosidades #ciencia #verano",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133002715920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133002715920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18109774235274484",
+   "posted_at": "2026-12-22T11:24-03:00"
   },
   {
    "time": "11:40",
