@@ -84,5 +84,15 @@
    "facebook": "1105678865817066",
    "instagram": "18158671264467101"
   }
+ },
+ {
+  "id": "20261221-mimi",
+  "titulo": "FRESCO - Mimí y la cámara térmica",
+  "formato": "gata-diva / gancho cámara térmica",
+  "fecha": "2026-12-22T00:36:15+00:00",
+  "redes": {
+   "facebook": "2161671378043996",
+   "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17874928650676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: container {'id': '17874928755676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+  }
  }
 ]
