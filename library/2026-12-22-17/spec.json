@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22-17",
+ "title": "¿Cuántos partidos es uno más?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿CUÁNTOS PARTIDOS ES «UNO MÁS»?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como quiz, con cuotas en la web para el regalo.",
+ "voice_text": "Papá dijo: un partido más y apago la luz del patio. ¿Cuántos partidos se jugaron? A) uno, B) tres, C) hasta que el arquero pidió cambio. La respuesta correcta es la C. Con aro y arco, el Parque siempre tiene revancha. Si es para regalar, en la web también podés pagar en cuotas. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué letra elegiste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #papa #futbol #pileta #regalo"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

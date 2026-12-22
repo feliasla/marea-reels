@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-22-28",
+ "title": "Mitos del tío del 24",
+ "formato": "mito",
+ "producto": "rip",
+ "gancho": "MITOS DEL TÍO DEL 24",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: mitos sobre el tío que llega a Nochebuena, con la regla de mirar de verdad.",
+ "voice_text": "Mito: el tío solo viene a comer. Verdad: se queda al lado de la Rip Curve, contando bajadas. Mito: el tío divertido no cuida. Verdad: si se ofrece a mirar, mira de verdad, sin celular. Mito: el tío se cansa primero. Verdad, a medias: se cansa, pero pide una curva más. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Etiquetá al tío que se queda mirando 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tio #navidad #mitos #pileta #ripcurve"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DEL TÍO",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL 24",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: SE",
+     "y": 822,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUEDA AL LADO",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE LA…",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 2.29
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EL TÍO",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DIVERTIDO NO",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUIDA.",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 7.88
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: SI SE",
+     "y": 822,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "OFRECE A",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRAR, MIRA…",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 10.21
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EL TÍO",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE CANSA",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMERO.",
+     "y": 1087,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 15.18
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 799,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: SE",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CANSA, PERO",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 20.25
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.36",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.66
+  }
+ ]
+}

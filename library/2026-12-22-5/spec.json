@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22-5",
+ "title": "Martes 22, en 20 segundos",
+ "formato": "noticia",
+ "producto": "rip",
+ "gancho": "MARTES 22, EN 20 SEGUNDOS",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha enero-en-20): un martes cualquiera de diciembre contado toma por toma, de la canilla al atardecer.",
+ "voice_text": "Martes veintidós, en veinte segundos. Se abre la canilla. El plástico empieza a brillar. La curva de la Rip Curve espera. Primer chapuzón. Primer grito. Se arma la fila. Alguien vuelve a la fila otra vez. Un grande mira desde el borde. El sol baja despacio. ¿Cuántas bajadas aguanta el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas bajadas aguanta el tuyo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pileta #tobogan #ripcurve #diciembre"
+ ],
+ "ficha": "enero-en-20",
+ "voz": "hombre-A",
+ "familia": "broll",
+ "herramienta": "ffmpeg"
+}

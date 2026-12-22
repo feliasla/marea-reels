@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22-10",
+ "title": "Nadie: mi hijo en pijama",
+ "formato": "pov",
+ "producto": "rip",
+ "gancho": "NADIE: MI HIJO EN PIJAMA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha nadie-mi-hijo): expectativa/realidad de la mañana, con el grande que sale a mirar como remate.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hijo a las siete de la mañana, en pijama, mirando la pileta. Expectativa: se queda quieto y espera que alguien se levante. Realidad: despierta a toda la casa para que un grande salga a mirarlo. Primera bajada por la curva de la Rip Curve, antes del desayuno. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A qué hora se levanta el tuyo en vacaciones? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #nadie #verano #pileta #ripcurve"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "voz": "mujer",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

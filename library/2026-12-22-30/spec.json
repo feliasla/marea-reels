@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-22-30",
+ "title": "¿Curva o cancha?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿CURVA O CANCHA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por tipo de casa: Rip Curve (tobogán con curva) contra Parque (aro y arco).",
+ "voice_text": "Rip Curve o Parque, ¿qué va con tu casa? La Rip Curve tiene un tobogán que dobla antes de llegar al agua: para el que vive tirándose. El Parque trae aro de básquet y arco: para la casa donde todo termina en partido. Si son dos, que voten. Si empatan, revancha. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa votan curva o cancha? 🗳️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #ripcurve #parque #verano #regalo"
+ ],
+ "vs": [
+  "rip",
+  "parque"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Parque"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CURVA O CANCHA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "par_front.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La rip curve tiene un tobogán…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 3.97
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA EL QUE",
+     "y": 489,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "VIVE",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TIRÁNDOSE.",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 7.2
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El parque trae aro de básquet…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 9.04
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI SON DOS,",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE VOTEN.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.63
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.62",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si empatan, revancha.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 15.4
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.77
+  }
+ ]
+}

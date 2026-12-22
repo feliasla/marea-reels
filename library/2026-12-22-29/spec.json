@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-22-29",
+ "title": "¿Con rociador o de panza?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿CON ROCIADOR O DE PANZA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS de toboganes por cómo juega el chico: Jirafa (tobogán y rociador) contra Soak N Splash (recto, de panza).",
+ "voice_text": "¿Qué tobogán va con tu hijo? La Jirafa trae tobogán y rociador: bajan y se mojan de arriba. La Soak N Splash tiene un tobogán recto, para tirarse de panza. Si se queda mirando el agua caer, Jirafa. Si llega corriendo, Soak. ¿Cuál es el tuyo? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Rociador o panzazo? Contanos 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #tobogan #jirafa #verano #regalo"
+ ],
+ "vs": [
+  "jirafa",
+  "soak"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Soak N Splash"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CON ROCIADOR O DE PAN",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Soak N Splash"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.82",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La jirafa trae tobogán y rociador…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 1.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SOAK N",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH TIENE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN TOBOGÁN…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.22
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.75",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si se queda mirando el agua…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 9.61
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LLEGA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CORRIENDO,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOAK.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.22
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.49",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿cuál es el tuyo?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 14.05
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.33",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.12
+  }
+ ]
+}

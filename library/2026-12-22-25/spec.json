@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-22-25",
+ "title": "Ranking de formas de entrar",
+ "formato": "ranking",
+ "producto": "rip",
+ "gancho": "RANKING DE FORMAS DE ENTRAR",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:ranking × visual mira-la-fila: cinco formas de entrar al agua, con el grande que da el ok como número uno.",
+ "voice_text": "Ranking de formas de entrar al agua. Puesto cinco: el que prueba con el dedo y dice que está fría. Puesto cuatro: el que entra de a poquito, temblando. Puesto tres: el que se sienta en el borde a pensarlo. Puesto dos: el que baja por la curva de la Rip Curve gritando. Puesto uno: el que entra porque el grande dijo ya. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál de los cinco es el tuyo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ranking #verano #pileta #ripcurve #humor"
+ ],
+ "visual": "mira-la-fila",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "RANKING DE",
+     "y": 149,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FORMAS DE",
+     "y": 300,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.31",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: el que prueba con…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.25
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: EL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE ENTRA DE",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 6.1
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: el que se sienta…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.47
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 269,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL QUE BAJA",
+     "y": 420,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 12.46
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.14",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto uno: el que entra porque…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 16.65
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.46
+  }
+ ]
+}

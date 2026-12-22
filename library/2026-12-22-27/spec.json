@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-22-27",
+ "title": "Faltan 2 días",
+ "formato": "dato",
+ "producto": "soak",
+ "gancho": "FALTAN 2 DÍAS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:dato × visual enero-en-20: cuenta regresiva a Nochebuena con Flex y estreno el 25.",
+ "voice_text": "Faltan 2 días para Nochebuena. Si la Soak N Splash es el regalo, todavía podés: fijate si te sale envío Flex. Tobogán recto, para bajar de panza. Se infla con el inflador que tengas. Y se estrena el 25, con sol y un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el regalo del 24? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tobogan #envioflex"
+ ],
+ "visual": "enero-en-20",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "2",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "FALTAN 2 DÍAS",
+     "y": 1120,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.26",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si la soak n splash es…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💦"
+    }
+   ],
+   "at": 1.99
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "TOBOGÁN",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RECTO, PARA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BAJAR DE",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.86
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se infla con el inflador que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🎈"
+    }
+   ],
+   "at": 10.59
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "25",
+     "size": 330,
+     "y": 700
+    },
+    {
+     "type": "text",
+     "text": "SE ESTRENA EL",
+     "y": 1052,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "25, CON SOL",
+     "y": 1180,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 12.64
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.01",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.01
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-22-9",
+ "title": "Mirá quién pide la toalla",
+ "formato": "cartel",
+ "producto": "parque",
+ "gancho": "MIRÁ QUIÉN PIDE LA TOALLA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): la toalla que nadie usa como remate del que decía que hacía frío.",
+ "voice_text": "Mirá quién pide la toalla primero. Mirá al que dijo que el agua estaba fría. Mirá cómo vuelve corriendo al aro del Parque. Mirá al grande que lo cuida desde el borde. Mirá la toalla, tirada en el pasto, sin usar. Y mirá la hora: nadie quiere salir. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién pide la toalla primero en tu casa? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pileta #basquet #chicos #humor"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "mujer",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}
