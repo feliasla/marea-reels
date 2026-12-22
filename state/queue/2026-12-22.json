@@ -54,13 +54,16 @@
    "producto": "soak",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "ffmpeg",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
-   "visual": "enero-en-20",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Ya tenés el regalo del 24? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #tobogan #envioflex",
-   "status": "pending"
+   "status": "posted",
+   "ficha_fallo": "enero-en-20",
+   "media_id": "18123999182007109",
+   "posted_at": "2026-12-22T08:25-03:00"
   },
   {
    "time": "08:40",
