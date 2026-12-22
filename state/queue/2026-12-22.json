@@ -242,7 +242,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿Cuántas bajadas aguanta el tuyo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pileta #tobogan #ripcurve #diciembre",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://graph.facebook.com/v25.0/17841427608483604/media_publish: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Se produjo un error de servidor interno. Vuelve a intentarlo más tarde.\",\"error_user_title\":\"Error interno genérico\",\"fbtrace_id\":\"AW3lBQSw9vzGaBJpQyF9URV\"}}"
   },
   {
    "time": "14:00",
