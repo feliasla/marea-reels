@@ -39,5 +39,23 @@
   "formato": "gata-diva",
   "personaje": "gata blanca Mimí (collar de perlas)",
   "gancho": "cámara térmica"
+ },
+ {
+  "fecha": "2026-12-22",
+  "id": "20261222-toto",
+  "titulo": "FRESCO - Toto y la ola de calor",
+  "formato": "noticiero",
+  "estilo": "perro-que-habla",
+  "personaje": "bulldog francés atigrado Toto (moño rojo)",
+  "gancho": "noticiero"
+ },
+ {
+  "fecha": "2026-12-22",
+  "id": "20261222-simon",
+  "titulo": "FRESCO - Simón y la escarcha",
+  "formato": "claymation",
+  "estilo": "gato-que-habla",
+  "personaje": "gato naranja de plastilina Simón (collar verde)",
+  "gancho": "escarcha que se expande"
  }
 ]
