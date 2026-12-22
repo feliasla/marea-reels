@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "nota": "~70% a lo que gana, ~30% parejo para seguir probando",
  "estilo": {
   "pesos": {
@@ -23,27 +23,27 @@
  },
  "voz": {
   "pesos": {
-   "mujer": 0.2385,
-   "hombre-A": 0.186,
-   "mujer-E": 0.2255,
-   "hombre-C": 0.35
+   "mujer": 0.2291,
+   "hombre-A": 0.2169,
+   "mujer-E": 0.2236,
+   "hombre-C": 0.3304
   },
   "criterio": "ganadores: hombre-C, mujer, mujer-E"
  },
  "formato": {
   "pesos": {
-   "lista": 0.0969,
-   "mito": 0.0642,
-   "vs": 0.091,
-   "pov": 0.1624,
-   "noticia": 0.0398,
-   "quiz": 0.0854,
-   "dato": 0.0628,
-   "chat": 0.0634,
-   "checklist": 0.03,
-   "historia": 0.1988,
-   "ranking": 0.0512,
-   "cartel": 0.0542
+   "lista": 0.074,
+   "mito": 0.0469,
+   "vs": 0.0476,
+   "pov": 0.128,
+   "noticia": 0.038,
+   "quiz": 0.0691,
+   "dato": 0.042,
+   "chat": 0.0565,
+   "checklist": 0.027,
+   "historia": 0.3736,
+   "ranking": 0.0396,
+   "cartel": 0.0578
   },
   "criterio": "ganadores: historia, pov, lista"
  },
@@ -68,12 +68,12 @@
  },
  "herramienta": {
   "pesos": {
-   "motor": 0.2646,
-   "hyperframes": 0.3061,
-   "animate-recorte": 0.0833,
-   "animate-pixel": 0.11,
-   "ffmpeg": 0.1296,
-   "blender": 0.1064
+   "motor": 0.2657,
+   "hyperframes": 0.3135,
+   "animate-recorte": 0.0769,
+   "animate-pixel": 0.1028,
+   "ffmpeg": 0.1419,
+   "blender": 0.0992
   },
   "criterio": "ganadores: hyperframes, motor, ffmpeg"
  },
@@ -104,12 +104,12 @@
    "mama-cinco-minutitos": 0.0092,
    "mira-la-fila": 0.0031,
    "nadie-mi-hijo": 0.0031,
-   "papa-no-me-meto": 0.0092,
-   "papa-una-mas-noche": 0.3085,
+   "papa-no-me-meto": 0.3046,
+   "papa-una-mas-noche": 0.013,
    "tres-antes-de-inflar": 0.0122,
    "motor": 0.6
   },
-  "criterio": "ganadores: papa-una-mas-noche, motor"
+  "criterio": "ganadores: papa-no-me-meto, papa-una-mas-noche, motor"
  },
  "cierre": {
   "pesos": {
@@ -129,52 +129,52 @@
    "mama-cinco-minutitos": 0.0125,
    "mira-la-fila": 0.0125,
    "nadie-mi-hijo": 0.0125,
-   "papa-no-me-meto": 0.0125,
-   "papa-una-mas-noche": 0.6814,
+   "papa-no-me-meto": 0.6347,
+   "papa-una-mas-noche": 0.0848,
    "tres-antes-de-inflar": 0.0125,
-   "motor:lista": 0.0185,
-   "motor:mito": 0.0144,
-   "motor:vs": 0.0158,
-   "motor:pov": 0.0194,
-   "motor:noticia": 0.0134,
-   "motor:quiz": 0.0155,
-   "motor:dato": 0.0146,
-   "motor:chat": 0.0138,
-   "motor:checklist": 0.0127,
-   "motor:historia": 0.0159,
-   "motor:ranking": 0.0138,
-   "motor:cartel": 0.0133
+   "motor:lista": 0.0134,
+   "motor:mito": 0.0128,
+   "motor:vs": 0.0128,
+   "motor:pov": 0.0136,
+   "motor:noticia": 0.0127,
+   "motor:quiz": 0.0128,
+   "motor:dato": 0.0128,
+   "motor:chat": 0.0127,
+   "motor:checklist": 0.0126,
+   "motor:historia": 0.0139,
+   "motor:ranking": 0.0127,
+   "motor:cartel": 0.0128
   },
-  "criterio": "ganadores: papa-una-mas-noche, motor:pov, motor:lista"
+  "criterio": "ganadores: papa-no-me-meto, papa-una-mas-noche, motor:historia"
  },
  "visual": {
   "pesos": {
-   "abuela-en-mis-tiempos": 0.025,
+   "abuela-en-mis-tiempos": 0.2959,
    "abuelo-ni-loco": 0.025,
    "cinco-formas": 0.025,
    "curiosidad-2d": 0.025,
    "enero-en-20": 0.025,
-   "mama-cinco-minutitos": 0.025,
+   "mama-cinco-minutitos": 0.0681,
    "mira-la-fila": 0.025,
    "nadie-mi-hijo": 0.025,
-   "papa-no-me-meto": 0.725,
-   "papa-una-mas-noche": 0.025,
+   "papa-no-me-meto": 0.025,
+   "papa-una-mas-noche": 0.4109,
    "tres-antes-de-inflar": 0.025,
    "motor": 0.025
   },
-  "criterio": "ganadores: papa-no-me-meto, motor"
+  "criterio": "ganadores: papa-una-mas-noche, abuela-en-mis-tiempos, mama-cinco-minutitos"
  },
  "formatos_por_dia": {
-  "lista": 3,
-  "mito": 2,
-  "vs": 3,
-  "pov": 5,
+  "lista": 2,
+  "mito": 1,
+  "vs": 2,
+  "pov": 4,
   "noticia": 1,
   "quiz": 2,
-  "dato": 2,
+  "dato": 1,
   "chat": 2,
   "checklist": 1,
-  "historia": 6,
+  "historia": 11,
   "ranking": 1,
   "cartel": 2
  },
@@ -189,8 +189,8 @@
   "mama-cinco-minutitos": 1,
   "mira-la-fila": 1,
   "nadie-mi-hijo": 1,
-  "papa-no-me-meto": 1,
-  "papa-una-mas-noche": 9,
+  "papa-no-me-meto": 9,
+  "papa-una-mas-noche": 1,
   "tres-antes-de-inflar": 1,
   "motor": 9
  },
@@ -201,33 +201,33 @@
  },
  "cruces_del_dia": [
   {
-   "guion": "enero-en-20",
-   "visual": "cinco-formas",
-   "por": "nuevo"
-  },
-  {
-   "guion": "curiosidad-2d",
-   "visual": "nadie-mi-hijo",
-   "por": "nuevo"
-  },
-  {
-   "guion": "tres-antes-de-inflar",
-   "visual": "abuelo-ni-loco",
-   "por": "nuevo"
-  },
-  {
-   "guion": "motor:ranking",
-   "visual": "mira-la-fila",
-   "por": "nuevo"
-  },
-  {
-   "guion": "cinco-formas",
+   "guion": "motor:vs",
    "visual": "tres-antes-de-inflar",
    "por": "nuevo"
   },
   {
-   "guion": "motor:dato",
-   "visual": "enero-en-20",
+   "guion": "motor:historia",
+   "visual": "papa-una-mas-noche",
+   "por": "nuevo"
+  },
+  {
+   "guion": "abuela-en-mis-tiempos",
+   "visual": "nadie-mi-hijo",
+   "por": "nuevo"
+  },
+  {
+   "guion": "mama-cinco-minutitos",
+   "visual": "cinco-formas",
+   "por": "nuevo"
+  },
+  {
+   "guion": "motor:quiz",
+   "visual": "abuela-en-mis-tiempos",
+   "por": "nuevo"
+  },
+  {
+   "guion": "cinco-formas",
+   "visual": "motor",
    "por": "nuevo"
   }
  ]
