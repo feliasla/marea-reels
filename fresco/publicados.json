@@ -124,5 +124,14 @@
    "facebook": "3114845418851507",
    "instagram": "18186941107447875"
   }
+ },
+ {
+  "id": "20261221-11",
+  "titulo": "FRESCO - Ramón y el ventilador",
+  "formato": "humor-depto",
+  "fecha": "2026-12-22T22:36:17+00:00",
+  "redes": {
+   "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17875167636676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: 403 https://graph-video.facebook.com/v25.0/1211094722098409/videos: {\"error\":{\"message\":\"(#200) User does not have sufficient administrative permission for this action on this page. If the page business requires Two Factor Authentication, the user al"
+  }
  }
 ]
