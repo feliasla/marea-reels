@@ -1,0 +1,41 @@
+name: fresco-motor
+# Motor propio de FRESCO (sin Canva ni créditos): arma reels nuevos con tomas de la biblioteca de FRESCO,
+# guion de fresco/motor/guiones.json y voz gratis (Chatterbox) clonada de fresco/motor/voz.wav. Ver fresco/motor/motor.py
+# Lo dispara `reloj` de madrugada; a mano: Actions → fresco-motor → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      cantidad: {description: 'Cuántos reels', default: '3'}
+concurrency: {group: fresco-motor, cancel-in-progress: false}
+permissions: {contents: write}
+env:
+  TQDM_DISABLE: '1'
+  HF_HUB_DISABLE_PROGRESS_BARS: '1'
+jobs:
+  motor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}', fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: fresco-motor-v1
+      - run: |
+          for i in 1 2 3; do command -v ffmpeg >/dev/null && break; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null || sleep 20; done
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts num2words "setuptools<81" faster-whisper opencv-python-headless numpy
+      - run: python fresco/motor/motor.py ${{ github.event.inputs.cantidad || '3' }}
+      - name: guardar
+        if: always()
+        run: |
+          git config user.name fresco-bot && git config user.email fresco-bot@users.noreply.github.com
+          git add -A fresco/cola fresco/motor/usados.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "fresco: motor $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done

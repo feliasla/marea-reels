@@ -19,7 +19,7 @@ uso: python fresco/reciclar.py            (mide + arma)
      python fresco/reciclar.py --dry      (mide y muestra qué haría)
 Env: FRESCO_IG_TOKEN (solo el de FRESCO, nunca el de Marea), FRESCO_RECIC_UMBRAL, FRESCO_RECIC_POR_DIA (2)
 """
-import os, sys, json, glob, subprocess, datetime as dt, random, tempfile, shutil
+import os, re, sys, json, glob, subprocess, datetime as dt, random, tempfile, shutil
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, os.path.join(RAIZ, 'engine'))
@@ -89,6 +89,7 @@ def texto(t, y, size, hasta=None, desde=None):
     """drawtext con caja negra suave; t con \n para dos líneas."""
     lineas = t.split('\n'); out = []
     for i, l in enumerate(lineas):
+        l = re.sub(r'[^\w\s¿?¡!.,:°%…+\-]', '', l).strip()
         l = l.replace(':', '\\:').replace("'", '\u2019').replace('%', '\\%')
         en = ''
         if desde is not None or hasta is not None:
