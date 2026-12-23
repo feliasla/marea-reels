@@ -261,7 +261,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿Qué nota le dejarías vos? ✉️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #regalo #pileta #ripcurve",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133222885920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "14:20",
