@@ -22,7 +22,7 @@ def pide(texto):
 
 
 def main():
-    tok = (os.environ.get('FRESCO_IG_TOKEN') or os.environ.get('IG_TOKEN') or '').strip()
+    tok = os.environ.get('FRESCO_IG_TOKEN', '').strip()
     if not CFG.get('activo'): print('dm: apagado (fresco/dm.json → activo)'); return
     if not tok: print('dm: sin token'); return
     import publicar

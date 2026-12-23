@@ -17,7 +17,6 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - env:
           FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python3 fresco/reciclar.py $([ "${{ github.event.inputs.dry }}" = "1" ] && echo --dry)
       - name: guardar
         run: |

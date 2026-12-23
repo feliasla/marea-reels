@@ -17,7 +17,7 @@ Registro en fresco/reciclados.json.
 
 uso: python fresco/reciclar.py            (mide + arma)
      python fresco/reciclar.py --dry      (mide y muestra qué haría)
-Env: FRESCO_IG_TOKEN (o IG_TOKEN), FRESCO_RECIC_UMBRAL, FRESCO_RECIC_POR_DIA (2)
+Env: FRESCO_IG_TOKEN (solo el de FRESCO, nunca el de Marea), FRESCO_RECIC_UMBRAL, FRESCO_RECIC_POR_DIA (2)
 """
 import os, sys, json, glob, subprocess, datetime as dt, random, tempfile, shutil
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -154,7 +154,7 @@ def mezclar(ids):
 
 
 def main():
-    tok = (os.environ.get('FRESCO_IG_TOKEN') or os.environ.get('IG_TOKEN') or '').strip()
+    tok = os.environ.get('FRESCO_IG_TOKEN', '').strip()
     pub = cargar(REG, []); rec = cargar(RECIC, {})
     medidos = {}
     for p in pub:

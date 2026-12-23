@@ -45,7 +45,6 @@ jobs:
         continue-on-error: true
         env:
           FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python3 fresco/dm.py
       - name: guardar (sacar de la cola + registro)
         if: always()
