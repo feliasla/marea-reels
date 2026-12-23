@@ -1,15 +1,14 @@
 {
  "id": "2026-12-25-28",
- "title": "Pronóstico extendido del patio",
+ "title": "Boletín del verano",
  "formato": "historia",
  "producto": "jirafa",
- "gancho": "PRONÓSTICO EXTENDIDO DEL PATIO",
+ "gancho": "BOLETÍN DEL VERANO",
  "rol": "alcance",
  "cta": "ml",
- "hipotesis": "Idea nueva: el guion como parte meteorológico del patio, del 25 a Año Nuevo.",
- "voice_text": "Pronóstico extendido del patio. Viernes 25: mañana de sobras, tarde con chaparrones del rociador de la Jirafa. Sábado: fila larga en el tobogán, sin nubes. Domingo: probabilidad alta de panzazos. Para toda la semana: un grande mirando desde el borde. Y para el 31, toallas en todas las sillas. Encontralo en Mercado Libre como Marea, o en la web.",
+ "hipotesis": "Idea nueva: el guion como boletín escolar del verano, con notas por materia de pileta.",
+ "voice_text": "Imaginate que el verano tuviera boletín. Boletín de tu hijo, primera semana. Tobogán de la Jirafa: sobresaliente. Esperar la fila: regular, puede mejorar. Salir cuando lo llaman: insuficiente, a marzo. Ponerse protector: muy bueno. Y el grande que mira desde el borde: diez, felicitado. Firma de los padres, abajo. Encontralo en Mercado Libre como Marea, o en la web.",
  "post": [
-  "¿Cómo viene el pronóstico en tu patio? 🌤️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #humor #pronostico #pileta #jirafa"
- ],
- "valid_until": "2026-12-31"
+  "¿Qué nota se saca el tuyo en 'salir cuando lo llaman'? 📒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #humor #hijos #pileta #jirafa"
+ ]
 }
