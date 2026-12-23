@@ -59,6 +59,16 @@ Estilo referencia:
 - **El producto solo en el giro final**; el reel que arrancó mostrando la manta ("El secreto") tuvo 663 likes contra 125.000 del que arrancó con el gato rojo.
 - **CTA de comentario**: cerrar con "Comentá QUIERO y te mando el precio con envío gratis" (en el video y en la descripción). Los otros dos formatos que rinden en esa cuenta: educativo "qué hacer si tu perro tiene golpe de calor — guardalo" y escenas identificables de dueño + perro.
 
+## Plan de prueba (desde 24/12, 7 días; después se compara y se ajusta)
+Sin dejar nuestros formatos: se suman estas pruebas a la tanda diaria.
+- **2 por día: hook "animal rojo de calor" + pregunta de culpa** ("¿sabías que tu perro…?", "puede ser mucho peor… y ese es tu perrito"). Es el patrón de los reels de 1M+ de homess.pe (el contenido de mascotas sin calor ahí no pasa de 10k).
+  - **Rotar el estilo visual del MISMO hook** para ver cuál pega más: día a día alternar **3D tipo Pixar**, **animado 2D/cartoon** y **realista** (perro real con filtro térmico rojo y ondas de calor). Registrar en `ideas_usadas.json` `"render": "3d" | "animado" | "real"`.
+- **1 por día de humor/tendencia identificable**: ej. el dueño acostado en la manta del perro ("yo usando la manta de mi perro cuando lo sacan al parque"), "imaginate vos con un abrigo de piel a 38°".
+- **1 por semana educativo**: "qué hacer si tu perro sufre un golpe de calor — guardalo" (salud, guardados, autoridad).
+- **El resto**: nuestros formatos de siempre (ganchos de arriba).
+- **Todos** cierran con "Comentá QUIERO y te mando el precio con envío gratis" (video + descripción).
+- En `ideas_usadas.json` agregar `"prueba": "rojo" | "humor" | "educativo" | "propio"` para comparar vistas, compartidos y comentarios al día 7.
+
 ## Si algo falla
 - Canva sin cupo de IA o un video que no sale: seguir con los que salieron (mejor 1 bueno que 3 malos) y avisarle a Felipe.
 - Un video con la manta deformada, otro producto o texto raro en pantalla: no se sube; se regenera esa parte una vez.
