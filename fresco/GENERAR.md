@@ -48,6 +48,17 @@ El primer plano tiene que ser una **imagen que frena el scroll sin sonido**: mov
 - **Escala imposible**: el perro chiquito en una manta gigante como pista de patinaje, o el perro gigante en un depto mini.
 Ideas nuevas bienvenidas: siempre una sola idea clara por reel, exagerada y entendible sin audio, con la manta real (asset MAHeTiy3enk) en el centro de la resolución.
 
+## Mezcla de formatos (desde 23/12): mitad "estilo referencia", mitad nuestro
+Referencia: la cuenta homess.pe (Perú, misma manta) hace reels de 60k–125k likes y 30–50k compartidos. Copiamos el FORMATO, nunca sus videos ni su marca. De cada tanda, la mitad va en este estilo y la otra mitad en nuestros formatos de siempre (ganchos de arriba); anotar en `ideas_usadas.json` el campo `"estilo": "referencia"` o `"propio"` para comparar cuál rinde más.
+
+Estilo referencia:
+- **Animación 3D tipo Pixar** (personaje tierno, luz cálida, look de película), no dibujo plano.
+- **El calor se ve**: perro o gato rojo/naranja brillante con ondas de calor, babeando, sobre cerámica al sol. Se entiende en el primer segundo sin audio.
+- **Historia con voz en off y preguntas** ("¿y si te digo que puede ser mucho peor?"), tono identificable tipo "mi perro duerme en el piso y yo con ventilador".
+- **Subtítulos palabra por palabra** con la palabra activa resaltada en un recuadro.
+- **El producto solo en el giro final**; el reel que arrancó mostrando la manta ("El secreto") tuvo 663 likes contra 125.000 del que arrancó con el gato rojo.
+- **CTA de comentario**: cerrar con "Comentá QUIERO y te mando el precio con envío gratis" (en el video y en la descripción). Los otros dos formatos que rinden en esa cuenta: educativo "qué hacer si tu perro tiene golpe de calor — guardalo" y escenas identificables de dueño + perro.
+
 ## Si algo falla
 - Canva sin cupo de IA o un video que no sale: seguir con los que salieron (mejor 1 bueno que 3 malos) y avisarle a Felipe.
 - Un video con la manta deformada, otro producto o texto raro en pantalla: no se sube; se regenera esa parte una vez.
