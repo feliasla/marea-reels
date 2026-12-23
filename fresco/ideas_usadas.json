@@ -66,5 +66,23 @@
   "estilo": "documental épico (voz en off)",
   "personaje": "golden retriever Coco (collar celeste)",
   "gancho": "cae del cielo"
+ },
+ {
+  "fecha": "2026-12-23",
+  "formato": "dato-curioso",
+  "gancho": "huevo frito en la vereda",
+  "id": "20261223-bruno",
+  "personaje": "beagle tricolor Bruno (pañuelo rojo)",
+  "titulo": "FRESCO - Bruno y las 3 señales de calor",
+  "estilo": "perro-que-habla"
+ },
+ {
+  "fecha": "2026-12-23",
+  "formato": "antes-despues-siesta",
+  "gancho": "antes/después en pantalla partida",
+  "id": "20261223-nieve",
+  "personaje": "husky siberiano Nieve (collar amarillo)",
+  "titulo": "FRESCO - La siesta de Nieve: antes y después",
+  "estilo": "documental gracioso (voz en off femenina)"
  }
 ]
