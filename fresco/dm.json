@@ -1,0 +1,9 @@
+{
+ "activo": true,
+ "nota": "Respuesta automática a 'Comentá QUIERO' en los reels de @fresco.argentina (últimos 7 días): DM con el link + respuesta pública. Lo corre fresco.yml en cada turno.",
+ "palabras": ["quiero", "precio", "info", "manta", "link"],
+ "link": "https://frescoarg.myshopify.com/products/fresco-manta-refrigerante-para-mascotas",
+ "dm": "¡Hola! 💙 Acá tenés FRESCO, la manta que enfría sin enchufe, sin agua y sin gel: {link}\n🚚 Envío gratis a todo el país · 30% OFF llevando 2.\nCualquier duda escribinos por acá 🐾",
+ "respuesta_publica": ["¡Te lo mandé por DM! 📩", "¡Listo, revisá tus mensajes! 💙", "¡Va por DM! 🐾📩"],
+ "max_por_corrida": 40
+}

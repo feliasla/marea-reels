@@ -40,11 +40,18 @@ jobs:
           FRESCO_BUFFER_YOUTUBE: ${{ vars.FRESCO_BUFFER_YOUTUBE }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
         run: python fresco/publicar.py
+      - name: DM a los que comentan QUIERO
+        if: always()
+        continue-on-error: true
+        env:
+          FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 fresco/dm.py
       - name: guardar (sacar de la cola + registro)
-        if: steps.chk.outputs.due == '1'
+        if: always()
         run: |
           git config user.name fresco-bot && git config user.email fresco-bot@users.noreply.github.com
           git add -A fresco/
           git diff --cached --quiet && exit 0
-          git commit -qm "fresco: publicado $(date -u +%FT%H%M)"
+          git commit -qm "fresco: turno $(date -u +%FT%H%M)"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done

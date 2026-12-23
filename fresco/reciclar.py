@@ -159,8 +159,8 @@ def main():
     medidos = {}
     for p in pub:
         rid = p.get('id', '')
-        mid = (p.get('redes') or {}).get('instagram')
-        if not mid or rid.startswith('zz-') or rid in medidos: continue
+        mid = str((p.get('redes') or {}).get('instagram') or '')
+        if not mid.isdigit() or rid.startswith('zz-') or rid in medidos: continue
         f = dt.datetime.fromisoformat(p['fecha'])
         if (HOY - f).days < 3: continue
         v = vistas(mid, tok) if tok else None

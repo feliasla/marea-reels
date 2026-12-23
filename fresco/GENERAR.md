@@ -1,6 +1,6 @@
 # FRESCO · cómo se generan los reels del día
 
-Esto lo sigue Claude en la tarea programada de cada mañana. Lo que publica es `fresco/publicar.py` (GitHub Actions, 5 turnos por día).
+Esto lo sigue Claude en la tarea programada de cada mañana. Lo que publica es `fresco/publicar.py` (GitHub Actions, 9 turnos por día). Los reels que pasan 1000 vistas los recicla solo `fresco/reciclar.py` (otro gancho y caption) y arma 1 mezcla diaria: vos solo generás originales nuevos. Los comentarios "QUIERO" los contesta solo `fresco/dm.py` por DM.
 
 ## Qué es FRESCO
 Manta refrescante para perros y gatos (Argentina). Se siente fresca apenas se acuestan: **sin enchufe, sin agua y sin gel**. Dos tamaños: Mediana 50x40 y Grande 90x60. Envío gratis a todo el país. 30% OFF llevando 2. Se compra en frescoarg.myshopify.com (link en la bio).
