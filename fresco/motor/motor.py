@@ -108,10 +108,7 @@ def biblioteca(tmp):
 def proximo_guion(usados):
     gs = json.load(open(GUIONES, encoding='utf-8'))
     libres = [g for g in gs if g['id'] not in usados]
-    if not libres:                                     # se acabaron: se reusan los más viejos con otro armado
-        orden = sorted(usados.items(), key=lambda x: x[1].get('fecha', ''))
-        libres = [g for g in gs if g['id'] in dict(orden[:max(1, len(orden) // 3)])]
-    return libres[0] if libres else None
+    return libres[0] if libres else None               # cada guion sale UNA sola vez; sin guiones nuevos no se arma nada
 
 
 # ---------- 3) voz ----------
@@ -148,22 +145,40 @@ def voz(lineas, salida, sin_voz=False):
 
 
 # ---------- 4) armado ----------
-def armar(g, prob, sol, tmp, nid, sin_voz=False):
+ENFRIAR = 14   # días antes de volver a usar una toma
+
+
+def disponibles(pool, tomas_usadas):
+    """Tomas nunca usadas primero; si no alcanzan, las usadas hace más de ENFRIAR días."""
+    lim = (HOY - dt.timedelta(days=ENFRIAR)).isoformat()
+    nuevas = [x for x in pool if f'{x[2]}@{x[1]}' not in tomas_usadas]
+    viejas = [x for x in pool if tomas_usadas.get(f'{x[2]}@{x[1]}', '9') < lim]
+    random.shuffle(nuevas); random.shuffle(viejas)
+    return nuevas + viejas
+
+
+def armar(g, prob, sol, tmp, nid, sin_voz=False, tomas_usadas=None):
     wav = os.path.join(tmp, nid + '.wav')
     marcas, D = voz(g['lineas'], wav, sin_voz)
     giro = next((m[0] for m in marcas if 'fresco' in m[2].lower()), D * 0.55)
-    random.shuffle(prob); random.shuffle(sol)
+    tomas_usadas = {} if tomas_usadas is None else tomas_usadas
+    P, S = disponibles(prob, tomas_usadas), disponibles(sol, tomas_usadas)
+    necesito_p = int(giro / TOMA) + 1; necesito_s = int((D - giro) / TOMA) + 1
+    if len(P) < necesito_p or len(S) < necesito_s:
+        raise RuntimeError('no hay tomas nuevas suficientes (hacen falta más videos de Canva)')
     tomas, t, ultimo = [], 0.0, None
     while t < D:
-        pool = prob if t < giro else sol
+        pool = P if t < giro else S
         c = next((x for x in pool if x[2] != ultimo), pool[0])       # no repetir el mismo reel seguido
-        pool.remove(c); pool.append(c)
+        pool.remove(c)
         tomas.append(c); ultimo = c[2]; t += TOMA
+        tomas_usadas[f'{c[2]}@{c[1]}'] = HOY.isoformat()
+    look = random.choice(['', 'hflip,', 'eq=saturation=1.12:contrast=1.04,', 'hflip,eq=saturation=1.08,'])
     lst = []
     for i, (src, t0, _) in enumerate(tomas):
         o = os.path.join(tmp, f'{nid}-{i}.mp4')
         sh('ffmpeg', '-v', 'error', '-y', '-ss', str(t0), '-t', str(TOMA), '-i', src, '-an', '-vf',
-           'scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1',
+           look + 'scale=1150:2044:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1',
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', o)
         lst.append(o)
     cat = os.path.join(tmp, nid + '-cat.mp4')
@@ -191,6 +206,7 @@ def main():
     n = int(next((a for a in sys.argv[1:] if a.isdigit()), os.environ.get('FRESCO_MOTOR_POR_DIA', '3')))
     sin_voz = '--sin-voz' in sys.argv
     usados = json.load(open(USADOS)) if os.path.exists(USADOS) else {}
+    usados.setdefault('_tomas', {})
     tmp = tempfile.mkdtemp()
     prob, sol = biblioteca(tmp)
     print(f'biblioteca: {len(prob)} tomas de problema, {len(sol)} de solución')
@@ -198,10 +214,10 @@ def main():
     hechos = []
     for k in range(n):
         g = proximo_guion(usados)
-        if not g: print('no hay guiones'); break
+        if not g: print('no hay guiones nuevos: hoy el motor no arma más (no repite)'); break
         nid = f"m-{HOY:%Y%m%d}-{k+1}"
         try:
-            r = armar(g, prob, sol, tmp, nid, sin_voz)
+            r = armar(g, prob, sol, tmp, nid, sin_voz, usados.setdefault('_tomas', {}))
         except Exception as e:
             print('falló', g['id'], str(e)[:300]); continue
         usados[g['id']] = {'fecha': HOY.isoformat(), 'reel': nid}; hechos.append(r)
