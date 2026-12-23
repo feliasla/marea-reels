@@ -152,5 +152,15 @@
    "facebook": "1045977435225953",
    "instagram": "18353727121257567"
   }
+ },
+ {
+  "id": "20261223-nieve",
+  "titulo": "FRESCO - La siesta de Nieve: antes y después",
+  "formato": "antes-despues-siesta",
+  "fecha": "2026-12-23T17:06:58+00:00",
+  "redes": {
+   "facebook": "2222143691712720",
+   "instagram": "error: 400 https://rupload.facebook.com/ig-api-upload/v25.0/17875379589676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Req | url: container {'id': '17875379604676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'}"
+  }
  }
 ]
