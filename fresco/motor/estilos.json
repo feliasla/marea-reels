@@ -1,0 +1,9 @@
+{
+ "_nota": "Estilo visual de cada reel original (para que el motor no mezcle 3D con real). excluir = tiene subtítulos quemados, es repetido o es una persona hablando a cámara. Los reels nuevos toman el estilo del campo 'render' de fresco/ideas_usadas.json.",
+ "20261221-00": "real", "20261221-01": "excluir", "20261221-02": "excluir", "20261221-03": "animado",
+ "20261221-04": "excluir", "20261221-05": "3d", "20261221-06": "excluir", "20261221-07": "real",
+ "20261221-08": "excluir", "20261221-09": "3d", "20261221-10": "excluir", "20261221-11": "3d",
+ "20261221-12": "3d", "20261221-13": "real", "20261221-15": "real", "20261221-mimi": "real",
+ "20261222-coco": "real", "20261222-simon": "animado", "20261222-toto": "3d", "20261223-bruno": "3d",
+ "20261223-nieve": "real", "20261223-tango": "real"
+}

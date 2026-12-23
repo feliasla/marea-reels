@@ -58,6 +58,17 @@ def partir(t, n=22):
 
 
 # ---------- 1) biblioteca ----------
+def estilos():
+    e = json.load(open(os.path.join(AQUI, 'estilos.json'), encoding='utf-8'))
+    try:
+        for x in json.load(open(os.path.join(FRESCO, 'ideas_usadas.json'), encoding='utf-8')):
+            r = (x.get('render') or '').lower()
+            if x.get('id') and x['id'] not in e and r:
+                e[x['id']] = 'real' if 'real' in r else '3d' if '3d' in r else 'animado'
+    except Exception: pass
+    return e
+
+
 def manta(src, t):
     """¿Se ve la manta FRESCO (azul saturado con dibujo de agua) en el cuadro? True / False / None si no se pudo."""
     import numpy as np, cv2
@@ -90,7 +101,9 @@ def biblioteca(tmp):
         except Exception: quemado = False
         if rid not in vistos and not quemado: vistos.add(rid); fuentes.append((rid, None, p))
     prob, sol = [], []
+    est = estilos()
     for rid, h, ruta in fuentes:
+        if est.get(rid, 'real') == 'excluir': continue
         src = os.path.join(tmp, rid + '.mp4')
         if h: open(src, 'wb').write(sh('git', 'show', f'{h}^:{ruta}', cwd=RAIZ))
         else: shutil.copy(ruta, src)
@@ -99,16 +112,34 @@ def biblioteca(tmp):
         t = 0.6
         while t + TOMA < d - 1.2:
             m = manta(src, t + TOMA / 2)
-            if m is not None: (sol if m else prob).append((src, round(t, 2), rid))
+            if m is not None: (sol if m else prob).append((src, round(t, 2), rid, est.get(rid, 'real')))
             t += TOMA + 0.4
     return prob, sol
 
 
 # ---------- 2) guion ----------
-def proximo_guion(usados):
+GANADOR_VISTAS = int(os.environ.get('FRESCO_MOTOR_GANADOR', '1000'))
+
+
+def ganador(reel):
+    try: v = json.load(open(os.path.join(FRESCO, 'reciclados.json'))).get('_vistas', {}).get(reel, {}).get('vistas', 0)
+    except Exception: v = 0
+    try: q = json.load(open(os.path.join(FRESCO, 'dm_por_reel.json'))).get(reel, 0)
+    except Exception: q = 0
+    return v >= GANADOR_VISTAS or q >= 3
+
+
+def proximo_guion(usados, hechos_hoy):
+    """(guion, estilos ya usados). Guion nuevo primero. Si no hay, un guion GANADOR se rehace en OTRO estilo
+    (si salió en real, ahora en 3D o animado). Un guion que no ganó no vuelve nunca."""
     gs = json.load(open(GUIONES, encoding='utf-8'))
-    libres = [g for g in gs if g['id'] not in usados]
-    return libres[0] if libres else None               # cada guion sale UNA sola vez; sin guiones nuevos no se arma nada
+    for g in gs:
+        if g['id'] not in usados and g['id'] not in hechos_hoy: return g, []
+    for g in gs:
+        u = usados.get(g['id']) or {}
+        if g['id'] in hechos_hoy or not any(ganador(r) for r in u.get('reels', [u.get('reel')])): continue
+        if len(u.get('estilos', [])) < 3: return g, u.get('estilos', [])
+    return None, []
 
 
 # ---------- 3) voz ----------
@@ -148,8 +179,9 @@ def voz(lineas, salida, sin_voz=False):
 ENFRIAR = 14   # días antes de volver a usar una toma
 
 
-def disponibles(pool, tomas_usadas):
-    """Tomas nunca usadas primero; si no alcanzan, las usadas hace más de ENFRIAR días."""
+def disponibles(pool, tomas_usadas, estilo=None):
+    """Tomas nunca usadas primero; si no alcanzan, las usadas hace más de ENFRIAR días. Solo del estilo pedido."""
+    if estilo: pool = [x for x in pool if x[3] == estilo]
     lim = (HOY - dt.timedelta(days=ENFRIAR)).isoformat()
     nuevas = [x for x in pool if f'{x[2]}@{x[1]}' not in tomas_usadas]
     viejas = [x for x in pool if tomas_usadas.get(f'{x[2]}@{x[1]}', '9') < lim]
@@ -157,12 +189,24 @@ def disponibles(pool, tomas_usadas):
     return nuevas + viejas
 
 
-def armar(g, prob, sol, tmp, nid, sin_voz=False, tomas_usadas=None):
+def elegir_estilo(prob, sol, tomas_usadas, evitar, D, giro):
+    """El estilo (real / 3d / animado) con más tomas libres que alcance para todo el reel, sin los de 'evitar'."""
+    op = []
+    for e in ('real', '3d', 'animado'):
+        if e in evitar: continue
+        p, s = len(disponibles(prob, tomas_usadas, e)), len(disponibles(sol, tomas_usadas, e))
+        if p >= int(giro / TOMA) + 1 and s >= int((D - giro) / TOMA) + 1: op.append((min(p, s), e))
+    return max(op)[1] if op else None
+
+
+def armar(g, prob, sol, tmp, nid, sin_voz=False, tomas_usadas=None, evitar=()):
     wav = os.path.join(tmp, nid + '.wav')
     marcas, D = voz(g['lineas'], wav, sin_voz)
     giro = next((m[0] for m in marcas if 'fresco' in m[2].lower()), D * 0.55)
     tomas_usadas = {} if tomas_usadas is None else tomas_usadas
-    P, S = disponibles(prob, tomas_usadas), disponibles(sol, tomas_usadas)
+    estilo = elegir_estilo(prob, sol, tomas_usadas, evitar, D, giro)
+    if not estilo: raise RuntimeError('no hay tomas nuevas suficientes de un mismo estilo (hacen falta más videos de Canva)')
+    P, S = disponibles(prob, tomas_usadas, estilo), disponibles(sol, tomas_usadas, estilo)
     necesito_p = int(giro / TOMA) + 1; necesito_s = int((D - giro) / TOMA) + 1
     if len(P) < necesito_p or len(S) < necesito_s:
         raise RuntimeError('no hay tomas nuevas suficientes (hacen falta más videos de Canva)')
@@ -175,7 +219,7 @@ def armar(g, prob, sol, tmp, nid, sin_voz=False, tomas_usadas=None):
         tomas_usadas[f'{c[2]}@{c[1]}'] = HOY.isoformat()
     look = random.choice(['', 'hflip,', 'eq=saturation=1.12:contrast=1.04,', 'hflip,eq=saturation=1.08,'])
     lst = []
-    for i, (src, t0, _) in enumerate(tomas):
+    for i, (src, t0, _, _e) in enumerate(tomas):
         o = os.path.join(tmp, f'{nid}-{i}.mp4')
         sh('ffmpeg', '-v', 'error', '-y', '-ss', str(t0), '-t', str(TOMA), '-i', src, '-an', '-vf',
            look + 'scale=1150:2044:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,setsar=1',
@@ -196,10 +240,10 @@ def armar(g, prob, sol, tmp, nid, sin_voz=False, tomas_usadas=None):
     except Exception as e:
         print('subtítulos: no se pudieron poner, sale sin', str(e)[:150]); shutil.copy(crudo, final); con_subs = False
     json.dump({'id': nid, 'titulo': f"FRESCO motor - {g['gancho']}", 'formato': f"motor/{g.get('prueba', 'propio')}",
-               'lineas': g['lineas'], 'caption': g['caption'], 'subs': False, 'motor': g['id'],
+               'lineas': g['lineas'], 'caption': g['caption'], 'subs': False, 'motor': g['id'], 'estilo': estilo,
                'fuentes': sorted({x[2] for x in tomas})},
               open(os.path.join(COLA, nid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    return nid, con_subs
+    return nid, estilo
 
 
 def main():
@@ -211,16 +255,19 @@ def main():
     prob, sol = biblioteca(tmp)
     print(f'biblioteca: {len(prob)} tomas de problema, {len(sol)} de solución')
     if len(prob) < 6 or len(sol) < 6: print('muy pocas tomas todavía'); return
-    hechos = []
+    hechos, hoy = [], set()
     for k in range(n):
-        g = proximo_guion(usados)
-        if not g: print('no hay guiones nuevos: hoy el motor no arma más (no repite)'); break
+        g, evitar = proximo_guion(usados, hoy)
+        if not g: print('no hay guiones nuevos ni ganadores para rehacer: hoy el motor no arma más (no repite)'); break
+        hoy.add(g['id'])
         nid = f"m-{HOY:%Y%m%d}-{k+1}"
         try:
-            r = armar(g, prob, sol, tmp, nid, sin_voz, usados.setdefault('_tomas', {}))
+            r = armar(g, prob, sol, tmp, nid, sin_voz, usados.setdefault('_tomas', {}), evitar)
         except Exception as e:
             print('falló', g['id'], str(e)[:300]); continue
-        usados[g['id']] = {'fecha': HOY.isoformat(), 'reel': nid}; hechos.append(r)
+        u = usados.setdefault(g['id'], {'reels': [], 'estilos': []})
+        u['fecha'] = HOY.isoformat(); u['reels'] = u.get('reels', []) + [nid]; u['estilos'] = u.get('estilos', []) + [r[1]]
+        u.pop('reel', None); hechos.append(r)
         json.dump(usados, open(USADOS, 'w'), ensure_ascii=False, indent=1)
     shutil.rmtree(tmp, ignore_errors=True)
     print('armados:', hechos)
