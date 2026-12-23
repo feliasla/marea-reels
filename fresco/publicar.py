@@ -23,7 +23,12 @@ CTA = '\n\n🐾 FRESCO · manta refrescante para perros y gatos\nEnvío gratis a
 
 
 def pendientes():
-    return sorted(glob.glob(os.path.join(COLA, '*.json')))
+    p = sorted(glob.glob(os.path.join(COLA, '*.json')))
+    try:                                   # fresco/primero.txt: id que tiene que salir antes que todos (forzar)
+        prim = open(os.path.join(os.path.dirname(COLA), 'primero.txt')).read().strip()
+        p.sort(key=lambda x: os.path.basename(x)[:-5] != prim)
+    except Exception: pass
+    return p
 
 
 def token():
