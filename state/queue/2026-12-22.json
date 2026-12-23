@@ -605,7 +605,8 @@
     "speed": 1.18
    },
    "caption": "La vez que un parque pagaba 100 dólares por probar un tobogán 🎢\nEn los 80, Action Park (Nueva Jersey) armó un tobogán de agua con un rulo completo.\nFuncionó poco y de a ratos, y quedó como uno de los más peligrosos de la historia.\nEnviáselo a ese amigo que no lo sabía 📩\n\n#historia #historiasreales #tobogan #verano",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133095844920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ]
 }
