@@ -322,8 +322,10 @@
    "visual": null,
    "variant": {},
    "caption": "¿A qué hora vuelven al agua en tu casa? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #sol #pileta #cuidado #ripcurve",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133240282920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133240282920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18348550045273708",
+   "posted_at": "2026-12-23T16:15-03:00"
   },
   {
    "time": "16:20",
