@@ -9,7 +9,8 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
 ## Cada día
 0. **Primero** terminar lo que quedó a medias en `fresco/partes/` (cada `.json` dice qué parte falta y su guion); después de unirla, borrar esa parte de `fresco/partes/`.
    Canva gratis corta después de 1-2 videos seguidos ("uso de IA pausado"): mandá **un video por vez**, esperá ~5 min entre uno y otro, y si dice pausado sin hora, cortá por hoy y dejá guardada la parte hecha en `fresco/partes/`.
-1. Leer `fresco/ideas_usadas.json` y **no repetir** gancho, personaje ni formato de los últimos 10 días.
+1. **Explotar lo que funciona**: leer `fresco/reciclados.json` (`_vistas`: vistas de cada reel) y `fresco/dm_por_reel.json` (cuánta gente comentó QUIERO por reel = interés de compra). De los 3 reels del día, **2 son variaciones de los formatos/ganchos que más vistas y más QUIERO tuvieron** (mismo formato, otro personaje/escena/gancho) y 1 es prueba nueva. Los formatos que quedan abajo del promedio 2 tandas seguidas se dejan de hacer. Anotar en el commit qué formato se está explotando.
+1b. Leer `fresco/ideas_usadas.json` y **no repetir** gancho, personaje ni formato de los últimos 10 días.
 2. Escribir **3 reels nuevos** de 30 s, cada uno con un formato distinto y **un gancho visual de la lista de abajo** (rotar):
    perro que habla (raza distinta cada vez) · gata diva / gato que habla · dato curioso "3 señales de calor" · "cómo enfría sin enchufe" · POV del perro · plastilina / claymation · mockumentary / entrevista · humor de depto sin patio · reseña escéptica ("pensé que era humo") · antes/después de la siesta.
    Gancho en el primer segundo. Lenguaje rioplatense ("vos"), simple, frases cortas. Cierre: "link en la bio".

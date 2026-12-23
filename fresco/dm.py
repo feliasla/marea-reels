@@ -32,9 +32,11 @@ def main():
     reels = {}
     for p in json.load(open(os.path.join(AQUI, 'publicados.json'), encoding='utf-8')):
         mid = str((p.get('redes') or {}).get('instagram') or '')
-        if mid.isdigit() and dt.datetime.fromisoformat(p['fecha']) > lim - dt.timedelta(days=1): reels[mid] = 1
+        if mid.isdigit() and dt.datetime.fromisoformat(p['fecha']) > lim - dt.timedelta(days=1): reels[mid] = p.get('reciclado_de') or p.get('id')
     enviados = 0
-    for mid in reels:
+    PR = os.path.join(AQUI, 'dm_por_reel.json')
+    por = json.load(open(PR)) if os.path.exists(PR) else {}
+    for mid, rid in reels.items():
         if enviados >= CFG.get('max_por_corrida', 40): break
         try: d = _req(f'{G}/{mid}/comments?fields=id,text,timestamp&limit=100&access_token={tok}')
         except Exception as e: print('comentarios', mid, str(e)[:150]); continue
@@ -44,13 +46,14 @@ def main():
             if ts < lim: continue
             try:
                 _req(f'{G}/{pid}/messages?access_token={ptok}', raw=json.dumps({'recipient': {'comment_id': c['id']},
-                     'message': {'text': CFG['dm'].format(link=CFG['link'])}}).encode(), headers={'Content-Type': 'application/json'})
+                     'message': {'text': CFG['dm'].format(link=CFG['link'] + f'?utm_source=instagram&utm_medium=dm&utm_campaign=organico&utm_content={rid}')}}).encode(), headers={'Content-Type': 'application/json'})
             except Exception as e:
                 print('dm', c['id'][-6:], str(e)[:200]); continue
-            hechos.add(c['id']); enviados += 1
+            hechos.add(c['id']); enviados += 1; por[rid] = por.get(rid, 0) + 1
             try: _req(f'{G}/{c["id"]}/replies', {'message': random.choice(CFG['respuesta_publica']), 'access_token': tok})
             except Exception as e: print('respuesta pública', str(e)[:150])
     json.dump(sorted(hechos)[-5000:], open(HECHOS, 'w'))
+    json.dump(por, open(PR, 'w'), ensure_ascii=False, indent=1)
     print(f'dm: {enviados} DMs enviados')
 
 
