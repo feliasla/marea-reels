@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-25-27",
+ "title": "¿Qué te trajo a vos?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿QUÉ TE TRAJO A VOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre primos (mecanismo del top): uno no tuvo pileta en Navidad y la anota para Reyes.",
+ "voice_text": "¿Qué te trajo Papá Noel? Una pelota. ¿A vos? Nada de pileta. Entonces, carta a los Reyes. ¿Cuál? La Ballena, la que tiene rociador. ¿Y quién nos mira? Tu mamá, que siempre mira. Escribo la carta ahora. Poné que es la de Marea. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron a los Reyes en tu casa? 🐋\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #primos #pileta #ballena #verano"
+ ],
+ "chat_nombres": [
+  "Mati",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎁",
+ "valid_until": "2027-01-05"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-24-26",
+ "title": "¿Jirafa o Ballena para Reyes?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿JIRAFA O BALLENA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por lo que traen: Jirafa (tobogán y rociador) contra Ballena (rociador), pensando en Reyes.",
+ "voice_text": "Jirafa o Ballena, ¿cuál le piden a los Reyes? Las dos traen rociador, para el que ama que lo mojen. La Jirafa suma tobogán, para el que quiere tirarse una y otra vez. Si en tu casa la pregunta es dónde me tiro, Jirafa. Si es quién me moja, Ballena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu casa es de Jirafa o de Ballena? 🦒🐋\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #jirafa #ballena"
+ ],
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "valid_until": "2027-01-05"
+}

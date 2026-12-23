@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-24-27",
+ "title": "¿Dónde pasás el 24?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿DÓNDE PASÁS EL 24?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre dos chicos (mecanismo del top) que eligen la casa del 24 por el Parque, con un grande mirando.",
+ "voice_text": "¿Dónde pasás el 24? En lo de mi tía. ¿La que tiene el Parque? Sí, el del aro y el arco. Llevo la malla abajo de la ropa. Mi mamá dice que primero se cena. Y que un grande mira. Entonces llevo dos mallas. Dale, armamos equipos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En qué casa se pasa el 24 en tu familia? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#nochebuena #primos #pileta #parqueacuatico #verano"
+ ],
+ "chat_nombres": [
+  "Tomi",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎄",
+ "valid_until": "2026-12-24"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-24-12",
+ "title": "Yo solo llevo los regalos",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "YO SOLO LLEVO LOS REGALOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'solo lleva regalos' y termina mirando la Jirafa; cierra con el regalo que se usa todo el verano.",
+ "voice_text": "Imaginate: papá dijo, yo solo llevo los regalos al arbolito, no me meto. Mirá cuánto le duró. Minuto uno: cajas bajo el brazo. Minuto cinco: deja una caja al lado de la Jirafa. Minuto diez: el rociador le moja el moño. Minuto quince: papá al borde, mirando a los chicos, y el regalo más usado ya está afuera. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es el regalo que se usa todo el verano? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #navidad #papa #pileta #jirafa"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-24"
+}
