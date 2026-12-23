@@ -1,0 +1,28 @@
+name: fresco-reciclar
+# 1 vez por día (lo dispara `reloj`): mide vistas en IG, vuelve a la cola los reels que pasaron el umbral
+# con otro gancho/caption, y arma 1 mezcla de 3 ganadores. Sin Canva. Ver fresco/reciclar.py
+on:
+  workflow_dispatch:
+    inputs:
+      dry: {description: 'Solo medir y mostrar', default: '0'}
+concurrency: {group: fresco, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  reciclar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.event.repository.default_branch }}', fetch-depth: 0}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - env:
+          FRESCO_IG_TOKEN: ${{ secrets.FRESCO_IG_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 fresco/reciclar.py $([ "${{ github.event.inputs.dry }}" = "1" ] && echo --dry)
+      - name: guardar
+        run: |
+          git config user.name fresco-bot && git config user.email fresco-bot@users.noreply.github.com
+          git add -A fresco/
+          git diff --cached --quiet && exit 0
+          git commit -qm "fresco: reciclados $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done
