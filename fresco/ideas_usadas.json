@@ -84,5 +84,14 @@
   "personaje": "husky siberiano Nieve (collar amarillo)",
   "titulo": "FRESCO - La siesta de Nieve: antes y después",
   "estilo": "documental gracioso (voz en off femenina)"
+ },
+ {
+  "fecha": "2026-12-23",
+  "formato": "pelea-por-el-lugar",
+  "gancho": "pelea por el lugar (cámara lenta épica)",
+  "id": "20261223-tango",
+  "personaje": "labrador chocolate Tango (collar verde) + gata siamesa Kiara (collar rosa)",
+  "titulo": "FRESCO - Tango vs Kiara: la pelea por la manta",
+  "estilo": "tráiler de acción (voz en off)"
  }
 ]
