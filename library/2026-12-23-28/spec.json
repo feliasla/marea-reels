@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-23-28",
+ "title": "Mitos del primo grande",
+ "formato": "mito",
+ "producto": "ballena",
+ "gancho": "MITOS DEL PRIMO GRANDE",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Mecanismo del top '¿El hermano grande puede cuidar?' llevado a los primos de Nochebuena, como mito/verdad.",
+ "voice_text": "Mito: el primo grande cuida a los chicos. Verdad: ayuda, pero el que mira es un adulto. Mito: en la Ballena hay poquita agua, no hace falta mirar. Verdad: con poquita agua también se mira. Mito: en Nochebuena nadie tiene tiempo. Verdad: se turnan, y el que mira no toca el celular. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién mira la pileta en Nochebuena? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #nochebuena #cuidado #pileta #ballena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DEL",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMO GRANDE",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD:",
+     "y": 799,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AYUDA, PERO",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL QUE MIRA",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 4.37
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EN LA",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA HAY",
+     "y": 950,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "POQUITA AGUA…",
+     "y": 1078,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 7.52
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: CON",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POQUITA AGUA",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TAMBIÉN SE",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 11.27
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: EN",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NOCHEBUENA",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADIE TIENE",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 13.96
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: SE",
+     "y": 813,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TURNAN, Y EL",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE MIRA…",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 18.99
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.27",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.06
+  }
+ ]
+}

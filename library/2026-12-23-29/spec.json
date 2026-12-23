@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-23-29",
+ "title": "¿Tobogán o partido?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿TOBOGÁN O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por cómo juega la casa: Soak N Splash (recto, de panza) contra Parque (aro y arco).",
+ "voice_text": "Soak N Splash o Parque, ¿cuál va con tu casa? La Soak N Splash tiene un tobogán recto, para tirarse de panza. El Parque trae aro de básquet y arco: para el que todo lo convierte en partido. Si en tu casa gritan gol, Parque. Si gritan ahí voy, Soak. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa gritan gol o ahí voy? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #tobogan #parque #verano #regalo"
+ ],
+ "vs": [
+  "soak",
+  "parque"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Parque"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿TOBOGÁN O PARTIDO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.29",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La soak n splash tiene un…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 4.63
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 489,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TRAE ARO DE",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "BÁSQUET Y…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.08
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si en tu casa gritan gol…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 15.21
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI GRITAN AHÍ",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VOY, SOAK.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 17.38
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.43
+  }
+ ]
+}

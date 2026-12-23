@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-23-10",
+ "title": "Nadie: mi hijo el 23 a la noche",
+ "formato": "pov",
+ "producto": "jirafa",
+ "gancho": "NADIE: MI HIJO EL 23",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (ficha nadie-mi-hijo): la malla abajo del pijama la noche antes de Nochebuena.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hijo, el veintitrés a la noche, preguntando si Papá Noel trae inflador. Expectativa: se duerme temprano, para que llegue antes. Realidad: a las once sigue despierto, con la malla puesta abajo del pijama. Por si la Jirafa llega antes. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo también duerme con la malla? 🩱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #nadie #navidad #pileta #jirafa"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

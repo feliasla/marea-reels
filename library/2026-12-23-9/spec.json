@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-23-9",
+ "title": "Mirá los pies en el borde",
+ "formato": "cartel",
+ "producto": "ballena",
+ "gancho": "MIRÁ LOS PIES EN EL BORDE",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): los detalles chiquitos de la tarde, con el grande sin celular en el medio.",
+ "voice_text": "Mirá los pies en el borde. Mirá cómo se apuran a meterse. Mirá al más chiquito bajo el rociador de la Ballena. Mirá al grande sentado al lado, sin celular. Mirá el pasto, todo mojado. Y mirá quién decía que hacía frío. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién decía que hacía frío en tu casa? 🦶\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pileta #ballena #chicos #tarde"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "hombre-A",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

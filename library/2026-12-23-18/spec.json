@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-23-18",
+ "title": "¿Una bajada o un ratito?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿UNA BAJADA O UN RATITO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: 'una más' en la Jirafa contra la Ballena.",
+ "voice_text": "Jirafa o Ballena: con las dos, la última dura. La Jirafa trae tobogán y rociador: una más es una bajada más. La Ballena tiene rociador: una más es un rato más bajo la lluvia. Si tu hijo sube y baja sin parar, Jirafa. Si se queda chapoteando, Ballena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo sube y baja o chapotea? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pileta #jirafa #ballena #verano #regalo"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "vs": [
+  "jirafa",
+  "ballena"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Ballena"
+ ],
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

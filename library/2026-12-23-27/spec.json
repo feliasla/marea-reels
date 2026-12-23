@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-23-27",
+ "title": "Falta 1 día",
+ "formato": "dato",
+ "producto": "jirafa",
+ "gancho": "FALTA 1 DÍA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:dato × visual enero-en-20: último día antes de Nochebuena, con Flex y estreno el 25.",
+ "voice_text": "Falta 1 día para Nochebuena. Si la Jirafa es el regalo, fijate si te sale envío Flex. Trae tobogán y rociador. Se infla con el inflador que tengas. Y el 25 a la mañana, con sol y un grande mirando, se estrena. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya está escondido el regalo? 🤫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #jirafa #envioflex"
+ ],
+ "visual": "enero-en-20",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "FALTA 1 DÍA",
+     "y": 1120,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.52",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si la jirafa es el regalo…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 2.71
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRAE TOBOGÁN",
+     "y": 571,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Y ROCIADOR.",
+     "y": 708,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.0
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Se infla con el inflador que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🎈"
+    }
+   ],
+   "at": 8.89
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "25",
+     "size": 330,
+     "y": 700
+    },
+    {
+     "type": "text",
+     "text": "EL 25 A LA",
+     "y": 1029,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MAÑANA, CON",
+     "y": 1180,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 11.4
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.63",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.61
+  }
+ ]
+}

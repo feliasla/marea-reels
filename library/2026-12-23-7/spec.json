@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-23-7",
+ "title": "Imaginate que sos Papá Noel",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "IMAGINATE QUE SOS PAPÁ NOEL",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: la entrega del regalo contada desde Papá Noel, con estreno de día y un grande mirando.",
+ "voice_text": "Imaginate que sos Papá Noel. Último patio de la noche. Dejás una caja grande, envuelta, al lado del arbolito. Adentro, la Rip Curve. Le pegás una nota: se estrena mañana, con sol, y con un grande mirando. Te vas en silencio. Y a la mañana, en ese patio, se escucha el primer grito. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué nota le dejarías vos? ✉️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #papanoel #regalo #pileta #ripcurve"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS PAPÁ NOEL",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.13",
+   "items": [
+    {
+     "type": "text",
+     "text": "Último patio de la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Noche.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.03
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.5",
+   "items": [
+    {
+     "type": "text",
+     "text": "Dejás una caja",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Grande, envuelta, al",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Lado del arbolito.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.66
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Adentro, la rip",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Curve.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.63
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.1",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le pegás una nota:",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Se estrena mañana,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Con sol, y…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.02
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.26",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te vas en silencio.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.95
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "A la mañana, en ese",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Patio, se escucha el",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Primer…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.04
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.18",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 21.03
+  }
+ ]
+}

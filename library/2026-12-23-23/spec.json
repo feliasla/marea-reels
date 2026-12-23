@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-23-23",
+ "title": "Imaginate que es 23 y tenés seis años",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "IMAGINATE: 23 Y SEIS AÑOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: la espera del 23 desde la mirada de un chico, con la regla del grande que mira.",
+ "voice_text": "Imaginate que tenés seis años y es veintitrés de diciembre. Mañana es Nochebuena, y no sabés si lo que pediste entra en el arbolito. Mirás el patio y lo medís con los ojos. Le preguntás a papá si Papá Noel trae cosas grandes. Él te dice: si te portás bien, y si hay un grande que mire. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué pedías vos a los seis años? 🎅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #infancia #pileta #verano #regalo"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.96",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE: 23",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y SEIS AÑOS",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.24",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mañana es",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Nochebuena, y no",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sabés si lo que",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.03
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mirás el patio y lo",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Medís con los ojos.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.68
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.65",
+   "items": [
+    {
+     "type": "text",
+     "text": "Le preguntás a papá",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Si papá noel trae",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Cosas grandes.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.27
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.87",
+   "items": [
+    {
+     "type": "text",
+     "text": "Él te dice: si te",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Portás bien, y si",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Hay…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 16.7
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.31
+  }
+ ]
+}

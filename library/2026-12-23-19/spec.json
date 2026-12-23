@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-23-19",
+ "title": "Ma, ¿venís a mirar?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "MA, ¿VENÍS A MIRAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (ficha papa-una-mas-noche) como chat papá-abuela: pedir relevo para mirar mientras se cocina.",
+ "voice_text": "Ma, ¿venís a mirar un rato? ¿No ibas a cerrar la pileta? Una más y cerramos. Eso dijiste el domingo. Por eso te necesito: vos mirás, yo preparo la cena. Voy, pero la última la cuento yo. Trato hecho. Llevo la reposera. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A quién le pedís relevo vos? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #papa #pileta #verano #chat"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "chat_nombres": [
+  "Yo",
+  "Mamá"
+ ],
+ "chat_grupo": "Familia 💬",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

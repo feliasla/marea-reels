@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-23-13",
+ "title": "Una más y desayunamos",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "UNA MÁS Y DESAYUNAMOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-una-mas-noche): el estreno del 25 a la mañana, con Flex para llegar.",
+ "voice_text": "Imaginate el 25 a la mañana. Papá infla la Jirafa con el inflador que encontró. Dice: una bajada más y desayunamos. Minuto uno: una más. Minuto cinco: otra, con el rociador. Minuto diez: el desayuno sale al patio, al lado del agua. Si todavía no la tenés, fijate si te sale envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Desayuno adentro o en el patio el 25? ☕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #regalo #pileta #jirafa #papa"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}
