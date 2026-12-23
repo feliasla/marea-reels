@@ -296,13 +296,15 @@
    "producto": "soak",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "ffmpeg",
+   "herramienta": "motor",
    "familia": "broll",
    "ficha": "enero-en-20",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Quién baja primero en tu casa? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #pileta #tobogan #nochebuena #soaknsplash",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "enero-en-20",
+   "error": "render"
   },
   {
    "time": "15:40",
