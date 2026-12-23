@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "nota": "ordenado de mejor a peor por vistas promedio; sin números",
  "arriba": [
   {
@@ -27,12 +27,6 @@
    "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la escalada termina con más adultos mirando que chicos en el agua."
   },
   {
-   "id": "2026-12-12-2",
-   "title": "La abuela de guardavidas",
-   "hook": "Ma, ¿mañana podés cuidar a los chicos? Sí, hija, ¿los llevo a la plaza? No, quedate en casa, inflamos la pileta",
-   "hipotesis": "Chat con la abuela: reglas de supervisión dichas con cariño, no como advertencia."
-  },
-  {
    "id": "2026-12-16-9",
    "title": "Ma, me aburro",
    "hook": "Ma, me aburro",
@@ -45,16 +39,16 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la cuenta regresiva de papá que siempre se estira."
   },
   {
-   "id": "2026-12-12-8",
-   "title": "Mitos que tus hijos creen de vos",
-   "hook": "Mitos que tus hijos creen de vos en verano",
-   "hipotesis": "Idea nueva: mitos desde la mirada de los chicos sobre los padres (mecanismo del top 'mitos de chico')."
-  },
-  {
    "id": "2026-12-19-23",
    "title": "Yo el protector no lo paso",
    "hook": "Imaginate: dijiste, yo el protector no lo paso, que se lo pongan solos",
    "hipotesis": "Cruce papa-no-me-meto × visual mama-cinco-minutitos: la frase que se rompe es pasar protector a todos."
+  },
+  {
+   "id": "2026-12-22-13",
+   "title": "Una curva más y al brindis",
+   "hook": "Imaginate el 24 a la tarde",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la tarde del 24 estirada bajada a bajada, con Flex para llegar a tiempo."
   },
   {
    "id": "2026-12-14-27",
@@ -67,12 +61,6 @@
    "title": "Yo la inflo, pero no juego",
    "hook": "POV: papá dijo, yo la inflo, pero no juego",
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'no juega' y termina en revancha al aro."
-  },
-  {
-   "id": "2026-12-12-1",
-   "title": "Sábado: ¿qué hacemos?",
-   "hook": "Ma, ¿qué hacemos hoy? No sé, hace mucho calor para salir",
-   "hipotesis": "Chat hijo-mamá de sábado: la pileta como plan sin salir (mecanismo del top chat)."
   },
   {
    "id": "2026-12-20-24",
@@ -91,12 +79,6 @@
    "title": "Ni loco me pongo la malla",
    "hook": "Ni loco me pongo la malla",
    "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que termina atajando en el arco."
-  },
-  {
-   "id": "2026-12-12-6",
-   "title": "¿El hermano grande puede cuidar?",
-   "hook": "Tu hijo de diez años, ¿puede cuidar al de tres en la pileta? A) sí, ya es grande, B) un ratito, mientras cocino, C) no, ",
-   "hipotesis": "Quiz de seguridad sobre un ángulo no tocado: el hermano mayor no reemplaza al adulto."
   },
   {
    "id": "2026-12-19-12",
@@ -141,6 +123,12 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): variante con la curva y estreno en Navidad."
   },
   {
+   "id": "2026-12-21-8",
+   "title": "Cinco minutos, que vamos al súper",
+   "hook": "En cinco minutos salen, que vamos al súper",
+   "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la salida al súper que se convierte en pedido y mamá mirando al borde."
+  },
+  {
    "id": "2026-12-13-1",
    "title": "Pa, ¿el agua está fría?",
    "hook": "Pa, ¿el agua está fría? Está perfecta, hijo",
@@ -151,12 +139,6 @@
    "title": "5 piletas, 5 chicos",
    "hook": "5 piletas, 5 tipos de chicos: ¿cuál es el tuyo? La Jirafa, con tobogán",
    "hipotesis": "Repaso de los modelos por tipo de juego para elegir rápido."
-  },
-  {
-   "id": "2026-12-21-8",
-   "title": "Cinco minutos, que vamos al súper",
-   "hook": "En cinco minutos salen, que vamos al súper",
-   "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la salida al súper que se convierte en pedido y mamá mirando al borde."
   },
   {
    "id": "2026-12-19-5",
@@ -195,6 +177,12 @@
    "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la abuela escéptica que termina de guardavidas, por tiempos."
   },
   {
+   "id": "2026-12-21-16",
+   "title": "Imaginate que tenés 80 años",
+   "hook": "Imaginate que tenés ochenta años",
+   "hipotesis": "Cruce motor:historia × visual abuela-en-mis-tiempos: la supervisión desde los ojos de la abuela (mecanismo del top 'Imaginate que tenés…')."
+  },
+  {
    "id": "2026-12-13-9",
    "title": "Mitos del tobogán",
    "hook": "Mitos del tobogán del patio",
@@ -205,12 +193,6 @@
    "title": "¿Cuánto aguantó sin meterse?",
    "hook": "Papá dijo: yo no me meto",
    "hipotesis": "Cruce papa-no-me-meto × visual papa-una-mas-noche: la frase que se rompe, planteada como quiz."
-  },
-  {
-   "id": "2026-12-21-16",
-   "title": "Imaginate que tenés 80 años",
-   "hook": "Imaginate que tenés ochenta años",
-   "hipotesis": "Cruce motor:historia × visual abuela-en-mis-tiempos: la supervisión desde los ojos de la abuela (mecanismo del top 'Imaginate que tenés…')."
   },
   {
    "id": "2026-12-16-18",
@@ -297,16 +279,16 @@
    "hipotesis": "Chat de Reyes: pedido del chico con salida a Mercado Libre."
   },
   {
-   "id": "2026-12-12-4",
-   "title": "Pa, ¿jugamos un partido?",
-   "hook": "Pa, ¿jugamos un partido? Hace un calor tremendo, hijo",
-   "hipotesis": "Chat hijo-papá con desafío deportivo: humor + muestra aro y arco."
-  },
-  {
    "id": "2026-12-14-1",
    "title": "Ma, ¿vos no tenés vacaciones?",
    "hook": "Ma, ¿vos no tenés vacaciones? Yo trabajo hasta enero, mi amor",
    "hipotesis": "Chat hijo-mamá de lunes: los turnos de quién mira, dichos con humor (mecanismo del top chat)."
+  },
+  {
+   "id": "2026-12-21-15",
+   "title": "Por qué dejaron de meterse al río",
+   "hook": "Por qué los porteños dejaron de meterse al río",
+   "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema costanera, cierre de venta): el balneario de la Costanera Sur con giro y cierre a la Ballena."
   },
   {
    "id": "2026-12-20-16",
@@ -327,6 +309,18 @@
    "hipotesis": "Idea nueva: chat escrito por el perro de la casa, humor compartible con el producto al pasar."
   },
   {
+   "id": "2026-12-22-1",
+   "title": "En mis tiempos, el sifón",
+   "hook": "La abuela dijo: en mis tiempos nos refrescábamos con el sifón",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la nostalgia del sifón contra el rociador; la abuela termina cuidando con los pies en el agua."
+  },
+  {
+   "id": "2026-12-21-1",
+   "title": "En mis tiempos, la bañadera",
+   "hook": "En mis tiempos, la bañadera y gracias",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la abuela de la bañadera que termina sentada al lado del tobogán de panza."
+  },
+  {
    "id": "2026-12-17-14",
    "title": "En mis tiempos bastaba un balde",
    "hook": "En mis tiempos bastaba un balde",
@@ -343,18 +337,6 @@
    "title": "Pa, ¿me filmás?",
    "hook": "Pa, ¿me filmás cuando me tiro de panza? Te miro, que es mejor",
    "hipotesis": "Chat hijo-papá: mirar en vez de filmar, la atención sin pantalla dicha con ternura."
-  },
-  {
-   "id": "2026-12-21-1",
-   "title": "En mis tiempos, la bañadera",
-   "hook": "En mis tiempos, la bañadera y gracias",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la abuela de la bañadera que termina sentada al lado del tobogán de panza."
-  },
-  {
-   "id": "2026-12-21-15",
-   "title": "Por qué dejaron de meterse al río",
-   "hook": "Por qué los porteños dejaron de meterse al río",
-   "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema costanera, cierre de venta): el balneario de la Costanera Sur con giro y cierre a la Ballena."
   },
   {
    "id": "2026-12-15-16",
@@ -375,6 +357,12 @@
    "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la escalada termina con otro adulto que mira."
   },
   {
+   "id": "2026-12-22-2",
+   "title": "Ni loco me saco las medias",
+   "hook": "POV: el abuelo dijo: ni loco me saco las medias",
+   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): las medias con sandalias como la frase que se rompe; el abuelo termina de árbitro al lado del agua."
+  },
+  {
    "id": "2026-12-15-5",
    "title": "Te olvidaste el protector adentro",
    "hook": "Los chicos están en la pileta y te olvidaste el protector adentro",
@@ -391,6 +379,12 @@
    "title": "Yo no me meto",
    "hook": "Yo no me meto",
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): el papá que se acerca hasta quedar al lado, la supervisión como remate."
+  },
+  {
+   "id": "2026-12-21-7",
+   "title": "Ni loco me mojo los lentes",
+   "hook": "Ni loco me mojo los lentes, avisó el abuelo",
+   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo de los lentes que termina bajo el rociador, sin moverse del borde."
   },
   {
    "id": "2026-12-21-10",
@@ -411,6 +405,18 @@
    "hipotesis": "Mitos de cuidado sobre 'como es bajita no pasa nada' (supervisión y vaciado)."
   },
   {
+   "id": "2026-12-22-4",
+   "title": "¿Por qué llevan rociador?",
+   "hook": "¿Por qué los toboganes de agua llevan rociador? Hace casi cuatro mil años, en Egipto, alguien pintó una escena en una tu",
+   "hipotesis": "Laboratorio (ficha curiosidad-2d, tema rociador, cierre de venta): de la pintura egipcia al tobogán de la Jirafa."
+  },
+  {
+   "id": "2026-12-22-8",
+   "title": "Cinco minutos, que envuelvo regalos",
+   "hook": "POV: mamá dijo: cinco minutos, que tengo que envolver regalos",
+   "hipotesis": "Idea nueva (ficha mama-cinco-minutitos): la tarea de Navidad sale al patio para no dejar la pileta sin mirar."
+  },
+  {
    "id": "2026-12-13-10",
    "title": "Mitos que te frenan",
    "hook": "Mitos que te frenan antes de comprar una pileta",
@@ -423,10 +429,10 @@
    "hipotesis": "Checklist de Reyes que termina en el pedido en Mercado Libre."
   },
   {
-   "id": "2026-12-19-22",
-   "title": "Mirá cómo baja cada uno",
-   "hook": "Mirá cómo baja cada uno",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de estilos de bajada en el tobogán recto."
+   "id": "2026-12-22-9",
+   "title": "Mirá quién pide la toalla",
+   "hook": "Mirá quién pide la toalla primero",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): la toalla que nadie usa como remate del que decía que hacía frío."
   },
   {
    "id": "2026-12-15-18",
@@ -435,16 +441,16 @@
    "hipotesis": "Chat de compañeros de trabajo: inflador común, lugar plano y supervisión, al pasar."
   },
   {
-   "id": "2026-12-12-19",
-   "title": "POV: 8 de la mañana, ya en malla",
-   "hook": "POV: es sábado, son las ocho de la mañana y tu hijo ya está en malla",
-   "hipotesis": "POV de humor reconocible del fin de semana."
+   "id": "2026-12-19-22",
+   "title": "Mirá cómo baja cada uno",
+   "hook": "Mirá cómo baja cada uno",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de estilos de bajada en el tobogán recto."
   },
   {
-   "id": "2026-12-12-14",
-   "title": "El juego del pincel",
-   "hook": "1 pincel y un vaso de agua: el juego más barato del verano",
-   "hipotesis": "Idea nueva: juego concreto y gratis con el agua de la pileta (guardable/compartible)."
+   "id": "2026-12-22-15",
+   "title": "Una más y a tomar agua",
+   "hook": "Papá dice: una más y a tomar agua",
+   "hipotesis": "Idea nueva (ficha papa-una-mas-noche): la pausa para tomar agua como parte de la cuenta de papá."
   },
   {
    "id": "2026-12-15-23",
@@ -453,10 +459,10 @@
    "hipotesis": "Idea nueva: el día de pileta escrito como diario íntimo de un chico."
   },
   {
-   "id": "2026-12-12-20",
-   "title": "POV: te toca guardarla",
-   "hook": "POV: terminó el verano y te toca guardar la pileta",
-   "hipotesis": "Idea nueva: cuidado del producto a fin de temporada (durabilidad sin inventar datos)."
+   "id": "2026-12-22-11",
+   "title": "Yo no me tiro de panza",
+   "hook": "POV: papá dijo: yo no me tiro de panza, eso es de chicos",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'no se tira' pero termina empapado al final del tobogán, siempre cerca."
   },
   {
    "id": "2026-12-15-21",
@@ -465,16 +471,28 @@
    "hipotesis": "Idea nueva: la tarde 'tranquila' que no fue, con remate de supervisión."
   },
   {
+   "id": "2026-12-22-12",
+   "title": "Una más y ponemos la mesa",
+   "hook": "Imaginate: papá dice una más y ponemos la mesa",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la cuenta de papá que se estira mientras la mesa la pone otro."
+  },
+  {
    "id": "2026-12-16-13",
    "title": "¿Cuál me conviene, amiga?",
    "hook": "Amiga, ¿qué pileta me conviene para tres chicos? ¿Qué les gusta? Uno vive tirándose, otro con la pelota y la más chiquit",
    "hipotesis": "Chat entre amigas: elegir modelo según el juego de cada chico, sin reseñas inventadas."
   },
   {
-   "id": "2026-12-12-12",
-   "title": "Horario oficial de la pileta",
-   "hook": "Atención, se informa el horario oficial de la pileta del patio",
-   "hipotesis": "Reglas de seguridad como horario de apertura y cierre (mecanismo del top 'comunicado oficial')."
+   "id": "2026-12-21-24",
+   "title": "Cómo sacarlos sin llanto",
+   "hook": "Cómo sacarlos del Parque acuático sin llanto, en cuatro jugadas",
+   "hipotesis": "Idea nueva: jugadas para terminar la tarde sin llanto, con el vaciado como cierre."
+  },
+  {
+   "id": "2026-12-21-18",
+   "title": "Yo no prendo el rociador",
+   "hook": "Yo no prendo el rociador, que después me mojan",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá prende el rociador para que paren de pedir y se queda al lado, empapado."
   },
   {
    "id": "2026-12-13-13",
@@ -495,6 +513,12 @@
    "hipotesis": "Idea nueva: las etapas de la espera mientras se llena (mecanismo del top 'Las 5 etapas de salir de la pileta')."
   },
   {
+   "id": "2026-12-21-14",
+   "title": "¿Por qué se calienta más rápido?",
+   "hook": "¿Por qué el agua de una pileta chica se calienta más rápido? Hacia mil setecientos sesenta, un profesor escocés de Glasg",
+   "hipotesis": "Laboratorio (ficha curiosidad-2d, tema calor, cierre de venta): curiosidad con dato real que termina en la Jirafa."
+  },
+  {
    "id": "2026-12-16-2",
    "title": "Pa, ¿a qué hora volvés?",
    "hook": "Pa, ¿a qué hora volvés del trabajo? Seis y media, ¿por? Porque mamá dice que la pileta se usa cuando hay un grande miran",
@@ -507,28 +531,10 @@
    "hipotesis": "Quiz de producto: el rociador como entrada para el más chiquito (tobogán + rociador)."
   },
   {
-   "id": "2026-12-21-24",
-   "title": "Cómo sacarlos sin llanto",
-   "hook": "Cómo sacarlos del Parque acuático sin llanto, en cuatro jugadas",
-   "hipotesis": "Idea nueva: jugadas para terminar la tarde sin llanto, con el vaciado como cierre."
-  },
-  {
-   "id": "2026-12-21-18",
-   "title": "Yo no prendo el rociador",
-   "hook": "Yo no prendo el rociador, que después me mojan",
-   "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá prende el rociador para que paren de pedir y se queda al lado, empapado."
-  },
-  {
    "id": "2026-12-17-30",
    "title": "¿De mar o de laguna?",
    "hook": "¿Tu hijo es de mar o de laguna? Si en la costa corre a las olas y se tira de panza, la Soak N Splash: tobogán recto para",
    "hipotesis": "VS nuevo por temperamento de playa: Soak N Splash para el de olas, Ballena para el de agua quieta."
-  },
-  {
-   "id": "2026-12-12-5",
-   "title": "¿Qué tipo de papá sos?",
-   "hook": "¿Qué tipo de mamá o papá sos en la pileta? Opciones: A) el que mira desde la reposera, B) el que se tira con todo, C) el",
-   "hipotesis": "Quiz de identificación para padres que cierra con la regla de estar cerca."
   },
   {
    "id": "2026-12-15-19",
@@ -541,32 +547,20 @@
    "title": "POV: último en la fila",
    "hook": "POV: sos el último de la fila del tobogán",
    "hipotesis": "POV de chico con la fila del tobogán y los turnos que ordena el adulto."
-  },
-  {
-   "id": "2026-12-21-14",
-   "title": "¿Por qué se calienta más rápido?",
-   "hook": "¿Por qué el agua de una pileta chica se calienta más rápido? Hacia mil setecientos sesenta, un profesor escocés de Glasg",
-   "hipotesis": "Laboratorio (ficha curiosidad-2d, tema calor, cierre de venta): curiosidad con dato real que termina en la Jirafa."
-  },
-  {
-   "id": "2026-12-12-18",
-   "title": "¿Se tira o se sienta?",
-   "hook": "¿Tu hijo se tira o se sienta? Si es de subir y bajar mil veces, la Jirafa, con su tobogán",
-   "hipotesis": "VS para regalo navideño: elegir por forma de jugar, no por tamaño."
   }
  ],
  "medio": [
+  {
+   "id": "2026-12-15-25",
+   "title": "¿Dónde está la otra ojota?",
+   "hook": "Ranking de lugares donde aparece la ojota que falta",
+   "hipotesis": "Ranking de identificación con un objeto que todos pierden (mecanismo de 'apareció el inflador')."
+  },
   {
    "id": "2026-12-14-11",
    "title": "Celular suspendido",
    "hook": "Último momento desde el patio",
    "hipotesis": "Noticiero de humor con una regla real: el adulto que mira no usa el celular."
-  },
-  {
-   "id": "2026-12-12-11",
-   "title": "Remate en vivo: el primer turno",
-   "hook": "Remate en vivo desde el patio",
-   "hipotesis": "Idea nueva: subasta en vivo del primer turno del tobogán (humor de formato reconocible)."
   },
   {
    "id": "2026-12-13-27",
@@ -581,10 +575,16 @@
    "hipotesis": "Idea nueva: elegir el modelo según el dibujo de la carta a Papá Noel (lista por modelo)."
   },
   {
-   "id": "2026-12-15-25",
-   "title": "¿Dónde está la otra ojota?",
-   "hook": "Ranking de lugares donde aparece la ojota que falta",
-   "hipotesis": "Ranking de identificación con un objeto que todos pierden (mecanismo de 'apareció el inflador')."
+   "id": "2026-12-21-12",
+   "title": "¿Por qué de a 1?",
+   "hook": "1 por vez: es la regla de oro del tobogán, y tiene su porqué",
+   "hipotesis": "Cruce motor:dato × visual curiosidad-2d: la regla de bajar de a uno explicada como curiosidad."
+  },
+  {
+   "id": "2026-12-22-23",
+   "title": "¿Por qué los ojos rojos?",
+   "hook": "¿Por qué la pileta te pone los ojos rojos? En mil novecientos ocho, Jersey City, en Estados Unidos, empezó a clorar el a",
+   "hipotesis": "Cruce curiosidad-2d × visual nadie-mi-hijo (tema ojos, cierre para compartir): las cloraminas explicadas sin recomendar químicos."
   },
   {
    "id": "2026-12-13-12",
@@ -605,18 +605,6 @@
    "hipotesis": "Chat entre dos chicos (mecanismo top): turnarse las casas y los grandes que miran."
   },
   {
-   "id": "2026-12-12-16",
-   "title": "2 findes para Navidad",
-   "hook": "2 fines de semana quedan antes de Navidad, y este es uno",
-   "hipotesis": "Cuenta regresiva en fines de semana (mecanismo del top 'faltan 14 días') con Flex."
-  },
-  {
-   "id": "2026-12-12-25",
-   "title": "Si los cuida otra persona",
-   "hook": "Si los cuida otra persona",
-   "hipotesis": "Idea nueva: checklist para pasarle a quien cuida (abuela, tía, niñera)."
-  },
-  {
    "id": "2026-12-20-27",
    "title": "¿Montaña rusa o laguna?",
    "hook": "¿Tu hijo es de montaña rusa o de laguna? Si es de montaña rusa, la Rip Curve: un tobogán que dobla antes de llegar al ag",
@@ -629,16 +617,10 @@
    "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el domingo que empieza a las ocho con antiparras puestas."
   },
   {
-   "id": "2026-12-12-15",
-   "title": "La pulsera del que mira",
-   "hook": "1 pulsera alcanza para que nadie diga: pensé que mirabas vos",
-   "hipotesis": "Idea nueva: el truco de la pulsera para saber quién mira (evita el 'pensé que mirabas vos')."
-  },
-  {
-   "id": "2026-12-12-21",
-   "title": "Lo que pregunta en la pileta",
-   "hook": "Las preguntas que vas a escuchar en la pileta",
-   "hipotesis": "Lista de frases reconocibles para comentar la que falta."
+   "id": "2026-12-20-14",
+   "title": "¿Por qué tiene anillos separados?",
+   "hook": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo volvió de su viaje con",
+   "hipotesis": "Laboratorio (ficha curiosidad-2d, tema anillos): curiosidad con dato histórico real y cierre para compartir."
   },
   {
    "id": "2026-12-14-23",
@@ -659,22 +641,16 @@
    "hipotesis": "Idea nueva: cartel de reglas para las visitas de las fiestas (cruce motor:cartel × visual papa-no-me-meto)."
   },
   {
-   "id": "2026-12-20-14",
-   "title": "¿Por qué tiene anillos separados?",
-   "hook": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo volvió de su viaje con",
-   "hipotesis": "Laboratorio (ficha curiosidad-2d, tema anillos): curiosidad con dato histórico real y cierre para compartir."
-  },
-  {
    "id": "2026-12-17-7",
    "title": "¿Y si vivo en un PH?",
    "hook": "Amiga, ¿una pileta entra en un patio de PH? Depende del modelo",
    "hipotesis": "Chat entre amigas: duda de espacio resuelta mandando a las medidas de la publicación (sin inventar)."
   },
   {
-   "id": "2026-12-21-12",
-   "title": "¿Por qué de a 1?",
-   "hook": "1 por vez: es la regla de oro del tobogán, y tiene su porqué",
-   "hipotesis": "Cruce motor:dato × visual curiosidad-2d: la regla de bajar de a uno explicada como curiosidad."
+   "id": "2026-12-21-25",
+   "title": "Si fueran tu familia",
+   "hook": "Si las piletas fueran tu familia",
+   "hipotesis": "Idea nueva: cada modelo como un integrante de la familia, para elegir y etiquetar."
   },
   {
    "id": "2026-12-20-10",
@@ -689,16 +665,10 @@
    "hipotesis": "Laboratorio (ficha enero-en-20): el domingo narrado en presente, frase por toma."
   },
   {
-   "id": "2026-12-21-7",
-   "title": "Ni loco me mojo los lentes",
-   "hook": "Ni loco me mojo los lentes, avisó el abuelo",
-   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo de los lentes que termina bajo el rociador, sin moverse del borde."
-  },
-  {
-   "id": "2026-12-12-17",
-   "title": "¿Velocidad o aventura?",
-   "hook": "¿Tu hijo es de velocidad o de aventura? Si quiere salir disparado, la Soak N Splash: tobogán recto, se tira de panza y e",
-   "hipotesis": "VS de toboganes por personalidad del chico (identificación)."
+   "id": "2026-12-21-21",
+   "title": "¿Qué acercó a papá?",
+   "hook": "Papá dijo: yo miro desde la ventana",
+   "hipotesis": "Cruce papa-no-me-meto × visual papa-una-mas-noche: el 'mirame' como lo que rompe la frase, en formato quiz."
   },
   {
    "id": "2026-12-13-15",
@@ -743,10 +713,16 @@
    "hipotesis": "Laboratorio (ficha cinco-formas): la Rip Curve contada en formas, con el adulto como última."
   },
   {
-   "id": "2026-12-21-25",
-   "title": "Si fueran tu familia",
-   "hook": "Si las piletas fueran tu familia",
-   "hipotesis": "Idea nueva: cada modelo como un integrante de la familia, para elegir y etiquetar."
+   "id": "2026-12-21-19",
+   "title": "La última del primer día",
+   "hook": "Último momento: la última bajada del primer día de verano",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada del primer día de verano, como último momento."
+  },
+  {
+   "id": "2026-12-22-10",
+   "title": "Nadie: mi hijo en pijama",
+   "hook": "Nadie",
+   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): expectativa/realidad de la mañana, con el grande que sale a mirar como remate."
   },
   {
    "id": "2026-12-17-16",
@@ -755,16 +731,28 @@
    "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): variante del almuerzo, la mamá termina atajando."
   },
   {
+   "id": "2026-12-18-19",
+   "title": "Nadie: el dedo en el agua",
+   "hook": "Nadie",
+   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el ritual eterno de probar el agua con un dedo."
+  },
+  {
    "id": "2026-12-21-22",
    "title": "4 sonidos de una tarde de pileta",
    "hook": "4 sonidos tiene toda tarde de pileta",
    "hipotesis": "Idea nueva: la tarde de pileta contada en sonidos, con el corte de sonido como señal para mirar."
   },
   {
-   "id": "2026-12-21-21",
-   "title": "¿Qué acercó a papá?",
-   "hook": "Papá dijo: yo miro desde la ventana",
-   "hipotesis": "Cruce papa-no-me-meto × visual papa-una-mas-noche: el 'mirame' como lo que rompe la frase, en formato quiz."
+   "id": "2026-12-22-27",
+   "title": "Faltan 2 días",
+   "hook": "Faltan 2 días para Nochebuena",
+   "hipotesis": "Cruce motor:dato × visual enero-en-20: cuenta regresiva a Nochebuena con Flex y estreno el 25."
+  },
+  {
+   "id": "2026-12-22-18",
+   "title": "Una más: ¿chapuzón o gol?",
+   "hook": "Papá dice una más, pero ¿una más de qué? En la Ballena, una más es un chapuzón tranquilo bajo el rociador, para el más c",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: qué significa 'una más' en cada modelo."
   },
   {
    "id": "2026-12-14-14",
@@ -785,28 +773,28 @@
    "hipotesis": "Laboratorio (ficha mira-la-fila): 'Mirá…' puesto sobre el adulto que mira, con remate del papá arquero."
   },
   {
-   "id": "2026-12-18-19",
-   "title": "Nadie: el dedo en el agua",
-   "hook": "Nadie",
-   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el ritual eterno de probar el agua con un dedo."
-  },
-  {
    "id": "2026-12-19-29",
    "title": "Mitos del primer verano con pileta",
    "hook": "Mitos de los que arrancan su primer verano con pileta",
    "hipotesis": "Mitos de compra y cuidado para el que estrena pileta: uso diario, edad mínima y supervisión."
   },
   {
-   "id": "2026-12-12-28",
-   "title": "¿Cuál hace gritar más?",
-   "hook": "Ranking de piletas según el grito que vas a escuchar",
-   "hipotesis": "Ranking de modelos por tipo de juego (grito) para elegir."
-  },
-  {
    "id": "2026-12-15-3",
    "title": "¿Lola puede venir a la pileta?",
    "hook": "¿Lola puede venir mañana a la pileta? ¡Sí! ¿Quién va a estar mirando? Yo, toda la tarde, sin celular",
    "hipotesis": "Chat entre mamás: invitar a un amiguito y acordar quién mira (confianza de supervisión)."
+  },
+  {
+   "id": "2026-12-18-30",
+   "title": "¿Mirás o jugás?",
+   "hook": "Vos, en la pileta de los chicos, ¿mirás o jugás? Si mirás desde la silla, la Ballena: el rociador te va a encontrar igua",
+   "hipotesis": "VS por el rol del adulto: mirar con rociador (Ballena) o jugar de arquero desde afuera (Parque)."
+  },
+  {
+   "id": "2026-12-21-17",
+   "title": "Mirá quién festeja mejor",
+   "hook": "Mirá quién festeja mejor un gol en el arco del Parque acuático",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de festejos de gol en el Parque, gana el adulto que mira."
   },
   {
    "id": "2026-12-14-3",
@@ -821,16 +809,16 @@
    "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): escalada por minutos con la abuela que termina mojada."
   },
   {
-   "id": "2026-12-18-30",
-   "title": "¿Mirás o jugás?",
-   "hook": "Vos, en la pileta de los chicos, ¿mirás o jugás? Si mirás desde la silla, la Ballena: el rociador te va a encontrar igua",
-   "hipotesis": "VS por el rol del adulto: mirar con rociador (Ballena) o jugar de arquero desde afuera (Parque)."
-  },
-  {
    "id": "2026-12-18-20",
    "title": "5 formas, 1 partido",
    "hook": "5 formas tiene un partido en el agua",
    "hipotesis": "Laboratorio (ficha cinco-formas): el Parque acuático contado en formas."
+  },
+  {
+   "id": "2026-12-19-24",
+   "title": "Reglas de Nochebuena",
+   "hook": "Reglas de Nochebuena para la pileta",
+   "hipotesis": "Cruce motor:cartel × visual papa-no-me-meto: cartel de humor para el 24 con la regla del grande que mira."
   },
   {
    "id": "2026-12-19-27",
@@ -845,16 +833,10 @@
    "hipotesis": "Razones de regalo a 4 días de Nochebuena, sin inventar datos (pilas, primos, inflador común)."
   },
   {
-   "id": "2026-12-21-19",
-   "title": "La última del primer día",
-   "hook": "Último momento: la última bajada del primer día de verano",
-   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada del primer día de verano, como último momento."
-  },
-  {
-   "id": "2026-12-12-13",
-   "title": "En vivo: final de básquet",
-   "hook": "Buenas tardes, final de básquet en vivo desde el patio",
-   "hipotesis": "Relato deportivo de básquet para mostrar el aro del Parque acuático."
+   "id": "2026-12-22-14",
+   "title": "Un tiro más y a la ducha",
+   "hook": "Pa, ¿un tiro más al aro? Uno y a la ducha",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como chat hija-papá: el 'uno más' al aro que termina en revancha."
   },
   {
    "id": "2026-12-14-28",
@@ -881,18 +863,6 @@
    "hipotesis": "Idea nueva: regalo de cumpleaños de verano (cumples de enero), no solo fiestas."
   },
   {
-   "id": "2026-12-19-24",
-   "title": "Reglas de Nochebuena",
-   "hook": "Reglas de Nochebuena para la pileta",
-   "hipotesis": "Cruce motor:cartel × visual papa-no-me-meto: cartel de humor para el 24 con la regla del grande que mira."
-  },
-  {
-   "id": "2026-12-21-17",
-   "title": "Mirá quién festeja mejor",
-   "hook": "Mirá quién festeja mejor un gol en el arco del Parque acuático",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de festejos de gol en el Parque, gana el adulto que mira."
-  },
-  {
    "id": "2026-12-21-2",
    "title": "¿Ya empezó el verano?",
    "hook": "Hoy empieza el verano, ¿te enteraste? Sí, y los chicos ya no saben qué hacer",
@@ -909,6 +879,12 @@
    "title": "¿Por qué la vaciás, ma?",
    "hook": "Ma, ¿por qué vaciás la pileta todas las noches? Porque el agua quieta de un día para otro no está buena",
    "hipotesis": "Chat hijo-mamá: el vaciado diario explicado con las preguntas del chico."
+  },
+  {
+   "id": "2026-12-21-27",
+   "title": "¿Tímido o mandado?",
+   "hook": "¿Tu hijo es tímido o mandado? Si es tímido, la Ballena: agua tranquila, rociador, y entra cuando quiere",
+   "hipotesis": "VS Ballena vs Soak N Splash con ángulo nuevo: el carácter del chico (tímido o mandado), con Flex para Nochebuena."
   },
   {
    "id": "2026-12-14-22",
@@ -935,10 +911,16 @@
    "hipotesis": "Chat de pareja a 6 días de Navidad: la decisión de regalo resuelta con el tobogán que dobla."
   },
   {
-   "id": "2026-12-12-24",
-   "title": "Imaginate que es marzo",
-   "hook": "Imaginate que es marzo",
-   "hipotesis": "Idea nueva: nostalgia a futuro; la supervisión como recuerdo."
+   "id": "2026-12-22-16",
+   "title": "Mito: una más es una",
+   "hook": "Mito: papá dice una más y salen",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como mito/verdad: la cuenta que se estira y la regla de mirar aunque sea poca agua."
+  },
+  {
+   "id": "2026-12-22-17",
+   "title": "¿Cuántos partidos es uno más?",
+   "hook": "Papá dijo: un partido más y apago la luz del patio",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como quiz, con cuotas en la web para el regalo."
   },
   {
    "id": "2026-12-15-20",
@@ -971,6 +953,12 @@
    "hipotesis": "Quiz de cuidado: vaciar al final del día (agua quieta y mosquitos) con respuesta simple."
   },
   {
+   "id": "2026-12-19-8",
+   "title": "¿Y si tenés que ir al baño?",
+   "hook": "Los chicos están en la pileta y tenés que ir al baño",
+   "hipotesis": "Quiz de seguridad (mecanismo top): los 'dos minutos' que nunca son dos."
+  },
+  {
    "id": "2026-12-20-12",
    "title": "A 1 brazo de distancia",
    "hook": "1 brazo de distancia: esa es la cercanía recomendada con los más chiquitos en el agua",
@@ -989,16 +977,10 @@
    "hipotesis": "Quiz de cuidado sobre un ángulo no tocado: sacar los juguetes del agua al terminar."
   },
   {
-   "id": "2026-12-12-22",
-   "title": "Regalala aunque estés lejos",
-   "hook": "Para regalar una pileta aunque vivas lejos",
-   "hipotesis": "Idea nueva: compra a distancia para abuelos, tíos y padrinos (envío a otra dirección)."
-  },
-  {
-   "id": "2026-12-12-27",
-   "title": "Ranking de invitados",
-   "hook": "Ranking de invitados a la pileta del patio",
-   "hipotesis": "Ranking de humor familiar para etiquetar (abuela, primo, perro)."
+   "id": "2026-12-22-19",
+   "title": "¿Ya salieron?",
+   "hook": "¿Ya salieron? Una más y salen",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como chat mamá-papá: la cuenta que se estira, con papá al lado del agua."
   },
   {
    "id": "2026-12-13-11",
@@ -1017,18 +999,6 @@
    "title": "Dedos de sirena",
    "hook": "Imaginate: tu hija sale de la Ballena y te muestra los dedos",
    "hipotesis": "Idea nueva: la pregunta de curiosidad de un chico (dedos arrugados) como historia, con pausa de toalla (cruce motor:historia × visual curiosidad-2d)."
-  },
-  {
-   "id": "2026-12-19-8",
-   "title": "¿Y si tenés que ir al baño?",
-   "hook": "Los chicos están en la pileta y tenés que ir al baño",
-   "hipotesis": "Quiz de seguridad (mecanismo top): los 'dos minutos' que nunca son dos."
-  },
-  {
-   "id": "2026-12-12-10",
-   "title": "Mitos al elegir pileta",
-   "hook": "Mitos a la hora de elegir pileta",
-   "hipotesis": "Mitos que ordenan la elección entre toboganes y derriban la objeción del inflador."
   },
   {
    "id": "2026-12-14-10",
@@ -1055,22 +1025,10 @@
    "hipotesis": "Quiz de seguridad (mecanismo top 'hermano grande'): pasar la mirada en voz alta."
   },
   {
-   "id": "2026-12-21-27",
-   "title": "¿Tímido o mandado?",
-   "hook": "¿Tu hijo es tímido o mandado? Si es tímido, la Ballena: agua tranquila, rociador, y entra cuando quiere",
-   "hipotesis": "VS Ballena vs Soak N Splash con ángulo nuevo: el carácter del chico (tímido o mandado), con Flex para Nochebuena."
-  },
-  {
-   "id": "2026-12-12-30",
-   "title": "Vale por un verano",
-   "hook": "Vale por un verano en el patio",
-   "hipotesis": "Idea nueva: vale imprimible para poner arriba de la caja el 25."
-  },
-  {
-   "id": "2026-12-12-7",
-   "title": "¿Qué pileta para el que chapotea?",
-   "hook": "Si tu hijo es de sentarse en el agua y jugar con baldes, ¿qué pileta le va? A) la Soak N Splash, B) el Parque acuático, ",
-   "hipotesis": "Quiz de elección de modelo por estilo de juego (Ballena)."
+   "id": "2026-12-20-6",
+   "title": "3 mitos del rociador",
+   "hook": "3 mitos del rociador",
+   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): mitos del rociador de la Jirafa, con la supervisión como verdad central."
   },
   {
    "id": "2026-12-14-17",
@@ -1091,6 +1049,12 @@
    "hipotesis": "VS para Navidad según cómo juegan los primos: tobogán recto de panza contra rociador."
   },
   {
+   "id": "2026-12-18-28",
+   "title": "Regalo sin salir, check",
+   "hook": "Regalo de Navidad sin salir de casa",
+   "hipotesis": "Checklist de compra navideña desde el celular, paso por paso."
+  },
+  {
    "id": "2026-12-18-5",
    "title": "Ni loco atajo penales",
    "hook": "Ni loco atajo penales",
@@ -1103,18 +1067,10 @@
    "hipotesis": "Mitos de supervisión desde la reposera: de espaldas, lejos en la sombra, el 'ratito'."
   },
   {
-   "id": "2026-12-20-6",
-   "title": "3 mitos del rociador",
-   "hook": "3 mitos del rociador",
-   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): mitos del rociador de la Jirafa, con la supervisión como verdad central."
-  }
- ],
- "abajo": [
-  {
-   "id": "2026-12-12-26",
-   "title": "Antes de pedirla",
-   "hook": "Antes de pedir la pileta",
-   "hipotesis": "Checklist de compra que baja la fricción (lugar, modelo, inflador, Flex, cuotas)."
+   "id": "2026-12-22-25",
+   "title": "Ranking de formas de entrar",
+   "hook": "Ranking de formas de entrar al agua",
+   "hipotesis": "Cruce motor:ranking × visual mira-la-fila: cinco formas de entrar al agua, con el grande que da el ok como número uno."
   },
   {
    "id": "2026-12-17-5",
@@ -1123,22 +1079,10 @@
    "hipotesis": "Chat hijo-mamá de humor cotidiano: comer afuera del agua, en el borde."
   },
   {
-   "id": "2026-12-18-28",
-   "title": "Regalo sin salir, check",
-   "hook": "Regalo de Navidad sin salir de casa",
-   "hipotesis": "Checklist de compra navideña desde el celular, paso por paso."
-  },
-  {
    "id": "2026-12-20-2",
    "title": "¿Venís al fútbol?",
    "hook": "¿Venís al fútbol el domingo? No puedo, tengo final en casa",
    "hipotesis": "Cruce motor:chat × visual enero-en-20: chat entre amigos del fútbol 5; el Parque acuático como la cancha del domingo."
-  },
-  {
-   "id": "2026-12-12-3",
-   "title": "La del tobogán que dobla",
-   "hook": "¿Viste la pileta del tobogán que dobla? ¿La Rip Curve? Esa",
-   "hipotesis": "Chat de pareja que resuelve las dudas de compra (Flex, inflador, cuotas) en diálogo."
   },
   {
    "id": "2026-12-14-18",
@@ -1151,7 +1095,9 @@
    "title": "¿Vos compraste el regalo?",
    "hook": "¿Vos compraste el regalo de los chicos? No, pensé que vos",
    "hipotesis": "Chat de pareja a 10 días: el regalo que cada uno creía que compraba el otro, resuelto con ML y Flex."
-  },
+  }
+ ],
+ "abajo": [
   {
    "id": "2026-12-17-12",
    "title": "Reyes Magos, grupo de WhatsApp",
@@ -1195,10 +1141,10 @@
    "hipotesis": "Laboratorio (ficha gotita-serie, cap. 10): el viaje de vuelta de Gotita hasta el tobogán de panza en tres pasos."
   },
   {
-   "id": "2026-12-12-23",
-   "title": "El GPS del verano",
-   "hook": "Imaginate que el verano tiene GPS",
-   "hipotesis": "Idea nueva: narración tipo GPS del living a la pileta."
+   "id": "2026-12-21-26",
+   "title": "Mitos del 31 en el patio",
+   "hook": "Mitos del 31 en el patio",
+   "hipotesis": "Mitos de supervisión para Año Nuevo: adulto designado, la pileta cierra con el sol."
   },
   {
    "id": "2026-12-15-17",
@@ -1225,10 +1171,10 @@
    "hipotesis": "Chat de hermanas (mecanismo 'abuela de guardavidas'): las reglas que se pasan con los chicos."
   },
   {
-   "id": "2026-12-21-26",
-   "title": "Mitos del 31 en el patio",
-   "hook": "Mitos del 31 en el patio",
-   "hipotesis": "Mitos de supervisión para Año Nuevo: adulto designado, la pileta cierra con el sol."
+   "id": "2026-12-21-3",
+   "title": "Gotita, capítulo 11",
+   "hook": "Me evaporé sin querer",
+   "hipotesis": "Laboratorio (ficha gotita-serie, cap. 11): Gotita vuelve de una nube, como pregunta con opciones."
   },
   {
    "id": "2026-12-16-6",
@@ -1249,16 +1195,28 @@
    "hipotesis": "Cruce motor:noticia × visual abuela-en-mis-tiempos: la abuela que se moja los pies sin dejar de mirar."
   },
   {
-   "id": "2026-12-21-3",
-   "title": "Gotita, capítulo 11",
-   "hook": "Me evaporé sin querer",
-   "hipotesis": "Laboratorio (ficha gotita-serie, cap. 11): Gotita vuelve de una nube, como pregunta con opciones."
-  },
-  {
    "id": "2026-12-21-11",
    "title": "5 formas, 1 Ballena",
    "hook": "5 formas tiene una tarde en la Ballena",
    "hipotesis": "Laboratorio (ficha cinco-formas): la Ballena contada en formas, la última es el adulto."
+  },
+  {
+   "id": "2026-12-21-29",
+   "title": "¿Se pelean por el tobogán?",
+   "hook": "Se pelean por el tobogán de la Jirafa: ¿qué hacés? A) que se arreglen solos, B) gana el más grande, C) parás todo y armá",
+   "hipotesis": "Quiz de cuidado: los turnos del tobogán los ordena el adulto, no el que grita más."
+  },
+  {
+   "id": "2026-12-22-30",
+   "title": "¿Curva o cancha?",
+   "hook": "Rip Curve o Parque, ¿qué va con tu casa? La Rip Curve tiene un tobogán que dobla antes de llegar al agua: para el que vi",
+   "hipotesis": "VS por tipo de casa: Rip Curve (tobogán con curva) contra Parque (aro y arco)."
+  },
+  {
+   "id": "2026-12-22-5",
+   "title": "Martes 22, en 20 segundos",
+   "hook": "Martes veintidós, en veinte segundos",
+   "hipotesis": "Laboratorio (ficha enero-en-20): un martes cualquiera de diciembre contado toma por toma, de la canilla al atardecer."
   },
   {
    "id": "2026-12-13-25",
@@ -1291,12 +1249,6 @@
    "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): reglas de partido en el Parque, con árbitro que mira."
   },
   {
-   "id": "2026-12-12-9",
-   "title": "Mitos de cuando termina la tarde",
-   "hook": "Mitos de cuando termina la tarde de pileta",
-   "hipotesis": "Mitos de cuidado post-uso: guardar seca, sacar juguetes, vaciar."
-  },
-  {
    "id": "2026-12-14-6",
    "title": "¿En cuál se tiran de panza?",
    "hook": "Tres toboganes y uno solo es recto, para tirarse de panza",
@@ -1307,6 +1259,12 @@
    "title": "Cierre de la tarde",
    "hook": "Se terminó la tarde de pileta",
    "hipotesis": "Checklist de cierre: vaciar, secar y guardar después de usar."
+  },
+  {
+   "id": "2026-12-19-19",
+   "title": "Nadie: el desfile de mallas",
+   "hook": "Nadie",
+   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el desfile de mallas de las nueve de la mañana."
   },
   {
    "id": "2026-12-14-25",
@@ -1333,6 +1291,12 @@
    "hipotesis": "Idea nueva: quiz de humor sobre la caja como primer juguete, antes del tobogán."
   },
   {
+   "id": "2026-12-18-7",
+   "title": "Un gol más y cenamos",
+   "hook": "Un gol más y cenamos",
+   "hipotesis": "Cruce papa-una-mas-noche × visual enero-en-20: escalada de 'uno más' que cierra con toallas y pileta vacía."
+  },
+  {
    "id": "2026-12-18-25",
    "title": "Último momento: habló la abuela",
    "hook": "Último momento: la abuela habló",
@@ -1343,12 +1307,6 @@
    "title": "¿Quién baja primero?",
    "hook": "Recién armada la pileta, ¿quién baja primero por el tobogán? A) el más chico, B) el que llegó corriendo, C) el que ayudó",
    "hipotesis": "Quiz de reglas de casa para comentar: quién estrena el tobogán."
-  },
-  {
-   "id": "2026-12-19-19",
-   "title": "Nadie: el desfile de mallas",
-   "hook": "Nadie",
-   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el desfile de mallas de las nueve de la mañana."
   },
   {
    "id": "2026-12-14-12",
@@ -1375,10 +1333,10 @@
    "hipotesis": "Laboratorio (ficha enero-en-20): narración en presente del verano en orden, Reyes como fecha."
   },
   {
-   "id": "2026-12-18-7",
-   "title": "Un gol más y cenamos",
-   "hook": "Un gol más y cenamos",
-   "hipotesis": "Cruce papa-una-mas-noche × visual enero-en-20: escalada de 'uno más' que cierra con toallas y pileta vacía."
+   "id": "2026-12-22-29",
+   "title": "¿Con rociador o de panza?",
+   "hook": "¿Qué tobogán va con tu hijo? La Jirafa trae tobogán y rociador: bajan y se mojan de arriba",
+   "hipotesis": "VS de toboganes por cómo juega el chico: Jirafa (tobogán y rociador) contra Soak N Splash (recto, de panza)."
   },
   {
    "id": "2026-12-14-26",
@@ -1417,10 +1375,16 @@
    "hipotesis": "Idea nueva: el abuelo que quiere regalar y no sabe comprar por internet; la nieta le explica."
   },
   {
-   "id": "2026-12-21-29",
-   "title": "¿Se pelean por el tobogán?",
-   "hook": "Se pelean por el tobogán de la Jirafa: ¿qué hacés? A) que se arreglen solos, B) gana el más grande, C) parás todo y armá",
-   "hipotesis": "Quiz de cuidado: los turnos del tobogán los ordena el adulto, no el que grita más."
+   "id": "2026-12-20-17",
+   "title": "Mirá las caras al bajar",
+   "hook": "Mirá las caras al bajar por el tobogán de la Jirafa",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de caras en el tobogán, gana el adulto que mira."
+  },
+  {
+   "id": "2026-12-21-23",
+   "title": "Según su peli favorita",
+   "hook": "Qué pileta elegir según su peli favorita",
+   "hipotesis": "Idea nueva: elegir el modelo según el género de película que mira el chico."
   },
   {
    "id": "2026-12-15-27",
@@ -1435,6 +1399,12 @@
    "hipotesis": "Chat nieta-abuela con nostalgia (mecanismo de 'La abuela de guardavidas'): la abuela mira y cuenta."
   },
   {
+   "id": "2026-12-19-30",
+   "title": "¿Foto o video?",
+   "hook": "Este verano, ¿vas a sacar fotos o videos? Si son fotos, la Ballena: el rociador arma la foto solo, con gotas y sonrisas",
+   "hipotesis": "Idea nueva: VS según cómo guardás el verano (foto con rociador vs video de la curva) + quien filma no mira."
+  },
+  {
    "id": "2026-12-19-20",
    "title": "5 formas, 1 Jirafa",
    "hook": "5 formas tiene una tarde en la Jirafa",
@@ -1447,10 +1417,10 @@
    "hipotesis": "Quiz de seguridad: mirar es estar cerca y sin pantalla, no escuchar desde la cocina."
   },
   {
-   "id": "2026-12-20-17",
-   "title": "Mirá las caras al bajar",
-   "hook": "Mirá las caras al bajar por el tobogán de la Jirafa",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de caras en el tobogán, gana el adulto que mira."
+   "id": "2026-12-21-9",
+   "title": "Expectativa y realidad: el arco",
+   "hook": "Expectativa: un partido tranquilo en el Parque acuático",
+   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): plantilla expectativa/realidad con el festejo de gol en el Parque."
   },
   {
    "id": "2026-12-14-30",
@@ -1459,10 +1429,16 @@
    "hipotesis": "Checklist de compra navideña: modelo, inflador, Flex, cuotas y escondite."
   },
   {
-   "id": "2026-12-19-30",
-   "title": "¿Foto o video?",
-   "hook": "Este verano, ¿vas a sacar fotos o videos? Si son fotos, la Ballena: el rociador arma la foto solo, con gotas y sonrisas",
-   "hipotesis": "Idea nueva: VS según cómo guardás el verano (foto con rociador vs video de la curva) + quien filma no mira."
+   "id": "2026-12-22-20",
+   "title": "La última es la última",
+   "hook": "Cartel oficial para pegar en la Jirafa: la última es la última",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como cartel de reglas: hasta papá tiene prohibido pedir otra."
+  },
+  {
+   "id": "2026-12-22-24",
+   "title": "3 cosas que los abuelos hacían bien",
+   "hook": "Tres cosas que los abuelos hacían bien en la pileta",
+   "hipotesis": "Idea nueva — cruce tres-antes-de-inflar × visual abuelo-ni-loco: la supervisión de antes como algo que vale copiar."
   },
   {
    "id": "2026-12-15-11",
@@ -1483,10 +1459,10 @@
    "hipotesis": "Cuenta regresiva a Reyes con modelo puntual para chicos de pelota."
   },
   {
-   "id": "2026-12-21-23",
-   "title": "Según su peli favorita",
-   "hook": "Qué pileta elegir según su peli favorita",
-   "hipotesis": "Idea nueva: elegir el modelo según el género de película que mira el chico."
+   "id": "2026-12-22-28",
+   "title": "Mitos del tío del 24",
+   "hook": "Mito: el tío solo viene a comer",
+   "hipotesis": "Idea nueva: mitos sobre el tío que llega a Nochebuena, con la regla de mirar de verdad."
   },
   {
    "id": "2026-12-14-29",
@@ -1507,28 +1483,16 @@
    "hipotesis": "Lista de compra corta: ML, modelo, Flex y cuotas en la web."
   },
   {
-   "id": "2026-12-16-23",
-   "title": "5 formas de un verano",
-   "hook": "5 formas arman este verano",
-   "hipotesis": "Laboratorio (ficha cinco-formas): tipografía con formas que revelan el Parque acuático."
-  },
-  {
-   "id": "2026-12-21-9",
-   "title": "Expectativa y realidad: el arco",
-   "hook": "Expectativa: un partido tranquilo en el Parque acuático",
-   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): plantilla expectativa/realidad con el festejo de gol en el Parque."
-  },
-  {
    "id": "2026-12-21-6",
    "title": "3 mitos de los gritos",
    "hook": "3 mitos de los gritos en la pileta",
    "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): mitos sobre los gritos y el silencio en el agua, con humor de barrio."
   },
   {
-   "id": "2026-12-16-3",
-   "title": "¿Lo comprás vos o yo?",
-   "hook": "¿El regalo de los chicos lo comprás vos o yo? Vos, yo compré el del año pasado",
-   "hipotesis": "Chat de pareja a 8 días de Nochebuena: decisión rápida con Rip Curve y Flex."
+   "id": "2026-12-16-23",
+   "title": "5 formas de un verano",
+   "hook": "5 formas arman este verano",
+   "hipotesis": "Laboratorio (ficha cinco-formas): tipografía con formas que revelan el Parque acuático."
   },
   {
    "id": "2026-12-21-30",
@@ -1537,16 +1501,28 @@
    "hipotesis": "Quiz de identificación del primer día de verano (mecanismo top quiz para comentar la letra)."
   },
   {
-   "id": "2026-12-14-9",
-   "title": "Mitos antes de apretar comprar",
-   "hook": "Mitos antes de apretar comprar",
-   "hipotesis": "Mitos de compra: pago en cuotas (web), regalo compartido y envío a casa."
+   "id": "2026-12-22-22",
+   "title": "El estreno, en 20 segundos",
+   "hook": "El estreno, en veinte segundos",
+   "hipotesis": "Cruce enero-en-20 × visual cinco-formas: el estreno del regalo contado toma por toma."
+  },
+  {
+   "id": "2026-12-16-3",
+   "title": "¿Lo comprás vos o yo?",
+   "hook": "¿El regalo de los chicos lo comprás vos o yo? Vos, yo compré el del año pasado",
+   "hipotesis": "Chat de pareja a 8 días de Nochebuena: decisión rápida con Rip Curve y Flex."
   },
   {
    "id": "2026-12-21-20",
    "title": "Mirá antes de la primera bajada",
    "hook": "Mirá antes de bajar",
    "hipotesis": "Cruce mira-la-fila × visual cinco-formas: chequeo del tobogán de panza en renglones cortos."
+  },
+  {
+   "id": "2026-12-14-9",
+   "title": "Mitos antes de apretar comprar",
+   "hook": "Mitos antes de apretar comprar",
+   "hipotesis": "Mitos de compra: pago en cuotas (web), regalo compartido y envío a casa."
   },
   {
    "id": "2026-12-14-19",
@@ -1579,6 +1555,18 @@
    "hipotesis": "Chat emotivo: la supervisión contada como cariño."
   },
   {
+   "id": "2026-12-22-3",
+   "title": "5 formas, 1 Nochebuena",
+   "hook": "5 formas arman una Nochebuena en el patio",
+   "hipotesis": "Laboratorio (ficha cinco-formas): las formas de la Nochebuena en el patio, con la Jirafa como regalo."
+  },
+  {
+   "id": "2026-12-22-26",
+   "title": "5 formas, 1 Parque",
+   "hook": "Cinco formas, un Parque",
+   "hipotesis": "Cruce cinco-formas × visual tres-antes-de-inflar: formas del Parque como checklist rápido antes del partido."
+  },
+  {
    "id": "2026-12-14-15",
    "title": "1 toalla nunca alcanza",
    "hook": "1 toalla por chico nunca alcanza",
@@ -1607,12 +1595,6 @@
    "title": "Viernes, en 20 segundos",
    "hook": "Viernes, en 20 segundos",
    "hipotesis": "Laboratorio (ficha enero-en-20): la tarde del viernes narrada en presente."
-  },
-  {
-   "id": "2026-12-12-29",
-   "title": "Prospecto de la pileta",
-   "hook": "Prospecto de la pileta del patio",
-   "hipotesis": "Idea nueva: parodia de prospecto con la regla del adulto como contraindicación."
   },
   {
    "id": "2026-12-16-29",
