@@ -201,7 +201,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿En tu casa también había ventilador de pie? 🌀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #nochebuena #pileta #ballena",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133394182920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "12:40",
