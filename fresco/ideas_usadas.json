@@ -93,5 +93,38 @@
   "personaje": "labrador chocolate Tango (collar verde) + gata siamesa Kiara (collar rosa)",
   "titulo": "FRESCO - Tango vs Kiara: la pelea por la manta",
   "estilo": "tráiler de acción (voz en off)"
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "20261224-rocco",
+  "titulo": "FRESCO - Rocco y el piso que quema",
+  "formato": "rojo-culpa",
+  "gancho": "perro rojo de calor en cerámica al sol + pregunta de culpa",
+  "personaje": "corgi Rocco (pañuelo verde)",
+  "estilo": "referencia",
+  "render": "3d",
+  "prueba": "rojo"
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "20261224-pelusa",
+  "titulo": "FRESCO - Pelusa no es vaga, tiene calor",
+  "formato": "rojo-culpa",
+  "gancho": "gata roja de calor desparramada en la cama + '¿pensás que tu gato es vago?'",
+  "personaje": "gata persa gris Pelusa (collar lila)",
+  "estilo": "referencia",
+  "render": "3d",
+  "prueba": "rojo"
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "20261224-chispa",
+  "titulo": "FRESCO - Me robo la manta de Chispa",
+  "formato": "humor-duenio",
+  "gancho": "dueño derretido con ventilador vs perra dormida en FRESCO; él se la roba",
+  "personaje": "dueño de 30 (musculosa blanca) + perra mestiza caramelo Chispa (collar rojo)",
+  "estilo": "propio",
+  "render": "real",
+  "prueba": "humor"
  }
 ]
