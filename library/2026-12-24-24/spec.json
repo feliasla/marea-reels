@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-24-24",
+ "title": "Ranking de lo que se moja el 24",
+ "formato": "ranking",
+ "producto": "soak",
+ "gancho": "LO QUE SE MOJA EL 24",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:ranking × visual papa-una-mas-noche): ranking de lo que termina mojado en Nochebuena, sin que nadie lo planee.",
+ "voice_text": "Ranking de cosas que se mojan el 24 sin que nadie lo planee. Puesto cinco: el mantel de la mesa del patio. Puesto cuatro: la barba de Papá Noel. Puesto tres: el moño del regalo más grande. Puesto dos: la camisa planchada de papá. Puesto uno: la tía, que juraba que no se acercaba a la Soak N Splash. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué fue lo primero que se mojó en tu casa? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#nochebuena #humor #familia #pileta #soaknsplash"
+ ],
+ "visual": "papa-una-mas-noche",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO QUE SE",
+     "y": 224,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJA EL 24",
+     "y": 375,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.9",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: el mantel de la…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.97
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: LA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BARBA DE PAPÁ",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 9.4
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.16",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: el moño del regalo…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.03
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA CAMISA",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PLANCHADA DE",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 14.9
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO UNO:",
+     "y": 269,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA TÍA, QUE",
+     "y": 420,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 19.57
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.02
+  }
+ ]
+}

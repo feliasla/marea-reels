@@ -1,0 +1,224 @@
+{
+ "id": "2026-12-24-22",
+ "title": "POV: el último en irse a cambiar",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "POV: EL ÚLTIMO EN CAMBIARSE",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:pov × visual tres-antes-de-inflar): el adulto que se cambia último porque mira hasta que sale el último chico.",
+ "voice_text": "POV: sos el último en irse a cambiar para la cena. Todos ya están perfumados. Vos seguís en el borde de la Ballena. Porque el más chiquito pidió un chapuzón más. Y alguien tiene que mirar hasta el final. Sale, toalla, ducha. Recién ahí te cambiás. Llegás tarde al brindis, pero tranquilo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién se cambia último en tu casa? 🕗\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#nochebuena #cuidado #papas #pileta #ballena"
+ ],
+ "visual": "tres-antes-de-inflar",
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.6",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: EL",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ÚLTIMO EN",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CAMBIARSE",
+     "y": 671,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.14",
+   "items": [
+    {
+     "type": "text",
+     "text": "TODOS YA ESTÁN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PERFUMADOS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 2.77
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.55",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS SEGUÍS EN EL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BORDE DE LA BALLENA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.38
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.09",
+   "items": [
+    {
+     "type": "text",
+     "text": "PORQUE EL MÁS",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHIQUITO PIDIÓ UN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHAPUZÓN MÁS.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.43
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.13",
+   "items": [
+    {
+     "type": "text",
+     "text": "ALGUIEN TIENE QUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRAR HASTA EL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FINAL.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.1
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.72",
+   "items": [
+    {
+     "type": "text",
+     "text": "SALE, TOALLA, DUCHA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 11.07
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.1",
+   "items": [
+    {
+     "type": "text",
+     "text": "RECIÉN AHÍ TE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CAMBIÁS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.55
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.6",
+   "items": [
+    {
+     "type": "text",
+     "text": "LLEGÁS TARDE AL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BRINDIS, PERO",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TRANQUILO.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.24
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.69
+  }
+ ]
+}

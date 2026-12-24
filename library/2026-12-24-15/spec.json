@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-24-15",
+ "title": "Yo pongo la música",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "YO PONGO LA MÚSICA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): el DJ de la Nochebuena que termina al borde de la curva.",
+ "voice_text": "Imaginate: papá dijo, yo pongo la música, no me meto. Mirá cuánto le duró. Minuto uno: parlante en la mesa y su lista de siempre. Minuto cinco: los chicos bajan por la Rip Curve al ritmo del tema. Minuto diez: sube el volumen y se acerca. Minuto quince: papá bailando al borde, sin sacarles los ojos de encima. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué suena en tu casa el 24? 🎶\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #musica #nochebuena #pileta #ripcurve"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

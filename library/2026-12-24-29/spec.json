@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-24-29",
+ "title": "Según cómo se tira",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "SEGÚN CÓMO SE TIRA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Elegir modelo por cómo juega el chico, solo con lo que trae cada uno.",
+ "voice_text": "Imaginate cómo se tira tu hijo, y ya sabés qué pedirle a los Reyes. Si se tira de panza, Soak N Splash, con tobogán recto. Si quiere curva, Rip Curve. Si todo es partido, el Parque, con aro y arco. Si ama que lo mojen, Jirafa o Ballena, con rociador. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo se tira el tuyo? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #soaknsplash #verano"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.47",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SEGÚN CÓMO SE",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIRA",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.24",
+   "items": [
+    {
+     "type": "text",
+     "text": "Si se tira de panza,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Soak n splash, con",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tobogán…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.07
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "Si quiere curva, rip",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Curve.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.04
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.33",
+   "items": [
+    {
+     "type": "text",
+     "text": "Si todo es partido,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El parque, con aro y",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Arco.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.27
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.64",
+   "items": [
+    {
+     "type": "text",
+     "text": "Si ama que lo mojen,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Jirafa o ballena,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Con rociador.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.94
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.03",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.61
+  }
+ ]
+}

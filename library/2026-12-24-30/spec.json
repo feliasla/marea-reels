@@ -1,0 +1,251 @@
+{
+ "id": "2026-12-24-30",
+ "title": "Imaginate que sos el arbolito",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "IMAGINATE QUE SOS EL ARBOLITO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el punto de vista del arbolito, que se pierde todo lo que pasa en el patio.",
+ "voice_text": "Imaginate que sos el arbolito. Te armaron con todo cariño, al lado de la ventana. Luces, bolas, estrella. Y nadie te mira. Porque afuera, el rociador de la Ballena moja a los chicos. Ríen, gritan, se tiran. Un grande mira desde el borde. Vos, desde adentro, solo querés salir al patio. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Si tu arbolito hablara, ¿qué diría? 🎄\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #nochebuena #humor #pileta #ballena"
+ ],
+ "valid_until": "2026-12-24",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.16",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE QUE",
+     "y": 392,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS EL",
+     "y": 520,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ARBOLITO",
+     "y": 648,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.8",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te armaron con todo",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Cariño, al lado de",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "La ventana.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.41
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.59",
+   "items": [
+    {
+     "type": "text",
+     "text": "Luces, bolas,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Estrella.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.16
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.62",
+   "items": [
+    {
+     "type": "text",
+     "text": "Nadie te mira.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 7.29
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.07",
+   "items": [
+    {
+     "type": "text",
+     "text": "Porque afuera, el",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Rociador de la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Ballena moja a los…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 9.17
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.14",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ríen, gritan, se",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tiran.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.78
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.61",
+   "items": [
+    {
+     "type": "text",
+     "text": "Un grande mira desde",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El borde.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.95
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.82",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos, desde adentro,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Solo querés salir al",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Patio.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.28
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.57",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 21.73
+  }
+ ]
+}

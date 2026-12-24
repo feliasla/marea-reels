@@ -1,0 +1,243 @@
+{
+ "id": "2026-12-24-28",
+ "title": "Etiqueta de un chico de verano",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "ETIQUETA DE UN CHICO DE VERANO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el guion como etiqueta de lavado de ropa, aplicada a un chico en verano.",
+ "voice_text": "Imaginate que los chicos vinieran con etiqueta, como la ropa. Etiqueta de un chico de verano. Enjuagar en la curva de la Rip Curve, todas las veces que pida. Usar siempre con un grande mirando. Aplicar protector antes de usar. Secar al sol, con toalla. No planchar. Y no dejar adentro de casa una tarde de calor. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le agregarías a la etiqueta del tuyo? 🏷️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #humor #hijos #pileta #ripcurve"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "ETIQUETA DE",
+     "y": 369,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN CHICO DE",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "VERANO",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.34",
+   "items": [
+    {
+     "type": "text",
+     "text": "Etiqueta de un chico",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De verano.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.93
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.4",
+   "items": [
+    {
+     "type": "text",
+     "text": "Enjuagar en la curva",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De la rip curve,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Todas las…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.66
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "Usar siempre con un",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Grande mirando.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.31
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "Aplicar protector",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Antes de usar.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.34
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.49",
+   "items": [
+    {
+     "type": "text",
+     "text": "Secar al sol, con",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Toalla.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.59
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "text",
+     "text": "No planchar.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.3
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.33",
+   "items": [
+    {
+     "type": "text",
+     "text": "No dejar adentro de",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Casa una tarde de",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Calor.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.02
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.22",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.47
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-24-8",
+ "title": "Mirá a la tía del 24",
+ "formato": "cartel",
+ "producto": "ballena",
+ "gancho": "MIRÁ A LA TÍA 👀",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): el patio del 24 a la tarde con remate en la tía que decía que hacía frío.",
+ "voice_text": "Mirá. Son las ocho y nadie quiere salir. Mirá al primo, que juraba que no traía malla. Mirá el rociador de la Ballena, que moja justo al que se acerca. Mirá al grande en el borde, que no se pierde nada. Y mirá a la tía, que decía que hacía frío. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es la tía que decía que hacía frío? 😂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#nochebuena #familia #pileta #ballena #verano"
+ ],
+ "ficha": "mira-la-fila",
+ "valid_until": "2026-12-24",
+ "voz": "mujer-E",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

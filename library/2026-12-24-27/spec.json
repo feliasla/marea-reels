@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-24-27",
+ "title": "¿Dónde pasás el 24?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿DÓNDE PASÁS EL 24?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre dos chicos (mecanismo del top) que eligen la casa del 24 por el Parque, con un grande mirando.",
+ "voice_text": "¿Dónde pasás el 24? En lo de mi tía. ¿La que tiene el Parque? Sí, el del aro y el arco. Llevo la malla abajo de la ropa. Mi mamá dice que primero se cena. Y que un grande mira. Entonces llevo dos mallas. Dale, armamos equipos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En qué casa se pasa el 24 en tu familia? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#nochebuena #primos #pileta #parqueacuatico #verano"
+ ],
+ "chat_nombres": [
+  "Tomi",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎄",
+ "valid_until": "2026-12-24",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🎄",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿DÓNDE PASÁS",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL 24?",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Dónde pasás el 24?",
+     "side": "left",
+     "name": "Tomi",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "En lo de mi tía.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.69
+    },
+    {
+     "type": "bubble",
+     "text": "¿La que tiene el Parque?",
+     "side": "left",
+     "name": "Tomi",
+     "y": 1030,
+     "at": 2.8
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, el del aro y el arco.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 4.05
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Llevo la malla abajo de la ropa.",
+     "side": "left",
+     "name": "Tomi",
+     "y": 600,
+     "at": 6.2
+    },
+    {
+     "type": "bubble",
+     "text": "Mi mamá dice que primero se cena.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 9.71
+    },
+    {
+     "type": "bubble",
+     "text": "Y que un grande mira.",
+     "side": "left",
+     "name": "Tomi",
+     "y": 1100,
+     "at": 12.58
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces llevo dos mallas.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 14.07
+    }
+   ],
+   "at": 6.2
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Dale, armamos equipos.",
+     "side": "left",
+     "name": "Tomi",
+     "y": 600,
+     "at": 16.96
+    }
+   ],
+   "at": 16.96
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.52
+  }
+ ]
+}

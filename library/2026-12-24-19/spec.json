@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-24-19",
+ "title": "Para Reyes, desde hoy",
+ "formato": "checklist",
+ "producto": "soak",
+ "gancho": "PARA REYES, DESDE HOY",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:checklist × visual abuelo-ni-loco: checklist corto para los Reyes, pedido incluido.",
+ "voice_text": "Para Reyes, desde hoy. Carta escrita. Modelo elegido. Tobogán de panza. Soak N Splash. Pasto cortado. Lugar plano, sin piedras. Inflador, el que tengas. Protector a mano. Toallas en la soga. Ojotas en el borde. Un grande mirando. Fila sin empujar. Pedido hecho. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué tiene la carta a los Reyes de tu casa? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #soaknsplash #verano"
+ ],
+ "visual": "abuelo-ni-loco",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA REYES,",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DESDE HOY",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA REYES, DESDE HO",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Carta escrita.",
+     "y": 580,
+     "keep": true,
+     "at": 1.61
+    },
+    {
+     "type": "check",
+     "text": "Modelo elegido.",
+     "y": 740,
+     "keep": true,
+     "at": 3.55
+    },
+    {
+     "type": "check",
+     "text": "Tobogán de panza.",
+     "y": 900,
+     "keep": true,
+     "at": 6.62
+    },
+    {
+     "type": "check",
+     "text": "Soak n splash.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.3
+    },
+    {
+     "type": "check",
+     "text": "Pasto cortado.",
+     "y": 1220,
+     "keep": true,
+     "at": 9.49
+    },
+    {
+     "type": "check",
+     "text": "Lugar plano, sin piedr",
+     "y": 1380,
+     "keep": true,
+     "at": 11.13
+    },
+    {
+     "type": "check",
+     "text": "Inflador, el que tenga",
+     "y": 580,
+     "keep": true,
+     "at": 14.0
+    },
+    {
+     "type": "check",
+     "text": "Protector a mano.",
+     "y": 740,
+     "keep": true,
+     "at": 16.35
+    },
+    {
+     "type": "check",
+     "text": "Toallas en la soga.",
+     "y": 900,
+     "keep": true,
+     "at": 18.73
+    },
+    {
+     "type": "check",
+     "text": "Ojotas en el borde.",
+     "y": 1060,
+     "keep": true,
+     "at": 21.46
+    },
+    {
+     "type": "check",
+     "text": "Un grande mirando.",
+     "y": 1220,
+     "keep": true,
+     "at": 22.77
+    },
+    {
+     "type": "check",
+     "text": "Fila sin empujar.",
+     "y": 1380,
+     "keep": true,
+     "at": 24.3
+    },
+    {
+     "type": "check",
+     "text": "Pedido hecho.",
+     "y": 580,
+     "keep": true,
+     "at": 26.18
+    }
+   ],
+   "at": 1.61
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.17",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.24
+  }
+ ]
+}
