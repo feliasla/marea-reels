@@ -148,16 +148,27 @@ def publicar_uno():
         try: reg['redes']['facebook'] = fb_reel(final, texto, pid, ptok)
         except Exception as e: reg['redes']['facebook'] = f'error: {str(e)[:300]}'
     if 'instagram' in solo:
-        try:
-            reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
-        except Exception as e:
-            print('IG por subida directa falló, pruebo por URL:', str(e)[:200])
+        # Instagram falla al azar con "2207076 / ProcessingFailedError" (mismo archivo sale bien otro rato):
+        # se reintenta en la misma corrida con contenedor nuevo, esperando entre intentos.
+        errores = []
+        for intento in range(3):
+            if intento: time.sleep(int(os.environ.get('FRESCO_IG_ESPERA', '240')))
             try:
-                fbv = reg['redes'].get('facebook')
-                fbv = fbv if fbv and not str(fbv).startswith('error') else None
-                reg['redes']['instagram'] = ig_por_url(fb_source(final, pid, ptok, fbv), texto, igid, tok)
-            except Exception as e2:
-                reg['redes']['instagram'] = f'error: {str(e)[:150]} | url: {str(e2)[:250]}'
+                reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
+                break
+            except Exception as e:
+                errores.append(f'directa{intento+1}: {str(e)[-120:]}')
+                print('IG intento', intento + 1, 'falló:', str(e)[-160:])
+            if intento == 0:
+                try:
+                    fbv = reg['redes'].get('facebook')
+                    fbv = fbv if fbv and not str(fbv).startswith('error') else None
+                    reg['redes']['instagram'] = ig_por_url(fb_source(final, pid, ptok, fbv), texto, igid, tok)
+                    break
+                except Exception as e2:
+                    errores.append(f'url: {str(e2)[-120:]}')
+        else:
+            reg['redes']['instagram'] = 'error: ' + ' | '.join(errores)[:400]
     if 'buffer' in solo:
         try: reg['redes'].update(buffer_post(final, texto, g.get('titulo', 'FRESCO')))
         except Exception as e: reg['redes']['buffer'] = f'error: {str(e)[:300]}'
@@ -166,7 +177,7 @@ def publicar_uno():
     ok = [k for k, v in reg['redes'].items() if not str(v).startswith('error')]
     if ok:
         fallo_ig = 'instagram' in solo and 'instagram' not in ok
-        if fallo_ig and g.get('intentos_ig', 0) < 2:
+        if fallo_ig and g.get('intentos_ig', 0) < 4:
             # Instagram falló pero otra red salió: queda en la cola solo para IG, se reintenta en el próximo horario
             g['solo'] = ['instagram']; g['intentos_ig'] = g.get('intentos_ig', 0) + 1
             if final != mp4 and os.path.exists(final):
