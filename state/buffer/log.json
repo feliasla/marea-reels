@@ -1695,5 +1695,21 @@
   "due": "2026-12-23T18:30:00-03:00",
   "asset": "6b2a3ed89c1cd81e2d061db5",
   "created": "2026-12-22T06:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2d9f82a2e99338951137c2",
+  "src": "2026-12-19-10",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "mujer-E",
+  "producto": "parque",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-26T10:00:00-03:00",
+  "asset": "6b2d9f812b8b9c73faa313b8",
+  "created": "2026-12-24T19:41-03:00"
  }
 ]
