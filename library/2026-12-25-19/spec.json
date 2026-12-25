@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-25-19",
+ "title": "Año Nuevo en casa, check",
+ "formato": "checklist",
+ "producto": "ballena",
+ "gancho": "AÑO NUEVO EN CASA, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:checklist × visual abuelo-ni-loco: el 31 en el patio, con la Ballena en la lista.",
+ "voice_text": "Año Nuevo en casa, check. Mesa en el patio. Ballena inflada. Rociador listo. Protector a mano. Toallas en la soga. Ojotas en el borde. Un grande mirando. Música baja. Sidra en la heladera. Pirotecnia lejos. Todos afuera a las doce. Pedido hecho. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Pasás Año Nuevo en casa? 🎆\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #verano #pileta #ballena #familia"
+ ],
+ "visual": "abuelo-ni-loco",
+ "valid_until": "2026-12-31",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "AÑO NUEVO EN",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CASA, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "AÑO NUEVO EN CASA, C",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Mesa en el patio.",
+     "y": 580,
+     "keep": true,
+     "at": 1.59
+    },
+    {
+     "type": "check",
+     "text": "Ballena inflada.",
+     "y": 740,
+     "keep": true,
+     "at": 4.2
+    },
+    {
+     "type": "check",
+     "text": "Rociador listo.",
+     "y": 900,
+     "keep": true,
+     "at": 6.35
+    },
+    {
+     "type": "check",
+     "text": "Protector a mano.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.49
+    },
+    {
+     "type": "check",
+     "text": "Toallas en la soga.",
+     "y": 1220,
+     "keep": true,
+     "at": 10.16
+    },
+    {
+     "type": "check",
+     "text": "Ojotas en el borde.",
+     "y": 1380,
+     "keep": true,
+     "at": 12.18
+    },
+    {
+     "type": "check",
+     "text": "Un grande mirando.",
+     "y": 580,
+     "keep": true,
+     "at": 13.45
+    },
+    {
+     "type": "check",
+     "text": "Música baja.",
+     "y": 740,
+     "keep": true,
+     "at": 14.65
+    },
+    {
+     "type": "check",
+     "text": "Sidra en la heladera.",
+     "y": 900,
+     "keep": true,
+     "at": 16.0
+    },
+    {
+     "type": "check",
+     "text": "Pirotecnia lejos.",
+     "y": 1060,
+     "keep": true,
+     "at": 17.67
+    },
+    {
+     "type": "check",
+     "text": "Todos afuera a las…",
+     "y": 1220,
+     "keep": true,
+     "at": 19.18
+    },
+    {
+     "type": "check",
+     "text": "Pedido hecho.",
+     "y": 1380,
+     "keep": true,
+     "at": 21.8
+    }
+   ],
+   "at": 1.59
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.3",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.66
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-25-23",
+ "title": "Yo estreno la camisa que me regalaron",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "YO ESTRENO LA CAMISA",
+ "rol": "alcance",
+ "cta": "venta",
+ "hipotesis": "Cruce papa-no-me-meto × visual curiosidad-2d: el regalo de papá (una camisa) contra el rociador.",
+ "voice_text": "Imaginate: papá dijo, hoy estreno la camisa que me regalaron, no me meto. Mirá cuánto le duró. Minuto uno: camisa nueva, con la etiqueta. Minuto cinco: el rociador de la Jirafa lo busca. Minuto diez: la cuelga en una silla. Minuto quince: papá en malla al borde, mirando a los chicos, y la camisa secándose al sol. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le regalaron a papá este año? 👕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #regalo #navidad #pileta #jirafa"
+ ],
+ "ficha": "papa-no-me-meto",
+ "visual": "curiosidad-2d",
+ "valid_until": "2026-12-25",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes",
+ "pregunta": "Imaginate: papá dijo, hoy estreno la camisa que me regalaron, no me meto.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "MIRÁ CUÁNTO LE DURÓ"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "MINUTO CINCO"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "Minuto diez: la cuelga en una silla",
+ "estilo_lab": "curiosidad-2D"
+}

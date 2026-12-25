@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-25-28",
+ "title": "Boletín del verano",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "BOLETÍN DEL VERANO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: el guion como boletín escolar del verano, con notas por materia de pileta.",
+ "voice_text": "Imaginate que el verano tuviera boletín. Boletín de tu hijo, primera semana. Tobogán de la Jirafa: sobresaliente. Esperar la fila: regular, puede mejorar. Salir cuando lo llaman: insuficiente, a marzo. Ponerse protector: muy bueno. Y el grande que mira desde el borde: diez, felicitado. Firma de los padres, abajo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué nota se saca el tuyo en 'salir cuando lo llaman'? 📒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #humor #hijos #pileta #jirafa"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.62",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "BOLETÍN DEL",
+     "y": 444,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VERANO",
+     "y": 595,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.48",
+   "items": [
+    {
+     "type": "text",
+     "text": "Boletín de tu hijo,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Primera semana.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.87
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.12",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tobogán de la",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Jirafa:",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sobresaliente.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.86
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.8",
+   "items": [
+    {
+     "type": "text",
+     "text": "Esperar la fila:",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Regular, puede",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mejorar.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 9.63
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.62",
+   "items": [
+    {
+     "type": "text",
+     "text": "Salir cuando lo",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Llaman:",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Insuficiente, a",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.94
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.49",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ponerse protector:",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Muy bueno.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.53
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.59",
+   "items": [
+    {
+     "type": "text",
+     "text": "El grande que mira",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Desde el borde:",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Diez, felicitado.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.52
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.69",
+   "items": [
+    {
+     "type": "text",
+     "text": "Firma de los padres,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Abajo.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 23.29
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.64",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 25.52
+  }
+ ]
+}

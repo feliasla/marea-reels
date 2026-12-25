@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-25-22",
+ "title": "POV: todos hablan, vos mirás",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "POV: TODOS HABLAN, VOS MIRÁS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:pov × visual tres-antes-de-inflar): el adulto que no se distrae en medio del ruido de la familia.",
+ "voice_text": "POV: todos hablan y vos mirás el agua. La tía cuenta lo del viaje. El tío discute de fútbol. Alguien pregunta por el postre. Vos asentís, pero los ojos están en la Soak N Splash. Uno de panza. Otro de panza. Contás cabezas. Nadie se dio cuenta, y está perfecto. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos también contás cabezas? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #navidad #familia #pileta #soaknsplash"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: TODOS",
+     "y": 369,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HABLAN, VOS",
+     "y": 520,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRÁS",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.85",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA TÍA CUENTA LO DEL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "VIAJE.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.05
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.41",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL TÍO DISCUTE DE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FÚTBOL.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.82
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.25",
+   "items": [
+    {
+     "type": "text",
+     "text": "ALGUIEN PREGUNTA POR",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL POSTRE.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.49
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.29",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS ASENTÍS, PERO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS OJOS ESTÁN EN LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SOAK N…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.32
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.45",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNO DE PANZA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 12.55
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "OTRO DE PANZA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 14.19
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.04",
+   "items": [
+    {
+     "type": "text",
+     "text": "CONTÁS CABEZAS.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 16.18
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.26",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE SE DIO CUENTA,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y ESTÁ PERFECTO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.41
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.72",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.87
+  }
+ ]
+}

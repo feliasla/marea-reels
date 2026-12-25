@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-25-30",
+ "title": "12 días para Reyes",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "12 DÍAS PARA REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cuenta regresiva a Reyes con guía de modelos por lo que traen, sin inventar datos.",
+ "voice_text": "Imaginate: faltan doce días para Reyes y en tu casa todavía no se decidió nada. Para el que tira al aro y patea al arco, el Parque. Para el que baja en curva, Rip Curve. Para el de panza, Soak N Splash. Para el que ama mojarse, Jirafa o Ballena. Elegido el modelo, los Reyes ya saben dónde buscar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya eligieron para Reyes? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #parqueacuatico #verano"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "12 DÍAS PARA",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Para el que tira al",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Aro y patea al arco…",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.95
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Para el que baja en",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Curva, rip curve.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Para el de panza,",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Soak n splash.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.49
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Para el que ama",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mojarse, jirafa o",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Ballena.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.94
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "Elegido el modelo,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Los reyes ya saben",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Dónde buscar.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.95
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 22.4
+  }
+ ]
+}

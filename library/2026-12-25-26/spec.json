@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-25-26",
+ "title": "¿Rociador o aro para Reyes?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿ROCIADOR O ARO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por cómo juega: Jirafa (tobogán y rociador) contra Parque (aro y arco), pensando en Reyes.",
+ "voice_text": "Jirafa o Parque, ¿cuál le traen los Reyes? La Jirafa tiene tobogán y rociador: para el que quiere que lo mojen y tirarse otra vez. El Parque trae aro de básquet y arco: para el que todo lo convierte en partido. Si en tu casa piden agua, Jirafa. Si piden gol, Parque. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Rociador o aro en tu casa? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #pileta #jirafa #parqueacuatico"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿ROCIADOR O ARO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.52",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La jirafa tiene tobogán y…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 2.57
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA EL QUE",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "QUIERE QUE LO",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJEN…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    }
+   ],
+   "at": 4.62
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.79",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El parque trae aro de básquet…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 7.52
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI EN TU CASA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PIDEN AGUA,",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 11.89
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.06",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si piden gol, parque.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 14.18
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.99
+  }
+ ]
+}

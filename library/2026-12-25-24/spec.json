@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-25-24",
+ "title": "Ranking de frases del 25",
+ "formato": "ranking",
+ "producto": "rip",
+ "gancho": "RANKING DE FRASES DEL 25",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:ranking × visual papa-una-mas-noche): las frases que se repiten el día de Navidad en el patio.",
+ "voice_text": "Ranking de frases que se escuchan el 25 en el patio. Puesto cinco: ¿quedó pan dulce? Puesto cuatro: no me mojen, que me bañé. Puesto tres: ¿quién se llevó mi ojota? Puesto dos: el último en la fila es papá. Puesto uno: una curva más en la Rip Curve y vamos adentro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál se escucha más en tu casa? 🗣️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #frases #humor #pileta #ripcurve"
+ ],
+ "visual": "papa-una-mas-noche",
+ "valid_until": "2026-12-25",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "RANKING DE",
+     "y": 236,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FRASES DEL 25",
+     "y": 364,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.08",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: ¿quedó pan dulce?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.15
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: NO ME",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJEN, QUE",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 5.24
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: ¿quién se llevó mi…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 7.81
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL ÚLTIMO EN",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LA FILA…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 10.08
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO UNO:",
+     "y": 292,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UNA CURVA MÁS",
+     "y": 420,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 15.23
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.44
+  }
+ ]
+}

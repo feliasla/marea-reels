@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-25-21",
+ "title": "Ni loco me levanto de la mesa",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "NI LOCO DEJO LA MESA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce abuelo-ni-loco × visual mama-cinco-minutitos: la sobremesa del 25 se muda al borde de la curva.",
+ "voice_text": "El abuelo dijo: ni loco me levanto de la mesa, la sobremesa es sagrada. Mirá cuánto le duró. Minuto uno: café y pan dulce. Minuto cinco: desde la mesa no ve la curva de la Rip Curve. Minuto diez: lleva la silla al patio. Minuto quince: el abuelo al borde, con el café, y la sobremesa sigue ahí. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Dónde es la sobremesa en tu casa? ☕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #sobremesa #navidad #pileta #ripcurve"
+ ],
+ "ficha": "abuelo-ni-loco",
+ "visual": "mama-cinco-minutitos",
+ "valid_until": "2026-12-25",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

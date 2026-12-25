@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-25-9",
+ "title": "Nadie: mi hijo el 25 a las 8",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "NADIE:",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el chico despierto antes que todos espera a un grande para meterse.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hijo, el 25 a las ocho de la mañana, con toda la casa durmiendo. Expectativa: jugar tranquilo con lo que le trajo Papá Noel. Realidad: malla puesta, pelota en la mano, parado al lado del Parque, esperando que un grande se despierte para mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A qué hora se despertó el tuyo? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #navidad #hijos #pileta #parqueacuatico"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "valid_until": "2026-12-25",
+ "voz": "hombre-C",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

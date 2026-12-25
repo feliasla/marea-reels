@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-25-29",
+ "title": "Propósitos de un chico de seis",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "PROPÓSITOS DE UN CHICO DE SEIS",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: los propósitos de Año Nuevo contados como los diría un chico, con la regla del grande adentro.",
+ "voice_text": "Imaginate los propósitos de Año Nuevo de un chico de seis. Tirarme de panza más lejos en la Soak N Splash. Esperar la fila sin empujar. Salir del agua cuando me llaman, a la segunda. Ponerme protector sin protestar. Y no meterme nunca sin un grande mirando. Bueno, los primeros dos seguro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál sería el propósito del tuyo? 📝\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #hijos #humor #pileta #soaknsplash"
+ ],
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.06",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PROPÓSITOS DE",
+     "y": 392,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN CHICO DE",
+     "y": 520,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SEIS",
+     "y": 648,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.76",
+   "items": [
+    {
+     "type": "text",
+     "text": "Tirarme de panza más",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Lejos en la soak n",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Splash.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.09
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.23",
+   "items": [
+    {
+     "type": "text",
+     "text": "Esperar la fila sin",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Empujar.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.3
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.05",
+   "items": [
+    {
+     "type": "text",
+     "text": "Salir del agua",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Cuando me llaman, a",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "La segunda.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.35
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.27",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ponerme protector",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Sin protestar.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.1
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.43",
+   "items": [
+    {
+     "type": "text",
+     "text": "No meterme nunca sin",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Un grande mirando.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.45
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los primeros dos",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Seguro.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.14
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.77",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.87
+  }
+ ]
+}

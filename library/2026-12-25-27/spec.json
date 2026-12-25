@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-25-27",
+ "title": "¿Qué te trajo a vos?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿QUÉ TE TRAJO A VOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat entre primos (mecanismo del top): uno no tuvo pileta en Navidad y la anota para Reyes.",
+ "voice_text": "¿Qué te trajo Papá Noel? Una pelota. ¿A vos? Nada de pileta. Entonces, carta a los Reyes. ¿Cuál? La Ballena, la que tiene rociador. ¿Y quién nos mira? Tu mamá, que siempre mira. Escribo la carta ahora. Poné que es la de Marea. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron a los Reyes en tu casa? 🐋\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #primos #pileta #ballena #verano"
+ ],
+ "chat_nombres": [
+  "Mati",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎁",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🎁",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUÉ TE TRAJO",
+     "y": 296,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "A VOS?",
+     "y": 424,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué te trajo Papá Noel?",
+     "side": "left",
+     "name": "Mati",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Una pelota.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.49
+    },
+    {
+     "type": "bubble",
+     "text": "¿A vos?",
+     "side": "left",
+     "name": "Mati",
+     "y": 1030,
+     "at": 2.86
+    },
+    {
+     "type": "bubble",
+     "text": "Nada de pileta.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 3.76
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Entonces, carta a los Reyes.",
+     "side": "left",
+     "name": "Mati",
+     "y": 600,
+     "at": 5.07
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál?",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 7.53
+    },
+    {
+     "type": "bubble",
+     "text": "La Ballena, la que tiene rociador.",
+     "side": "left",
+     "name": "Mati",
+     "y": 1040,
+     "at": 7.77
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién nos mira?",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 10.94
+    }
+   ],
+   "at": 5.07
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Tu mamá, que siempre mira.",
+     "side": "left",
+     "name": "Mati",
+     "y": 600,
+     "at": 12.31
+    },
+    {
+     "type": "bubble",
+     "text": "Escribo la carta ahora.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 14.24
+    },
+    {
+     "type": "bubble",
+     "text": "Poné que es la de Marea.",
+     "side": "left",
+     "name": "Mati",
+     "y": 980,
+     "at": 15.67
+    }
+   ],
+   "at": 12.31
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.07",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.54
+  }
+ ]
+}

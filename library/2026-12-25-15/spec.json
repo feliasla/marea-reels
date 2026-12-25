@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-25-15",
+ "title": "Hoy no, ayer fue Nochebuena",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "HOY NO, AYER FUE NOCHEBUENA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): el cansancio del 25 contra el rociador.",
+ "voice_text": "Imaginate: papá dijo, hoy no me meto, ayer fue Nochebuena. Mirá cuánto le duró. Minuto uno: tirado en el sillón. Minuto cinco: escucha el rociador de la Jirafa por la ventana. Minuto diez: sale con un vaso de agua. Minuto quince: papá al borde, con los pies adentro, y el cansancio se le fue. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuánto te dura el cansancio del 24? 😮‍💨\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #navidad #humor #pileta #jirafa"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-25",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}
