@@ -86,7 +86,7 @@ def fb_source(path, pid, ptok, vid=None):
 
 
 def ig_por_url(url, texto, igid, tok):
-    cid = ig._req(f'{G}/{igid}/media', {'media_type': 'REELS', 'video_url': url, 'caption': texto,
+    cid = ig._req(f'{G}/{igid}/media', {'media_type': 'REELS', 'video_url': url, 'caption': texto, 'is_ai_generated': 'true',
                                         'share_to_feed': 'true', 'access_token': tok})['id']
     for _ in range(20):
         st = ig._req(f'{G}/{cid}?fields=status_code,status&access_token={tok}')
@@ -154,7 +154,7 @@ def publicar_uno():
         for intento in range(3):
             if intento: time.sleep(int(os.environ.get('FRESCO_IG_ESPERA', '240')))
             try:
-                reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok)
+                reg['redes']['instagram'] = ig.publish_reel(final, texto, ig_id=igid, token=tok, extra={'is_ai_generated': 'true'})
                 break
             except Exception as e:
                 errores.append(f'directa{intento+1}: {str(e)[-120:]}')

@@ -24,10 +24,11 @@ def find_ig_id(token):
 def ig_user_id(token):
     return os.environ.get('IG_USER_ID') or find_ig_id(token)
 
-def publish_reel(path, caption, ig_id=None, token=None, thumb_ms=None):
+def publish_reel(path, caption, ig_id=None, token=None, thumb_ms=None, extra=None):
     token = token or os.environ['IG_TOKEN']; ig_id = ig_id or ig_user_id(token)
     params = {'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'false', 'access_token': token}
     if thumb_ms is not None: params['thumb_offset'] = str(int(thumb_ms))
+    params.update(extra or {})   # opcional; Marea no lo usa
     cid = _req(f'{G}/{ig_id}/media', params)['id']
     size = os.path.getsize(path)
     up = _req(f'https://rupload.facebook.com/ig-api-upload/{V}/{cid}', raw=open(path, 'rb').read(),

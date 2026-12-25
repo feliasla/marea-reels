@@ -21,6 +21,12 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
    - **Modo NARRADOR**: voz en off (dueño o narrador) en tercera persona o hablándole al espectador ("tu perro…", "mirá cómo respira"). En el prompt de Canva poné explícito: *"el animal NO habla, boca cerrada, sin movimiento de labios; solo se escucha una voz en off"*.
    - Antes de dar por bueno un reel, mirá la transcripción (qa.py) y 6 cuadros: si el animal mueve la boca y la voz es de narrador (o al revés), se descarta y se rehace.
    - En `ideas_usadas.json` poné SIEMPRE `"habla": true` (modo personaje) o `"habla": false` (modo narrador). El motor solo recicla tomas de reels con `"habla": false`, así su voz nueva nunca queda sobre una boca que se mueve. **Hacé al menos 2 de los 3 reels del día en modo NARRADOR** para que el motor tenga tomas.
+2c. **Laboratorio de virales (meta: 1 reel de 1 millón de vistas)**. No se copia el ganador tal cual: se entiende por qué funcionó y se cambia UNA sola cosa por vez.
+   - Antes de generar, leé `fresco/laboratorio.md` (la tabla de ganadores con su "por qué funcionó") y actualizala con las vistas nuevas de `reciclados.json` → `_vistas`.
+   - Por cada ganador (1000+ vistas) anotá en una línea **por qué funcionó**: gancho de los primeros 2 s (qué se ve y qué se dice), emoción (culpa, ternura, humor, sorpresa), personaje y render.
+   - De cada ganador salen **2 hijos**: (a) **mismo guion, otro formato** (otro render u otro personaje), y (b) **mismo formato, otro guion** (otro gancho con la misma emoción). Registrá `"padre": "<id>"` y `"cambio": "formato" | "guion"` en `ideas_usadas.json`.
+   - El hijo que supera al padre pasa a ser el nuevo padre. Una rama que baja 2 veces seguidas se corta.
+   - De los 3 reels del día: 2 son hijos de ganadores (uno de cada tipo) y 1 es idea totalmente nueva, para no quedar encerrados.
 3. Cada reel = 2 partes de 15 s en Canva (`create-video`, engine **h3max**, 9:16, 768p, 15 s), mismo personaje, misma escena y misma voz en las dos (la parte B continúa la A).
    - Producto: referencia `product`, asset de Canva **MAHeTiy3enk** (foto real de la manta FRESCO azul con dibujo de agua). Preservar: color azul, dibujo de agua, forma rectangular plana, sin gel visible.
    - Diálogo ≤ 3 palabras por segundo y ≤ 40 palabras por parte; la última frase termina ≥ 3 s antes del final.
