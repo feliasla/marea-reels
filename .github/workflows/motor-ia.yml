@@ -45,6 +45,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}               # opcional: más cupo en el respaldo de imágenes
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}   # opcional: segundo respaldo
           MODO: ${{ steps.m.outputs.modo }}
         run: python -m motor_ia.generar "$MODO"
       - uses: actions/upload-artifact@v4

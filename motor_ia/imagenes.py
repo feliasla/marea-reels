@@ -61,8 +61,14 @@ def space(prompt, refs, seed, w, h):
 
 
 def pollinations(prompt, refs, seed, w, h):
-    u = f'https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt[:1500])}?width={w}&height={h}&seed={seed}&model=flux&nologo=true'
-    d = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'reels'}), timeout=150).read(); time.sleep(4)
+    """Último respaldo. Sin clave ya no sirve (402 en Actions, baja calidad y marca de agua): necesita el secret POLLINATIONS_TOKEN, gratis."""
+    tok = os.environ.get('POLLINATIONS_TOKEN')
+    if not tok: raise SinServicio('falta POLLINATIONS_TOKEN (opcional)')
+    u = f'https://gen.pollinations.ai/image/{urllib.parse.quote(prompt[:1500])}?width={w}&height={h}&seed={seed}&model=flux&nologo=true'
+    try: d = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'reels', 'Authorization': f'Bearer {tok}'}), timeout=150).read()
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 402, 403): raise SinServicio(f'Pollinations {e.code}')
+        raise
     if len(d) < 15000: raise RuntimeError('Pollinations devolvió una imagen vacía')
     return d
 

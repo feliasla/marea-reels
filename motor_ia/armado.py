@@ -10,6 +10,7 @@ from motor_ia.comun import J, ROOT
 from motor_ia import profundidad
 sys.path.insert(0, f'{ROOT}/formatos')
 
+cv2.setNumThreads(1)               # sin hilos propios: con fork se traban; el reparto va por procesos
 W, H, FPS = 1080, 1920, 30
 SUB_Y = 1335                       # centro de los subtítulos: arriba de los botones y del texto de Instagram
 F_SUB = f'{ROOT}/fonts/Montserrat-ExtraBold.ttf'; F_TIT = f'{ROOT}/fonts/Montserrat-Black.ttf'
@@ -252,7 +253,7 @@ def cuadro(n):
 
 
 def _tramo(a):
-    ini, fin, out = a; cv2.setNumThreads(1)
+    ini, fin, out = a
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'fast', '-crf', '17', '-pix_fmt', 'yuv420p', '-g', '60', out], stdin=subprocess.PIPE)
     for n in range(ini, fin): p.stdin.write(cuadro(n).tobytes())
     p.stdin.close(); assert p.wait() == 0; return out
