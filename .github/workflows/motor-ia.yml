@@ -1,0 +1,80 @@
+name: motor-ia
+# Motor de reels con IA (motor_ia/): guion y voz con Gemini, imágenes con Cloudflare, animación con código. Todo gratis.
+# NO publica: deja los videos como artifact "reels-ia". En modo "dia" además los pone en la cola; engine/publish.py los sube
+# a su hora solo si la variable de Actions PUBLISH vale true.
+# Lo dispara `reloj` a las 05:30. A mano: Actions → motor-ia → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'muestra = 3 de prueba · dia = los del día, a la cola · voces = audición · mascota = hoja del personaje'
+        type: choice
+        options: [muestra, dia, voces, mascota, estilos]
+        default: dia
+  push:                      # pruebas desde la rama: la primera palabra de motor_ia/pedido.txt es el modo
+    branches: [motor-ia]
+    paths: [motor_ia/pedido.txt]
+concurrency: {group: motor-ia, cancel-in-progress: false}
+permissions: {contents: write}
+env:
+  HF_HUB_DISABLE_PROGRESS_BARS: '1'
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip, cache-dependency-path: requirements-ia.txt}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/marea
+          key: motor-ia-modelos-v1
+      - run: |
+          for i in 1 2 3; do command -v ffmpeg >/dev/null && break; sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null || sleep 20; done
+          pip install -q -r requirements-ia.txt
+      - id: m
+        env: {MODO: '${{ inputs.modo }}'}
+        run: echo "modo=${MODO:-$(cut -d' ' -f1 motor_ia/pedido.txt)}" >> "$GITHUB_OUTPUT"
+      - name: generar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}               # opcional: más cupo en el respaldo de imágenes
+          MODO: ${{ steps.m.outputs.modo }}
+        run: python -m motor_ia.generar "$MODO"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reels-ia
+          path: |
+            out/ia
+            !out/ia/**/*.mini.jpg
+            !out/ia/**/l.txt
+          retention-days: 14
+      - name: a la cola (solo modo dia)
+        if: steps.m.outputs.modo == 'dia'
+        env: {STATE_KEY: '${{ secrets.STATE_KEY }}'}
+        run: |
+          python3 engine/vault.py unlock
+          python -m motor_ia.cola encolar out/ia/tanda.json
+          python3 engine/guardar.py "motor-ia $(date -u +%F)" state library config/guiones_usados.json config/temas_curiosidades.json
+      - name: vista previa liviana en la rama (modos de prueba)
+        if: always() && steps.m.outputs.modo != 'dia' && github.ref_name == 'motor-ia'
+        run: |
+          rm -rf motor_ia/muestras && mkdir -p motor_ia/muestras && cd out/ia
+          for f in $(find . -name '*.jpg' -not -name '*.mini.jpg' -o -name '*.json' -o -name '*.png'); do
+            o="$GITHUB_WORKSPACE/motor_ia/muestras/$(echo ${f#./} | tr '/' '_')"
+            case $f in *hoja.jpg) cp $f $o;; *.json) cp $f $o;; *) ffmpeg -v error -y -i $f -vf "scale='min(540,iw)':-2" -q:v 5 "${o%.*}.jpg";; esac
+          done
+          for f in $(find . -name reel.mp4); do n=$(basename $(dirname $f)); ffmpeg -v error -y -i $f -vf scale=360:-2 -c:v libx264 -crf 30 -preset slow -c:a aac -b:a 64k -movflags +faststart $GITHUB_WORKSPACE/motor_ia/muestras/$n.mp4; done
+          cd "$GITHUB_WORKSPACE"; ls -la motor_ia/muestras
+          git config user.name marea-bot && git config user.email bot@users.noreply.github.com
+          git add -A motor_ia/muestras; git add -A state/motor_ia_registro.json config/guiones_usados.json config/temas_curiosidades.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "motor-ia: vista previa ${{ steps.m.outputs.modo }}"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

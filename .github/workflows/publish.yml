@@ -5,7 +5,7 @@ on:
     inputs:
       dry_run: {description: 'Solo renderizar, no publicar', default: '0'}
 concurrency: {group: marea-state, cancel-in-progress: false}   # todos los que escriben state/ van en fila
-permissions: {contents: write}
+permissions: {contents: write, actions: read}
 jobs:
   publicar:
     runs-on: ubuntu-latest
@@ -17,6 +17,7 @@ jobs:
         env:
           STATE_KEY: ${{ secrets.STATE_KEY }}
       - id: chk
+        env: {PUBLISH: "${{ vars.PUBLISH }}"}   # el motor IA solo publica con PUBLISH=true
         run: python3 engine/publish.py check | tee -a "$GITHUB_OUTPUT"
       - if: steps.chk.outputs.due == '1'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk > /dev/null
@@ -46,6 +47,8 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PUBLISH: ${{ vars.PUBLISH }}
+          GH_TOKEN: ${{ github.token }}                   # baja el reel ya armado del workflow motor-ia
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # opcional: clips IA (image-to-video desde fotos reales), con tope diario
           FAL_KEY: ${{ secrets.FAL_KEY }}                 # opcional: Kling / Seedance

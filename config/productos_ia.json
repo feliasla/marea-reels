@@ -1,0 +1,101 @@
+{
+ "nota": "Datos de cada producto tal como figuran en la web de Marea (dic-2026). El guion solo puede usar lo que está acá. 'ref' = foto real que se manda como referencia al modelo de imágenes; 'dibujo' = descripción fija para el prompt. Las referencias son fotos sin personas, para que el modelo no copie chicos reales.",
+ "comunes": [
+  "Se usa siempre con un adulto mirando",
+  "No incluye inflador (las inflables)",
+  "Va sobre una superficie plana, sin piedras ni objetos filosos"
+ ],
+ "productos": {
+  "jirafa": {
+   "nombre": "Pileta Inflable Jirafa",
+   "decir": "la pileta Jirafa",
+   "serie_b": true,
+   "ref": "assets/jir.png",
+   "datos": [
+    "1,93 m de largo por 1,52 m de ancho y 76 cm de alto inflada",
+    "tiene tobogán desmontable",
+    "la jirafa tira agua si le conectás la manguera",
+    "dos aros inflables",
+    "desde 3 años",
+    "no trae inflador ni adaptador de manguera",
+    "la altura total no es la profundidad del agua"
+   ],
+   "dibujo": "a round inflatable kids pool with two stacked rings printed with blue hippos, green leaves and yellow flowers, with a yellow inflatable giraffe head and neck arching over the rim on the left and a small orange inflatable slide with yellow spotted sides on the back edge"
+  },
+  "ballena": {
+   "nombre": "Pileta Inflable Ballena",
+   "decir": "la pileta Ballena",
+   "serie_b": true,
+   "ref": "assets/bal.png",
+   "datos": [
+    "2,24 m de largo por 1,65 m de ancho y 61 cm de alto",
+    "tiene tobogán integrado en el lomo de la ballena",
+    "tiene rociador con la manguera",
+    "trae parche de reparación y sogas de fijación",
+    "desde 3 años",
+    "no trae inflador"
+   ],
+   "dibujo": "a royal-blue inflatable whale-shaped kids pool: oval pool with light-blue splash prints on the rim, and a big smiling blue whale head and tail at the back forming a small white inflatable slide between its fins"
+  },
+  "parque": {
+   "nombre": "Parque Acuático Inflable",
+   "decir": "el Parque Acuático",
+   "serie_b": true,
+   "ref": "assets/par_front.png",
+   "datos": [
+    "2,21 m de largo por 1,32 m de ancho y 1,27 m de alto",
+    "pileta, tobogán, aro de básquet y juego de aros",
+    "trae una pelota inflable y cuatro aros",
+    "rociadores con la manguera",
+    "desde 3 años",
+    "no trae inflador"
+   ],
+   "dibujo": "a rectangular inflatable water-park pool with an orange top rim and blue tropical-print walls, an orange inflatable slide at one end and a translucent orange inflatable arch with a blue basketball backboard, orange hoop and blue throwing rings"
+  },
+  "soak": {
+   "nombre": "Tobogán Soak N Splash",
+   "decir": "el tobogán Soak and Splash",
+   "serie_b": true,
+   "ref": "assets/soak_cut.png",
+   "datos": [
+    "4,57 m de pista con rociadores a lo largo",
+    "un carril, con piletita de llegada",
+    "incluye tabla inflable",
+    "se conecta a una manguera común",
+    "desde 5 años",
+    "va sobre césped plano"
+   ],
+   "dibujo": "a long straight flat lawn water slide: bright orange slippery vinyl runway with inflated dark-blue side tubes spraying thin arcs of water, ending in a small blue and yellow inflatable splash pool, laid on green grass"
+  },
+  "rip": {
+   "nombre": "Tobogán Rip Curve",
+   "decir": "el tobogán Rip Curve",
+   "serie_b": true,
+   "ref": null,
+   "datos": [
+    "6,09 m de pista con una curva estilo surf",
+    "termina en una pileta inflable de llegada",
+    "se conecta a una manguera común",
+    "desde 5 años",
+    "va sobre césped plano"
+   ],
+   "dibujo": "a long curved flat lawn water slide: light-blue slippery vinyl runway that bends in a banked white-and-blue wave-shaped wall, water arcs spraying along it, ending in a round blue and white inflatable splash pool, laid on green grass"
+  },
+  "lona": {
+   "nombre": "Pileta de Lona Mor",
+   "decir": "la pileta de lona Mor",
+   "serie_b": true,
+   "ref": "https://cdn.shopify.com/s/files/1/0854/2552/0884/files/mor-1000-1.jpg?v=1798012991",
+   "datos": [
+    "no se infla: es una estructura de caños con una lona",
+    "la de 1000 litros mide 1,89 m por 1,26 m y 42 cm de alto, hasta 3 personas, y se arma sin herramientas",
+    "hay de 400, 1000, 1500 y 3000 litros",
+    "la de 3000 litros mide 2,77 m por 1,87 m y 58 cm de alto, y llena pesa unos 3000 kg: va en piso firme y nivelado",
+    "la de 400 litros mide 1,15 m por 1,06 m y 33 cm de alto, desde 1 año",
+    "la de 1000, 1500 y 3000 tienen válvula de desagüe",
+    "desde 3 años las de 1000 litros o más"
+   ],
+   "dibujo": "a low rectangular above-ground frame pool: straight white steel tube frame along the top edges with vertical white legs, blue PVC canvas walls printed with a water pattern, filled with clear water, knee-high"
+  }
+ }
+}

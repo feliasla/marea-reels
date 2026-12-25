@@ -1,0 +1,10 @@
+{
+ "nota": "Estilos visuales del motor IA. Uno por reel, rota sin repetir. 'prompt' va al final de cada imagen. 'acento' = color de la palabra activa. Medido por 'id' en state/metricas.json. El orden del prompt importa: el estilo va primero.",
+ "comun": "vertical 9:16 composition, main subject large and centered in the middle of the frame, clean uncluttered lower quarter, bright Argentine summer daylight, absolutely no text, no letters, no numbers, no logos, no watermark",
+ "estilos": {
+  "juguete3d": {"nombre": "3D tipo juguete", "acento": "#FFD21F", "prompt": "Glossy 3D toy diorama render, chunky rounded vinyl and plastic shapes, miniature playset, soft studio sunlight, shallow depth of field, saturated candy colors, crisp details"},
+  "cartoon2d": {"nombre": "2D cartoon plano", "acento": "#FF7A1A", "prompt": "Flat 2D cartoon illustration, bold clean dark outlines, simple cel shading with two tones, vibrant flat colors, expressive exaggerated poses, modern animated TV series background"},
+  "lowpoly": {"nombre": "Low-poly isométrico", "acento": "#3DE0FF", "prompt": "Low-poly isometric 3D scene, faceted geometric polygons, tilted high-angle view, small floating island diorama, soft ambient occlusion, pastel sky gradient background, video game aesthetic"},
+  "papel": {"nombre": "Papel recortado", "acento": "#FF5C8A", "prompt": "Layered paper cut-out craft illustration, handmade colored cardstock with visible paper texture, stacked layers with soft drop shadows between them, stop-motion set, warm side light"}
+ }
+}

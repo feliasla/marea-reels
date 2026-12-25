@@ -1,0 +1,4 @@
+{
+ "motor": "ia",
+ "nota": "Qué motor alimenta a Marea. \"ia\" = motor nuevo (motor_ia/). \"viejo\" = el de siempre (voces de Chatterbox + plan-diario). El viejo queda apagado, no borrado: para volver, poner \"viejo\". FRESCO no depende de esto."
+}

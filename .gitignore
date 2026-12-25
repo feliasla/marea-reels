@@ -6,6 +6,9 @@ state/*.json
 !state/ranking.json
 !state/last_posted.json
 !state/mix.json
+!state/reels_ia.json
+!state/aprendizaje.json
+!state/motor_ia_registro.json
 !state/comentarios.json
 !state/laboratorio_ranking.json
 _*.json

@@ -13,9 +13,31 @@ ART = dt.timezone(dt.timedelta(hours=-3))
 DRY = os.environ.get('RELOJ_DRY') == '1'
 
 
+def motor():
+    """config/motor.json: 'ia' o 'viejo'. Si no se puede leer, 'viejo' (lo de siempre)."""
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'config', 'motor.json'))).get('motor', 'viejo')
+    except Exception: return 'viejo'
+
+
+FRESCO = [('fresco.yml', h, 50) for h in ('09:05', '11:05', '12:35', '14:05', '17:05', '18:35', '19:35', '21:35', '23:05')] \
+    + [('fresco-motor.yml', '03:10', 300), ('fresco-reciclar.yml', '06:30', 180)]
+
+
+def agenda_ia(day):
+    """Motor IA: genera a las 05:30 (el cupo gratis de Gemini se renueva a la medianoche de California, 04:00 o 05:00 acá).
+    Mismos horarios de publicación y de Buffer que siempre. Sin voces.yml ni plan.yml. FRESCO, igual."""
+    a = [('metrics.yml', '04:00', 50), ('motor-ia.yml', '05:30', 6 * 60)]
+    a += [('buffer.yml', h, 120) for h in ('09:40', '13:10', '16:40', '19:40')]
+    a += [('publish.yml', f'{h:02d}:{m:02d}', 15) for h in range(7, 24) for m in (1, 21, 41)]
+    a += FRESCO
+    if day.weekday() == 4: a += [('report.yml', '08:40', 12 * 60), ('metricas-semana.yml', '09:20', 12 * 60)]
+    return a
+
+
 def agenda(day):
     """[(workflow, hora ART, ventana en min)] del día. Si se pasó la hora (reloj caído o cambio de turno), se dispara
     igual mientras siga dentro de la ventana. Si ese workflow ya corrió desde 5 min antes de la hora, no se repite."""
+    if motor() == 'ia': return agenda_ia(day)
     a = [('voces.yml', '00:40', 16 * 60),                                 # voces de los 30 guiones del día (Chatterbox); si fallan, reintenta hasta las 16:40
          ('metrics.yml', '04:00', 50), ('plan.yml', '05:10', 17 * 60)]     # sin plan no sale nada en el día: se recupera hasta las 22
     a += [('buffer.yml', h, 120) for h in ('06:10', '09:40', '13:10', '16:40', '19:40')]
@@ -33,7 +55,7 @@ def gh(*args):
     return r.stdout
 
 
-REINTENTOS = {'voces.yml': 2, 'plan.yml': 2, 'metrics.yml': 1, 'report.yml': 2}   # si falló, se vuelve a disparar (dentro de su ventana)
+REINTENTOS = {'voces.yml': 2, 'plan.yml': 2, 'metrics.yml': 1, 'report.yml': 2, 'motor-ia.yml': 1, 'metricas-semana.yml': 1}   # si falló, se vuelve a disparar (dentro de su ventana)
 
 
 def ultima_corrida(wf):
@@ -48,7 +70,7 @@ def ultima_corrida(wf):
     return t(runs[0])
 
 
-FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes')   # `voces` no: corre aparte y guarda al final   # grupo marea-state
+FILA = ('metricas', 'plan-diario', 'publicar-reel', 'buffer-tiktok-shorts', 'reporte-viernes', 'metricas-semana')   # `voces` no: corre aparte y guarda al final   # grupo marea-state
 
 
 def fila_ocupada():
@@ -85,7 +107,7 @@ def main():
     hechos = set(); esperando = None; vuelta = 0
     while time.time() < fin:
         now = dt.datetime.now(ART); vuelta += 1
-        if vuelta % 15 == 0 and 5 <= now.hour < 22:                    # cada ~5 min
+        if motor() != 'ia' and vuelta % 15 == 0 and 5 <= now.hour < 22:                    # cada ~5 min
             try: voces_tardias(now)
             except Exception as e: print(now.strftime('%H:%M:%S'), 'ERROR voces tardías', e, flush=True)
         pendientes = []

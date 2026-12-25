@@ -6,7 +6,7 @@ on:
     inputs:
       dry_run: {description: 'Solo mostrar qué programaría (no renderiza ni sube)', default: '0'}
 concurrency: {group: marea-state, cancel-in-progress: false}   # todos los que escriben state/ van en fila
-permissions: {contents: write}
+permissions: {contents: write, actions: read}
 jobs:
   alimentar:
     runs-on: ubuntu-latest
@@ -23,6 +23,8 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PUBLISH: ${{ vars.PUBLISH }}
+          GH_TOKEN: ${{ github.token }}
           BUFFER_DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           RAMP_TIKTOK: ${{ vars.RAMP_TIKTOK }}
           RAMP_YOUTUBE: ${{ vars.RAMP_YOUTUBE }}

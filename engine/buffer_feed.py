@@ -61,7 +61,13 @@ def mix_for(day):
 
 # ---------- biblioteca ----------
 
+def motor_ia(): return (J(f'{ROOT}/config/motor.json', {}) or {}).get('motor') == 'ia'
+
+
 def library():
+    if motor_ia():                                   # motor IA: solo sus reels de los últimos 12 días (el mp4 vive en el artifact del workflow)
+        desde = (now().date() - dt.timedelta(days=12)).isoformat(); L = [J(p, {}) for p in glob.glob(f'{ROOT}/library/ia-*/spec.json')]
+        return {s['id']: {**s, '_rol': s.get('rol', 'alcance')} for s in L if s.get('run_id') and s.get('fecha', '') >= desde}
     roles = J(f'{ROOT}/content/roles.json', {})
     out = {}
     for p in glob.glob(f'{ROOT}/library/*/spec.json'):
@@ -172,7 +178,7 @@ def pick(service, slots, lib, log, sc, extra_hist):
             remix = [s for s in cands if s in last and s not in fresh and s in win and last[s] <= (day - dt.timedelta(days=REMIX_DAYS)).isoformat()]
             # lo nuevo primero (lo más reciente de la biblioteca antes), después reciclados por puntaje
             if fresh: choice = (sorted(fresh, key=lambda s: (s not in last, sc.get(s, 0), s))[-1], False)
-            elif remix: choice = (max(remix, key=lambda s: (sc.get(s, 0), s)), True)
+            elif remix and not motor_ia(): choice = (max(remix, key=lambda s: (sc.get(s, 0), s)), True)
             if choice: break
         if not choice: continue
         sid, is_remix = choice
@@ -183,6 +189,11 @@ def pick(service, slots, lib, log, sc, extra_hist):
 # ---------- render ----------
 
 def render(sid, is_remix, seed):
+    if motor_ia():
+        sys.path.insert(0, ROOT); from motor_ia.cola import traer
+        out = f'{ROOT}/out/bf_{sid}.mp4'
+        if not traer(J(f'{ROOT}/library/{sid}/spec.json'), out): raise RuntimeError('no se pudo bajar el reel del artifact')
+        return out, {}
     os.environ['MAREA_RED'] = 'buffer'          # TikTok/Shorts: config/musica.json
     from plan import speed_for
     d = f'{ROOT}/library/{sid}'; os.makedirs(f'{ROOT}/out', exist_ok=True)
@@ -206,6 +217,8 @@ def render(sid, is_remix, seed):
 
 def main():
     dry = os.environ.get('BUFFER_DRY_RUN') == '1'
+    if motor_ia() and os.environ.get('PUBLISH', '').lower() != 'true' and not dry:
+        print('motor IA en modo prueba (PUBLISH no es true): no se programa nada'); return
     os.makedirs(SB, exist_ok=True)
     log = J(LOG, [])
     ch = J(f'{SB}/channels.json')

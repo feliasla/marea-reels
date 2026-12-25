@@ -125,6 +125,8 @@ def order(ids):
 
 
 def main():
+    if (J(f'{ROOT}/config/motor.json', {}) or {}).get('motor') == 'ia' and '--viejo' not in sys.argv:
+        print('motor viejo apagado (config/motor.json): el plan del día lo arma motor-ia'); return
     import ramp
     date = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('-') else today()
     qpath = f'{ROOT}/state/queue/{date}.json'
