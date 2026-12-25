@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-26-25",
+ "title": "Ranking para elegir la de Reyes",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "¿CUÁL LE TRAEN LOS REYES?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Ranking de modelos según qué le gusta al chico (solo con lo que trae cada uno), para Reyes.",
+ "voice_text": "Ranking para elegir la pileta de Reyes según qué le gusta. Puesto cuatro: si todo es partido, el Parque acuático, con aro y arco. Puesto tres: si quiere mojarse sin parar, la Jirafa, con tobogán y rociador. Puesto dos: si se tira de panza, la Soak N Splash. Puesto uno: si le encantan las curvas, la Rip Curve. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál va con el tuyo? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #verano #pileta #marea"
+ ],
+ "valid_until": "2027-01-05"
+}

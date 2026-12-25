@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-27-29",
+ "title": "¿Jirafa o Ballena, amiga?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿LA TUYA TIENE ROCIADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de amigas del jardín eligiendo para Reyes: rociador en las dos, tobogán en la Jirafa, se infla con cualquier inflador.",
+ "voice_text": "¿Qué pileta les pedís a los Reyes? Estoy entre la Jirafa y la Ballena. ¿Cuál tiene rociador? Las dos. ¿Y la Jirafa? Trae tobogán y rociador. Entonces la Jirafa para el mío, que se tira de todo. ¿Y se infla fácil? Con cualquier inflador. Listo, la elijo hoy. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Jirafa o Ballena para tu casa? 🦒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #amigas #regalo #pileta #jirafa"
+ ],
+ "chat_nombres": [
+  "Caro",
+  "Yo"
+ ],
+ "chat_grupo": "Amigas del jardín 🌻",
+ "valid_until": "2027-01-05"
+}

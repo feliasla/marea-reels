@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-26-30",
+ "title": "¿Qué traen los Reyes?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿QUÉ TRAEN LOS REYES?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja que decide el regalo de Reyes: Parque por aro y arco, cuotas en la web.",
+ "voice_text": "¿Ya pensaste qué traen los Reyes? Algo para el patio. ¿La pileta con aro? El Parque acuático, que tiene aro y arco. ¿Y la pagamos de una? En la web hay cuotas. Entonces listo. ¿Quién les avisa a los Reyes? Yo, esta noche. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya hablaron de los Reyes en tu casa? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #cuotas #pileta #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Mamá",
+  "Papá"
+ ],
+ "chat_grupo": "Nosotros 👑",
+ "valid_until": "2027-01-05"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-27-20",
+ "title": "¿Cuál trae arco?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿CUÁL TRAE ARCO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: quiz de producto para elegir modelo (aro y arco del Parque).",
+ "voice_text": "¿Cuál de las piletas de Marea trae aro de básquet y arco? A) la Jirafa, B) el Parque acuático, C) la Ballena. Pensalo. La respuesta correcta es la B. El Parque acuático trae aro y arco, para el que convierte todo en partido. La Jirafa y la Ballena tienen rociador. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #regalo #verano #pileta #parqueacuatico"
+ ],
+ "visual": "curiosidad-2d"
+}
