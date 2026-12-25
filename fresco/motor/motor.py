@@ -59,14 +59,18 @@ def partir(t, n=22):
 
 # ---------- 1) biblioteca ----------
 def estilos():
+    """Estilo de cada reel de Canva. Solo entran reels marcados con "habla": false en ideas_usadas.json
+    (narrador en off, el animal NO mueve la boca): así la voz nueva del motor nunca queda desfasada de una boca.
+    Todo lo demás queda 'excluir'."""
     e = json.load(open(os.path.join(AQUI, 'estilos.json'), encoding='utf-8'))
+    out = {k: 'excluir' for k in e if not k.startswith('_')}
     try:
         for x in json.load(open(os.path.join(FRESCO, 'ideas_usadas.json'), encoding='utf-8')):
             r = (x.get('render') or '').lower()
-            if x.get('id') and x['id'] not in e and r:
-                e[x['id']] = 'real' if 'real' in r else '3d' if '3d' in r else 'animado'
+            if x.get('id') and x.get('habla') is False and r:
+                out[x['id']] = 'real' if 'real' in r else '3d' if '3d' in r else 'animado'
     except Exception: pass
-    return e
+    return out
 
 
 def manta(src, t):
@@ -103,7 +107,7 @@ def biblioteca(tmp):
     prob, sol = [], []
     est = estilos()
     for rid, h, ruta in fuentes:
-        if est.get(rid, 'real') == 'excluir': continue
+        if est.get(rid, 'excluir') == 'excluir': continue
         src = os.path.join(tmp, rid + '.mp4')
         if h: open(src, 'wb').write(sh('git', 'show', f'{h}^:{ruta}', cwd=RAIZ))
         else: shutil.copy(ruta, src)
@@ -112,7 +116,7 @@ def biblioteca(tmp):
         t = 0.6
         while t + TOMA < d - 1.2:
             m = manta(src, t + TOMA / 2)
-            if m is not None: (sol if m else prob).append((src, round(t, 2), rid, est.get(rid, 'real')))
+            if m is not None: (sol if m else prob).append((src, round(t, 2), rid, est.get(rid)))
             t += TOMA + 0.4
     return prob, sol
 

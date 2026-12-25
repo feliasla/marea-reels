@@ -189,7 +189,7 @@ def main():
             r['veces'] = n; r['ultimo'] = HOY.isoformat(); hechos.append(nid)
 
     top = [k for k, _ in sorted(medidos.items(), key=lambda x: -x[1])][:6]
-    if len(top) >= 3 and not glob.glob(os.path.join(COLA, f'zz-mezcla-{HOY:%Y%m%d}*')):
+    if os.environ.get('FRESCO_MEZCLA') == '1' and len(top) >= 3 and not glob.glob(os.path.join(COLA, f'zz-mezcla-{HOY:%Y%m%d}*')):
         elegidos = random.sample(top, 3)
         elegidos.sort(key=lambda k: -medidos[k])
         if DRY: print('[dry] mezclaría', elegidos)

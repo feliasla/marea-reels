@@ -16,6 +16,11 @@ No inventar otros datos (nada de "baja X grados", "dura X horas", reseñas o cif
 2. Escribir **3 reels nuevos** de 30 s, cada uno con un formato distinto y **un gancho visual de la lista de abajo** (rotar):
    perro que habla (raza distinta cada vez) · gata diva / gato que habla · dato curioso "3 señales de calor" · "cómo enfría sin enchufe" · POV del perro · plastilina / claymation · mockumentary / entrevista · humor de depto sin patio · reseña escéptica ("pensé que era humo") · antes/después de la siesta.
    Gancho en el primer segundo. Lenguaje rioplatense ("vos"), simple, frases cortas. Cierre: "link en la bio".
+2b. **Coherencia voz–imagen (obligatorio, desde 25/12)**. Cada reel elige UNO de estos dos modos y lo respeta en las 2 partes:
+   - **Modo PERSONAJE**: el animal habla a cámara, mueve la boca y la voz ES la suya, en **primera persona** ("tengo calor", "humano, tenemos que hablar"). Nunca un narrador hablando de él en tercera persona mientras él mueve la boca.
+   - **Modo NARRADOR**: voz en off (dueño o narrador) en tercera persona o hablándole al espectador ("tu perro…", "mirá cómo respira"). En el prompt de Canva poné explícito: *"el animal NO habla, boca cerrada, sin movimiento de labios; solo se escucha una voz en off"*.
+   - Antes de dar por bueno un reel, mirá la transcripción (qa.py) y 6 cuadros: si el animal mueve la boca y la voz es de narrador (o al revés), se descarta y se rehace.
+   - En `ideas_usadas.json` poné SIEMPRE `"habla": true` (modo personaje) o `"habla": false` (modo narrador). El motor solo recicla tomas de reels con `"habla": false`, así su voz nueva nunca queda sobre una boca que se mueve. **Hacé al menos 2 de los 3 reels del día en modo NARRADOR** para que el motor tenga tomas.
 3. Cada reel = 2 partes de 15 s en Canva (`create-video`, engine **h3max**, 9:16, 768p, 15 s), mismo personaje, misma escena y misma voz en las dos (la parte B continúa la A).
    - Producto: referencia `product`, asset de Canva **MAHeTiy3enk** (foto real de la manta FRESCO azul con dibujo de agua). Preservar: color azul, dibujo de agua, forma rectangular plana, sin gel visible.
    - Diálogo ≤ 3 palabras por segundo y ≤ 40 palabras por parte; la última frase termina ≥ 3 s antes del final.
