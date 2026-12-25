@@ -1,0 +1,20 @@
+[
+ {
+  "cuando": "2026-12-25T18:53:50-03:00",
+  "evento": "imagen_proveedor_caido",
+  "proveedor": "cloudflare",
+  "detalle": "faltan CLOUDFLARE_ACCOUNT_ID y CLOUDFLARE_API_TOKEN"
+ },
+ {
+  "cuando": "2026-12-25T18:53:53-03:00",
+  "evento": "imagen_proveedor_caido",
+  "proveedor": "space",
+  "detalle": "Space: You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens"
+ },
+ {
+  "cuando": "2026-12-25T18:54:56-03:00",
+  "evento": "imagen_proveedor_caido",
+  "proveedor": "pollinations",
+  "detalle": "pollinations: HTTP Error 402: Payment Required"
+ }
+]
