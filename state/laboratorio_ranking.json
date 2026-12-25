@@ -1,68 +1,84 @@
 {
- "semana_hasta": "2026-12-18",
+ "semana_hasta": "2026-12-25",
  "fuente": "Instagram, publicaciones con 2+ días",
- "publicaciones": 202,
+ "publicaciones": 188,
  "familia": [
   {
-   "id": "animacion",
-   "n": 10,
-   "vs_mediana": 2.24,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "ugc",
+   "id": "historia",
    "n": 2,
-   "vs_mediana": 1.08,
+   "vs_mediana": 3.39,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
-   "id": "motor",
-   "n": 182,
-   "vs_mediana": 1.0,
+   "id": "animacion",
+   "n": 65,
+   "vs_mediana": 1.42,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "curiosidad",
+   "n": 5,
+   "vs_mediana": 1.07,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "meme",
-   "n": 2,
-   "vs_mediana": 0.96,
+   "n": 7,
+   "vs_mediana": 1.05,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "ugc",
+   "n": 8,
+   "vs_mediana": 1.02,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "motor",
+   "n": 75,
+   "vs_mediana": 0.94,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "broll",
-   "n": 2,
-   "vs_mediana": 0.93,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "tipografia",
-   "n": 2,
-   "vs_mediana": 0.92,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "informativo",
-   "n": 1,
-   "vs_mediana": 0.83,
+   "n": 6,
+   "vs_mediana": 0.91,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "personajes",
-   "n": 1,
-   "vs_mediana": 0.26,
+   "n": 3,
+   "vs_mediana": 0.84,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "informativo",
+   "n": 8,
+   "vs_mediana": 0.82,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "tipografia",
+   "n": 9,
+   "vs_mediana": 0.78,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
@@ -70,97 +86,113 @@
  ],
  "ficha": [
   {
+   "id": "abuela-en-mis-tiempos",
+   "n": 9,
+   "vs_mediana": 3.44,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "historia-3d-maqueta",
+   "n": 2,
+   "vs_mediana": 3.39,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
    "id": "abuelo-ni-loco",
-   "n": 2,
-   "vs_mediana": 9.9,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "papa-no-me-meto",
-   "n": 2,
-   "vs_mediana": 4.73,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "papa-una-mas-noche",
-   "n": 2,
-   "vs_mediana": 3.96,
+   "n": 8,
+   "vs_mediana": 1.64,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "mama-cinco-minutitos",
-   "n": 2,
-   "vs_mediana": 3.23,
+   "n": 7,
+   "vs_mediana": 1.6,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
-   "id": "abuela-en-mis-tiempos",
-   "n": 2,
-   "vs_mediana": 2.08,
+   "id": "papa-no-me-meto",
+   "n": 16,
+   "vs_mediana": 1.33,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
-   "id": "mira-la-fila",
-   "n": 2,
-   "vs_mediana": 1.08,
+   "id": "curiosidad-2d",
+   "n": 5,
+   "vs_mediana": 1.07,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
-   "id": "motor",
-   "n": 182,
-   "vs_mediana": 1.0,
+   "id": "papa-una-mas-noche",
+   "n": 25,
+   "vs_mediana": 1.06,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "nadie-mi-hijo",
-   "n": 2,
-   "vs_mediana": 0.96,
+   "n": 7,
+   "vs_mediana": 1.05,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "mira-la-fila",
+   "n": 8,
+   "vs_mediana": 1.02,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "motor",
+   "n": 75,
+   "vs_mediana": 0.94,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "enero-en-20",
-   "n": 2,
-   "vs_mediana": 0.93,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "cinco-formas",
-   "n": 2,
-   "vs_mediana": 0.92,
-   "semanas_sin_rendir": 0,
-   "apagada": false,
-   "apagada_hoy": false
-  },
-  {
-   "id": "tres-antes-de-inflar",
-   "n": 1,
-   "vs_mediana": 0.83,
+   "n": 6,
+   "vs_mediana": 0.91,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
   },
   {
    "id": "gotita-serie",
-   "n": 1,
-   "vs_mediana": 0.26,
+   "n": 3,
+   "vs_mediana": 0.84,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "tres-antes-de-inflar",
+   "n": 8,
+   "vs_mediana": 0.82,
+   "semanas_sin_rendir": 0,
+   "apagada": false,
+   "apagada_hoy": false
+  },
+  {
+   "id": "cinco-formas",
+   "n": 9,
+   "vs_mediana": 0.78,
    "semanas_sin_rendir": 0,
    "apagada": false,
    "apagada_hoy": false
