@@ -126,5 +126,38 @@
   "estilo": "propio",
   "render": "real",
   "prueba": "humor"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "20261225-rufo",
+  "titulo": "FRESCO - Rufo se derrite de calor",
+  "formato": "rojo-culpa",
+  "gancho": "perro derretido (rojo de calor sobre baldosas al sol) + '¿sabías que tu perro sufre así?'",
+  "personaje": "boxer atigrado Rufo (collar naranja)",
+  "estilo": "referencia",
+  "render": "animado",
+  "prueba": "rojo"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "20261225-lola",
+  "titulo": "FRESCO - Lola y el ventilador que se rinde",
+  "formato": "rojo-culpa",
+  "gancho": "ventilador que se rinde + gata roja de calor + '¿pensás que el ventilador alcanza?'",
+  "personaje": "gata tricolor Lola (collar turquesa)",
+  "estilo": "referencia",
+  "render": "animado",
+  "prueba": "rojo"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "20261225-bigote",
+  "titulo": "FRESCO - Entrevista a Bigote",
+  "formato": "mockumentary",
+  "gancho": "entrevista callejera a un perro con calor (no contesta, solo jadea)",
+  "personaje": "schnauzer miniatura Bigote (pañuelo celeste)",
+  "estilo": "propio",
+  "render": "real",
+  "prueba": "humor"
  }
 ]
