@@ -239,8 +239,10 @@
    "visual": null,
    "variant": {},
    "caption": "¿Cuál es la forma de tu 25? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #verano #pileta #ballena #familia",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133621084920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133621084920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18665797189040847",
+   "posted_at": "2026-12-25T13:44-03:00"
   },
   {
    "time": "14:00",
