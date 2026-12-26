@@ -413,5 +413,15 @@
    "facebook": "1516446854025833",
    "instagram": "error: directa1: 876193363676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | url:  {'id': '17876193525676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'} | directa2: 876194578676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | direct"
   }
+ },
+ {
+  "id": "zz-recic-20261222-toto-1",
+  "titulo": "FRESCO - Toto y la ola de calor (reciclado 1)",
+  "formato": "noticiero / reciclado",
+  "fecha": "2026-12-26T20:26:34+00:00",
+  "redes": {
+   "facebook": "2274549533092979",
+   "instagram": "17893893786477266"
+  }
  }
 ]
