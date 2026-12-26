@@ -15,7 +15,7 @@ on:
     branches: [motor-ia]
     paths: [motor_ia/pedido.txt]
 concurrency: {group: motor-ia, cancel-in-progress: false}
-permissions: {contents: write}
+permissions: {contents: write, actions: read}
 env:
   HF_HUB_DISABLE_PROGRESS_BARS: '1'
 jobs:
@@ -46,6 +46,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}               # opcional: más cupo en el respaldo de imágenes
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}   # opcional: segundo respaldo
+          GH_TOKEN: ${{ github.token }}
           MODO: ${{ steps.m.outputs.modo }}
         run: python -m motor_ia.generar "$MODO"
       - uses: actions/upload-artifact@v4

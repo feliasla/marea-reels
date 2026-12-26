@@ -123,13 +123,15 @@ def mirar(rutas, escenas, producto):
     return {int(x['n']): str(x.get('arreglo') or 'redo cleanly') for x in r if x.get('mal') and int(x.get('n', -1)) in rutas}
 
 
-def generar(g, estilo, carpeta, semilla):
-    os.makedirs(carpeta, exist_ok=True); E = g['escenas']; R, prov, rehechas, dudosas = {}, {}, 0, []
+def generar(g, estilo, carpeta, semilla, solo=None):
+    """solo: rehacer nada más que esas escenas (las otras ya están en la carpeta)."""
+    os.makedirs(carpeta, exist_ok=True); E = g['escenas']; R, prov, rehechas, dudosas = {n: f'{carpeta}/{n:02d}.jpg' for n in range(len(E))} if solo is not None else {}, {}, 0, []
     def una(n, arreglo='', v=0):
         p, refs = prompt_de(E[n], estilo, g['producto'], arreglo); f = f'{carpeta}/{n:02d}.jpg'
         prov[n] = crear(p, refs, semilla + n * 101 + v * 7919, f); R[n] = f; print('imagen', n, prov[n], arreglo[:80], flush=True)
-    for n in range(len(E)): una(n)
-    pend = dict(R)
+    for n in (range(len(E)) if solo is None else solo): una(n)
+    pend = {n: R[n] for n in prov}
+    if not pend: return {'rutas': [R[n] for n in range(len(E))], 'proveedor': 'cloudflare', 'rehechas': 0, 'dudosas': []}
     for v in (1, 2, 3):
         try: malas = mirar(pend, E, g['producto'])
         except SinServicio as e: registrar('sin_control_de_imagenes', detalle=str(e)[:200]); break
@@ -137,6 +139,10 @@ def generar(g, estilo, carpeta, semilla):
         if not malas: break
         for n, a in malas.items(): una(n, a, v); rehechas += 1
         pend = {n: R[n] for n in malas}
+    if len(dudosas) > 3: raise SinServicio(f'{len(dudosas)} imágenes no pasaron el control después de rehacerlas')
+    buenas = [n for n in range(len(E)) if n not in dudosas]
+    for n in dudosas:                                     # antes que mostrar una pileta que no es, se repite la buena más cercana (con otro encuadre)
+        R[n] = R[min(buenas, key=lambda b: (bool(E[b].get('producto')) != bool(E[n].get('producto')), abs(b - n)))]
     return {'rutas': [R[n] for n in range(len(E))], 'proveedor': max(set(prov.values()), key=list(prov.values()).count), 'rehechas': rehechas, 'dudosas': dudosas}
 
 

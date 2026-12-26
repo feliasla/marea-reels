@@ -19,18 +19,31 @@ def hoja(mp4, out, D):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp4, '-vf', f'fps={16 / D:.4f},scale=270:-1,tile=8x2', '-frames:v', '1', '-q:v', '4', out], check=True)
 
 
+def rehacer(run, rid, escenas):
+    """Vuelve a armar un reel ya generado (baja el artifact de esa corrida) y rehace solo las imágenes pedidas. No gasta voz ni guion."""
+    t = '/tmp/rehacer'; shutil.rmtree(t, ignore_errors=True); subprocess.run(['gh', 'run', 'download', run, '-n', 'reels-ia', '-D', t], check=True, cwd=ROOT)
+    c = f'{SAL}/{rid}'; shutil.copytree(f'{t}/{rid}', c, dirs_exist_ok=True); g, f, V = J(f'{c}/guion.json'), J(f'{c}/ficha.json'), J(f'{c}/voz.json')
+    for e in g['escenas']: e['texto'] = guion.nombres(e['texto'])
+    V['palabras'] = [[w, *x[1:]] for w, x in zip(' '.join(e['texto'] for e in g['escenas']).split(), V['palabras'])]; g['caption'] = guion.nombres(g['caption'])
+    I = imagenes.generar(g, f['estilo'], f'{c}/img', random.Random(rid + run).randrange(1, 10 ** 6), escenas); terminar(rid, g, f['estilo'], V, I, f['musica'], c)
+
+
+def terminar(rid, g, estilo, V, I, musica, c):
+    D = armado.armar({'id': rid, 'guion': g, 'estilo': estilo, 'imagenes': I['rutas'], 'voz': V, 'voz_wav': f'{c}/voz.wav', 'carpeta': c, 'musica': musica}, f'{c}/reel.mp4')
+    hoja(f'{c}/reel.mp4', f'{c}/hoja.jpg', D); guardar(f'{c}/guion.json', g); guardar(f'{c}/voz.json', V)
+    f = {'id': rid, 'motor': 'ia', 'fecha': hoy(), 'serie': g['serie'], 'tema': g['tema'], 'titulo': g['titulo'], 'estilo': estilo, 'voz': V['voz'], 'modelo_voz': V['modelo_voz'], 'tipo_hook': g['tipo_hook'],
+         'hook': g['escenas'][0]['texto'], 'gancho_pantalla': g['gancho_pantalla'], 'producto': g['producto'], 'musica': musica, 'dur': round(D, 1), 'voz_coincide': V['coincide'],
+         'imagenes': I['proveedor'], 'rehechas': I['rehechas'], 'dudosas': I['dudosas'], 'caption': caption(g)}
+    guardar(f'{c}/ficha.json', f); registrar('reel_listo', **{k: f[k] for k in ('id', 'serie', 'tema', 'estilo', 'voz', 'dur', 'imagenes', 'rehechas', 'dudosas')}); return f
+
+
 def uno(serie, tema, estilo, tipo_hook, rid, musica, voz_=None, listo=None):
     c = f'{SAL}/{rid}'; os.makedirs(c, exist_ok=True); sem = random.Random(rid).randrange(1, 10 ** 6)
     g = listo or guion.escribir(serie, tema, tipo_hook, aprender.pistas(serie)); guardar(f'{c}/guion.json', g)
     V = voz.generar([e['texto'] for e in g['escenas']], serie, c, voz_)               # la voz va antes: si no hay cupo, no se gastan imágenes
     guardar(f'{c}/voz.json', V)
     I = imagenes.generar(g, estilo, f'{c}/img', sem)
-    D = armado.armar({'id': rid, 'guion': g, 'estilo': estilo, 'imagenes': I['rutas'], 'voz': V, 'voz_wav': f'{c}/voz.wav', 'carpeta': c, 'musica': musica}, f'{c}/reel.mp4')
-    hoja(f'{c}/reel.mp4', f'{c}/hoja.jpg', D)
-    f = {'id': rid, 'motor': 'ia', 'fecha': hoy(), 'serie': serie, 'tema': g['tema'], 'titulo': g['titulo'], 'estilo': estilo, 'voz': V['voz'], 'modelo_voz': V['modelo_voz'], 'tipo_hook': g['tipo_hook'],
-         'hook': g['escenas'][0]['texto'], 'gancho_pantalla': g['gancho_pantalla'], 'producto': g['producto'], 'musica': musica, 'dur': round(D, 1), 'voz_coincide': V['coincide'],
-         'imagenes': I['proveedor'], 'rehechas': I['rehechas'], 'dudosas': I['dudosas'], 'caption': caption(g)}
-    guardar(f'{c}/ficha.json', f); registrar('reel_listo', **{k: f[k] for k in ('id', 'serie', 'tema', 'estilo', 'voz', 'dur', 'imagenes', 'rehechas', 'dudosas')}); return f
+    return terminar(rid, g, estilo, V, I, musica, c)
 
 
 def caption(g):
@@ -51,8 +64,13 @@ def main():
         for m in modo.split(','):
             sys.argv[1] = m
             try: main()
-            except SinServicio as x: print(f'::error::{m}: {str(x)[:300]}')
+            except Exception as x: traceback.print_exc(); print(f'::error::{m}: {str(x)[:300]}')
         return
+    if modo.startswith('rehacer:'):                         # rehacer:<corrida>:<id>:<escenas con puntos, o vacío>
+        _, run, rid, n = modo.split(':'); rehacer(run, rid, [int(x) for x in n.split('.') if x]); return
+    if modo.startswith('solo:'):                            # solo:<serie>:<estilo>:<tema>:<gancho>:<música>
+        _, s, e, t, h, m = modo.split(':'); T = J(guion.TEMAS)['temas' if s == 'A' else 'preguntas_b']
+        uno(s, next(x for x in T if x['id'] == t), e, h, f'ia-{hoy()}-{t}', m); return
     if modo == 'voces_b': guardar(f'{SAL}/voces_b.json', voz.audicion(f'{SAL}/voces', 'B')); return
     if modo == 'productos': imagenes.limpiar_productos(f'{SAL}/productos'); return
     if modo == 'voces': guardar(f'{SAL}/voces.json', voz.audicion(f'{SAL}/voces')); return

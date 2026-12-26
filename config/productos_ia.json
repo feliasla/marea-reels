@@ -41,7 +41,7 @@
    "nombre": "Parque Acuático Inflable",
    "decir": "el Parque Acuático",
    "serie_b": true,
-   "ref": "assets/par_front.png",
+   "ref": "assets/ref_ia/parque.jpg",
    "datos": [
     "2,21 m de largo por 1,32 m de ancho y 1,27 m de alto",
     "pileta, tobogán, aro de básquet y juego de aros",
@@ -50,13 +50,13 @@
     "desde 3 años",
     "no trae inflador"
    ],
-   "dibujo": "a rectangular inflatable water-park pool with an orange top rim and blue tropical-print walls, an orange inflatable slide at one end and a translucent orange inflatable arch with a blue basketball backboard, orange hoop and blue throwing rings"
+   "dibujo": "a rectangular inflatable pool full of water with an orange top rim and blue tropical-print walls, a small orange inflatable slide going into the water at one end, and over it an orange inflatable arch with a blue backboard, orange basketball hoop with net and blue throwing rings"
   },
   "soak": {
    "nombre": "Tobogán Soak N Splash",
    "decir": "el tobogán Soak and Splash",
    "serie_b": true,
-   "ref": "assets/soak_cut.png",
+   "ref": "assets/ref_ia/soak.jpg",
    "datos": [
     "4,57 m de pista con rociadores a lo largo",
     "un carril, con piletita de llegada",
@@ -65,13 +65,13 @@
     "desde 5 años",
     "va sobre césped plano"
    ],
-   "dibujo": "a long straight flat lawn water slide: bright orange slippery vinyl runway with inflated dark-blue side tubes spraying thin arcs of water, ending in a small blue and yellow inflatable splash pool, laid on green grass"
+   "dibujo": "a long straight lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): bright orange slippery vinyl runway with inflated dark-blue side tubes spraying thin arcs of water, ending in a small blue and yellow inflatable splash pool"
   },
   "rip": {
    "nombre": "Tobogán Rip Curve",
    "decir": "el tobogán Rip Curve",
    "serie_b": true,
-   "ref": null,
+   "ref": "assets/ref_ia/rip.jpg",
    "datos": [
     "6,09 m de pista con una curva estilo surf",
     "termina en una pileta inflable de llegada",
@@ -79,7 +79,7 @@
     "desde 5 años",
     "va sobre césped plano"
    ],
-   "dibujo": "a long curved flat lawn water slide: light-blue slippery vinyl runway that bends in a banked white-and-blue wave-shaped wall, water arcs spraying along it, ending in a round blue and white inflatable splash pool, laid on green grass"
+   "dibujo": "a long curved lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): light-blue slippery vinyl runway that bends along a low banked white-and-blue wave-shaped inflatable wall, water arcs spraying along it, ending in a round blue and white inflatable splash pool"
   },
   "lona": {
    "nombre": "Pileta de Lona Mor",

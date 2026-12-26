@@ -36,7 +36,8 @@ def llamar(modelos, cuerpo, para):
                     AGOTADOS.add(m); registrar('cupo_agotado', modelo=m, para=para, limite=(re.findall(r'limit: (\d+)', det) or ['?'])[0], cual=(re.findall(r'"quotaId": "([^"]+)', det) or ['?'])[0]); break
                 m2 = re.search(r'retry(?:Delay"?:\s*"| in )([\d.]+)', det); esp = min(65, float(m2.group(1)) + 1) if m2 else (25 if e.code == 429 else 6 * (k + 1))
                 print(f'gemini {m} {e.code}, espero {esp:.0f} s · {re.findall(r'limit: .{0,60}|quotaId.{0,80}', det) or det[:220]}', flush=True); time.sleep(esp)
-            except (urllib.error.URLError, TimeoutError) as e: ult = f'{m}: {e}'; time.sleep(6 * (k + 1))
+            except (urllib.error.URLError, TimeoutError) as e: ult = f'{m}: {e}'; print('sin respuesta:', ult, flush=True)
+            if k and m != modelos[-1]: break
     raise SinServicio(f'{para}: {ult}')
 
 

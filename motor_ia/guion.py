@@ -131,8 +131,16 @@ Respondé solo este JSON:
     for e in g['escenas']:
         if e.get('mascota') and 'giraffe' not in e['visual'].lower(): e['mascota'] = False
         if e.get('producto') and 'pool' not in e['visual'].lower() and 'slide' not in e['visual'].lower(): e['visual'] = e['visual'].rstrip('. ') + ', next to the pool'
+    for e in g['escenas']: e['texto'] = nombres(e['texto'])
+    g['caption'] = nombres(g['caption'])
     g.update(serie=serie, tema=tema['id'], pregunta=tema['pregunta'], producto=tema['producto'], tipo_hook=tipo_hook)
     return g
+
+
+def nombres(t):
+    """Nombres propios bien escritos en los subtítulos."""
+    for a, b in (('marea', 'Marea'), ('banzai', 'Banzai'), ('lona mor', 'lona Mor'), ('soak and splash', 'Soak and Splash'), ('rip curve', 'Rip Curve'), ('parque acuático', 'Parque Acuático')): t = re.sub(rf'\b{a}\b', b, t, flags=re.I)
+    return t
 
 
 def anotar_uso(g, rid):
