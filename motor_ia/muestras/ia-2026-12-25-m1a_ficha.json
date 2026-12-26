@@ -1,0 +1,22 @@
+{
+ "id": "ia-2026-12-25-m1a",
+ "motor": "ia",
+ "fecha": "2026-12-25",
+ "serie": "A",
+ "tema": "baldes",
+ "titulo": "El misterio de los baldes y la pileta",
+ "estilo": "lowpoly",
+ "voz": "Sulafat",
+ "modelo_voz": "gemini-3.8-flash-tts",
+ "tipo_hook": "desafio",
+ "hook": "Te apuesto que no sabés cuántos baldes entran.",
+ "gancho_pantalla": "¡TE APUESTO QUE NO SABÉS!",
+ "producto": "lona",
+ "musica": "curiosidad-pizzicato",
+ "dur": 38.9,
+ "voz_coincide": 0.929,
+ "imagenes": "cloudflare",
+ "rehechas": 0,
+ "dudosas": [],
+ "caption": "¿Cuántos baldes pensabas que llevaba? Mirá los datos y contame si te sorprendió la cifra\n\n🌊 Encontrala en la web de Marea: link en el perfil\n#Pileta #Verano #DatosCuriosos #PiletaDeLona #Curiosidades"
+}

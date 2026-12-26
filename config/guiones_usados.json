@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "id": "ia-2026-12-25-m1a",
+  "fecha": "2026-12-25",
+  "serie": "A",
+  "tema": "baldes",
+  "producto": "lona",
+  "tipo_hook": "desafio",
+  "hook": "Te apuesto que no sabés cuántos baldes entran."
+ },
+ {
+  "id": "ia-2026-12-25-m2a",
+  "fecha": "2026-12-25",
+  "serie": "A",
+  "tema": "sombra",
+  "producto": "soak",
+  "tipo_hook": "imagen_rara",
+  "hook": "Un perro salchicha está frotando hielo contra la vereda."
+ }
+]

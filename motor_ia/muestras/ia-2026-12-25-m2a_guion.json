@@ -1,75 +1,75 @@
 {
- "titulo": "¿Por qué quema la manguera?",
- "gancho_pantalla": "¡SALE AGUA HIRVIENDO!",
+ "titulo": "El secreto del pasto en verano",
+ "gancho_pantalla": "¿POR QUÉ QUEMA LA VEREDA?",
  "tipo_hook": "imagen_rara",
  "escenas": [
   {
-   "texto": "Cebar mate con la manguera parece un chiste loco.",
-   "visual": "A cartoon capybara in swim trunks holds a mate cup directly under a steaming garden hose nozzle, eye-level shot.",
+   "texto": "Un perro salchicha está frotando hielo contra la vereda.",
+   "visual": "Close-up of a dramatic cartoon dachshund wearing sunglasses furiously rubbing a large ice cube on hot outdoor sidewalk tiles.",
+   "mascota": false,
+   "producto": false,
+   "efecto": "frio"
+  },
+  {
+   "texto": "¿Por qué podés correr descalzo por el pasto pero la vereda te quema los pies?",
+   "visual": "Wide shot of a capybara in red swimming trunks jumping in pain on scorching concrete tiles right next to green grass.",
    "mascota": false,
    "producto": false,
    "efecto": "sol"
   },
   {
-   "texto": "Pero abrís la canilla y sale agua hirviendo que te puede quemar.",
-   "visual": "A cartoon dachshund jumps back startled on the grass as hot water gushes from a garden hose, medium shot.",
+   "texto": "Resulta que el pasto tiene un truco genial para mantenerse heladito durante la tarde.",
+   "visual": "Top-down view of a cute cartoon hornero bird lying comfortably on bright green lawn grass under the shade.",
    "mascota": false,
    "producto": false,
+   "efecto": "frio"
+  },
+  {
+   "texto": "El pasto evapora agua por las hojas y eso lo enfría, igual que nuestra transpiración.",
+   "visual": "Medium shot of a capybara sliding down the slide into the pool with splash droplets flying everywhere.",
+   "mascota": false,
+   "producto": true,
    "efecto": "splash"
   },
   {
-   "texto": "¿Por qué pasa? Es muy simple: el agua quedó quieta ahí adentro.",
-   "visual": "A cartoon hornero looks curiously at a garden hose coiled on the green lawn, high-angle shot.",
+   "texto": "En cambio, el cemento y las baldosas no pueden evaporar absolutamente nada de agua.",
+   "visual": "Close-up shot of a dachshund carefully poking hot steaming patio tiles with a tiny wooden stick.",
    "mascota": false,
    "producto": false,
    "efecto": "sol"
   },
   {
-   "texto": "Con el sol del patio, esa agua estancada se calienta muchísimo.",
-   "visual": "A garden hose lying across warm backyard tiles under a blazing radiant sun, ground-level close-up shot.",
+   "texto": "Juntan calor todo el día y al sol pueden pasar los cincuenta grados tranquilamente.",
+   "visual": "High-angle shot of an adult capybara sitting near the pool watching young capybaras splash happily in the water.",
    "mascota": false,
-   "producto": false,
-   "efecto": "sol"
-  },
-  {
-   "texto": "Hay que dejarla correr hasta que salga fresca antes de apuntarle a alguien.",
-   "visual": "An adult cartoon capybara lets water run onto grass away from the giraffe pool, medium shot.",
-   "mascota": true,
    "producto": true,
    "efecto": "splash"
   },
   {
-   "texto": "Recién ahí podés llenar la pileta y meterte a jugar tranquilo.",
-   "visual": "A cartoon dachshund splashes happily into the giraffe pool while an adult capybara supervises from the edge, wide shot.",
-   "mascota": true,
+   "texto": "El tobogán soak and splash que viste está en la web de Marea.",
+   "visual": "Wide shot of a capybara sliding smoothly down the slide into the pool water while an adult capybara watches.",
+   "mascota": false,
    "producto": true,
    "efecto": "splash"
   },
   {
-   "texto": "La pileta jirafa que viste está en la web de Marea.",
-   "visual": "The giraffe pool set up in a bright green backyard with a cartoon capybara sitting beside it, wide shot.",
-   "mascota": true,
-   "producto": true,
-   "efecto": "ninguno"
-  },
-  {
-   "texto": "¿Vos ya lo sabías? Mandáselo a quien tenga pileta en casa.",
-   "visual": "A cartoon capybara smiles and waves cheerfully toward the camera in the sunny garden, eye-level close-up shot.",
+   "texto": "¿Vos ya sabías este secreto del verano? Te leo acá abajo en los comentarios.",
+   "visual": "Close-up shot of a dachshund floating peacefully on a colorful ring float inside the pool.",
    "mascota": false,
-   "producto": false,
+   "producto": true,
    "efecto": "ninguno"
   }
  ],
- "caption": "¿Te pasó alguna vez de quemarte con la manguera al abrirla en pleno verano?",
+ "caption": "Seguro te pasó de salir corriendo a la pileta y pisar la vereda ardiendo. ¡Acá te contamos por qué pasa!",
  "hashtags": [
-  "#curiosidades",
-  "#verano",
-  "#calor",
-  "#pileta",
-  "#patio"
+  "#Curiosidades",
+  "#Verano",
+  "#Patios",
+  "#Piletas",
+  "#Marea"
  ],
  "serie": "A",
- "tema": "manguera",
- "pregunta": "¿Por qué la manguera tira agua hirviendo al principio?",
- "producto": "jirafa"
+ "tema": "sombra",
+ "pregunta": "¿Por qué el pasto no quema y la vereda sí?",
+ "producto": "soak"
 }

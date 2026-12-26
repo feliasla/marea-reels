@@ -52,5 +52,50 @@
   "id": "ia-2026-12-25-m3b",
   "serie": "B",
   "motivo": "error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in func"
+ },
+ {
+  "cuando": "2026-12-25T23:22:42-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.7-flash",
+  "para": "guion",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:26:07-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m1a",
+  "serie": "A",
+  "tema": "baldes",
+  "estilo": "lowpoly",
+  "voz": "Sulafat",
+  "dur": 38.9,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:26:07-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.8-flash",
+  "para": "guion",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:31:05-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m2a",
+  "serie": "A",
+  "tema": "sombra",
+  "estilo": "papel",
+  "voz": "Sulafat",
+  "dur": 37.2,
+  "imagenes": "cloudflare",
+  "rehechas": 4,
+  "dudosas": [
+   6,
+   7
+  ]
  }
 ]

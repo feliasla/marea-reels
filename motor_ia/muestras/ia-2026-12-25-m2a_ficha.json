@@ -1,0 +1,25 @@
+{
+ "id": "ia-2026-12-25-m2a",
+ "motor": "ia",
+ "fecha": "2026-12-25",
+ "serie": "A",
+ "tema": "sombra",
+ "titulo": "El secreto del pasto en verano",
+ "estilo": "papel",
+ "voz": "Sulafat",
+ "modelo_voz": "gemini-3.8-flash-tts",
+ "tipo_hook": "imagen_rara",
+ "hook": "Un perro salchicha está frotando hielo contra la vereda.",
+ "gancho_pantalla": "¿POR QUÉ QUEMA LA VEREDA?",
+ "producto": "soak",
+ "musica": "siesta-marimba",
+ "dur": 37.2,
+ "voz_coincide": 0.954,
+ "imagenes": "cloudflare",
+ "rehechas": 4,
+ "dudosas": [
+  6,
+  7
+ ],
+ "caption": "Seguro te pasó de salir corriendo a la pileta y pisar la vereda ardiendo. ¡Acá te contamos por qué pasa!\n\n🌊 Encontrala en la web de Marea: link en el perfil\n#Curiosidades #Verano #Patios #Piletas #Marea"
+}
