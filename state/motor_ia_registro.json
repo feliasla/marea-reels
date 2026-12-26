@@ -97,5 +97,76 @@
    6,
    7
   ]
+ },
+ {
+  "cuando": "2026-12-25T23:38:14-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m1a",
+  "serie": "A",
+  "tema": "baldes",
+  "estilo": "lowpoly",
+  "voz": "Sulafat",
+  "dur": 38.9,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:40:51-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m2a",
+  "serie": "A",
+  "tema": "sombra",
+  "estilo": "papel",
+  "voz": "Sulafat",
+  "dur": 37.2,
+  "imagenes": "cloudflare",
+  "rehechas": 3,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:43:18-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.7-flash",
+  "para": "guion",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:48:50-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-patio",
+  "serie": "B",
+  "tema": "patio",
+  "estilo": "juguete3d",
+  "voz": "Puck",
+  "dur": 29.8,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:48:56-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.8-flash",
+  "para": "escuchar",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:49:35-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.5-flash",
+  "para": "escuchar",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:49:50-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.6-flash",
+  "para": "escuchar",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
  }
 ]

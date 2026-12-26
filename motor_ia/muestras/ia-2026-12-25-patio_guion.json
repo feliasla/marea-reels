@@ -1,0 +1,75 @@
+{
+ "titulo": "¿Entra en tu patio?",
+ "gancho_pantalla": "¿ENTRA EN MI PATIO?",
+ "tipo_hook": "imagen_rara",
+ "escenas": [
+  {
+   "texto": "¡Ese perro me midió el patio con un chorizo!",
+   "visual": "A dachshund wearing sunglasses holds a long grilled sausage like a measuring tape against the wall of a tiny suburban patio while the giraffe mascot watches dramatically. Close-up shot.",
+   "mascota": true,
+   "producto": false,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "¿Cómo no voy a entrar si mido un metro noventa y tres de largo?",
+   "visual": "The giraffe mascot stands tall and proud beside the pool in a backyard patio with a brick grill, gesturing to its length. Medium shot.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Y de ancho soy apenas un metro cincuenta y dos, no seas dramático.",
+   "visual": "A capybara in colorful swimwear happily sits next to the pool in a cozy backyard space. High angle shot.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "Hasta entramos en el patio de mi tía que es un pañuelo inflable.",
+   "visual": "A hornero bird rests on a patio fence beside the pool while laundry dries in a small, neat garden. Wide shot.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Conectás la manguera y tiro agua como un dinosaurio despeinado en pleno verano.",
+   "visual": "The giraffe mascot attached to a garden hose sprays a burst of water into the air over the pool. Low angle shot.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "Eso sí, apoyame en suelo plano sin piedras porque lloro de corrido.",
+   "visual": "A dachshund carefully clears small pebbles from a flat grass area in a sunny yard near the pool. Close-up shot.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "Mientras te tirás por el tobogán, acordate que siempre mira un adulto.",
+   "visual": "A small capybara slides down the pool slide while an adult capybara watches attentively from a sun lounger. Medium shot.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "Encontrala en la web de Marea y contame en los comentarios si entrás.",
+   "visual": "The giraffe mascot waves playfully next to the pool in a bright backyard while an adult capybara sits nearby. Wide shot.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "sol"
+  }
+ ],
+ "caption": "Para los que piensan que necesitan un estadio para tenernos en casa. ¿Entramos o no entramos?",
+ "hashtags": [
+  "#Marea",
+  "#LaJirafaResponde",
+  "#Verano",
+  "#PiletaInflable",
+  "#Patio"
+ ],
+ "serie": "B",
+ "tema": "patio",
+ "pregunta": "¿Entra en mi patio?",
+ "producto": "jirafa"
+}

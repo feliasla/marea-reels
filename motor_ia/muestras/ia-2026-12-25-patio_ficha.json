@@ -1,0 +1,22 @@
+{
+ "id": "ia-2026-12-25-patio",
+ "motor": "ia",
+ "fecha": "2026-12-25",
+ "serie": "B",
+ "tema": "patio",
+ "titulo": "¿Entra en tu patio?",
+ "estilo": "juguete3d",
+ "voz": "Puck",
+ "modelo_voz": "gemini-3.8-flash-tts",
+ "tipo_hook": "imagen_rara",
+ "hook": "¡Ese perro me midió el patio con un chorizo!",
+ "gancho_pantalla": "¿ENTRA EN MI PATIO?",
+ "producto": "jirafa",
+ "musica": "chapuzon-saltarin",
+ "dur": 29.8,
+ "voz_coincide": 0.879,
+ "imagenes": "cloudflare",
+ "rehechas": 0,
+ "dudosas": [],
+ "caption": "Para los que piensan que necesitan un estadio para tenernos en casa. ¿Entramos o no entramos?\n\n🌊 Encontrala en la web de Marea: link en el perfil\n#Marea #LaJirafaResponde #Verano #PiletaInflable #Patio"
+}
