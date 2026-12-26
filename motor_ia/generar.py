@@ -46,6 +46,12 @@ def pedidos(modo):
 
 def main():
     modo = sys.argv[1] if len(sys.argv) > 1 else 'dia'; os.makedirs(SAL, exist_ok=True)
+    if ',' in modo:                                         # varios modos de prueba en una corrida: mascota,voces
+        for m in modo.split(','):
+            sys.argv[1] = m
+            try: main()
+            except SinServicio as x: print(f'::error::{m}: {str(x)[:300]}')
+        return
     if modo == 'voces': guardar(f'{SAL}/voces.json', voz.audicion(f'{SAL}/voces')); return
     if modo == 'mascota': print(imagenes.hoja_mascota(4, f'{SAL}/mascota')); return
     if modo == 'estilos':                                   # una escena con mascota y pileta por estilo: para ver el aspecto sin gastar voz ni guion
