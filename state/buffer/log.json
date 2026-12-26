@@ -1711,5 +1711,21 @@
   "due": "2026-12-26T10:00:00-03:00",
   "asset": "6b2d9f812b8b9c73faa313b8",
   "created": "2026-12-24T19:41-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b2fe740b240e18b8702b400",
+  "src": "2026-12-25-26",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "jirafa",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-27T21:00:00-03:00",
+  "asset": "6b2fe73f065091f2aa008b46",
+  "created": "2026-12-26T13:11-03:00"
  }
 ]
