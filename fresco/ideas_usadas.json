@@ -173,5 +173,19 @@
   "habla": false,
   "padre": "20261225-lola",
   "cambio": "formato"
+ },
+ {
+  "fecha": "2026-12-26",
+  "id": "20261226-nina",
+  "titulo": "FRESCO - Nina y el piso que es lava",
+  "formato": "claymation",
+  "gancho": "el piso es lava: baldosas de plastilina rojas que humean, la gata toca una y salta",
+  "personaje": "gata negra de plastilina Nina (ojos verdes, collar amarillo)",
+  "estilo": "propio",
+  "render": "animado",
+  "prueba": "humor",
+  "habla": true,
+  "padre": "20261222-simon",
+  "cambio": "guion"
  }
 ]
