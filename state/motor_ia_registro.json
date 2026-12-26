@@ -16,5 +16,12 @@
   "evento": "imagen_proveedor_caido",
   "proveedor": "pollinations",
   "detalle": "pollinations: HTTP Error 402: Payment Required"
+ },
+ {
+  "cuando": "2026-12-25T22:53:43-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.8-flash-lite-tts",
+  "para": "voz",
+  "detalle": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li"
  }
 ]
