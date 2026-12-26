@@ -47,7 +47,7 @@ def uno(serie, tema, estilo, tipo_hook, rid, musica, voz_=None, listo=None):
 
 
 def caption(g):
-    tags = [h if h.startswith('#') else f'#{h}' for h in g.get('hashtags', [])][:5]; return f"{g['caption'].strip()}\n\n🌊 Encontrala en la web de Marea: link en el perfil\n{' '.join(tags)}"
+    tags = [h if h.startswith('#') else f'#{h}' for h in g.get('hashtags', [])][:5]; return f"{g['caption'].strip()}\n\n🌊 {J('config/productos_ia.json')['productos'][g['producto']]['encontra']} en la web de Marea: link en el perfil\n{' '.join(tags)}"
 
 
 def pedidos(modo):

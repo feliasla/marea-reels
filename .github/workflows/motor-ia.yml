@@ -73,7 +73,7 @@ jobs:
             o="$GITHUB_WORKSPACE/motor_ia/muestras/$(echo ${f#./} | tr '/' '_')"
             case $f in *hoja.jpg) cp $f $o;; *.json) cp $f $o;; *) ffmpeg -v error -y -i $f -vf "scale='min(540,iw)':-2" -q:v 5 "${o%.*}.jpg";; esac
           done
-          for f in $(find . -name reel.mp4); do n=$(basename $(dirname $f)); ffmpeg -v error -y -i $f -vf scale=360:-2 -c:v libx264 -crf 30 -preset slow -c:a aac -b:a 64k -movflags +faststart $GITHUB_WORKSPACE/motor_ia/muestras/$n.mp4; done
+          for f in $(find . -name reel.mp4); do n=$(basename $(dirname $f)); ffmpeg -v error -y -i $f -vf scale=720:-2 -c:v libx264 -crf 27 -preset slow -c:a aac -b:a 128k -movflags +faststart $GITHUB_WORKSPACE/motor_ia/muestras/$n.mp4; done
           cd "$GITHUB_WORKSPACE"; ls -la motor_ia/muestras
           git config user.name marea-bot && git config user.email bot@users.noreply.github.com
           git add -A motor_ia/muestras; git add -A state/motor_ia_registro.json config/guiones_usados.json config/temas_curiosidades.json 2>/dev/null || true

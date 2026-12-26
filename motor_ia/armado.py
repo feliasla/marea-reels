@@ -133,9 +133,9 @@ def img_pregunta(texto, acento):
     return arr(im.rotate(-1.6, resample=Image.BICUBIC, expand=True))
 
 
-def img_cta(acento):
+def img_cta(acento, verbo='Encontrala'):
     im = lamina(860, 220); d = ImageDraw.Draw(im); d.rounded_rectangle((16, 22, 850, 206), 92, fill=(6, 18, 40, 90)); d.rounded_rectangle((10, 10, 844, 194), 92, fill=(*rgb(acento), 255))
-    d.text((427, 76), 'ENCONTRALA EN LA WEB', font=fuente(F_TIT, 52), fill=(8, 28, 62, 255), anchor='mm'); d.text((427, 142), 'MAREA  ·  link en el perfil', font=fuente(F_SUB, 42), fill=(8, 28, 62, 255), anchor='mm')
+    d.text((427, 76), f'{verbo.upper()} EN LA WEB', font=fuente(F_TIT, 52), fill=(8, 28, 62, 255), anchor='mm'); d.text((427, 142), 'MAREA  ·  link en el perfil', font=fuente(F_SUB, 42), fill=(8, 28, 62, 255), anchor='mm')
     return arr(im)
 
 
@@ -277,7 +277,7 @@ def preparar(R):
     if g['serie'] == 'B': S['gan'] = img_pregunta(g['pregunta'], E['acento']); S['gan_t'] = (0, min(esc[2] if len(esc) > 2 else 4, 4.6)); S['gan_y'] = 300
     else: S['gan'] = img_gancho(g['gancho_pantalla'], E['acento'], 'CURIOSIDADES DEL VERANO'); S['gan_t'] = (0, max(1.9, min(3.4, esc[1]))); S['gan_y'] = 400
     kc = next((k for k, e in enumerate(g['escenas']) if re.search(r'web de marea|link en el perfil', e['texto'], re.I)), len(esc) - 1)
-    S['cta'] = img_cta(E['acento']); S['cta_t'] = (esc[kc] + .25, D + 1); part = particulas('splash', 0.0, 1, rnd)
+    S['cta'] = img_cta(E['acento'], J('config/productos_ia.json')['productos'][g['producto']]['encontra']); S['cta_t'] = (esc[kc] + .25, D + 1); part = particulas('splash', 0.0, 1, rnd)
     for k, e in enumerate(g['escenas']):
         if k: part += particulas(e.get('efecto', 'ninguno'), esc[k], esc[k + 1] if k + 1 < len(esc) else D, rnd)
     for p in S['pl']:

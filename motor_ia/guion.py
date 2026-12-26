@@ -25,7 +25,7 @@ ESQUEMA = '''{"titulo": "título corto", "gancho_pantalla": "2 a 6 palabras EN M
  "caption": "1 o 2 líneas para el post, como le escribirías a un amigo, con gancho o pregunta, sin hashtags", "hashtags": ["#5", "#hashtags"]}'''
 
 REGLAS = '''REGLAS DEL TEXTO HABLADO
-- Entre 95 y 110 palabras en total, repartidas en 8 escenas. Cada escena, una o dos frases cortas (10 a 16 palabras).
+- Entre 100 y 112 palabras en total, repartidas en 8 escenas. Cada escena, una o dos frases cortas (10 a 16 palabras).
 - Español rioplatense con voseo, como habla la gente en Buenos Aires. Palabras simples. Nada de "piscina", "tú", ni frases de publicidad.
 - La escena 1 es el gancho: una frase de menos de 9 palabras que arranca ya, sin "hola" ni "sabías que".
 - Cada escena tiene que dar ganas de escuchar la siguiente: preguntas que se responden después, giros, comparaciones graciosas.
@@ -77,7 +77,8 @@ def revisar(g, serie):
     if not 6 <= len(E) <= 10: f.append(f'{len(E)} escenas: tienen que ser 8')
     if any(not (isinstance(e.get('texto'), str) and e['texto'].strip() and isinstance(e.get('visual'), str) and e['visual'].strip()) for e in E): return f + ['escena sin texto o sin visual']
     t = ' '.join(e['texto'] for e in E); n = len(t.split())
-    if not 88 <= n <= 116: f.append(f'{n} palabras: tienen que ser entre 95 y 110')
+    mn = 88 if serie == 'A' else 96                      # La Jirafa habla más rápido
+    if not mn <= n <= 120: f.append(f'{n} palabras: tienen que ser entre {mn + 6} y 114')
     if E and len(E[0]['texto'].split()) > 11: f.append('el gancho es largo: menos de 9 palabras')
     if re.search(r'\d', t): f.append('hay números en cifras en el texto hablado: escribilos en palabras')
     todo = t + ' ' + g.get('caption', '') + ' ' + g.get('gancho_pantalla', '')
@@ -110,7 +111,7 @@ PREGUNTA O COMENTARIO TÍPICO QUE CONTESTA: "{tema['pregunta']}" (en pantalla ap
 PRODUCTO: {p['nombre']}. DATOS (lo único que podés afirmar): {'; '.join(p['datos'] + P['comunes'])}
 {('OJO: ' + tema['ojo']) if tema.get('ojo') else ''}
 Acá sí se vende: la respuesta honesta, un beneficio concreto y el CTA. Al menos tres chistes o comparaciones absurdas repartidos. Elegí solo 2 o 3 datos, los que contestan la pregunta: no recites la ficha del producto. Tiene que sonar a personaje hablando, no a publicidad: que se queje, se agrande, se ofenda, cuente una anécdota de inflable.
-CIERRE: "Encontrala en la web de Marea" o "link en el perfil", y una interacción corta ("Mandáselo a...", "Contame en los comentarios...").'''
+CIERRE: "{p['encontra']} en la web de Marea" o "link en el perfil", y una interacción corta ("Mandáselo a...", "Contame en los comentarios...").'''
     base = f'''Sos guionista de videos cortos argentinos que se hacen virales. {enc}
 TIPO DE GANCHO: {tipo_hook} ({HOOKS[tipo_hook]}).
 {REGLAS}

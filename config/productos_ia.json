@@ -20,7 +20,8 @@
     "no trae inflador ni adaptador de manguera",
     "la altura total no es la profundidad del agua"
    ],
-   "dibujo": "a round inflatable kids pool with two stacked rings printed with blue hippos, green leaves and yellow flowers, with a yellow inflatable giraffe head and neck arching over the rim on the left and a small orange inflatable slide with yellow spotted sides on the back edge"
+   "dibujo": "a round inflatable kids pool with two stacked rings printed with blue hippos, green leaves and yellow flowers, with a yellow inflatable giraffe head and neck arching over the rim on the left and a small orange inflatable slide with yellow spotted sides on the back edge",
+   "encontra": "Encontrala"
   },
   "ballena": {
    "nombre": "Pileta Inflable Ballena",
@@ -35,7 +36,8 @@
     "desde 3 años",
     "no trae inflador"
    ],
-   "dibujo": "a royal-blue inflatable whale-shaped kids pool: oval pool with light-blue splash prints on the rim, and a big smiling blue whale head and tail at the back forming a small white inflatable slide between its fins"
+   "dibujo": "a royal-blue inflatable whale-shaped kids pool: oval pool with light-blue splash prints on the rim, and a big smiling blue whale head and tail at the back forming a small white inflatable slide between its fins",
+   "encontra": "Encontrala"
   },
   "parque": {
    "nombre": "Parque Acuático Inflable",
@@ -50,7 +52,8 @@
     "desde 3 años",
     "no trae inflador"
    ],
-   "dibujo": "a rectangular inflatable pool full of water with an orange top rim and blue tropical-print walls, a small orange inflatable slide going into the water at one end, and over it an orange inflatable arch with a blue backboard, orange basketball hoop with net and blue throwing rings"
+   "dibujo": "a rectangular inflatable pool full of water with an orange top rim and blue tropical-print walls, a small orange inflatable slide going into the water at one end, and over it an orange inflatable arch with a blue backboard, orange basketball hoop with net and blue throwing rings",
+   "encontra": "Encontralo"
   },
   "soak": {
    "nombre": "Tobogán Soak N Splash",
@@ -65,7 +68,8 @@
     "desde 5 años",
     "va sobre césped plano"
    ],
-   "dibujo": "a long straight lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): bright orange slippery vinyl runway with inflated dark-blue side tubes spraying thin arcs of water, ending in a small blue and yellow inflatable splash pool"
+   "dibujo": "a long straight lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): bright orange slippery vinyl runway with inflated dark-blue side tubes spraying thin arcs of water, ending in a small blue and yellow inflatable splash pool",
+   "encontra": "Encontralo"
   },
   "rip": {
    "nombre": "Tobogán Rip Curve",
@@ -79,7 +83,8 @@
     "desde 5 años",
     "va sobre césped plano"
    ],
-   "dibujo": "a long curved lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): light-blue slippery vinyl runway that bends along a low banked white-and-blue wave-shaped inflatable wall, water arcs spraying along it, ending in a round blue and white inflatable splash pool"
+   "dibujo": "a long curved lawn water slide lying completely flat on the grass at ground level (not raised, no ladder, no slope): light-blue slippery vinyl runway that bends along a low banked white-and-blue wave-shaped inflatable wall, water arcs spraying along it, ending in a round blue and white inflatable splash pool",
+   "encontra": "Encontralo"
   },
   "lona": {
    "nombre": "Pileta de Lona Mor",
@@ -95,7 +100,8 @@
     "la de 1000, 1500 y 3000 tienen válvula de desagüe",
     "desde 3 años las de 1000 litros o más"
    ],
-   "dibujo": "a low rectangular above-ground frame pool: straight white steel tube frame along the top edges with vertical white legs, blue PVC canvas walls printed with a water pattern, filled with clear water, knee-high"
+   "dibujo": "a low rectangular above-ground frame pool: straight white steel tube frame along the top edges with vertical white legs, blue PVC canvas walls printed with a water pattern, filled with clear water, knee-high",
+   "encontra": "Encontrala"
   }
  }
 }
