@@ -187,5 +187,17 @@
   "habla": true,
   "padre": "20261222-simon",
   "cambio": "guion"
+ },
+ {
+  "fecha": "2026-12-26",
+  "id": "20261226-pancho",
+  "titulo": "FRESCO - Pancho y el oasis del pasillo",
+  "formato": "pov-piso",
+  "gancho": "POV desde el piso: baldosas que humean como desierto, perro rojo de calor; la manta aparece como oasis",
+  "personaje": "perro salchicha marrón Pancho (pañuelo naranja)",
+  "estilo": "referencia",
+  "render": "3d",
+  "prueba": "propio",
+  "habla": false
  }
 ]
