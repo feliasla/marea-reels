@@ -274,7 +274,7 @@ def preparar(R):
     for p in S['pl']:
         if p['entra'] and p['e']: p['t0'] = max(0, p['t0'] - .06)                       # el corte llega un pelo antes que la palabra
     S['sub'] = {(k, a): img_sub([S['pal'][w][0] for w in gr['k']], a, E['acento']) for k, gr in enumerate(S['gr']) for a in range(len(gr['k']))}
-    if g['serie'] == 'B': S['gan'] = img_pregunta(g['pregunta'], E['acento']); S['gan_t'] = (0, min(esc[2] if len(esc) > 2 else 4, 4.6)); S['gan_y'] = 385
+    if g['serie'] == 'B': S['gan'] = img_pregunta(g['pregunta'], E['acento']); S['gan_t'] = (0, min(esc[2] if len(esc) > 2 else 4, 4.6)); S['gan_y'] = 300
     else: S['gan'] = img_gancho(g['gancho_pantalla'], E['acento'], 'CURIOSIDADES DEL VERANO'); S['gan_t'] = (0, max(1.9, min(3.4, esc[1]))); S['gan_y'] = 400
     kc = next((k for k, e in enumerate(g['escenas']) if re.search(r'web de marea|link en el perfil', e['texto'], re.I)), len(esc) - 1)
     S['cta'] = img_cta(E['acento']); S['cta_t'] = (esc[kc] + .25, D + 1); part = particulas('splash', 0.0, 1, rnd)
