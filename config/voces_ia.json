@@ -1,13 +1,49 @@
 {
  "nota": "Voces de Gemini TTS, una por serie. 'candidatas' = las que se prueban con el workflow motor-ia en modo voces; 'elegida' = la que se usa. Estilo corto a propósito: Google avisa que los bloques largos de indicaciones hacen variar la voz. 'pronunciacion' = cómo se le escribe la palabra al TTS (en pantalla sale la original).",
- "modelos": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"],
+ "modelos": [
+  "gemini-3.8-flash-tts",
+  "gemini-3.8-flash-lite-tts",
+  "gemini-3.1-flash-tts-preview",
+  "gemini-2.5-flash-preview-tts"
+ ],
  "idioma": "es-AR",
  "series": {
-  "A": {"elegida": "Sulafat", "candidatas": ["Sulafat", "Aoede", "Vindemiatrix", "Achird"],
-   "estilo": "Español rioplatense de Buenos Aires, con voseo. Cálida, cercana y curiosa, como quien le cuenta un secreto a una amiga. Ritmo ágil, sin pausas largas."},
-  "B": {"elegida": "Puck", "candidatas": ["Puck", "Sadachbia", "Fenrir", "Zubenelgenubi"],
-   "estilo": "Español rioplatense de Buenos Aires, con voseo. Personaje de dibujito gracioso y canchero, muy expresivo, con picardía. Ritmo rápido."}
+  "A": {
+   "elegida": "Sulafat",
+   "candidatas": [
+    "Sulafat",
+    "Aoede",
+    "Vindemiatrix",
+    "Achird"
+   ],
+   "estilo": "Español rioplatense de Buenos Aires, con voseo. Cálida, cercana y curiosa, como quien le cuenta un secreto a una amiga. Ritmo ágil, sin pausas largas.",
+   "prueba_26_12": {
+    "Sulafat": "acento 10, natural 10",
+    "Achird": "acento 10, natural 9",
+    "Vindemiatrix": "acento 9, natural 9",
+    "Aoede": "acento 6, natural 7"
+   }
+  },
+  "B": {
+   "elegida": "Puck",
+   "candidatas": [
+    "Puck",
+    "Sadachbia",
+    "Fenrir",
+    "Zubenelgenubi"
+   ],
+   "estilo": "Español rioplatense de Buenos Aires, con voseo. Personaje de dibujito gracioso y canchero, muy expresivo, con picardía. Ritmo rápido."
+  }
  },
- "pronunciacion": {"Banzai": "Banzái", "Soak N Splash": "Souk en Splash", "Soak and Splash": "Souk en Splash", "Rip Curve": "Rip Kerv"},
- "chequear": ["marea", "banzai", "tobogan"]
+ "pronunciacion": {
+  "Banzai": "Banzái",
+  "Soak N Splash": "Souk en Splash",
+  "Soak and Splash": "Souk en Splash",
+  "Rip Curve": "Rip Kerv"
+ },
+ "chequear": [
+  "marea",
+  "banzai",
+  "tobogan"
+ ]
 }

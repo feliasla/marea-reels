@@ -2,7 +2,7 @@
 
 Solo usa modelos que figuran como "Free of charge" en ai.google.dev/pricing. Los de imagen de Gemini son pagos: no se usan.
 """
-import os, json, time, base64, urllib.request, urllib.error
+import os, re, json, time, base64, urllib.request, urllib.error
 from motor_ia.comun import SinServicio, registrar
 
 G = 'https://generativelanguage.googleapis.com/v1beta'
@@ -11,7 +11,7 @@ LIVIANO = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash']
 AGOTADOS = set()
 
 
-def _post(modelo, cuerpo, t=240):
+def _post(modelo, cuerpo, t=120):
     k = os.environ.get('GEMINI_API_KEY')
     if not k: raise SinServicio('falta el secret GEMINI_API_KEY')
     r = urllib.request.Request(f'{G}/models/{modelo}:generateContent', data=json.dumps(cuerpo).encode(),
@@ -32,8 +32,9 @@ def llamar(modelos, cuerpo, para):
                 if e.code in (401, 403): raise SinServicio(ult)
                 if e.code == 404: break
                 if e.code == 429 and ('PerDay' in det or 'per_day' in det or k == 3):
-                    AGOTADOS.add(m); registrar('cupo_agotado', modelo=m, para=para, detalle=det[:400]); break
-                time.sleep(25 if e.code == 429 else 6 * (k + 1))
+                    AGOTADOS.add(m); registrar('cupo_agotado', modelo=m, para=para, limite=(re.findall(r'limit: (\d+)', det) or ['?'])[0], cual=(re.findall(r'"quotaId": "([^"]+)', det) or ['?'])[0]); break
+                m2 = re.search(r'retry(?:Delay"?:\s*"| in )([\d.]+)', det); esp = min(65, float(m2.group(1)) + 1) if m2 else (25 if e.code == 429 else 6 * (k + 1))
+                print(f'gemini {m} {e.code}, espero {esp:.0f} s · {re.findall(r'limit: .{0,60}|quotaId.{0,80}', det) or det[:220]}', flush=True); time.sleep(esp)
             except (urllib.error.URLError, TimeoutError) as e: ult = f'{m}: {e}'; time.sleep(6 * (k + 1))
     raise SinServicio(f'{para}: {ult}')
 
