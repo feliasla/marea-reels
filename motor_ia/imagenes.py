@@ -94,6 +94,8 @@ def prompt_de(esc, estilo, producto, arreglo=''):
     """Estilo primero (manda en FLUX), después la acción, después las descripciones fijas."""
     E = J('config/estilos_ia.json'); M = J('config/mascota.json'); P = J('config/productos_ia.json')['productos'][producto]
     refs, t = [], [E['estilos'][estilo]['prompt'] + '.', esc['visual'].rstrip('. ') + '.']
+    for k, v in E['elenco'].items():
+        if k in esc['visual'].lower(): t.append(v)
     if esc.get('mascota'):
         t.append(f'The giraffe is {M["descripcion"]}.')
         if os.path.exists(f'{ROOT}/{M["hoja"]}'):
@@ -136,6 +138,14 @@ def generar(g, estilo, carpeta, semilla):
         for n, a in malas.items(): una(n, a, v); rehechas += 1
         pend = {n: R[n] for n in malas}
     return {'rutas': [R[n] for n in range(len(E))], 'proveedor': max(set(prov.values()), key=list(prov.values()).count), 'rehechas': rehechas, 'dudosas': dudosas}
+
+
+def limpiar_productos(carpeta):
+    """Fotos de producto con gente → la misma pileta sola, sobre un patio: referencia sin chicos reales. Se guardan en assets/ref_ia/."""
+    os.makedirs(carpeta, exist_ok=True); P = J('config/productos_ia.json')['productos']
+    for k, foto in (('parque', 'assets/par_life.jpg'), ('rip', 'assets/rip_life.jpg'), ('soak', 'assets/soak_life.jpg')):
+        for v in (0, 1): crear(f'Product photo of the exact same inflatable product shown in image 0, empty, with no people at all, on a green lawn. Keep the same shape, structure, colors and printed patterns. It is {P[k]["dibujo"]}. Whole product visible, three-quarter view. No people, no children, no text.',
+                               [_ref(foto)], 900 + v, f'{carpeta}/{k}{v}.jpg', 1024, 976)
 
 
 def hoja_mascota(cuantas=4, carpeta='out/mascota'):

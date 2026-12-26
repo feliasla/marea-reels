@@ -22,10 +22,10 @@ CIERRE = re.compile(r'coment|mand[aá]sel|te leo|etiquet', re.I)
 
 ESQUEMA = '''{"titulo": "título corto", "gancho_pantalla": "2 a 6 palabras EN MAYÚSCULAS para el primer segundo", "tipo_hook": "%s",
  "escenas": [{"texto": "lo que se dice en esta escena, tal cual", "visual": "descripción EN INGLÉS de la imagen: quién, qué hace, dónde, plano", "mascota": true/false, "producto": true/false, "efecto": "splash|burbujas|sol|frio|ninguno"}],
- "caption": "1 o 2 líneas para el post, con gancho o pregunta, sin hashtags", "hashtags": ["#5", "#hashtags"]}'''
+ "caption": "1 o 2 líneas para el post, como le escribirías a un amigo, con gancho o pregunta, sin hashtags", "hashtags": ["#5", "#hashtags"]}'''
 
 REGLAS = '''REGLAS DEL TEXTO HABLADO
-- Entre 80 y 98 palabras en total, repartidas en 7 u 8 escenas. Cada escena, una o dos frases cortas (8 a 15 palabras).
+- Entre 95 y 110 palabras en total, repartidas en 8 escenas. Cada escena, una o dos frases cortas (10 a 16 palabras).
 - Español rioplatense con voseo, como habla la gente en Buenos Aires. Palabras simples. Nada de "piscina", "tú", ni frases de publicidad.
 - La escena 1 es el gancho: una frase de menos de 9 palabras que arranca ya, sin "hola" ni "sabías que".
 - Cada escena tiene que dar ganas de escuchar la siguiente: preguntas que se responden después, giros, comparaciones graciosas.
@@ -37,9 +37,11 @@ REGLAS = '''REGLAS DEL TEXTO HABLADO
 REGLAS DE LAS IMÁGENES (campo visual, en inglés)
 - Cada imagen muestra literalmente lo que se dice, con una idea visual exagerada o graciosa que se entienda sin sonido. La primera tiene que ser la más rara.
 - Los personajes son animales de dibujito: una familia de carpinchos (capybaras) en malla, un perro salchicha, un hornero. Nunca chicos ni personas realistas. Nunca personajes conocidos.
+- Escribí siempre de qué animal se trata (capybara, dachshund, hornero). A la pileta llamala solo "the pool" y a la mascota solo "the giraffe mascot".
+- Cada escena pasa en un lugar concreto y lleno de detalles (patio con parrilla y medianera, vereda, terraza, quincho, abajo del agua). Nunca fondo liso.
 - Un solo foco por imagen, personaje grande y centrado, acción clara. Variá los planos: primer plano, plano general, desde arriba, desde abajo del agua.
 - No pidas textos, carteles, números, relojes ni pantallas. No describas el estilo artístico (se agrega solo) ni los colores de la mascota o de la pileta (se agregan solos).
-- "mascota": true solo si en la imagen está la jirafa. "producto": true si se ve la pileta.'''
+- "mascota": true solo si el personaje de la jirafa actúa en la imagen (en Curiosidades, casi nunca). "producto": true si se ve la pileta.'''
 
 
 def elegir_tema(serie, rnd):
@@ -72,10 +74,10 @@ def proponer(L):
 def revisar(g, serie):
     """Fallas que obligan a reescribir."""
     f = []; E = g.get('escenas') or []
-    if not 6 <= len(E) <= 10: f.append(f'{len(E)} escenas: tienen que ser 7 u 8')
+    if not 6 <= len(E) <= 10: f.append(f'{len(E)} escenas: tienen que ser 8')
     if any(not (isinstance(e.get('texto'), str) and e['texto'].strip() and isinstance(e.get('visual'), str) and e['visual'].strip()) for e in E): return f + ['escena sin texto o sin visual']
     t = ' '.join(e['texto'] for e in E); n = len(t.split())
-    if not 74 <= n <= 104: f.append(f'{n} palabras: tienen que ser entre 80 y 98')
+    if not 88 <= n <= 116: f.append(f'{n} palabras: tienen que ser entre 95 y 110')
     if E and len(E[0]['texto'].split()) > 11: f.append('el gancho es largo: menos de 9 palabras')
     if re.search(r'\d', t): f.append('hay números en cifras en el texto hablado: escribilos en palabras')
     todo = t + ' ' + g.get('caption', '') + ' ' + g.get('gancho_pantalla', '')
@@ -107,7 +109,7 @@ CIERRE: penúltima escena, invitación suave: "{p['decir'].capitalize()} que vis
 PREGUNTA O COMENTARIO TÍPICO QUE CONTESTA: "{tema['pregunta']}" (en pantalla aparece como cartel; la escena 1 es la reacción de La Jirafa a eso, con chispa)
 PRODUCTO: {p['nombre']}. DATOS (lo único que podés afirmar): {'; '.join(p['datos'] + P['comunes'])}
 {('OJO: ' + tema['ojo']) if tema.get('ojo') else ''}
-Acá sí se vende: la respuesta honesta, un beneficio concreto y el CTA. Al menos dos chistes o comparaciones absurdas.
+Acá sí se vende: la respuesta honesta, un beneficio concreto y el CTA. Al menos tres chistes o comparaciones absurdas repartidos. Elegí solo 2 o 3 datos, los que contestan la pregunta: no recites la ficha del producto. Tiene que sonar a personaje hablando, no a publicidad: que se queje, se agrande, se ofenda, cuente una anécdota de inflable.
 CIERRE: "Encontrala en la web de Marea" o "link en el perfil", y una interacción corta ("Mandáselo a...", "Contame en los comentarios...").'''
     base = f'''Sos guionista de videos cortos argentinos que se hacen virales. {enc}
 TIPO DE GANCHO: {tipo_hook} ({HOOKS[tipo_hook]}).
@@ -126,6 +128,9 @@ Respondé solo este JSON:
         if not fallas: break
         print(f'guion {k + 1}:', fallas, flush=True)
     else: raise SinServicio(f'el guion no pasó las reglas: {fallas}')
+    for e in g['escenas']:
+        if e.get('mascota') and 'giraffe' not in e['visual'].lower(): e['mascota'] = False
+        if e.get('producto') and 'pool' not in e['visual'].lower() and 'slide' not in e['visual'].lower(): e['visual'] = e['visual'].rstrip('. ') + ', next to the pool'
     g.update(serie=serie, tema=tema['id'], pregunta=tema['pregunta'], producto=tema['producto'], tipo_hook=tipo_hook)
     return g
 

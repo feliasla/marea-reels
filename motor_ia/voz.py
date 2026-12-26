@@ -47,7 +47,7 @@ def alinear(guion, oidas, D):
         else: k += 1
     for k in range(1, len(t)):
         t[k][0] = max(t[k][0], t[k - 1][0] + .02); t[k][1] = max(t[k][1], t[k][0] + .06)
-    return [[w, round(x[0], 3), round(x[1], 3)] for w, x in zip(guion, t)], iguales / max(1, len(a))
+    return [[w, round(float(x[0]), 3), round(float(x[1]), 3)] for w, x in zip(guion, t)], iguales / max(1, len(a))
 
 
 def _wav(audio, mime, out):
@@ -90,16 +90,17 @@ def generar(textos, serie, carpeta, voz=None):
     return {'palabras': W, 'escenas': ini, 'dur': round(D, 3), 'voz': voz, 'modelo_voz': m, 'coincide': round(ok, 3)}
 
 
-def audicion(carpeta):
+def audicion(carpeta, series='AB'):
     """Prueba las candidatas de cada serie con la misma frase; Gemini las escucha y puntúa. Deja los audios para elegir de oído."""
     V = J('config/voces_ia.json'); os.makedirs(carpeta, exist_ok=True); R = {}
     F = {'A': '¿Por qué el agua de la pileta se ve azul, si en un vaso es transparente? En Marea nos lo preguntan siempre. Mirá el tobogán de la Banzai: el truco está en el fondo.',
          'B': '¿Que si entro en tu patio? ¡Mi amor, soy inflable, no soy un colectivo! Soy la Jirafa de Banzai, vengo con tobogán, y me encontrás en la web de Marea.'}
     for s, S in V['series'].items():
+        if s not in series: continue
         for v in S['candidatas']:
             f = f'{carpeta}/{s}-{v}.wav'
             try:
-                m, a, mime = gemini.voz(para_tts(F[s]), v, S['estilo'], V['modelos'][::-1]); _wav(a, mime, f)
+                m, a, mime = gemini.voz(para_tts(F[s]), v, S['estilo'], V['modelos']); _wav(a, mime, f)
                 o = ' '.join(w[0] for w in oir(f)); dicho = [q for q in V['chequear'] if q in norm(o)]
                 j = gemini.json_('Escuchá este audio de una locución para un video argentino. Puntuá de 1 a 10: "acento" (rioplatense de Buenos Aires, voseo, sh en ll/y), "natural" (humana, no robótica), '
                                  f'"personaje" ({"narradora cálida" if s == "A" else "personaje de dibujito gracioso"}), "pronunciacion" (Marea, Banzai, tobogán con acento en la última a). '

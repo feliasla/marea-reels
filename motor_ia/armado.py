@@ -203,7 +203,7 @@ def vista(p, t):
     cx = min(max(fx * iw + lado * (u - .5) * 34, hw), iw - hw); cy = min(max(fy * ih + (.5 - u) * 14, hh), ih - hh)
     if t < .5: k = (1 - t / .5) ** 2; cx += 22 * k * math.sin(t * 95); cy += 26 * k * math.sin(t * 78 + 1)
     mx, my = (GX - W / 2) * esc + cx, (GY - H / 2) * esc + cy
-    d = cv2.remap(E['d'], mx / 4, my / 4, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); amp = (46 if p['corto'] else 58)
+    mx, my = mx.astype(np.float32), my.astype(np.float32); d = cv2.remap(E['d'], mx / 4, my / 4, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); amp = (46 if p['corto'] else 58)
     par = (d - .45) * amp; mx = mx + par * lado * (u - .5) * -1; my = my + (d - .45) * 26 * (v - .5)
     tq = math.floor(t * 12) / 12 if S['estilo'] == 'papel' else t                  # papel: el muñeco se mueve a 12 cuadros, como stop motion
     env = S['env'][min(len(S['env']) - 1, int(tq * FPS))]; b = (.030 if E['masc'] else .009) * env + .006 * math.sin(tq * 3.1 + p['e'])

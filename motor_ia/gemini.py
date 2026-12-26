@@ -6,7 +6,7 @@ import os, re, json, time, base64, urllib.request, urllib.error
 from motor_ia.comun import SinServicio, registrar
 
 G = 'https://generativelanguage.googleapis.com/v1beta'
-TEXTO = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']
+TEXTO = ['gemini-3.8-flash', 'gemini-3.7-flash', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite']
 LIVIANO = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash']
 AGOTADOS = set()
 
@@ -31,6 +31,7 @@ def llamar(modelos, cuerpo, para):
                 if e.code == 400: raise ValueError(ult)
                 if e.code in (401, 403): raise SinServicio(ult)
                 if e.code == 404: break
+                if e.code == 503 and k == 1 and m != modelos[-1]: print('saturado:', m, flush=True); break      # hay otro modelo gratis: no esperar
                 if e.code == 429 and ('PerDay' in det or 'per_day' in det or k == 3):
                     AGOTADOS.add(m); registrar('cupo_agotado', modelo=m, para=para, limite=(re.findall(r'limit: (\d+)', det) or ['?'])[0], cual=(re.findall(r'"quotaId": "([^"]+)', det) or ['?'])[0]); break
                 m2 = re.search(r'retry(?:Delay"?:\s*"| in )([\d.]+)', det); esp = min(65, float(m2.group(1)) + 1) if m2 else (25 if e.code == 429 else 6 * (k + 1))

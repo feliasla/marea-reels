@@ -23,9 +23,10 @@ def uno(serie, tema, estilo, tipo_hook, rid, musica, voz_=None, listo=None):
     c = f'{SAL}/{rid}'; os.makedirs(c, exist_ok=True); sem = random.Random(rid).randrange(1, 10 ** 6)
     g = listo or guion.escribir(serie, tema, tipo_hook, aprender.pistas(serie)); guardar(f'{c}/guion.json', g)
     V = voz.generar([e['texto'] for e in g['escenas']], serie, c, voz_)               # la voz va antes: si no hay cupo, no se gastan imágenes
+    guardar(f'{c}/voz.json', V)
     I = imagenes.generar(g, estilo, f'{c}/img', sem)
     D = armado.armar({'id': rid, 'guion': g, 'estilo': estilo, 'imagenes': I['rutas'], 'voz': V, 'voz_wav': f'{c}/voz.wav', 'carpeta': c, 'musica': musica}, f'{c}/reel.mp4')
-    guardar(f'{c}/voz.json', V); hoja(f'{c}/reel.mp4', f'{c}/hoja.jpg', D)
+    hoja(f'{c}/reel.mp4', f'{c}/hoja.jpg', D)
     f = {'id': rid, 'motor': 'ia', 'fecha': hoy(), 'serie': serie, 'tema': g['tema'], 'titulo': g['titulo'], 'estilo': estilo, 'voz': V['voz'], 'modelo_voz': V['modelo_voz'], 'tipo_hook': g['tipo_hook'],
          'hook': g['escenas'][0]['texto'], 'gancho_pantalla': g['gancho_pantalla'], 'producto': g['producto'], 'musica': musica, 'dur': round(D, 1), 'voz_coincide': V['coincide'],
          'imagenes': I['proveedor'], 'rehechas': I['rehechas'], 'dudosas': I['dudosas'], 'caption': caption(g)}
@@ -52,6 +53,8 @@ def main():
             try: main()
             except SinServicio as x: print(f'::error::{m}: {str(x)[:300]}')
         return
+    if modo == 'voces_b': guardar(f'{SAL}/voces_b.json', voz.audicion(f'{SAL}/voces', 'B')); return
+    if modo == 'productos': imagenes.limpiar_productos(f'{SAL}/productos'); return
     if modo == 'voces': guardar(f'{SAL}/voces.json', voz.audicion(f'{SAL}/voces')); return
     if modo == 'mascota': print(imagenes.hoja_mascota(4, f'{SAL}/mascota')); return
     if modo == 'estilos':                                   # una escena con mascota y pileta por estilo: para ver el aspecto sin gastar voz ni guion
