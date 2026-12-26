@@ -159,5 +159,19 @@
   "estilo": "propio",
   "render": "real",
   "prueba": "humor"
+ },
+ {
+  "fecha": "2026-12-26",
+  "id": "20261226-tito",
+  "titulo": "FRESCO - Tito y el ventilador que no alcanza",
+  "formato": "rojo-culpa",
+  "gancho": "gato real rojo de calor (tinte térmico) junto a un ventilador que tira aire caliente + '¿pensás que el ventilador alcanza?'",
+  "personaje": "gato atigrado gris Tito (collar azul marino)",
+  "estilo": "referencia",
+  "render": "real",
+  "prueba": "rojo",
+  "habla": false,
+  "padre": "20261225-lola",
+  "cambio": "formato"
  }
 ]

@@ -4,7 +4,9 @@ Objetivo: un reel orgánico de 1.000.000 de vistas. Se entiende por qué funcion
 
 | Reel | Vistas | Render | Modo | Por qué funcionó | Hijos |
 |---|---|---|---|---|---|
-| ¿Pensás que el ventilador alcanza? (gato) | 1.626 | animado | — | Animal visiblemente rojo de calor junto a un ventilador que no le sirve: culpa inmediata ("vos tenés ventilador, él no") + pregunta que interpela en el gancho | — |
+| ¿Pensás que el ventilador alcanza? (gato) | 1.626 | animado | — | Animal visiblemente rojo de calor junto a un ventilador que no le sirve: culpa inmediata ("vos tenés ventilador, él no") + pregunta que interpela en el gancho | 20261226-tito (formato: animado→real) |
+| Simón y la escarcha (20261222-simon) | 1.407 | claymation | personaje | Gato de plastilina que habla en primera persona: ternura + humor; la escarcha que se expande es un gancho visual fuerte sin sonido | 20261226-nina (guion) |
+| Toto y la ola de calor (20261222-toto) | 1.026 | real | personaje | Noticiero con presentador perro: humor absurdo y alerta de calor en el primer segundo | — |
 | ¿Sabías que tu perro sufre así el calor? (motor) | 1.241 | animado | narrador | Pregunta directa al dueño en el primer segundo + perro sufriendo; emoción: culpa | — |
 
 Ramas cortadas: ninguna todavía.
