@@ -168,5 +168,44 @@
   "para": "escuchar",
   "limite": "20",
   "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:55:14-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m1a",
+  "serie": "A",
+  "tema": "baldes",
+  "estilo": "lowpoly",
+  "voz": "Sulafat",
+  "dur": 38.9,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:57:16-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-m2a",
+  "serie": "A",
+  "tema": "sombra",
+  "estilo": "papel",
+  "voz": "Sulafat",
+  "dur": 37.2,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
+ },
+ {
+  "cuando": "2026-12-25T23:58:57-03:00",
+  "evento": "reel_listo",
+  "id": "ia-2026-12-25-patio",
+  "serie": "B",
+  "tema": "patio",
+  "estilo": "juguete3d",
+  "voz": "Puck",
+  "dur": 29.8,
+  "imagenes": "cloudflare",
+  "rehechas": 0,
+  "dudosas": []
  }
 ]
