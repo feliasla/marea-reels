@@ -1,0 +1,264 @@
+{
+ "id": "2026-12-26-18",
+ "title": "Se busca guardavidas de sábado",
+ "formato": "cartel",
+ "producto": "parque",
+ "gancho": "SE BUSCA: GUARDAVIDAS DE SÁBADO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:cartel × visual abuelo-ni-loco): aviso clasificado para el turno de mirar, con requisitos de cuidado.",
+ "voice_text": "Se busca guardavidas de sábado. Requisitos: estar despierto. Saber decir de a uno. No mirar el celular. Turno: toda la tarde, al lado del Parque acuático. Paga: gritos, goles y un helado. Se aceptan abuelos, tíos y papás. Postulate en la mesa del patio. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién se postula en tu casa? 🛟\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #humor #verano #pileta #parqueacuatico"
+ ],
+ "visual": "abuelo-ni-loco",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE BUSCA:",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GUARDAVIDAS",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE SÁBADO",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "REQUISITOS:",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESTAR",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESPIERTO.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 1.89
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SABER DECIR",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE A UNO.",
+     "y": 715,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 4.31
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO MIRAR EL",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CELULAR.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.66
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "TURNO: TODA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA TARDE, AL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LADO DEL…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🏀",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.03
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PAGA: GRITOS,",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GOLES Y UN",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HELADO.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 14.64
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE ACEPTAN",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ABUELOS, TÍOS",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Y PAPÁS.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 17.51
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "POSTULATE EN",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA MESA DEL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PATIO.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 19.88
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 22.37
+  }
+ ]
+}

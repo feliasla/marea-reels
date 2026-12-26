@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-26-21",
+ "title": "Ranking de lugares para mirar",
+ "formato": "ranking",
+ "producto": "rip",
+ "gancho": "RANKING DE LUGARES PARA MIRAR",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:ranking × visual tres-antes-de-inflar): ranking de dónde se para el que cuida, de peor a mejor.",
+ "voice_text": "Ranking de lugares para mirar a los chicos en la pileta. Puesto cinco: desde la cocina, por la ventana. Puesto cuatro: desde la reposera, con el celular. Puesto tres: desde la parrilla. Puesto dos: sentado cerca, sin distraerte. Puesto uno: al borde de la Rip Curve, a un brazo de distancia. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Desde dónde mirás vos? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #crianza #verano #pileta #ripcurve"
+ ],
+ "visual": "tres-antes-de-inflar",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "RANKING DE",
+     "y": 163,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LUGARES PARA",
+     "y": 300,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.79",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: desde la cocina…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.91
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: DESDE",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "LA REPOSERA,",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 5.98
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.22",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: desde la parrilla.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 10.19
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SENTADO",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CERCA, SIN",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 12.32
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO UNO:",
+     "y": 269,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL BORDE DE",
+     "y": 420,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 15.59
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.64
+  }
+ ]
+}

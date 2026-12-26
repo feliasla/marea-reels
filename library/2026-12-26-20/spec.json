@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-26-20",
+ "title": "¿Dónde va la pileta?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿DÓNDE VA LA PILETA?",
+ "rol": "confianza",
+ "cta": "venta",
+ "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: el lugar del patio como pregunta (piso parejo, sin piedras, lejos de la parrilla).",
+ "voice_text": "¿Dónde va la pileta inflable en el patio? A) debajo del árbol con ramas bajas, B) en un lugar parejo y sin piedras, C) pegada a la parrilla. Pensalo. La respuesta correcta es la B. Piso parejo, nada que la pinche y un grande cerca. Así la Ballena arranca bien el verano. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos dónde la pusiste? 📍\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#consejos #cuidado #verano #pileta #ballena"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "¿Dónde va la pileta inflable en el patio?",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "A DEBAJO DEL ÁRBOL CON RAMAS"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "LA RESPUESTA CORRECTA ES LA B"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "Así la Ballena arranca bien el verano",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿DÓNDE VA LA",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PILETA?",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.42",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) debajo del árbol con ramas…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.43
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "B) EN UN",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LUGAR PAREJO",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y SIN…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 5.05
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.82",
+   "items": [
+    {
+     "type": "pill",
+     "text": "C) pegada a la parrilla.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.02
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 9.29
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.82
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PISO PAREJO,",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADA QUE LA",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PINCHE Y…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "0️⃣",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 11.96
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.48",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La ballena arranca bien el verano…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 15.09
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.19",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.64
+  }
+ ]
+}

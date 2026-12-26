@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-26-17",
+ "title": "Nadie: mi hijo cuando ve la manguera",
+ "formato": "pov",
+ "producto": "jirafa",
+ "gancho": "NADIE:",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha nadie-mi-hijo): la manguera como señal de pileta; la regla es esperar a que un grande se siente a mirar.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hijo, cuando ve que alguien agarra la manguera. Expectativa: que es para regar el pasto. Realidad: ya está en malla, al lado de la Jirafa, preguntando si puede entrar. Respuesta: sí, cuando un grande se siente a mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo también se pone la malla solo? 🩱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #hijos #verano #pileta #jirafa"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "voz": "hombre-C",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

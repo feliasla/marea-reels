@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-26-29",
+ "title": "¿El 31 dónde lo pasamos?",
+ "formato": "chat",
+ "producto": "ballena",
+ "gancho": "¿EL 31 DÓNDE LO PASAMOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de primos (mecanismo del top 'Ma, me aburro'): regalarle la pileta a la abuela para el 31, con Flex y quién mira.",
+ "voice_text": "¿El 31 dónde lo pasamos? En lo de la abuela. ¿Tiene pileta? Todavía no. ¿Y si se la regalamos entre todos? Dale, la Ballena, que tiene rociador. ¿Llega a tiempo? Fijate el envío Flex. ¿Y quién mira? La abuela, que no se pierde nada. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Dónde pasás el 31? 🥂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #primos #regalo #pileta #ballena"
+ ],
+ "chat_nombres": [
+  "Juli",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎆",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🎆",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿EL 31 DÓNDE",
+     "y": 291,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LO PASAMOS?",
+     "y": 428,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "¿El 31 dónde lo pasamos?",
+     "side": "left",
+     "name": "Juli",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "En lo de la abuela.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.83
+    },
+    {
+     "type": "bubble",
+     "text": "¿Tiene pileta?",
+     "side": "left",
+     "name": "Juli",
+     "y": 1030,
+     "at": 3.02
+    },
+    {
+     "type": "bubble",
+     "text": "Todavía no.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 3.89
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si se la regalamos entre todos?",
+     "side": "left",
+     "name": "Juli",
+     "y": 600,
+     "at": 4.93
+    },
+    {
+     "type": "bubble",
+     "text": "Dale, la Ballena, que tiene rociador.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 6.88
+    },
+    {
+     "type": "bubble",
+     "text": "¿Llega a tiempo?",
+     "side": "left",
+     "name": "Juli",
+     "y": 1100,
+     "at": 9.27
+    },
+    {
+     "type": "bubble",
+     "text": "Fijate el envío Flex.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 10.15
+    }
+   ],
+   "at": 4.93
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y quién mira?",
+     "side": "left",
+     "name": "Juli",
+     "y": 600,
+     "at": 11.74
+    },
+    {
+     "type": "bubble",
+     "text": "La abuela, que no se pierde nada.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 12.56
+    }
+   ],
+   "at": 11.74
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.42",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.31
+  }
+ ]
+}

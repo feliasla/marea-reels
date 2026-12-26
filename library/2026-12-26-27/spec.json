@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-26-27",
+ "title": "¿Ballena o Parque para el 31?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿BALLENA O PARQUE PARA EL 31?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por forma de jugar pensando en Año Nuevo en el patio: rociador contra aro y arco.",
+ "voice_text": "Ballena o Parque, ¿cuál para el 31 en el patio? La Ballena tiene rociador: para los que quieren mojarse sin parar. El Parque trae aro de básquet y arco: para los primos que todo lo hacen partido. Si tu casa es chapoteo, Ballena. Si es competencia, Parque. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Chapoteo o competencia en tu casa? 🎆\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #verano #pileta #parqueacuatico #ballena"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿BALLENA O PARQUE PARA",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.52",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La ballena tiene rociador: para…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 3.25
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TRAE ARO DE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BÁSQUET Y…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.14
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.78",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si tu casa es chapoteo, ballena.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 13.95
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI ES",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMPETENCIA,",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 16.02
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.14",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.55
+  }
+ ]
+}

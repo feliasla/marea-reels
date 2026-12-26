@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-26-22",
+ "title": "POV: es 26 y hay papeles",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "POV: ES 26 Y HAY PAPELES",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:pov × visual papa-una-mas-noche): el living lleno de papel de regalo pierde contra la fila del tobogán.",
+ "voice_text": "POV: es 26 y todavía hay papel de regalo en el living. Nadie quiere ordenar. Alguien propone pileta. Al rato hay fila en la Soak N Splash. El papel sigue ahí. Los grandes se turnan para mirar. Y el que dijo que ordenaba está sentado en el borde, con los pies en el agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya ordenaste los papeles? 🎁\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#navidad #humor #verano #pileta #soaknsplash"
+ ],
+ "visual": "papa-una-mas-noche",
+ "valid_until": "2026-12-26",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.26",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: ES 26 Y",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HAY PAPELES",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.28",
+   "items": [
+    {
+     "type": "text",
+     "text": "NADIE QUIERE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ORDENAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.27
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.36",
+   "items": [
+    {
+     "type": "text",
+     "text": "ALGUIEN PROPONE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PILETA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.41
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.29",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL RATO HAY FILA EN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA SOAK N SPLASH.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 7.06
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.18",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PAPEL SIGUE AHÍ.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 9.87
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@0.32",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS GRANDES SE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TURNAN PARA MIRAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 11.1
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@1.07",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL QUE DIJO QUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ORDENABA ESTÁ",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SENTADO EN EL BORDE…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.16",
+   "items": [
+    {
+     "type": "text",
+     "text": "CON LOS PIES EN EL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AGUA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.34
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.23",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.74
+  }
+ ]
+}

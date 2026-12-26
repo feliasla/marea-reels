@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-26-24",
+ "title": "POV: tu primo se queda a dormir",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "POV: TU PRIMO SE QUEDA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "POV de primos después de Navidad, con la carta de Reyes como cierre de conversión.",
+ "voice_text": "POV: tu primo se queda a dormir después de Navidad. A la mañana: partido en el arco del Parque acuático. Al mediodía: torneo de tiros al aro. A la tarde: revancha. Vos, de árbitro en el borde, sin despegarte. Y a la noche, tu primo escribe la carta a los Reyes pidiendo lo mismo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tus hijos también juegan torneos con los primos? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #reyesmagos #verano #pileta #parqueacuatico"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: TU PRIMO",
+     "y": 456,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SE QUEDA",
+     "y": 584,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "A LA MAÑANA: PARTIDO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL ARCO DEL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE ACUÁTICO.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 4.09
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL MEDIODÍA: TORNEO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE TIROS AL ARO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.08
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "A LA TARDE:",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "REVANCHA.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 11.37
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS, DE ÁRBITRO EN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL BORDE, SIN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESPEGARTE.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.24
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "A LA NOCHE, TU PRIMO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ESCRIBE LA CARTA A",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LOS…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 16.61
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.62
+  }
+ ]
+}

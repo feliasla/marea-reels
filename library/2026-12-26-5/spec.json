@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-26-5",
+ "title": "Yo lavo los platos del 24",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "YO LAVO LOS PLATOS DEL 24",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): la pila de platos del 24 se queda en remojo frente a la curva.",
+ "voice_text": "Imaginate: papá dijo, yo lavo los platos del 24 y no me meto. Mirá cuánto le duró. Minuto uno: esponja en la mano. Minuto cinco: por la ventana ve la primera curva de la Rip Curve. Minuto diez: deja los platos en remojo. Minuto quince: papá en el borde, secándose las manos y mirando cada bajada. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa quién lavó los platos del 24? 🍽️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #navidad #humor #pileta #ripcurve"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-26",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

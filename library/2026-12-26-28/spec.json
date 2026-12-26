@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-26-28",
+ "title": "Carta a los Reyes, check",
+ "formato": "checklist",
+ "producto": "rip",
+ "gancho": "CARTA A LOS REYES, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Checklist de Reyes que mezcla la carta con lo práctico (pedido, envío, lugar, quién mira).",
+ "voice_text": "Carta a los Reyes, check. Hoja nueva. Lápices de colores. Rip Curve. Dibujo de la curva. Nombre bien grande. Pedido hecho. Envío revisado. Lugar parejo en el patio. Inflador a mano. Protector comprado. Un grande para mirar. Carta en la ventana. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya escribieron la carta en tu casa? ✉️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #verano #pileta #ripcurve"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CARTA A LOS",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "REYES, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CARTA A LOS REYES, C",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Hoja nueva.",
+     "y": 580,
+     "keep": true,
+     "at": 1.79
+    },
+    {
+     "type": "check",
+     "text": "Lápices de colores.",
+     "y": 740,
+     "keep": true,
+     "at": 3.33
+    },
+    {
+     "type": "check",
+     "text": "Rip curve.",
+     "y": 900,
+     "keep": true,
+     "at": 6.36
+    },
+    {
+     "type": "check",
+     "text": "Dibujo de la curva.",
+     "y": 1060,
+     "keep": true,
+     "at": 7.45
+    },
+    {
+     "type": "check",
+     "text": "Nombre bien grande.",
+     "y": 1220,
+     "keep": true,
+     "at": 10.35
+    },
+    {
+     "type": "check",
+     "text": "Pedido hecho.",
+     "y": 1380,
+     "keep": true,
+     "at": 12.06
+    },
+    {
+     "type": "check",
+     "text": "Envío revisado.",
+     "y": 580,
+     "keep": true,
+     "at": 14.12
+    },
+    {
+     "type": "check",
+     "text": "Lugar parejo en el…",
+     "y": 740,
+     "keep": true,
+     "at": 16.1
+    },
+    {
+     "type": "check",
+     "text": "Inflador a mano.",
+     "y": 900,
+     "keep": true,
+     "at": 19.43
+    },
+    {
+     "type": "check",
+     "text": "Protector comprado.",
+     "y": 1060,
+     "keep": true,
+     "at": 21.56
+    },
+    {
+     "type": "check",
+     "text": "Un grande para mirar.",
+     "y": 1220,
+     "keep": true,
+     "at": 24.04
+    },
+    {
+     "type": "check",
+     "text": "Carta en la ventana.",
+     "y": 1380,
+     "keep": true,
+     "at": 25.65
+    }
+   ],
+   "at": 1.79
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.49",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 27.22
+  }
+ ]
+}

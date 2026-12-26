@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-26-6",
+ "title": "Yo miro el partido en la tele",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "YO MIRO EL PARTIDO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): el partido de la tele pierde contra el partido del patio; papá termina relatando de cerca.",
+ "voice_text": "Imaginate: papá dijo, yo miro el partido en la tele, no me meto. Mirá cuánto le duró. Minuto uno: control remoto en la mano. Minuto cinco: afuera alguien grita gol en el arco del Parque. Minuto diez: apaga la tele. Minuto quince: papá relatando desde el borde, mirando cada jugada de cerca. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué partido gana en tu casa? ⚽\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #futbol #humor #pileta #parqueacuatico"
+ ],
+ "ficha": "papa-no-me-meto",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

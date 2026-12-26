@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-26-30",
+ "title": "¿Qué traen los Reyes?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "¿QUÉ TRAEN LOS REYES?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de pareja que decide el regalo de Reyes: Parque por aro y arco, cuotas en la web.",
+ "voice_text": "¿Ya pensaste qué traen los Reyes? Algo para el patio. ¿La pileta con aro? El Parque acuático, que tiene aro y arco. ¿Y la pagamos de una? En la web hay cuotas. Entonces listo. ¿Quién les avisa a los Reyes? Yo, esta noche. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya hablaron de los Reyes en tu casa? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #cuotas #pileta #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Mamá",
+  "Papá"
+ ],
+ "chat_grupo": "Nosotros 👑",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Nosotros 👑",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUÉ TRAEN",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LOS REYES?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Ya pensaste qué traen los Reyes?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Algo para el patio.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.75
+    },
+    {
+     "type": "bubble",
+     "text": "¿La pileta con aro?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 1030,
+     "at": 5.52
+    },
+    {
+     "type": "bubble",
+     "text": "El Parque acuático, que tiene aro y arco.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 8.89
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y la pagamos de una?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 600,
+     "at": 11.58
+    }
+   ],
+   "at": 11.58
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces listo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 16.12
+    },
+    {
+     "type": "bubble",
+     "text": "¿Quién les avisa a los Reyes?",
+     "side": "left",
+     "name": "Mamá",
+     "y": 980,
+     "at": 17.51
+    },
+    {
+     "type": "bubble",
+     "text": "Yo, esta noche.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 20.37
+    }
+   ],
+   "at": 14.65
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.52
+  }
+ ]
+}
