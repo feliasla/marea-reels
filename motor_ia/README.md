@@ -29,7 +29,7 @@ Guion y voz con Gemini, imágenes con FLUX.2 en Cloudflare, animación con códi
 
 ## Cupo gratis
 - **Cloudflare:** 10.000 neuronas por día. Una imagen gasta entre 104 y 147, así que entran unas 68 por día. Un reel usa 8, más las que se rehacen (24 en el peor caso).
-- **Gemini:** los modelos de texto y de voz figuran como gratis, pero Google no publica el tope diario: se ve en AI Studio → Rate limits. Un reel gasta 1 consulta de voz (hasta 3 si sale mal) y unas 3 de texto.
+- **Gemini:** medido el 26/12/2026: cada modelo Flash de texto da 20 consultas por día, y el motor pasa al siguiente cuando uno se agota. Las voces también tienen tope por modelo: una se cortó después de unas 12 consultas (Google no publica el número exacto). Se renueva a las 5:00 de Argentina. Un reel gasta 1 consulta de voz (hasta 3 si sale mal), unas 3 de guion y las de revisar imágenes. Antes de subir `config/volumen.json`, mirar AI Studio → Rate limits.
 - **GitHub Actions:** sin tope de minutos, porque el repo es público.
 
 ## Correrlo a mano
