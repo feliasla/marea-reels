@@ -1,5 +1,6 @@
 """Voz con Gemini TTS + tiempos por palabra con faster-whisper. Sin plan B robótico: si falla, no hay reel."""
 import os, re, wave, difflib, subprocess
+import numpy as np
 from motor_ia import gemini
 from motor_ia.comun import J, norm, registrar, SinServicio
 
@@ -16,7 +17,9 @@ def whisper():
 
 
 def oir(wav):
-    segs, _ = whisper().transcribe(wav, language='es', word_timestamps=True, beam_size=5, condition_on_previous_text=False,
+    # se decodifica acá y no en faster-whisper: su lector (PyAV) se rompe según la versión
+    x = subprocess.run(['ffmpeg', '-v', 'error', '-i', wav, '-f', 's16le', '-ar', '16000', '-ac', '1', '-'], capture_output=True, check=True).stdout
+    segs, _ = whisper().transcribe(np.frombuffer(x, np.int16).astype(np.float32) / 32768, language='es', word_timestamps=True, beam_size=5, condition_on_previous_text=False,
                                    initial_prompt='Marea, Banzai, tobogán, pileta, carpincho, jirafa.')
     return [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 
