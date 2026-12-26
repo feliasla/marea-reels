@@ -403,5 +403,15 @@
    "facebook": "3324019944455366",
    "instagram": "17969668743255090"
   }
+ },
+ {
+  "id": "zz-recic-20261222-simon-1",
+  "titulo": "FRESCO - Simón y la escarcha (reciclado 1)",
+  "formato": "claymation / reciclado",
+  "fecha": "2026-12-26T17:06:32+00:00",
+  "redes": {
+   "facebook": "1516446854025833",
+   "instagram": "error: directa1: 876193363676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | url:  {'id': '17876193525676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'} | directa2: 876194578676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | direct"
+  }
  }
 ]
