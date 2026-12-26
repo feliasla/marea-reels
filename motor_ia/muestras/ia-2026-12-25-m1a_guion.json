@@ -1,0 +1,75 @@
+{
+ "titulo": "El desafío de llenar la pileta",
+ "gancho_pantalla": "TE APUESTO QUE NO ADIVINÁS",
+ "tipo_hook": "desafio",
+ "escenas": [
+  {
+   "texto": "Te apuesto que no adivinás cuántos baldes necesitás.",
+   "visual": "Extreme close up from below of a sweaty cartoon dachshund wearing swim trunks, holding a giant water bucket over its head.",
+   "mascota": false,
+   "producto": false,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Un balde común carga diez litros de agua, nada más.",
+   "visual": "Medium shot of a cartoon hornero bird wearing sunglasses pouring water from a single bucket into a cup.",
+   "mascota": false,
+   "producto": false,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "Para una pileta de mil litros, vas a necesitar cien baldes llenos.",
+   "visual": "High angle wide shot of a young capybara jumping into a frame pool while an adult capybara watches from the side.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "Pero escuchá esto: mil litros pesan mil kilos, como un auto chico.",
+   "visual": "Side view of a cartoon dachshund carrying a small car on its back while looking exhausted.",
+   "mascota": false,
+   "producto": false,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Y si juntás tres mil litros, ya son trescientos baldes y tres toneladas.",
+   "visual": "Wide shot of three cartoon capybaras floating peacefully in a frame pool while an adult capybara watches nearby.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "Imaginate cargar todo eso a mano con este calor agobiante.",
+   "visual": "Close up of a cartoon hornero bird panting heavily next to a frame pool, holding two empty buckets.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "burbujas"
+  },
+  {
+   "texto": "La pileta de lona Mor que viste está en la web de Marea.",
+   "visual": "Eye level shot of a cartoon capybara family splashing happily in a frame pool with an adult capybara watching over them.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "¿Vos sabías este dato de los baldes? Te leo en comentarios.",
+   "visual": "Close up of a cartoon capybara smiling and waving directly at the camera in a garden setting.",
+   "mascota": false,
+   "producto": false,
+   "efecto": "ninguno"
+  }
+ ],
+ "caption": "¿Cuántos baldes pensabas que necesitabas para llenar la pileta? Contame en los comentarios.",
+ "hashtags": [
+  "#CuriosidadesDelVerano",
+  "#Verano",
+  "#Piletas",
+  "#DatosCuriosos",
+  "#Marea"
+ ],
+ "serie": "A",
+ "tema": "baldes",
+ "pregunta": "¿Cuántos baldes hacen falta para llenar una pileta?",
+ "producto": "lona"
+}

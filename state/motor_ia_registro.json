@@ -23,5 +23,34 @@
   "modelo": "gemini-3.8-flash-lite-tts",
   "para": "voz",
   "detalle": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, li"
+ },
+ {
+  "cuando": "2026-12-25T23:02:20-03:00",
+  "evento": "error",
+  "id": "ia-2026-12-25-m1a",
+  "serie": "A",
+  "motivo": "error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in func"
+ },
+ {
+  "cuando": "2026-12-25T23:04:16-03:00",
+  "evento": "error",
+  "id": "ia-2026-12-25-m2a",
+  "serie": "A",
+  "motivo": "error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in func"
+ },
+ {
+  "cuando": "2026-12-25T23:09:45-03:00",
+  "evento": "cupo_agotado",
+  "modelo": "gemini-3.8-flash",
+  "para": "guion",
+  "limite": "20",
+  "cual": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+ },
+ {
+  "cuando": "2026-12-25T23:11:58-03:00",
+  "evento": "error",
+  "id": "ia-2026-12-25-m3b",
+  "serie": "B",
+  "motivo": "error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/imgwarp.cpp:1442: error: (-215:Assertion failed) (map1.type() == CV_16SC2 && (map2.empty() || map2.type() == CV_16UC1 || map2.type() == CV_16SC1)) || (map1.type() == CV_32FC1 && map2.type() == CV_32FC1) || (map1.type() == CV_32FC2 && map2.empty()) in func"
  }
 ]

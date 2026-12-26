@@ -1,0 +1,68 @@
+{
+ "titulo": "El mito del aburrimiento",
+ "gancho_pantalla": "¡ES MENTIRA QUE SE ABURREN!",
+ "tipo_hook": "mito",
+ "escenas": [
+  {
+   "texto": "¡Que se aburren a los cinco minutos es mentira!",
+   "visual": "Extreme close up from a low angle of the inflatable giraffe mascot looking dramatically shocked with wide open eyes.",
+   "mascota": true,
+   "producto": false,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "Tiene tobogán, pileta, aro de básquet y juego de aros para tirar.",
+   "visual": "The inflatable giraffe mascot cheering as a cartoon dachshund wearing swim trunks dunks an inflatable ball into a basketball hoop.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "Conectás la manguera y los rociadores tiran agua, ¡se aburre antes un carpincho tejiendo!",
+   "visual": "A cartoon capybara sitting on a lawn chair frantically knitting wet yarn while water sprays from an inflatable pool.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "splash"
+  },
+  {
+   "texto": "Trae pelota inflable y cuatro aros, mide dos metros veintiuno de largo.",
+   "visual": "The inflatable giraffe mascot and a cartoon hornero bird using a long ribbon to measure a massive inflatable pool.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Va en superficie plana sin piedras y siempre con un adulto mirando.",
+   "visual": "High angle shot of an adult cartoon capybara wearing sunglasses sitting in a tall lifeguard chair watching the inflatable pool.",
+   "mascota": false,
+   "producto": true,
+   "efecto": "sol"
+  },
+  {
+   "texto": "Es desde los tres años y no incluye inflador, encontrala en la web de Marea.",
+   "visual": "The inflatable giraffe mascot proudly pointing at an inflated pool on a smooth grassy backyard.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "ninguno"
+  },
+  {
+   "texto": "¡Mandáselo a tu amigo que no quiere aburrirse en todo el verano!",
+   "visual": "The inflatable giraffe mascot giving a thumbs up alongside a happy cartoon capybara splashing in the inflatable pool.",
+   "mascota": true,
+   "producto": true,
+   "efecto": "burbujas"
+  }
+ ],
+ "caption": "¡Derribamos el mito del aburrimiento estival! ¿Con quién vas a estrenar este parque acuático inflable?",
+ "hashtags": [
+  "#Marea",
+  "#LaJirafaResponde",
+  "#ParqueAcuatico",
+  "#VeranoMarea",
+  "#Inflables"
+ ],
+ "serie": "B",
+ "tema": "aburren",
+ "pregunta": "¿Y si se aburren a los cinco minutos?",
+ "producto": "parque"
+}
