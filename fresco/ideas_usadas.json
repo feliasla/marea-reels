@@ -199,5 +199,19 @@
   "render": "3d",
   "prueba": "propio",
   "habla": false
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "20261227-oso",
+  "titulo": "FRESCO - Oso y el agua que no alcanza",
+  "formato": "rojo-culpa",
+  "gancho": "perro 3D rojo de calor junto al bebedero lleno + '¿pensás que con agua fresca alcanza?'",
+  "personaje": "boyero de Berna Oso (pañuelo amarillo)",
+  "estilo": "referencia",
+  "render": "3d",
+  "prueba": "rojo",
+  "habla": false,
+  "padre": "20261225-lola",
+  "cambio": "guion"
  }
 ]
