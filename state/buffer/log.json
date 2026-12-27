@@ -1727,5 +1727,37 @@
   "due": "2026-12-27T21:00:00-03:00",
   "asset": "6b2fe73f065091f2aa008b46",
   "created": "2026-12-26T13:11-03:00"
+ },
+ {
+  "service": "tiktok",
+  "post_id": "6b30d65c099bea9d03f069b2",
+  "src": "2026-12-26-29",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "ballena",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-28T12:30:00-03:00",
+  "asset": "6b30d65b2e3fff490bfad90b",
+  "created": "2026-12-27T06:11-03:00"
+ },
+ {
+  "service": "youtube",
+  "post_id": "6b30d65dcd21efd2627b3721",
+  "src": "2026-12-26-29",
+  "rol": "conversion",
+  "remix": false,
+  "ficha": "motor",
+  "familia": "motor",
+  "voz": "hombre-A",
+  "producto": "ballena",
+  "herramienta": "motor",
+  "variant": {},
+  "due": "2026-12-31T12:30:00-03:00",
+  "asset": "6b30d65b2e3fff490bfad90b",
+  "created": "2026-12-27T06:11-03:00"
  }
 ]
