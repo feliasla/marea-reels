@@ -197,8 +197,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿En tu casa quién elige? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #hijos #pileta #marea",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133963096920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "error",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18133967710920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "12:40",
