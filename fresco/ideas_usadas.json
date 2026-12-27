@@ -213,5 +213,19 @@
   "habla": false,
   "padre": "20261225-lola",
   "cambio": "guion"
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "20261227-manchas",
+  "titulo": "FRESCO - Manchas y la escarcha",
+  "formato": "escarcha-gato-habla",
+  "gancho": "gato 3D diva a cámara 'Humano, tenemos que hablar' sobre baldosas naranjas que queman; escarcha que se expande desde la manta",
+  "personaje": "gato esmoquin Manchas (moño rojo)",
+  "estilo": "propio",
+  "render": "3d",
+  "prueba": "humor",
+  "habla": true,
+  "padre": "20261222-simon",
+  "cambio": "formato"
  }
 ]
