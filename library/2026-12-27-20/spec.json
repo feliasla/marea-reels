@@ -1,0 +1,195 @@
+{
+ "id": "2026-12-27-20",
+ "title": "¿Cuál trae arco?",
+ "formato": "quiz",
+ "producto": "parque",
+ "gancho": "¿CUÁL TRAE ARCO?",
+ "rol": "conversion",
+ "cta": "venta",
+ "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: quiz de producto para elegir modelo (aro y arco del Parque).",
+ "voice_text": "¿Cuál de las piletas de Marea trae aro de básquet y arco? A) la Jirafa, B) el Parque acuático, C) la Ballena. Pensalo. La respuesta correcta es la B. El Parque acuático trae aro y arco, para el que convierte todo en partido. La Jirafa y la Ballena tienen rociador. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #regalo #verano #pileta #parqueacuatico"
+ ],
+ "visual": "curiosidad-2d",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "pregunta": "¿Cuál de las piletas de Marea trae aro de básquet y arco?",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "A LA JIRAFA"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "LA RESPUESTA CORRECTA ES LA B"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "La Jirafa y la Ballena tienen rociador",
+ "herramienta": "hyperframes",
+ "estilo_lab": "curiosidad-2D",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL TRAE",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ARCO?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la Jirafa",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) el Parque acuático",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) la Ballena",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    }
+   ],
+   "at": 3.35
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 7.2
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.5
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL PARQUE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO TRAE",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ARO Y ARCO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.85
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La jirafa y la ballena tienen…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 13.0
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.11
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-27-28",
+ "title": "Vacaciones en el patio, check",
+ "formato": "checklist",
+ "producto": "rip",
+ "gancho": "VACACIONES EN EL PATIO, CHECK",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Checklist de vacaciones en casa con los básicos de cuidado (sombra, agua, gorro, un grande mirando).",
+ "voice_text": "Vacaciones en el patio, check. Pileta inflada. Tobogán de la Rip Curve. Agua limpia. Protector puesto. Gorro para todos. Sombra cerca. Agua para tomar. Toallas en la soga. Un grande mirando. Celular lejos. Helado en el freezer. Nada de apuro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vacaciones en casa este año? 🏖️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vacaciones #cuidado #verano #pileta #ripcurve"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "VACACIONES EN",
+     "y": 472,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL PATIO,",
+     "y": 600,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHECK",
+     "y": 728,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "VACACIONES EN EL PAT",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Pileta inflada.",
+     "y": 580,
+     "keep": true,
+     "at": 1.97
+    },
+    {
+     "type": "check",
+     "text": "Tobogán de la rip…",
+     "y": 740,
+     "keep": true,
+     "at": 2.96
+    },
+    {
+     "type": "check",
+     "text": "Agua limpia.",
+     "y": 900,
+     "keep": true,
+     "at": 4.64
+    },
+    {
+     "type": "check",
+     "text": "Protector puesto.",
+     "y": 1060,
+     "keep": true,
+     "at": 5.64
+    },
+    {
+     "type": "check",
+     "text": "Gorro para todos.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.23
+    },
+    {
+     "type": "check",
+     "text": "Sombra cerca.",
+     "y": 1380,
+     "keep": true,
+     "at": 8.45
+    },
+    {
+     "type": "check",
+     "text": "Agua para tomar.",
+     "y": 580,
+     "keep": true,
+     "at": 9.62
+    },
+    {
+     "type": "check",
+     "text": "Toallas en la soga.",
+     "y": 740,
+     "keep": true,
+     "at": 10.73
+    },
+    {
+     "type": "check",
+     "text": "Un grande mirando.",
+     "y": 900,
+     "keep": true,
+     "at": 12.19
+    },
+    {
+     "type": "check",
+     "text": "Celular lejos.",
+     "y": 1060,
+     "keep": true,
+     "at": 13.43
+    },
+    {
+     "type": "check",
+     "text": "Helado en el freezer.",
+     "y": 1220,
+     "keep": true,
+     "at": 14.82
+    },
+    {
+     "type": "check",
+     "text": "Nada de apuro.",
+     "y": 1380,
+     "keep": true,
+     "at": 16.23
+    }
+   ],
+   "at": 1.97
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.34
+  }
+ ]
+}

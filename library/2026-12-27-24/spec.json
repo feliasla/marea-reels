@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-27-24",
+ "title": "POV: elige él",
+ "formato": "pov",
+ "producto": "todos",
+ "gancho": "POV: ELIGE ÉL",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: POV del grande que muestra los modelos y el chico elige; vos elegís dónde mirar (cierre de Reyes).",
+ "voice_text": "POV: estás eligiendo la pileta de Reyes y tu hijo opina de todo. Le mostrás la Rip Curve: le encanta la curva. Le mostrás la Soak N Splash: quiere tirarse de panza. Le mostrás el Parque acuático: pide arco. Al final elige él. Y vos elegís dónde sentarte a mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa quién elige? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #hijos #pileta #marea"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.16",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: ELIGE ÉL",
+     "y": 520,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.06",
+   "items": [
+    {
+     "type": "text",
+     "text": "LE MOSTRÁS LA RIP",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CURVE: LE ENCANTA LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CURVA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.17
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "LE MOSTRÁS LA SOAK N",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH: QUIERE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIRARSE DE PANZA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 9.22
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.76",
+   "items": [
+    {
+     "type": "text",
+     "text": "LE MOSTRÁS EL PARQUE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ACUÁTICO: PIDE ARCO.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.81
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.22",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL FINAL ELIGE ÉL.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 15.96
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.14",
+   "items": [
+    {
+     "type": "text",
+     "text": "VOS ELEGÍS DÓNDE",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SENTARTE A MIRAR.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.61
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.65",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.04
+  }
+ ]
+}

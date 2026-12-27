@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-27-18",
+ "title": "Objetos perdidos del patio",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "OBJETOS PERDIDOS DEL PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:cartel × visual abuelo-ni-loco): cartel de objetos perdidos después de un domingo de pileta.",
+ "voice_text": "Objetos perdidos del patio. Una ojota izquierda. Tres pelotas. Un piluso amarillo. El celular de papá, abajo de la reposera. La paciencia de la tía. Reclamalos al lado de la Jirafa. Lo único que nunca se pierde: el grande que mira. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué se perdió en tu patio? 🩴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #domingo #familia #pileta #jirafa"
+ ],
+ "visual": "abuelo-ni-loco",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "OBJETOS",
+     "y": 463,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PERDIDOS DEL",
+     "y": 600,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PATIO",
+     "y": 737,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNA OJOTA",
+     "y": 564,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "IZQUIERDA.",
+     "y": 715,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.15
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "TRES PELOTAS.",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "UN PILUSO",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "AMARILLO.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 4.43
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL CELULAR DE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PAPÁ, ABAJO",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DE LA…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 6.8
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA PACIENCIA",
+     "y": 571,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE LA TÍA.",
+     "y": 708,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 10.03
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "RECLAMALOS AL",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LADO DE LA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JIRAFA.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🦒",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 11.64
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO ÚNICO QUE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NUNCA SE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PIERDE: EL…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 13.95
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.66",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.74
+  }
+ ]
+}

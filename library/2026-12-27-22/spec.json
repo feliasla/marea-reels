@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-27-22",
+ "title": "POV: domingo, nadie tiene apuro",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "POV: DOMINGO, NADIE TIENE APURO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:pov × visual papa-una-mas-noche: la tarde de domingo que se estira, con el turno de mirar pasado como el mate.",
+ "voice_text": "POV: es domingo y nadie tiene apuro. El asado tarda. La sobremesa tarda. Pero en la Ballena ya hay tres chicos. El rociador arranca y nadie quiere salir. Los grandes se pasan el turno de mirar como si fuera el mate. Y la tarde se estira hasta que alguien dice: la última. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Hasta qué hora dura tu domingo? 🌅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#domingo #familia #verano #pileta #ballena"
+ ],
+ "visual": "papa-una-mas-noche",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.14",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "POV: DOMINGO,",
+     "y": 392,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NADIE TIENE",
+     "y": 520,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "APURO",
+     "y": 648,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.67",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL ASADO TARDA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 2.41
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.26",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA SOBREMESA TARDA.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 4.15
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "EN LA BALLENA YA HAY",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TRES CHICOS.",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.52
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.48",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL ROCIADOR ARRANCA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "Y NADIE QUIERE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SALIR.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.45
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.73",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS GRANDES SE PASAN",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL TURNO DE MIRAR",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "COMO SI…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 10.86
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.54",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA TARDE SE ESTIRA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HASTA QUE ALGUIEN",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DICE: LA ÚLTIMA…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 13.65
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.32",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.94
+  }
+ ]
+}

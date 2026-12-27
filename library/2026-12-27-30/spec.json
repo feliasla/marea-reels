@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-27-30",
+ "title": "Tío, ¿venís el domingo?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "TÍO, ¿VENÍS EL DOMINGO?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Chat sobrino-tío: el tío que no se iba a meter termina con el turno de mirar y el arco.",
+ "voice_text": "Tío, ¿venís el domingo? Voy al asado. ¿Traés malla? ¿Para qué? Para atajar en el arco del Parque. Ni loco. Mamá dice que vos mirás mientras ella hace la ensalada. Bueno, miro. ¿Y si se escapa un penal? Lo atajo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es el tío que siempre termina jugando? 🧤\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#tio #familia #domingo #pileta #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Tío",
+  "Yo"
+ ],
+ "chat_grupo": "Familia ☀️",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Familia ☀️",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TÍO, ¿VENÍS",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL DOMINGO?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Tío, ¿venís el domingo?",
+     "side": "left",
+     "name": "Tío",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Voy al asado.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.75
+    },
+    {
+     "type": "bubble",
+     "text": "¿Traés malla?",
+     "side": "left",
+     "name": "Tío",
+     "y": 1030,
+     "at": 2.81
+    },
+    {
+     "type": "bubble",
+     "text": "¿Para qué?",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 3.8
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Para atajar en el arco del Parque.",
+     "side": "left",
+     "name": "Tío",
+     "y": 600,
+     "at": 4.3
+    },
+    {
+     "type": "bubble",
+     "text": "Ni loco.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 6.65
+    },
+    {
+     "type": "bubble",
+     "text": "Mamá dice que vos mirás mientras ella hace la ensalada.",
+     "side": "left",
+     "name": "Tío",
+     "y": 1040,
+     "at": 7.28
+    },
+    {
+     "type": "bubble",
+     "text": "Bueno, miro.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 11.62
+    }
+   ],
+   "at": 4.3
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y si se escapa un penal?",
+     "side": "left",
+     "name": "Tío",
+     "y": 600,
+     "at": 12.34
+    },
+    {
+     "type": "bubble",
+     "text": "Lo atajo.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 14.07
+    }
+   ],
+   "at": 12.34
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.83
+  }
+ ]
+}

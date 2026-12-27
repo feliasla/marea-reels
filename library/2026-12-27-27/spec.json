@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-27-27",
+ "title": "¿Panza o rociador?",
+ "formato": "vs",
+ "producto": "soak",
+ "gancho": "¿PANZA O ROCIADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por cómo juega el chico: Soak N Splash (tobogán recto, de panza) contra Jirafa (tobogán y rociador).",
+ "voice_text": "Soak N Splash o Jirafa, ¿cuál va con tu hijo? La Soak N Splash tiene tobogán recto: para el que se tira de panza una y otra vez. La Jirafa trae tobogán y rociador: para el que quiere que lo mojen desde arriba. Las dos, desde los dos años y con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo es de panza o de rociador? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #verano #pileta #jirafa #soaknsplash"
+ ],
+ "vs": [
+  "soak",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Soak N Splash",
+  "Jirafa"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿PANZA O ROCIADOR?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "soak_cut.png",
+      "jir.png"
+     ],
+     "labels": [
+      "Soak N Splash",
+      "Jirafa"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.11",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La soak n splash tiene tobogán…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 4.99
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PARA EL QUE",
+     "y": 489,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SE TIRA DE",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "PANZA…",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.21
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La jirafa trae tobogán y rociador…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 12.96
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS,",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESDE LOS DOS",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "⏳",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 19.37
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.22
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-27-29",
+ "title": "¿Jirafa o Ballena, amiga?",
+ "formato": "chat",
+ "producto": "jirafa",
+ "gancho": "¿LA TUYA TIENE ROCIADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de amigas del jardín eligiendo para Reyes: rociador en las dos, tobogán en la Jirafa, se infla con cualquier inflador.",
+ "voice_text": "¿Qué pileta les pedís a los Reyes? Estoy entre la Jirafa y la Ballena. ¿Cuál tiene rociador? Las dos. ¿Y la Jirafa? Trae tobogán y rociador. Entonces la Jirafa para el mío, que se tira de todo. ¿Y se infla fácil? Con cualquier inflador. Listo, la elijo hoy. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Jirafa o Ballena para tu casa? 🦒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #amigas #regalo #pileta #jirafa"
+ ],
+ "chat_nombres": [
+  "Caro",
+  "Yo"
+ ],
+ "chat_grupo": "Amigas del jardín 🌻",
+ "valid_until": "2027-01-05",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Amigas del jardín 🌻",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿LA TUYA",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIENE",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué pileta les pedís a los Reyes?",
+     "side": "left",
+     "name": "Caro",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Estoy entre la Jirafa y la Ballena.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.87
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál tiene rociador?",
+     "side": "left",
+     "name": "Caro",
+     "y": 1090,
+     "at": 4.1
+    },
+    {
+     "type": "bubble",
+     "text": "Las dos.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.33
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y la Jirafa?",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 6.09
+    },
+    {
+     "type": "bubble",
+     "text": "Trae tobogán y rociador.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.2
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces la Jirafa para el mío, que se tira de todo.",
+     "side": "left",
+     "name": "Caro",
+     "y": 980,
+     "at": 9.32
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y se infla fácil?",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 12.35
+    }
+   ],
+   "at": 6.09
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Con cualquier inflador.",
+     "side": "left",
+     "name": "Caro",
+     "y": 600,
+     "at": 13.7
+    },
+    {
+     "type": "bubble",
+     "text": "Listo, la elijo hoy.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 15.06
+    }
+   ],
+   "at": 13.7
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.53",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.15
+  }
+ ]
+}

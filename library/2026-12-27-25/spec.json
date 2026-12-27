@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-27-25",
+ "title": "Ranking de cosas que dice el abuelo",
+ "formato": "ranking",
+ "producto": "ballena",
+ "gancho": "RANKING DE FRASES DEL ABUELO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Ranking de frases de abuelo al lado de la pileta: humor con reglas de cuidado adentro.",
+ "voice_text": "Ranking de cosas que dice el abuelo al lado de la pileta. Puesto cinco: en mis tiempos esto no existía. Puesto cuatro: no corran en el borde. Puesto tres: ¿quién se llevó mi gorra? Puesto dos: el protector, ya mismo. Puesto uno: prendan el rociador de la Ballena, que yo miro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál dice tu abuelo? 👴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #frases #humor #pileta #ballena"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "RANKING DE",
+     "y": 149,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "FRASES DEL",
+     "y": 300,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.4",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: en mis tiempos esto…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.67
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: NO",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CORRAN EN EL",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 7.76
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.17",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: ¿quién se llevó mi…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 10.59
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PROTECTOR,",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "YA MISMO.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 13.58
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO UNO:",
+     "y": 269,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRENDAN EL",
+     "y": 420,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "BALLENA",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 16.39
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.02
+  }
+ ]
+}
