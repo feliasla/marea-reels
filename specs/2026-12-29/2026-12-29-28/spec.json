@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-28",
+ "title": "¿Ballena o Parque, según cómo juega?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿MANGUERA O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para elegir modelo por cómo juega el chico: rociador de la Ballena contra aro y arco del Parque.",
+ "voice_text": "¿Ballena o Parque acuático? Mirá qué hace tu hijo en el patio. Si vive mojándose con la manguera, la Ballena trae rociador. Si convierte todo en partido, el Parque trae aro de básquet y arco. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu hijo es de rociador o de aro? 🐳\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#comparacion #regalo #verano #pileta #ballena"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ]
+}
