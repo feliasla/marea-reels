@@ -227,5 +227,17 @@
   "habla": true,
   "padre": "20261222-simon",
   "cambio": "formato"
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "20261227-tomate",
+  "titulo": "FRESCO - Golpe de calor: qué hacer (guardalo)",
+  "formato": "educativo-golpe-calor",
+  "gancho": "huevo frito en la baldosa del patio al sol + bulldog jadeando; 'si tu perro tiene golpe de calor, guardá este video'",
+  "personaje": "bulldog inglés Tomate (collar verde)",
+  "estilo": "propio",
+  "render": "real",
+  "prueba": "educativo",
+  "habla": false
  }
 ]
