@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-28-26",
+ "title": "Ranking de ruidos del patio",
+ "formato": "ranking",
+ "producto": "ballena",
+ "gancho": "RANKING DE RUIDOS DEL PATIO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:ranking × visual mama-cinco-minutitos): los ruidos de un día de pileta, con el silencio en el puesto uno como recordatorio de mirar.",
+ "voice_text": "Ranking de ruidos del patio en verano. Puesto cinco: la canilla abierta. Puesto cuatro: el primer chapuzón. Puesto tres: la abuela diciendo cuidado. Puesto dos: el rociador de la Ballena. Puesto uno: el silencio, que es justo cuando más hay que mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué ruido le sumás al ranking? 🔊\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ranking #cuidado #verano #pileta #ballena"
+ ],
+ "visual": "mama-cinco-minutitos",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "RANKING DE",
+     "y": 149,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "RUIDOS DEL",
+     "y": 300,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.44",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: la canilla abierta.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 3.35
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: EL",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMER",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 5.66
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.7",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: la abuela diciendo…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 8.09
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 269,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL ROCIADOR",
+     "y": 420,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "BALLENA",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 10.66
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.09",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto uno: el silencio, que es…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 13.33
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.64
+  }
+ ]
+}

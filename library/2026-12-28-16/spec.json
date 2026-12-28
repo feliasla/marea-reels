@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-28-16",
+ "title": "3 cosas antes del 31",
+ "formato": "lista",
+ "producto": "todos",
+ "gancho": "3 COSAS ANTES DEL 31",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha tres-antes-de-inflar) para conversión de Año Nuevo: modelo según el juego, Flex y quién mira mientras brindan.",
+ "voice_text": "3 cosas antes del 31 si querés la pileta para el año nuevo. La tercera es la que nadie piensa. Uno: elegí el modelo según el juego, tobogán, rociador o aro. Dos: pedila con envío Flex. Tres: decidí quién mira a los chicos mientras los demás brindan. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién mira a los chicos en tu brindis? 🥂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #consejos #regalo #pileta #marea"
+ ],
+ "ficha": "tres-antes-de-inflar",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-C",
+ "familia": "informativo",
+ "herramienta": "hyperframes"
+}

@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-28-28",
+ "title": "¿Jirafa o Rip Curve?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿JIRAFA O CURVA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para elegir modelo: rociador y tobogán de la Jirafa contra el tobogán con curva de la Rip Curve.",
+ "voice_text": "¿Jirafa o Rip Curve? Depende de qué le guste a tu hijo. La Jirafa trae tobogán y rociador, para el que quiere mojarse todo el rato. La Rip Curve tiene el tobogán con curva, para el que vive bajando. Las dos, desde los dos años y con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu hijo es de mojarse o de bajar? 🦒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#comparacion #regalo #verano #pileta #jirafa"
+ ],
+ "vs": [
+  "jirafa",
+  "rip"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Rip Curve"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿JIRAFA O CURVA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "rip_life.jpg"
+     ],
+     "labels": [
+      "Jirafa",
+      "Rip Curve"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Depende de qué le guste a…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 2.63
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA JIRAFA",
+     "y": 503,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "TRAE TOBOGÁN",
+     "y": 640,
+     "size": 113,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "Y ROCIADOR,",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.58
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.53",
+   "items": [
+    {
+     "type": "pill",
+     "text": "La rip curve tiene el tobogán…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 8.79
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS,",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESDE LOS DOS",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS Y…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "⏳",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.2
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.41",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.47
+  }
+ ]
+}

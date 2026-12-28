@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-28-29",
+ "title": "¿Qué hace el grande?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿QUÉ HACE EL GRANDE?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de cuidado: la única respuesta es mirar el agua sin distraerse, desde los dos años y aunque haya poca agua.",
+ "voice_text": "Mientras los chicos juegan en la pileta, ¿qué hace el grande? A) mira el celular, B) prepara el mate de espaldas, C) mira el agua sin distraerse. La respuesta correcta es la C. Con chicos de dos años en adelante, siempre un adulto mirando, aunque el agua sea poquita. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #cuidado #seguridad #pileta #marea"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ HACE EL",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE?",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) mira el celular",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "mira"
+    },
+    {
+     "type": "pill",
+     "text": "B) prepara el mate de esp",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "prepara"
+    },
+    {
+     "type": "pill",
+     "text": "C) mira el agua sin distr",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "mira"
+    }
+   ],
+   "at": 3.27
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 8.88
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.46",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Con chicos de dos años en…",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 11.03
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.47",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.74
+  }
+ ]
+}

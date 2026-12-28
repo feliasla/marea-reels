@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-28-7",
+ "title": "En mis tiempos, pan dulce y listo",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "EN MIS TIEMPOS, PAN DULCE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión de Año Nuevo: el pan dulce de regalo contra la Ballena pedida con Flex.",
+ "voice_text": "La abuela dijo: en mis tiempos, el regalo de fin de año era un pan dulce. Mirá cuánto le duró. Minuto uno: dice que para el 31 no hace falta nada. Minuto cinco: ve la Ballena con rociador en el celular. Minuto diez: la pide con envío Flex. Minuto quince: ya eligió su silla para mirarlos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué se regala en tu familia para el 31? 🥂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #abuela #regalo #pileta #ballena"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "valid_until": "2026-12-31",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

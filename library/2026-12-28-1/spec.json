@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-28-1",
+ "title": "En mis tiempos, el campamento",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "EN MIS TIEMPOS, EL CAMPAMENTO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el campamento de antes contra los equipos en el Parque; la abuela anota goles y mira.",
+ "voice_text": "La abuela dijo: en mis tiempos, el verano era un campamento con carpa. Mirá cuánto le duró. Minuto uno: cuenta cómo armaban la carpa. Minuto cinco: arma dos equipos en el Parque acuático. Minuto diez: anota los goles en una servilleta. Minuto quince: la abuela al borde, mirando a todos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos fuiste de campamento? ⛺\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #vacaciones #pileta #parqueacuatico"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

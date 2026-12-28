@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-28-21",
+ "title": "Un gol más y bañamos al perro",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "UN GOL MÁS Y EL PERRO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce papa-una-mas-noche × visual motor: el baño del perro que se posterga gol a gol en el arco del Parque.",
+ "voice_text": "Papá dijo: un gol más y bañamos al perro. Mirá cuánto le duró. Minuto uno: el perro mira desde la sombra. Minuto cinco: el gol no vale porque pegó en el palo. Minuto diez: otro más, para desempatar. Minuto quince: papá al lado del arco del Parque, contando goles, y el perro dormido. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Y el perro? ¿Se bañó? 🐶\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #perro #humor #pileta #parqueacuatico"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "visual": "motor",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-01.jpg",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "UN GOL MÁS Y",
+     "y": 451,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL PERRO",
+     "y": 588,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIRÁ CUÁNTO LE DURÓ.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 4.71
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO UNO: EL PERRO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRA DESDE LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SOMBRA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 6.16
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO CINCO: EL GOL",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO VALE PORQUE PEGÓ",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EN EL…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.91
+  },
+  {
+   "bg": "photo:clips/fotos/ad12-782a3b-03.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO DIEZ: OTRO",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MÁS, PARA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESEMPATAR.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 14.0
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO QUINCE: PAPÁ",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL LADO DEL ARCO DEL",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PARQUE, CONTANDO…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 18.97
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 24.08
+  }
+ ]
+}
