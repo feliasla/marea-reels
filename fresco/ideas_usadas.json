@@ -239,5 +239,45 @@
   "render": "real",
   "prueba": "educativo",
   "habla": false
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "20261228-ramon",
+  "titulo": "FRESCO - Ramón y el noticiero del calor",
+  "formato": "noticiero",
+  "gancho": "pug presentador rojo de calor '¡Último momento!' + termómetro gigante que revienta en papelitos",
+  "personaje": "pug beige Ramón (corbatita roja de moño)",
+  "estilo": "propio",
+  "render": "real",
+  "prueba": "humor",
+  "habla": true,
+  "padre": "20261222-toto",
+  "cambio": "guion"
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "20261228-rayo",
+  "titulo": "FRESCO - Rayo y el abrigo de piel",
+  "formato": "rojo-culpa",
+  "gancho": "ovejero real rojo de calor (filtro térmico) en el living al sol + '¿Sabías que tu perro sufre el calor mucho más que vos?'",
+  "personaje": "ovejero alemán Rayo (collar rojo)",
+  "estilo": "referencia",
+  "render": "real",
+  "prueba": "rojo",
+  "habla": false,
+  "padre": "m-20261223-1",
+  "cambio": "formato"
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "20261228-lima",
+  "titulo": "FRESCO - Lima y el enchufe que no existe",
+  "formato": "sin-enchufe",
+  "gancho": "ventilador que tira aire caliente naranja en la cara + la perra lo desenchufa con los dientes",
+  "personaje": "border collie Lima (pañuelo verde)",
+  "estilo": "propio",
+  "render": "3d",
+  "prueba": "propio",
+  "habla": false
  }
 ]
