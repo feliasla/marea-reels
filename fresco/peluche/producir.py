@@ -43,8 +43,9 @@ def whisper():
 def oir(m, x, sr):
     y = np.interp(np.arange(0, len(x), sr / 16000), np.arange(len(x)), x).astype('float32')
     return [w for s in m.transcribe(y, language='es', word_timestamps=True, initial_prompt='La manta Fresco para tu perro.')[0] for w in s.words]
+NUM = dict(zip('0 1 2 3 4 5 6 7 8 9 10 12 15 20 30 35 38 40'.split(), 'cero uno dos tres cuatro cinco seis siete ocho nueve diez doce quince veinte treinta treintaycinco treintayocho cuarenta'.split()))
 def parecido(txt, ws):
-    a = [nz(w) for w in txt.split()]; b = [nz(w.word) for w in ws]
+    a = [nz(w) for w in txt.split()]; b = [NUM.get(nz(w.word), nz(w.word)) for w in ws]   # Whisper escribe "3" cuando oye "tres"
     if not b: return 0
     letras = difflib.SequenceMatcher(None, ''.join(a), ''.join(b), autojunk=False).ratio()
     ini = difflib.SequenceMatcher(None, ''.join(a[:2]), ''.join(b[:2])).ratio(); fin = difflib.SequenceMatcher(None, a[-1], b[-1]).ratio()
@@ -81,9 +82,9 @@ def voz(g, W):
         for k in range(6):
             torch.manual_seed(zlib.crc32(f"{g['id']}{n}{k}".encode()) % 10 ** 6)
             a, sr = m.generate_voice_clone(text=txt, language='Spanish', voice_clone_prompt=pr, max_new_tokens=int(12.5 * (len(txt) / 9 + 4)))
-            x = pausas(np.asarray(a[0], 'float32'), sr); q = parecido(txt, oir(W, x, sr)); lento = len(x) / sr / max(1, len(txt))
+            x = pausas(np.asarray(a[0], 'float32'), sr); oido = oir(W, x, sr); q = parecido(txt, oido); lento = len(x) / sr / max(1, len(txt))
             if lento > .095: q -= .1
-            print(f"  pasaje {n} toma {k}: {q:.2f} {len(x)/sr:.1f}s", flush=True)
+            print(f"  pasaje {n} toma {k}: {q:.2f} {len(x)/sr:.1f}s" + ('' if q >= .955 else ' · oí: ' + ' '.join(w.word.strip() for w in oido)), flush=True)
             if best is None or q > best[0]: best = (q, x, sr)
             if q >= .955: break
         notas.append(best[0]); out.append((idx, best[1], best[2]))
@@ -98,7 +99,7 @@ def tiempos(g, tomas, W):
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{d}/a.wav', '-af', 'highpass=f=75,atempo=1.1,acompressor=threshold=-20dB:ratio=3:attack=5:release=90,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3800:t=q:w=1.2:g=2', '-ar', str(sr), '-ac', '1', f'{d}/b.wav'], check=True)
             w = wave.open(f'{d}/b.wav'); x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype('float32') / 32768
         h = oir(W, x, sr); ws = [(q, i) for i in idx for q in L[i]['t'].split()]; A = [None] * len(ws)
-        for a, b, n in difflib.SequenceMatcher(None, [nz(q) for q, _ in ws], [nz(q.word) for q in h], autojunk=False).get_matching_blocks():
+        for a, b, n in difflib.SequenceMatcher(None, [nz(q) for q, _ in ws], [NUM.get(nz(q.word), nz(q.word)) for q in h], autojunk=False).get_matching_blocks():
             for k in range(n): A[a + k] = (float(h[b + k].start), float(h[b + k].end))
         dur = len(x) / sr; i = 0
         while i < len(ws):

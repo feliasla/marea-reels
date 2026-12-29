@@ -309,24 +309,12 @@
   [
    "pop-small-in",
    0.2,
-   -1
-  ],
-  [
-   "pop-small-in",
-   "f:.17+.14",
-   -1,
-   1.07
-  ],
-  [
-   "pop-small-in",
-   "f:.33+.14",
-   -1,
-   1.14
+   -2
   ],
   [
    "notification-success-soft",
-   "f:.72",
-   -6
+   "f:.3",
+   -7
   ]
  ],
  "mito": [
