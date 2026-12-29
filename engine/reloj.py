@@ -21,7 +21,7 @@ def agenda(day):
     a += [('buffer.yml', h, 120) for h in ('06:10', '09:40', '13:10', '16:40', '19:40')]
     a += [('publish.yml', f'{h:02d}:{m:02d}', 15) for h in range(7, 24) for m in (1, 21, 41)]
     a += [('fresco.yml', h, 50) for h in ('09:05', '11:05', '12:35', '14:05', '17:05', '18:35', '19:35', '21:35', '23:05')]   # reels de FRESCO (1 por turno si hay en fresco/cola; reciclados zz- van al final)
-    a.append(('fresco-motor.yml', '03:10', 300))      # motor propio: 3 reels nuevos sin Canva
+    a.append(('fresco-peluche.yml', '03:10', 300))    # motor peluche: 3 reels nuevos dibujados por código (29/12: reemplaza a fresco-motor y a los de Canva)
     a.append(('fresco-reciclar.yml', '06:30', 180))   # recicla ganadores + 1 mezcla por día (sin Canva)
     if day.weekday() == 4: a.append(('report.yml', '08:40', 12 * 60))   # viernes
     return a
@@ -33,7 +33,7 @@ def gh(*args):
     return r.stdout
 
 
-REINTENTOS = {'voces.yml': 2, 'plan.yml': 2, 'metrics.yml': 1, 'report.yml': 2}   # si falló, se vuelve a disparar (dentro de su ventana)
+REINTENTOS = {'fresco-peluche.yml': 1, 'voces.yml': 2, 'plan.yml': 2, 'metrics.yml': 1, 'report.yml': 2}   # si falló, se vuelve a disparar (dentro de su ventana)
 
 
 def ultima_corrida(wf):

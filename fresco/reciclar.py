@@ -115,7 +115,8 @@ def reciclar_uno(rid, n, gancho):
     g['formato'] = (g.get('formato') or '') + ' / reciclado'
     g['caption'] = gancho.replace('\n', ' ') + ' 👇\n\n' + (g.get('caption') or '')
     g['reciclado_de'] = rid
-    g.pop('solo', None); g.pop('intentos_ig', None); g.pop('subs', None)
+    g.pop('solo', None); g.pop('intentos_ig', None)
+    if not str(g.get('formato', '')).startswith('peluche'): g.pop('subs', None)   # los peluche ya traen subtítulos dibujados
     guardar(os.path.join(COLA, nid + '.json'), g)
     shutil.rmtree(tmp, ignore_errors=True)
     return nid

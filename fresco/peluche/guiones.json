@@ -1,0 +1,540 @@
+[
+ {
+  "id": "p02",
+  "titulo": "El ventilador no lo salva",
+  "formato": "objecion-ventilador",
+  "perro": "gris",
+  "caption": "¿Le dejás el ventilador y te quedás tranquilo? 😬 Mirá esto.\n\n#perros #mascotas #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Le dejaste el ventilador prendido y te fuiste tranquilo.",
+    "e": "ventilador"
+   },
+   {
+    "t": "¿Con eso alcanza? Mentira.",
+    "e": "mito",
+    "p": {
+     "texto": "Con el ventilador alcanza",
+     "palabra": "mentira"
+    }
+   },
+   {
+    "t": "A vos te seca la transpiración, y por eso sentís alivio.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Él casi no transpira. Solo por las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Le llega aire caliente, y sigue jadeando.",
+    "e": "jadea"
+   },
+   {
+    "t": "Lo que necesita es dónde apoyar la panza: una manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y afloja.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "titulo": "Las tres y cuarto de la mañana",
+  "formato": "noche",
+  "perro": "negro",
+  "caption": "Si escuchás las uñitas de noche, es esto 🌙🥵\n\n#perros #mascotas #calor #perrosargentina",
+  "lineas": [
+   {
+    "t": "Tres de la mañana. Escuchás las uñitas por toda la casa.",
+    "e": "noche",
+    "p": {
+     "hora": "3:00"
+    }
+   },
+   {
+    "t": "Va, viene, se tira, se levanta. Y vos sin dormir.",
+    "e": "noche",
+    "p": {
+     "hora": "3:14"
+    }
+   },
+   {
+    "t": "No está molestando: tiene calor y no encuentra lugar.",
+    "e": "senal",
+    "p": {
+     "n": 3
+    }
+   },
+   {
+    "t": "Se tira en el piso frío, y por un rato zafa.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Pero lo calienta con el cuerpo, y tiene que buscar otro.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Dale un lugar fijo: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta, y ya no necesita dar más vueltas.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y esta noche duermen los dos.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "titulo": "La prueba de la mano en la vereda",
+  "formato": "test-util",
+  "perro": "blanco",
+  "caption": "Hacé la prueba de la mano antes de salir ✋🔥 Guardalo y mandáselo a alguien con perro.\n\n#perros #paseo #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Antes de sacarlo a pasear, hacé esta prueba.",
+    "e": "vereda"
+   },
+   {
+    "t": "Apoyá el dorso de la mano en la vereda, y contá hasta siete.",
+    "e": "señor"
+   },
+   {
+    "t": "Si vos no aguantás, sus patitas tampoco.",
+    "e": "dato",
+    "p": {
+     "texto": "¿No aguantás? Él tampoco"
+    }
+   },
+   {
+    "t": "Y encima, por ahí es por donde transpira.",
+    "e": "patitas"
+   },
+   {
+    "t": "Por eso vuelve del paseo así, sin aire.",
+    "e": "jadea"
+   },
+   {
+    "t": "Cuando llegue, que lo espere su manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La apoyás en el piso, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se tira de panza, y vuelve a ser él.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "titulo": "¿Qué elige tu perro con 35 grados?",
+  "formato": "quiz",
+  "perro": "chocolate",
+  "caption": "¿Vos qué hubieras puesto: A, B o C? 👇\n\n#perros #mascotas #quiz #perrosargentina",
+  "lineas": [
+   {
+    "t": "Hace un calor terrible. ¿Qué elige tu perro para dormir?",
+    "e": "opciones",
+    "p": {
+     "ops": [
+      "Su cucha acolchada",
+      "Tu cama",
+      "El piso pelado"
+     ]
+    }
+   },
+   {
+    "t": "Si dijiste el piso, conocés bien a tu perro.",
+    "e": "opciones",
+    "p": {
+     "ops": [
+      "Su cucha acolchada",
+      "Tu cama",
+      "El piso pelado"
+     ],
+     "ok": 2
+    }
+   },
+   {
+    "t": "Tiene poco pelo en la panza, y la pega a lo más fresco que encuentra.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "El problema es que al rato lo calienta, y se tiene que mudar.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Por eso existe Fresco: un piso fresco, pero cómodo.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta arriba, y no se quiere mover más.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "titulo": "Lo encontré adentro de la heladera",
+  "formato": "humor",
+  "perro": "caramelo",
+  "caption": "Confirmado: el tuyo también lo haría 😂🧊\n\n#perros #humor #mascotas #perrosargentina",
+  "lineas": [
+   {
+    "t": "Abrí la heladera dos segundos, y se me instaló adentro.",
+    "e": "heladera"
+   },
+   {
+    "t": "Le dije: salí de ahí. Me miró, y no se movió.",
+    "e": "señor"
+   },
+   {
+    "t": "Y la verdad, mirá cómo está. Lo entiendo.",
+    "e": "jadea"
+   },
+   {
+    "t": "Tiene un tapado de pelo que no se puede sacar.",
+    "e": "no_sacar"
+   },
+   {
+    "t": "Y casi no transpira, solo por las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Así que le conseguí algo mejor: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La apoyé en el piso, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Ahora duerme él, duermo yo, y la heladera está cerrada.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "titulo": "Cinco minutos en el auto",
+  "formato": "alerta",
+  "perro": "negro",
+  "caption": "Son cinco minutos para vos. Para él, no. 🚗🔥 Compartilo.\n\n#perros #cuidado #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Bajo cinco minutos y vuelvo. No lo hagas.",
+    "e": "auto"
+   },
+   {
+    "t": "Con el sol, adentro del auto el calor sube rapidísimo.",
+    "e": "auto"
+   },
+   {
+    "t": "Vos transpirás y abrís la puerta.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Él solo puede jadear, y esperarte.",
+    "e": "jadea"
+   },
+   {
+    "t": "En verano, si no baja con vos, que se quede en casa.",
+    "e": "dato",
+    "p": {
+     "texto": "Mejor en casa"
+    }
+   },
+   {
+    "t": "Y en casa, que tenga su manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y te espera tranquilo.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "titulo": "Así ve tu perro el verano",
+  "formato": "termica",
+  "perro": "gris",
+  "caption": "Si pudieras ver el calor que siente… 🌡️🐶\n\n#perros #mascotas #calor #perrosargentina",
+  "lineas": [
+   {
+    "t": "Si pudieras ver el calor, verías a tu perro así.",
+    "e": "termica"
+   },
+   {
+    "t": "Imaginate todo enero con un abrigo puesto.",
+    "e": "tapado"
+   },
+   {
+    "t": "Y transpirando solamente por las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Por eso busca el piso, la bañera, el rincón más frío.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Pero todo lo que toca, al rato está caliente.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Dale un lugar que se sienta fresco: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Mirá cómo cambia cuando se acuesta.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "titulo": "No lo rapes todavía",
+  "formato": "mito",
+  "perro": "blanco",
+  "caption": "Mito o verdad: raparlo lo refresca ✂️🐶 Ante la duda, preguntale a tu veterinario.\n\n#perros #mitos #mascotas #perrosargentina",
+  "lineas": [
+   {
+    "t": "Lo rapo entero, y se le va el calor. Mentira.",
+    "e": "mito",
+    "p": {
+     "texto": "Lo rapo y se le va el calor",
+     "palabra": "mentira"
+    }
+   },
+   {
+    "t": "En muchos perros, ese pelo también los protege del sol.",
+    "e": "vereda"
+   },
+   {
+    "t": "El calor lo sacan de otra forma: jadeando.",
+    "e": "senal",
+    "p": {
+     "n": 1
+    }
+   },
+   {
+    "t": "Y apoyando la panza en algo fresco.",
+    "e": "senal",
+    "p": {
+     "n": 2
+    }
+   },
+   {
+    "t": "Por eso cambian de lugar todo el día.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Antes de la máquina, probá con una manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La apoyás en el piso, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta con todo su pelo, y se relaja.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "titulo": "Tres señales de que tiene calor",
+  "formato": "senales",
+  "perro": "chocolate",
+  "caption": "¿Cuántas hace el tuyo? 1, 2 o 3 👇 Guardalo.\n\n#perros #consejos #mascotas #perrosargentina",
+  "lineas": [
+   {
+    "t": "Tu perro te está avisando que tiene calor.",
+    "e": "dato",
+    "p": {
+     "texto": "3 señales"
+    }
+   },
+   {
+    "t": "Una: jadea aunque no haya corrido.",
+    "e": "senal",
+    "p": {
+     "n": 1
+    }
+   },
+   {
+    "t": "Dos: se tira en el piso, y no en su cucha.",
+    "e": "senal",
+    "p": {
+     "n": 2
+    }
+   },
+   {
+    "t": "Tres: cambia de lugar a cada rato.",
+    "e": "senal",
+    "p": {
+     "n": 3
+    }
+   },
+   {
+    "t": "Si hace las tres, no es maña.",
+    "e": "señor"
+   },
+   {
+    "t": "Dale su lugar para refrescarse: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y se queda.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y vos te quedás tranquilo.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p01",
+  "titulo": "Enero con un tapado de piel",
+  "formato": "analogia-tapado",
+  "perro": "caramelo",
+  "caption": "Imaginate enero así 🥵 Él no se lo puede sacar.\n\n#perros #mascotas #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Imaginate pasar enero con un tapado de piel puesto.",
+    "e": "tapado"
+   },
+   {
+    "t": "¡Y no te lo podés sacar!",
+    "e": "no_sacar"
+   },
+   {
+    "t": "Así vive tu perro.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "Vos transpirás por todo el cuerpo.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Él, casi solo por las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Por eso jadea, y busca el piso frío.",
+    "e": "jadea_y_piso"
+   },
+   {
+    "t": "Pero al rato ese piso se calienta, y se tiene que mudar otra vez.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Dale su propio lugar fresco, con la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Apoyala en el piso, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta arriba, siente la tela fresca, y se relaja.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y vos, por fin, dormís la siesta tranquilo.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ }
+]
