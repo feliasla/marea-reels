@@ -536,5 +536,181 @@
     "e": "cta"
    }
   ]
+ },
+ {
+  "id": "p11",
+  "titulo": "Se cortó la luz a la noche",
+  "formato": "culpa-apagon",
+  "perro": "negro",
+  "porque": "(a)+(e) escena que el dueño ya vivió + culpa tierna: el tipo que mejor anduvo (Lola 1721, Rufo 1251, ventilador/se derrite), situación nueva: corte de luz.",
+  "caption": "Se corta la luz y el ventilador se apaga 😩 ¿A quién le pasó? 👇\n\n#perros #calor #mascotas #perrosargentina",
+  "lineas": [
+   {
+    "t": "Dos de la mañana. Se corta la luz, y se apaga el ventilador.",
+    "e": "noche",
+    "p": {
+     "hora": "2:00"
+    }
+   },
+   {
+    "t": "Vos te destapás, y aguantás como podés.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro no se puede sacar ese abrigo de pelo.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "Empieza a jadear en la oscuridad.",
+    "e": "jadea"
+   },
+   {
+    "t": "Y se baja de la cama a buscar el piso.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Esa noche no le faltaba enchufe. Le faltaba la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se siente fresca apenas se acuesta.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Con luz o sin luz, ahora duerme tranquilo.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p12",
+  "titulo": "La vuelta de la plaza",
+  "formato": "culpa-plaza",
+  "perro": "gris",
+  "porque": "(a)+(e) escena reconocible + culpa tierna (el tipo ganador), otra situación: volver del paseo y que se tire en la cocina. Sin patitas, remate tierno.",
+  "caption": "Volvés de la plaza y se tira en la cocina 🐾 ¿El tuyo también?\n\n#perros #paseo #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Volvés de la plaza, y tu perro se tira de panza en la cocina.",
+    "e": "vereda"
+   },
+   {
+    "t": "Vos te tomás un vaso de agua, y ya estás.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro sigue jadeando un buen rato.",
+    "e": "jadea"
+   },
+   {
+    "t": "Por eso busca la baldosa más fresca de la casa.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Y cuando esa se entibia, se muda a otra.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Esperalo a la vuelta con la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La dejás en su rincón, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Llega, se tira arriba, y suspira.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y la siesta después del paseo es de los dos.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p13",
+  "titulo": "Vos contra tu perro: quién la pasa peor",
+  "formato": "competencia-puntaje",
+  "perro": "blanco",
+  "porque": "(d) competencia vos contra él con puntaje: idea nueva, todavía no probada en peluche. Remate: vuelta al gancho (empate).",
+  "caption": "Vos contra tu perro 🥊 ¿Quién gana? Contame 👇\n\n#perros #humor #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Vos contra tu perro: ¿quién la pasa peor con este calor?",
+    "e": "opciones",
+    "p": {
+     "ops": [
+      "Vos",
+      "Tu perro",
+      "Empate"
+     ]
+    }
+   },
+   {
+    "t": "Punto uno: vos tenés todo el cuerpo para sacar el calor.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro, casi solo las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Punto dos: vos te sacás el buzo. Tu perro vive con tapado.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "Punto tres: vos prendés el aire. Tu perro busca el piso.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Gana tu perro, por lejos. La pasa peor.",
+    "e": "opciones",
+    "p": {
+     "ops": [
+      "Vos",
+      "Tu perro",
+      "Empate"
+     ],
+     "ok": 1
+    }
+   },
+   {
+    "t": "Emparejá el partido con la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y se relaja.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Ahora sí: empate técnico.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
  }
 ]
