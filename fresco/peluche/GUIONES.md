@@ -43,6 +43,7 @@ Guiones y ganchos **propios y distintos cada día**. De los virales se usa el *p
   horas, cifras, estudios, reseñas ni avales. Temas de salud: general y prudente ("ante la duda, tu veterinario"); nunca que la manta
   previene o cura un golpe de calor.
 - `perro`: caramelo, negro, gris, blanco o chocolate (rotar). `formato`: el tipo de gancho (sirve para medir).
+- No empezar una frase con "Él": la voz se lo come (decir "tu perro").
 - Evitar palabras que la voz traba (transpirás muy al principio de una frase, siglas, inglés).
 
 ## Escenas (`e`) y opciones (`p`)
