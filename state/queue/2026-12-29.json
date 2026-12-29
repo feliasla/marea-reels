@@ -216,13 +216,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "ffmpeg",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "visual": null,
    "variant": {},
    "caption": "¿En tu familia también hay turnos para mirar? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #hermanos #cuidado #pileta #marea",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "ffmpeg",
+   "media_id": "18124260071061220",
+   "posted_at": "2026-12-29T12:43-03:00"
   },
   {
    "time": "13:20",
