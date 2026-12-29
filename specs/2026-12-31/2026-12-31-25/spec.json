@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-31-25",
+ "title": "Pedido para Reyes, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "PEDIDO PARA REYES, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:checklist × visual enero-en-20): la guía de modelos como checklist de pedido para Reyes.",
+ "voice_text": "Pedido para Reyes, check. Edad: desde dos años. Tobogán: Jirafa o Rip Curve. Rociador: Ballena. Aro y arco: Parque. Panzazos: Soak N Splash. Inflador: cualquiera. Envío: Flex. Lugar: parejo. Grande: mirando. Zapatos: en la ventana. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el pedido de Reyes? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #checklist #pileta #marea"
+ ],
+ "visual": "enero-en-20",
+ "valid_until": "2027-01-05"
+}

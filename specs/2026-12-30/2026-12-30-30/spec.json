@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-30",
+ "title": "Vecino, ¿me prestás el inflador?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "VECINO, ¿ME PRESTÁS EL INFLADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de vecinos que resuelve la duda del inflador sin decirlo como publicidad.",
+ "voice_text": "Vecino, ¿me prestás el inflador? ¿Para qué, para la bici? Para la pileta de los chicos. ¿Ese sirve? Sirve cualquier inflador, tiene válvulas comunes. Te lo dejo en la reja. Gracias, después te invito a los chicos. Trato hecho, pero con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tenés un vecino así? 🏡\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #consejos #pileta #marea"
+ ],
+ "chat_nombres": [
+  "Yo",
+  "Vecino"
+ ],
+ "chat_grupo": "Vecinos de la cuadra"
+}

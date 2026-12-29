@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-31-27",
+ "title": "¿Bajar o embocar?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿BAJAR O EMBOCAR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por tipo de juego: tobogán y rociador contra aro y arco.",
+ "voice_text": "¿Jirafa o Parque acuático? Mirá qué pide tu hijo cuando llega al patio. Si pide tobogán y agua que cae, la Jirafa trae tobogán y rociador. Si pide pelota, el Parque trae aro de básquet y arco. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo baja o emboca? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#jirafa #parqueacuatico #regalo #pileta #marea"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ]
+}

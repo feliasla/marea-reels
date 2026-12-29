@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-30-29",
+ "title": "Ma, ¿la llevamos mañana?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "MA, ¿LA LLEVAMOS MAÑANA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat (mecanismo del top '¿El 31 dónde lo pasamos?'): regalarle una pileta a la abuela para el 31.",
+ "voice_text": "Ma, ¿mañana llevamos la pileta a lo de la abuela? ¿Cuál, la que está inflada? No, una nueva, para que le quede a ella. ¿Y quién la infla allá? El abuelo, con cualquier inflador. ¿Y cuándo se pide? Hoy, con envío Flex. Bueno, pero vos ayudás a mirar. Y siempre hay un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El 31 lo pasan en lo de los abuelos? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #abuelos #regalo #pileta #marea"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Mamá"
+ ],
+ "chat_grupo": "Mamá 💛",
+ "valid_until": "2026-12-31"
+}

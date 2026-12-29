@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-30-27",
+ "title": "¿Curva o de panza?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿CURVA O DE PANZA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS de los dos toboganes: elegir por cómo se tira el chico.",
+ "voice_text": "¿Rip Curve o Soak N Splash? Mirá cómo baja tu hijo. Si le gusta tomar la curva, la Rip Curve trae tobogán con curva. Si vive tirándose de panza, el Soak N Splash trae tobogán recto. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo es de curva o de panza? 🌀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ripcurve #soaknsplash #regalo #pileta #marea"
+ ],
+ "vs": [
+  "rip",
+  "soak"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Soak N Splash"
+ ]
+}
