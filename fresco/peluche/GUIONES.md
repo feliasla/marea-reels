@@ -25,6 +25,16 @@ los videos, los controla y los deja en `fresco/cola`; `fresco.yml` los publica s
 - Una sola idea por video, frases cortas, un plano por frase, cierre "Comentá QUIERO".
 - No copiar sus textos, personajes ni dibujos. Se toma la estructura, nunca la pieza.
 
+## Variar siempre (pedido de Tomi, 29/12)
+Guiones y ganchos **propios y distintos cada día**. De los virales se usa el *por qué pegaron*, nunca el texto ni la situación tal cual.
+- Antes de escribir cada guion, decidir qué motor viral usa: (a) escena que el dueño ya vivió, (b) dato que lo sorprende, (c) humor o pose
+  graciosa, (d) competencia o puntaje, (e) culpa tierna, (f) dato útil para guardar o mandar. Anotarlo en `"porque"`.
+- No repetir `formato` ni escena de arranque de los 4 guiones anteriores (el validador lo controla), y rotar también el color del perro.
+- **El medio también cambia**: no usar siempre `patitas` + `mudanza`. Como mucho uno de cada dos guiones explica lo de las patitas.
+- Variar el remate antes del `cta`: humor, ternura, alivio o vuelta al gancho del principio.
+- Situaciones para explorar: se cortó la luz, visita que no quiere irse, perro viejito, cachorro, departamento sin patio, vuelta de la plaza,
+  siesta de domingo, el dueño que duerme en el piso, el perro que te roba el lugar, mudanza, día de lluvia pegajoso, noche de asado.
+
 ## Reglas del guion
 - 7 a 16 líneas, 55 a 115 palabras. Rioplatense, de vos. Números en letras.
 - La línea 1 es el gancho: máximo 14 palabras, situación concreta o pregunta.

@@ -185,8 +185,13 @@ def main():
     a = sys.argv[1:]; G = leer(os.path.join(AQUI, 'guiones.json'), []); E = escenas()
     if '--validar' in a:
         mal = 0; ids = [g['id'] for g in G]
-        for g in G:
+        for n, g in enumerate(G):
             e = validar(g, E) + (['id repetido'] if ids.count(g['id']) > 1 else [])
+            if n >= 10 and g.get('lineas'):          # variedad (los 10 primeros son la tanda inicial)
+                prev = G[max(0, n - 4):n]
+                if g['lineas'][0]['e'] in [x['lineas'][0]['e'] for x in prev]: e.append('repite arranque de los 4 anteriores')
+                if g.get('formato') in [x.get('formato') for x in prev]: e.append('repite formato de los 4 anteriores')
+                if not g.get('porque'): e.append('falta "porque" (qué motor viral usa)')
             if e: mal += 1; print(g['id'], e)
         print(len(G), 'guiones,', mal, 'con problemas,', len([g for g in G if g['id'] not in leer(USADOS, {})]), 'sin usar'); sys.exit(1 if mal else 0)
     if '--id' in a:
