@@ -1,0 +1,276 @@
+{
+ "id": "2026-12-29-27",
+ "title": "Mitos de los primos",
+ "formato": "mito",
+ "producto": "todos",
+ "gancho": "MITOS DE LOS PRIMOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Mito o verdad de cuidado cuando vienen los primos: el primo grande no reemplaza al adulto, poca agua también se mira, tobogán de a uno.",
+ "voice_text": "Mitos de cuando vienen los primos. Mito: si hay un primo grande, no hace falta un adulto. Verdad: siempre un adulto mirando, aunque haya primos. Mito: con poca agua no hace falta mirar. Verdad: con cualquier cantidad de agua, se mira igual. Mito: todos juntos al tobogán es más divertido. Verdad: de a uno, esperando el turno. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántos primos entran en tu patio? 👧👦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mitos #primos #cuidado #pileta #marea"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-recorte",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DE LOS",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRIMOS",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: SI HAY",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UN PRIMO",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE, NO…",
+     "y": 1087,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 3.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD:",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE UN",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADULTO",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 6.74
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: CON",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "POCA AGUA NO",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "HACE FALTA…",
+     "y": 1087,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 11.63
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: CON",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CANTIDAD DE",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 15.92
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: TODOS",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "JUNTOS AL",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN ES",
+     "y": 1101,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 19.21
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: DE A",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "UNO,",
+     "y": 950,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ESPERANDO EL",
+     "y": 1087,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 23.62
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.29",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.23
+  }
+ ]
+}

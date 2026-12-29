@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-29-8",
+ "title": "En mis tiempos, zapatos en la ventana",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "EN MIS TIEMPOS, LOS ZAPATOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión de Reyes: los zapatos en la ventana y la elección por juego (tobogán, rociador o aro).",
+ "voice_text": "La abuela dijo: en mis tiempos, para Reyes dejábamos los zapatos en la ventana. Mirá cuánto le duró. Minuto uno: busca los zapatos de los nietos. Minuto cinco: pregunta qué quieren: tobogán, rociador o aro. Minuto diez: elige con ellos en Marea. Minuto quince: ya piensa dónde ponerla, y quién mira. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Dónde dejan los zapatos en tu casa? 👟\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #abuela #regalo #pileta #marea"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "valid_until": "2027-01-05",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

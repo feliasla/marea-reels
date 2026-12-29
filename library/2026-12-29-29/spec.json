@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-29-29",
+ "title": "¿Cuál tiene la curva?",
+ "formato": "quiz",
+ "producto": "rip",
+ "gancho": "¿CUÁL TIENE LA CURVA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de producto: Rip Curve (tobogán con curva) contra Soak N Splash (recto, de panza) y Ballena.",
+ "voice_text": "¿Cuál de las piletas de Marea tiene el tobogán con curva? A) el Soak N Splash, B) la Rip Curve, C) la Ballena. Pensalo. La respuesta correcta es la B. La Rip Curve tiene el tobogán con curva. El Soak N Splash tiene tobogán recto, para tirarse de panza. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 🌀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #regalo #verano #pileta #ripcurve"
+ ],
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "animate-pixel",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL TIENE",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA CURVA?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) el Soak N Splash",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "B) la Rip Curve",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "C) la Ballena",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    }
+   ],
+   "at": 2.97
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    }
+   ],
+   "at": 9.06
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.72
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA RIP CURVE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TIENE EL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN CON…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.29
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El soak n splash tiene tobogán…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 14.58
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.06",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.01
+  }
+ ]
+}

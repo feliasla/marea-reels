@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-29-24",
+ "title": "Clasificados del patio",
+ "formato": "cartel",
+ "producto": "parque",
+ "gancho": "CLASIFICADOS DEL PATIO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:cartel × visual tres-antes-de-inflar): avisos clasificados del patio con humor y la regla del grande al borde.",
+ "voice_text": "Clasificados del patio. Se alquila sombra al lado de la pileta, pago en abrazos. Se busca tío que infle, con cualquier inflador. Se busca arquero para el arco del Parque. Se permuta celular por media hora de mirar. Se necesita un grande al borde, siempre. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué aviso publicarías vos? 📰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #clasificados #cuidado #pileta #parqueacuatico"
+ ],
+ "visual": "tres-antes-de-inflar",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "CLASIFICADOS",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL PATIO",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE ALQUILA",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOMBRA AL",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LADO DE LA…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 1.2
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE BUSCA TÍO",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE INFLE,",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CON",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 4.69
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE BUSCA",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ARQUERO PARA",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL ARCO DEL…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🏀",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.34
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE PERMUTA",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "CELULAR POR",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "MEDIA HORA",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    }
+   ],
+   "at": 9.41
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SE NECESITA",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UN GRANDE AL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "BORDE,",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 11.78
+  },
+  {
+   "bg": "photo:par_life.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.95
+  }
+ ]
+}

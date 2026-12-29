@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-29-23",
+ "title": "El 31 en el patio, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "EL 31 EN EL PATIO, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:checklist × visual papa-no-me-meto): la lista del 31 en el patio, de pedirla con Flex al brindis con jugo.",
+ "voice_text": "El 31 en el patio, checklist. Pileta pedida con Flex. Inflador a mano. Lugar parejo elegido. Sin piedras abajo. Agua limpia. Toallas listas. Protector puesto. Sombra para la abuela. Turnos acordados. Un grande mirando. Celular lejos. Nadie solo. Brindis con jugo. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le sumás a la lista del 31? ✅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #checklist #cuidado #pileta #marea"
+ ],
+ "visual": "papa-no-me-meto",
+ "valid_until": "2026-12-31",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL 31 EN EL",
+     "y": 531,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PATIO, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL 31 EN EL PATIO, C",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Pileta pedida con flex",
+     "y": 580,
+     "keep": true,
+     "at": 2.43
+    },
+    {
+     "type": "check",
+     "text": "Inflador a mano.",
+     "y": 740,
+     "keep": true,
+     "at": 4.14
+    },
+    {
+     "type": "check",
+     "text": "Lugar parejo elegido.",
+     "y": 900,
+     "keep": true,
+     "at": 5.92
+    },
+    {
+     "type": "check",
+     "text": "Sin piedras abajo.",
+     "y": 1060,
+     "keep": true,
+     "at": 8.95
+    },
+    {
+     "type": "check",
+     "text": "Agua limpia.",
+     "y": 1220,
+     "keep": true,
+     "at": 10.44
+    },
+    {
+     "type": "check",
+     "text": "Toallas listas.",
+     "y": 1380,
+     "keep": true,
+     "at": 11.78
+    },
+    {
+     "type": "check",
+     "text": "Protector puesto.",
+     "y": 580,
+     "keep": true,
+     "at": 13.25
+    },
+    {
+     "type": "check",
+     "text": "Sombra para la abuela.",
+     "y": 740,
+     "keep": true,
+     "at": 15.43
+    },
+    {
+     "type": "check",
+     "text": "Turnos acordados.",
+     "y": 900,
+     "keep": true,
+     "at": 17.02
+    },
+    {
+     "type": "check",
+     "text": "Un grande mirando.",
+     "y": 1060,
+     "keep": true,
+     "at": 19.11
+    },
+    {
+     "type": "check",
+     "text": "Celular lejos.",
+     "y": 1220,
+     "keep": true,
+     "at": 21.55
+    },
+    {
+     "type": "check",
+     "text": "Nadie solo.",
+     "y": 1380,
+     "keep": true,
+     "at": 22.95
+    },
+    {
+     "type": "check",
+     "text": "Brindis con jugo.",
+     "y": 580,
+     "keep": true,
+     "at": 24.42
+    }
+   ],
+   "at": 2.43
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.5",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 25.41
+  }
+ ]
+}

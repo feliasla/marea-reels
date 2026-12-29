@@ -1,0 +1,189 @@
+{
+ "id": "2026-12-29-21",
+ "title": "Un tobogán más y la torta",
+ "formato": "pov",
+ "producto": "jirafa",
+ "gancho": "UN TOBOGÁN MÁS Y LA TORTA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce papa-una-mas-noche × visual motor: la torta para la abuela que se posterga bajada a bajada en la Jirafa.",
+ "voice_text": "Papá dijo: un tobogán más y le hacemos la torta a la abuela. Mirá cuánto le duró. Minuto uno: la harina espera en la mesada. Minuto cinco: una bajada más, porque el rociador estaba apagado. Minuto diez: otra, para el que llegó tarde. Minuto quince: la torta sin hacer y papá al lado de la Jirafa, mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿La torta se hizo o no? 🎂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papa #humor #familia #pileta #jirafa"
+ ],
+ "ficha": "papa-una-mas-noche",
+ "visual": "motor",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.78",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "POV",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "UN TOBOGÁN",
+     "y": 369,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MÁS Y LA",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TORTA",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.24",
+   "items": [
+    {
+     "type": "text",
+     "text": "MIRÁ CUÁNTO LE DURÓ.",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    }
+   ],
+   "at": 3.77
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.12",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO UNO: LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HARINA ESPERA EN LA",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MESADA.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 5.32
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.3",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO CINCO: UNA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BAJADA MÁS, PORQUE",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL ROCIADOR ESTABA",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 8.03
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.34",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO DIEZ: OTRA,",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA EL QUE LLEGÓ",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TARDE.",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 12.64
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.67",
+   "items": [
+    {
+     "type": "text",
+     "text": "MINUTO QUINCE: LA",
+     "y": 420,
+     "size": 80,
+     "color": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TORTA SIN HACER Y",
+     "y": 512,
+     "size": 80,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PAPÁ AL LADO…",
+     "y": 604,
+     "size": 80,
+     "color": "white"
+    }
+   ],
+   "at": 17.89
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.24",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.5
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-29-30",
+ "title": "¿Quién mira el 31?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "¿QUIÉN MIRA EL 31?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de hermanos que reparten turnos de mirar la pileta el 31 a la tarde, brindis incluido.",
+ "voice_text": "¿Quién mira a los chicos en la pileta el 31 a la tarde? Yo, de cuatro a cinco. Yo sigo de cinco a seis. ¿Y a la hora del brindis? Brindo con jugo y miro yo. ¿Quién la infla? Con cualquier inflador, la inflo a la mañana. Listo, nadie queda sin mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu familia también hay turnos para mirar? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #hermanos #cuidado #pileta #marea"
+ ],
+ "chat_nombres": [
+  "Hermana",
+  "Yo"
+ ],
+ "chat_grupo": "Hermanos 🎆",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Hermanos 🎆",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUIÉN MIRA",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL 31?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Quién mira a los chicos en la pileta el 31 a la tarde?",
+     "side": "left",
+     "name": "Hermana",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Yo, de cuatro a cinco.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.39
+    },
+    {
+     "type": "bubble",
+     "text": "Yo sigo de cinco a seis.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 1030,
+     "at": 5.26
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y a la hora del brindis?",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.89
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Brindo con jugo y miro yo.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 600,
+     "at": 8.56
+    },
+    {
+     "type": "bubble",
+     "text": "¿Quién la infla?",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 11.15
+    },
+    {
+     "type": "bubble",
+     "text": "Con cualquier inflador, la inflo a la mañana.",
+     "side": "left",
+     "name": "Hermana",
+     "y": 980,
+     "at": 11.86
+    },
+    {
+     "type": "bubble",
+     "text": "Listo, nadie queda sin mirar.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 14.84
+    }
+   ],
+   "at": 8.56
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.08",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.45
+  }
+ ]
+}

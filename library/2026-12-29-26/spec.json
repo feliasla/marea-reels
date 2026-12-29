@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-29-26",
+ "title": "Ranking de pedidos desde el agua",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "PEDIDOS DESDE EL AGUA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:ranking × visual mama-cinco-minutitos): lo que piden los chicos desde la pileta; el 'mirá esta' del puesto uno se responde mirando.",
+ "voice_text": "Ranking de pedidos desde el agua. Puesto cinco: traeme el jugo. Puesto cuatro: sacame una foto. Puesto tres: cinco minutos más. Puesto dos: tirame la pelota. Puesto uno: mirá esta, mirá esta, mirá esta. Y la respuesta siempre es la misma: te estoy mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es el pedido número uno en tu casa? 🙋\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ranking #humor #chicos #pileta #marea"
+ ],
+ "visual": "mama-cinco-minutitos",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PEDIDOS DESDE",
+     "y": 236,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL AGUA",
+     "y": 364,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.64",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: traeme el jugo.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 1.91
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SACAME UNA",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 3.8
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.61",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto tres: cinco minutos más.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 5.73
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TIRAME LA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PELOTA.",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 8.04
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto uno: mirá esta, mirá esta…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 11.85
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA RESPUESTA",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE ES LA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MISMA: TE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 16.1
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-02.mp4@1.23",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.47
+  }
+ ]
+}

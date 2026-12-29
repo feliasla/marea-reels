@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-29-20",
+ "title": "Nadie: mi hijo a las siete",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "NADIE: MARTES, 7 AM",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el hijo con antiparras a las siete de la mañana esperando el primer panzazo.",
+ "voice_text": "Nadie. Absolutamente nadie. Mi hijo, martes a las siete de la mañana, con antiparras y malla. Yo, con el primer mate. Él, en la puerta del patio. El tobogán de panza, esperando. Y yo, sentado al lado, mirando el primer panzazo del día. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A qué hora se levanta el tuyo en vacaciones? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#meme #humor #vacaciones #pileta #tobogan"
+ ],
+ "ficha": "nadie-mi-hijo",
+ "voz": "mujer",
+ "familia": "meme",
+ "herramienta": "ffmpeg"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-29-19",
+ "title": "Mirá la ronda de toallas",
+ "formato": "cartel",
+ "producto": "jirafa",
+ "gancho": "MIRÁ LA RONDA DE TOALLAS 👀",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): las toallas al sol que nadie usa porque todos vuelven al tobogán de la Jirafa.",
+ "voice_text": "Mirá la ronda de toallas. Mirá cómo cada uno elige su color. Mirá cómo las dejan al sol, bien estiradas. Mirá cómo nadie las usa, porque vuelven al tobogán de la Jirafa. Mirá al grande que no se mueve del borde. Esto pasa cuando la pileta está en casa. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿De qué color es tu toalla? 🏖️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #familia #verano #pileta #jirafa"
+ ],
+ "ficha": "mira-la-fila",
+ "voz": "hombre-C",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

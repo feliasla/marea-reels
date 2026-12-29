@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-29-7",
+ "title": "En mis tiempos, el 31 en la vereda",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "EN MIS TIEMPOS, EL 31",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión de Año Nuevo: el 31 en la vereda con vecinos contra el Parque pedido con Flex.",
+ "voice_text": "La abuela dijo: en mis tiempos, el 31 se festejaba en la vereda, con los vecinos. Mirá cuánto le duró. Minuto uno: pregunta qué hacen los nietos el 31 a la tarde. Minuto cinco: ve el Parque acuático con aro y arco. Minuto diez: lo pide con envío Flex para su patio. Minuto quince: ya eligió desde dónde mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El 31 en tu casa es en la vereda? 🎆\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #abuela #regalo #pileta #parqueacuatico"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

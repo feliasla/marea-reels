@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-29-15",
+ "title": "Gotita, capítulo 20",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "UN GLOBO CON MIEDO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha gotita-serie, cap. 20): Gotita ayuda a un globo que no quiere volar, con un tiro al aro del Parque.",
+ "voice_text": "Hoy conocí a un globo que no quiere volar. Soy Gotita, y el globo dice que le da miedo la altura. Problema: el 31 todos lo quieren arriba. Busco la forma: lo llevo al patio, cerca del aro del Parque. Hasta que un tiro lo hace rebotar y se anima. En el capítulo veintiuno, llega el último día del año. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos también le tenés miedo a algo? 🎈\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#gotita #serie #añonuevo #pileta #parqueacuatico"
+ ],
+ "ficha": "gotita-serie",
+ "capitulo": 20,
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "familia": "personajes",
+ "herramienta": "blender-personaje"
+}

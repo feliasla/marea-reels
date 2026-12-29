@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-29-28",
+ "title": "¿Ballena o Parque, según cómo juega?",
+ "formato": "vs",
+ "producto": "ballena",
+ "gancho": "¿MANGUERA O PARTIDO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS para elegir modelo por cómo juega el chico: rociador de la Ballena contra aro y arco del Parque.",
+ "voice_text": "¿Ballena o Parque acuático? Mirá qué hace tu hijo en el patio. Si vive mojándose con la manguera, la Ballena trae rociador. Si convierte todo en partido, el Parque trae aro de básquet y arco. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu hijo es de rociador o de aro? 🐳\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#comparacion #regalo #verano #pileta #ballena"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿MANGUERA O PARTIDO?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.39",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mirá qué hace tu hijo en…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 2.11
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI VIVE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MOJÁNDOSE CON",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LA MANGUERA,",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 3.78
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.38",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si convierte todo en partido, el…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 6.95
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS SE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLAN CON",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.9
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.33",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.05
+  }
+ ]
+}
