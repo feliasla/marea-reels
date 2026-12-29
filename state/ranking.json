@@ -1,13 +1,7 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "nota": "ordenado de mejor a peor por vistas promedio; sin números",
  "arriba": [
-  {
-   "id": "2026-12-18-18",
-   "title": "Yo miro, pero no me mojo",
-   "hook": "POV: papá dijo, yo miro, pero no me mojo",
-   "hipotesis": "Laboratorio (ficha papa-no-me-meto): la frase que se rompe, sin que papá deje de mirar."
-  },
   {
    "id": "2026-12-19-4",
    "title": "En mis tiempos, ni tobogán",
@@ -63,6 +57,12 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): la pila de platos del 24 se queda en remojo frente a la curva."
   },
   {
+   "id": "2026-12-28-3",
+   "title": "En mis tiempos, las inocentadas",
+   "hook": "La abuela dijo: en mis tiempos, el 28 te mandaban a comprar algo que no existía",
+   "hipotesis": "Idea nueva (ficha abuela-en-mis-tiempos × Día de los Inocentes): la abuela cree que la curva es una inocentada y termina mirando cada bajada."
+  },
+  {
    "id": "2026-12-27-5",
    "title": "Yo corto el pasto y entro",
    "hook": "Imaginate: papá dijo, yo corto el pasto y entro, no me meto",
@@ -87,6 +87,12 @@
    "hipotesis": "Cruce abuela-en-mis-tiempos × visual papa-no-me-meto: el aro clavado en un poste contra el aro del Parque."
   },
   {
+   "id": "2026-12-27-3",
+   "title": "En mis tiempos, helado de agua",
+   "hook": "La abuela dijo: en mis tiempos, contra el calor, un helado de agua y a la sombra",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el palito de agua contra el rociador; la abuela se acerca con la silla."
+  },
+  {
    "id": "2026-12-19-23",
    "title": "Yo el protector no lo paso",
    "hook": "Imaginate: dijiste, yo el protector no lo paso, que se lo pongan solos",
@@ -97,12 +103,6 @@
    "title": "Una curva más y al brindis",
    "hook": "Imaginate el 24 a la tarde",
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la tarde del 24 estirada bajada a bajada, con Flex para llegar a tiempo."
-  },
-  {
-   "id": "2026-12-27-3",
-   "title": "En mis tiempos, helado de agua",
-   "hook": "La abuela dijo: en mis tiempos, contra el calor, un helado de agua y a la sombra",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el palito de agua contra el rociador; la abuela se acerca con la silla."
   },
   {
    "id": "2026-12-27-10",
@@ -159,16 +159,28 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): la siesta del 25 que se pierde bajada a bajada."
   },
   {
-   "id": "2026-12-25-24",
-   "title": "Ranking de frases del 25",
-   "hook": "Ranking de frases que se escuchan el 25 en el patio",
-   "hipotesis": "Idea nueva (cruce motor:ranking × visual papa-una-mas-noche): las frases que se repiten el día de Navidad en el patio."
+   "id": "2026-12-28-20",
+   "title": "Nadie: mi hijo el 28",
+   "hook": "Nadie",
+   "hipotesis": "Idea nueva (ficha nadie-mi-hijo × Día de los Inocentes): la inocentada del hijo con el tobogán que 'se voló'."
   },
   {
    "id": "2026-12-27-11",
    "title": "Un gol más y prendemos el fuego",
    "hook": "Papá dijo: un gol más y prendemos el fuego",
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): el asado del domingo que espera gol a gol."
+  },
+  {
+   "id": "2026-12-25-24",
+   "title": "Ranking de frases del 25",
+   "hook": "Ranking de frases que se escuchan el 25 en el patio",
+   "hipotesis": "Idea nueva (cruce motor:ranking × visual papa-una-mas-noche): las frases que se repiten el día de Navidad en el patio."
+  },
+  {
+   "id": "2026-12-28-14",
+   "title": "Un panzazo más y la sandía",
+   "hook": "Papá dijo: un panzazo más y cortamos la sandía",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la sandía espera entera mientras papá estira la cuenta de panzazos."
   },
   {
    "id": "2026-12-26-3",
@@ -225,10 +237,22 @@
    "hipotesis": "Cruce motor:pov × visual papa-una-mas-noche: la tarde de domingo que se estira, con el turno de mirar pasado como el mate."
   },
   {
+   "id": "2026-12-28-12",
+   "title": "Ni loco toco el agua",
+   "hook": "El abuelo dijo: ni loco toco el agua, que está fría",
+   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que no se moja termina controlando turnos con los pies al lado de la Ballena."
+  },
+  {
    "id": "2026-12-19-5",
    "title": "Ni loco me pierdo la siesta",
    "hook": "Ni loco me pierdo la siesta",
    "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que cambia la siesta por relatar chapuzones."
+  },
+  {
+   "id": "2026-12-28-11",
+   "title": "Ni loco me saco la boina",
+   "hook": "El abuelo dijo: ni loco me saco la boina, yo miro desde lejos",
+   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el rociador de la Jirafa vence a la boina; el abuelo termina al borde, mojado y mirando."
   },
   {
    "id": "2026-12-23-17",
@@ -237,28 +261,16 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como quiz, con cuotas en la web para el regalo."
   },
   {
-   "id": "2026-12-18-6",
-   "title": "Una vuelta más y a la cama",
-   "hook": "Una vuelta más y a la cama",
-   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada que nunca es la última."
-  },
-  {
-   "id": "2026-12-18-29",
-   "title": "Mitos para no salir del agua",
-   "hook": "Mitos que dicen los chicos para no salir de la pileta",
-   "hipotesis": "Mitos desde la boca de los chicos (mecanismo top 'mitos que tus hijos creen de vos')."
+   "id": "2026-12-28-6",
+   "title": "En mis tiempos, el tanque australiano",
+   "hook": "La abuela dijo: en mis tiempos, en el campo nos metíamos en el tanque australiano",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el tanque australiano del campo contra el Parque en el pasto; la abuela cuida que jueguen tranquilos."
   },
   {
    "id": "2026-12-26-27",
    "title": "¿Ballena o Parque para el 31?",
    "hook": "Ballena o Parque, ¿cuál para el 31 en el patio? La Ballena tiene rociador: para los que quieren mojarse sin parar",
    "hipotesis": "VS por forma de jugar pensando en Año Nuevo en el patio: rociador contra aro y arco."
-  },
-  {
-   "id": "2026-12-18-4",
-   "title": "En mis tiempos, la manguera",
-   "hook": "En mis tiempos, con la manguera alcanzaba",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la abuela escéptica que termina de guardavidas, por tiempos."
   },
   {
    "id": "2026-12-21-16",
@@ -297,6 +309,12 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la cuenta de papá hasta la medianoche del 24, con la Jirafa nombrada."
   },
   {
+   "id": "2026-12-28-13",
+   "title": "Cinco minutos, que armo la ensalada",
+   "hook": "Mamá dijo: en cinco minutos salen, que armo la ensalada",
+   "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la tabla de cortar se muda para ver la curva; la ensalada queda a medias y mamá no deja de mirar."
+  },
+  {
    "id": "2026-12-24-13",
    "title": "Yo controlo el hielo",
    "hook": "Imaginate: papá dijo, yo me encargo del hielo para el brindis, no me meto",
@@ -309,22 +327,10 @@
    "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema calor1957): el récord de calor porteño contado con tensión y giro, cierre para compartir."
   },
   {
-   "id": "2026-12-18-22",
-   "title": "Mirá quién se cuela",
-   "hook": "Mirá quién se cuela",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): la fila del tobogán como ranking, cerrando con el grande que mira."
-  },
-  {
    "id": "2026-12-19-26",
    "title": "¿Por qué se ve torcida?",
    "hook": "Imaginate: tu hijo mete la pierna en la Ballena y grita que se le quebró",
    "hipotesis": "Idea nueva: curiosidad infantil (la pierna 'quebrada' bajo el agua) que termina en mirar desde al lado (cruce motor:historia × visual curiosidad-2d)."
-  },
-  {
-   "id": "2026-12-20-19",
-   "title": "La última, que se enfría la pizza",
-   "hook": "Último momento: la última y a cenar, que se enfría la pizza",
-   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la escalada de 'la última' contada como último momento, con cena al borde."
   },
   {
    "id": "2026-12-26-2",
@@ -333,10 +339,22 @@
    "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el gorro de diario de antes lleva al cuidado del sol de hoy (protector y sombra)."
   },
   {
+   "id": "2026-12-20-19",
+   "title": "La última, que se enfría la pizza",
+   "hook": "Último momento: la última y a cenar, que se enfría la pizza",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la escalada de 'la última' contada como último momento, con cena al borde."
+  },
+  {
    "id": "2026-12-21-15",
    "title": "Por qué dejaron de meterse al río",
    "hook": "Por qué los porteños dejaron de meterse al río",
    "hipotesis": "Laboratorio (ficha historia-3d-maqueta, tema costanera, cierre de venta): el balneario de la Costanera Sur con giro y cierre a la Ballena."
+  },
+  {
+   "id": "2026-12-28-5",
+   "title": "En mis tiempos, el parral",
+   "hook": "La abuela dijo: en mis tiempos, el verano se pasaba abajo del parral",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la sombra del parral se acerca a los panzazos; la abuela quiere una para su patio."
   },
   {
    "id": "2026-12-24-7",
@@ -369,16 +387,16 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): la ventana que no alcanza; papá termina sentado al borde."
   },
   {
-   "id": "2026-12-24-1",
-   "title": "En mis tiempos, el ventilador de pie",
-   "hook": "La abuela dijo: en mis tiempos, el 24 alcanzaba con un ventilador de pie",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el ventilador de pie del 24 contra el rociador; la abuela termina con los pies en el agua, mirando."
-  },
-  {
    "id": "2026-12-26-1",
    "title": "En mis tiempos, bombitas de carnaval",
    "hook": "La abuela dijo: en mis tiempos, con bombitas de carnaval alcanzaba",
    "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): las bombitas de carnaval contra el rociador; la abuela termina cuidando desde el borde."
+  },
+  {
+   "id": "2026-12-24-1",
+   "title": "En mis tiempos, el ventilador de pie",
+   "hook": "La abuela dijo: en mis tiempos, el 24 alcanzaba con un ventilador de pie",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el ventilador de pie del 24 contra el rociador; la abuela termina con los pies en el agua, mirando."
   },
   {
    "id": "2026-12-21-1",
@@ -411,6 +429,12 @@
    "hipotesis": "Laboratorio (ficha enero-en-20): la tarde del 24 hasta el brindis, toma por toma."
   },
   {
+   "id": "2026-12-28-7",
+   "title": "En mis tiempos, pan dulce y listo",
+   "hook": "La abuela dijo: en mis tiempos, el regalo de fin de año era un pan dulce",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión de Año Nuevo: el pan dulce de regalo contra la Ballena pedida con Flex."
+  },
+  {
    "id": "2026-12-24-27",
    "title": "¿Dónde pasás el 24?",
    "hook": "¿Dónde pasás el 24? En lo de mi tía",
@@ -439,12 +463,6 @@
    "title": "Ni loco bajo por ahí",
    "hook": "Ni loco bajo por ahí, dijo el abuelo, mirando la curva",
    "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que no baja por la curva pero termina de juez oficial."
-  },
-  {
-   "id": "2026-12-18-17",
-   "title": "Cinco minutos, que viene la abuela",
-   "hook": "POV: dijiste cinco minutos, que viene la abuela",
-   "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la escalada termina con otro adulto que mira."
   },
   {
    "id": "2026-12-23-12",
@@ -477,6 +495,18 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'solo lleva regalos' y termina mirando la Jirafa; cierra con el regalo que se usa todo el verano."
   },
   {
+   "id": "2026-12-28-2",
+   "title": "En mis tiempos, el balneario",
+   "hook": "La abuela dijo: en mis tiempos, el verano era un domingo en el balneario",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: el balneario del domingo contra el rociador en casa; la abuela pregunta por Flex."
+  },
+  {
+   "id": "2026-12-27-25",
+   "title": "Ranking de cosas que dice el abuelo",
+   "hook": "Ranking de cosas que dice el abuelo al lado de la pileta",
+   "hipotesis": "Ranking de frases de abuelo al lado de la pileta: humor con reglas de cuidado adentro."
+  },
+  {
    "id": "2026-12-19-10",
    "title": "¿Cuándo dejan los regalos los Reyes?",
    "hook": "¿Cuándo dejan los regalos los Reyes Magos? A) la noche del 24, B) la noche del 5 de enero, C) el 31, con los fuegos",
@@ -487,12 +517,6 @@
    "title": "¿Por qué llevan rociador?",
    "hook": "¿Por qué los toboganes de agua llevan rociador? Hace casi cuatro mil años, en Egipto, alguien pintó una escena en una tu",
    "hipotesis": "Laboratorio (ficha curiosidad-2d, tema rociador, cierre de venta): de la pintura egipcia al tobogán de la Jirafa."
-  },
-  {
-   "id": "2026-12-27-25",
-   "title": "Ranking de cosas que dice el abuelo",
-   "hook": "Ranking de cosas que dice el abuelo al lado de la pileta",
-   "hipotesis": "Ranking de frases de abuelo al lado de la pileta: humor con reglas de cuidado adentro."
   },
   {
    "id": "2026-12-26-12",
@@ -507,10 +531,36 @@
    "hipotesis": "Idea nueva (ficha papa-una-mas-noche): la pausa para tomar agua como parte de la cuenta de papá."
   },
   {
+   "id": "2026-12-28-8",
+   "title": "En mis tiempos, la carta con lápiz",
+   "hook": "La abuela dijo: en mis tiempos, la carta a los Reyes se escribía con lápiz",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión de Reyes: la carta escrita con la abuela termina en la Jirafa con tobogán y rociador."
+  },
+  {
+   "id": "2026-12-27-28",
+   "title": "Vacaciones en el patio, check",
+   "hook": "Vacaciones en el patio, check",
+   "hipotesis": "Checklist de vacaciones en casa con los básicos de cuidado (sombra, agua, gorro, un grande mirando)."
+  },
+  {
    "id": "2026-12-21-7",
    "title": "Ni loco me mojo los lentes",
    "hook": "Ni loco me mojo los lentes, avisó el abuelo",
    "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo de los lentes que termina bajo el rociador, sin moverse del borde."
+  },
+  {
+   "id": "2026-12-28-1",
+   "title": "En mis tiempos, el campamento",
+   "hook": "La abuela dijo: en mis tiempos, el verano era un campamento con carpa",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): el campamento de antes contra los equipos en el Parque; la abuela anota goles y mira."
+  }
+ ],
+ "medio": [
+  {
+   "id": "2026-12-27-16",
+   "title": "Mirá quién llegó al asado",
+   "hook": "Mirá",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): los que llegan al asado del domingo; remate en el tío que termina de arquero."
   },
   {
    "id": "2026-12-21-10",
@@ -525,31 +575,23 @@
    "hipotesis": "Idea nueva (ficha mama-cinco-minutitos): pasar la posta de mirar antes de distraerse con una llamada."
   },
   {
-   "id": "2026-12-27-16",
-   "title": "Mirá quién llegó al asado",
-   "hook": "Mirá",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): los que llegan al asado del domingo; remate en el tío que termina de arquero."
-  },
-  {
-   "id": "2026-12-27-28",
-   "title": "Vacaciones en el patio, check",
-   "hook": "Vacaciones en el patio, check",
-   "hipotesis": "Checklist de vacaciones en casa con los básicos de cuidado (sombra, agua, gorro, un grande mirando)."
-  },
-  {
    "id": "2026-12-27-23",
    "title": "Expectativa y realidad: la foto familiar",
    "hook": "Expectativa: la foto familiar del domingo, todos sonriendo al lado de la pileta",
    "hipotesis": "Idea nueva (cruce nadie-mi-hijo × visual mira-la-fila): la foto familiar perfecta contra la foto movida de un domingo de pileta."
   },
   {
+   "id": "2026-12-26-14",
+   "title": "5 formas, 1 Soak N Splash",
+   "hook": "5 formas de un sábado con la Soak N Splash",
+   "hipotesis": "Laboratorio (ficha cinco-formas): el sábado con la Soak N Splash en cinco formas, cerrando en el que mira."
+  },
+  {
    "id": "2026-12-19-22",
    "title": "Mirá cómo baja cada uno",
    "hook": "Mirá cómo baja cada uno",
    "hipotesis": "Laboratorio (ficha mira-la-fila): ranking de estilos de bajada en el tobogán recto."
-  }
- ],
- "medio": [
+  },
   {
    "id": "2026-12-23-25",
    "title": "Ranking de cosas que flotan",
@@ -563,10 +605,10 @@
    "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo de la hamaca paraguaya termina de árbitro en el Parque."
   },
   {
-   "id": "2026-12-26-14",
-   "title": "5 formas, 1 Soak N Splash",
-   "hook": "5 formas de un sábado con la Soak N Splash",
-   "hipotesis": "Laboratorio (ficha cinco-formas): el sábado con la Soak N Splash en cinco formas, cerrando en el que mira."
+   "id": "2026-12-28-4",
+   "title": "En mis tiempos, la escondida",
+   "hook": "La abuela dijo: en mis tiempos, a la siesta jugábamos a la escondida",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) de cuidado: en el agua nadie se esconde; la abuela cuenta bajadas sin perder a nadie de vista."
   },
   {
    "id": "2026-12-27-17",
@@ -575,10 +617,10 @@
    "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el chico vuelve a la fila y chequea que el grande siga en el borde."
   },
   {
-   "id": "2026-12-22-11",
-   "title": "Yo no me tiro de panza",
-   "hook": "POV: papá dijo: yo no me tiro de panza, eso es de chicos",
-   "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'no se tira' pero termina empapado al final del tobogán, siempre cerca."
+   "id": "2026-12-26-24",
+   "title": "POV: tu primo se queda a dormir",
+   "hook": "POV: tu primo se queda a dormir después de Navidad",
+   "hipotesis": "POV de primos después de Navidad, con la carta de Reyes como cierre de conversión."
   },
   {
    "id": "2026-12-24-15",
@@ -593,10 +635,16 @@
    "hipotesis": "Laboratorio (ficha mira-la-fila): el primo que se quedó a dormir después de Navidad; remate en la tía que vino a buscarlo."
   },
   {
-   "id": "2026-12-26-24",
-   "title": "POV: tu primo se queda a dormir",
-   "hook": "POV: tu primo se queda a dormir después de Navidad",
-   "hipotesis": "POV de primos después de Navidad, con la carta de Reyes como cierre de conversión."
+   "id": "2026-12-22-11",
+   "title": "Yo no me tiro de panza",
+   "hook": "POV: papá dijo: yo no me tiro de panza, eso es de chicos",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá 'no se tira' pero termina empapado al final del tobogán, siempre cerca."
+  },
+  {
+   "id": "2026-12-27-9",
+   "title": "Ni loco dejo el crucigrama",
+   "hook": "El abuelo dijo: ni loco dejo el crucigrama, que hoy lo termino",
+   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el crucigrama del domingo termina mojado y el abuelo mirando el tobogán."
   },
   {
    "id": "2026-12-22-12",
@@ -617,12 +665,6 @@
    "hipotesis": "Cruce tres-antes-de-inflar × visual abuelo-ni-loco: el traspaso de la supervisión dicho claro."
   },
   {
-   "id": "2026-12-27-9",
-   "title": "Ni loco dejo el crucigrama",
-   "hook": "El abuelo dijo: ni loco dejo el crucigrama, que hoy lo termino",
-   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el crucigrama del domingo termina mojado y el abuelo mirando el tobogán."
-  },
-  {
    "id": "2026-12-26-30",
    "title": "¿Qué traen los Reyes?",
    "hook": "¿Ya pensaste qué traen los Reyes? Algo para el patio",
@@ -633,6 +675,12 @@
    "title": "Yo estreno la camisa que me regalaron",
    "hook": "Imaginate: papá dijo, hoy estreno la camisa que me regalaron, no me meto",
    "hipotesis": "Cruce papa-no-me-meto × visual curiosidad-2d: el regalo de papá (una camisa) contra el rociador."
+  },
+  {
+   "id": "2026-12-26-20",
+   "title": "¿Dónde va la pileta?",
+   "hook": "¿Dónde va la pileta inflable en el patio? A) debajo del árbol con ramas bajas, B) en un lugar parejo y sin piedras, C) p",
+   "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: el lugar del patio como pregunta (piso parejo, sin piedras, lejos de la parrilla)."
   },
   {
    "id": "2026-12-21-24",
@@ -647,6 +695,12 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): el cansancio del 25 contra el rociador."
   },
   {
+   "id": "2026-12-27-19",
+   "title": "3 cosas antes del asado",
+   "hook": "3 cosas antes de juntar el asado con la pileta",
+   "hipotesis": "Cruce tres-antes-de-inflar × visual papa-no-me-meto: asado y pileta juntos, con la parrilla lejos y otro grande mirando."
+  },
+  {
    "id": "2026-12-21-18",
    "title": "Yo no prendo el rociador",
    "hook": "Yo no prendo el rociador, que después me mojan",
@@ -659,22 +713,16 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): papá mueve su tarea al lado de la pileta para no perderlos de vista."
   },
   {
-   "id": "2026-12-27-19",
-   "title": "3 cosas antes del asado",
-   "hook": "3 cosas antes de juntar el asado con la pileta",
-   "hipotesis": "Cruce tres-antes-de-inflar × visual papa-no-me-meto: asado y pileta juntos, con la parrilla lejos y otro grande mirando."
-  },
-  {
-   "id": "2026-12-26-20",
-   "title": "¿Dónde va la pileta?",
-   "hook": "¿Dónde va la pileta inflable en el patio? A) debajo del árbol con ramas bajas, B) en un lugar parejo y sin piedras, C) p",
-   "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: el lugar del patio como pregunta (piso parejo, sin piedras, lejos de la parrilla)."
-  },
-  {
    "id": "2026-12-27-20",
    "title": "¿Cuál trae arco?",
    "hook": "¿Cuál de las piletas de Marea trae aro de básquet y arco? A) la Jirafa, B) el Parque acuático, C) la Ballena",
    "hipotesis": "Cruce motor:quiz × visual curiosidad-2d: quiz de producto para elegir modelo (aro y arco del Parque)."
+  },
+  {
+   "id": "2026-12-26-23",
+   "title": "Expectativa y realidad: el 26",
+   "hook": "Expectativa: el 26 descansamos de las fiestas",
+   "hipotesis": "Cruce nadie-mi-hijo × visual mira-la-fila: el 26 que iba a ser de descanso, con el grande mirando café en mano."
   },
   {
    "id": "2026-12-20-23",
@@ -689,22 +737,10 @@
    "hipotesis": "Laboratorio (ficha curiosidad-2d, tema calor, cierre de venta): curiosidad con dato real que termina en la Jirafa."
   },
   {
-   "id": "2026-12-26-23",
-   "title": "Expectativa y realidad: el 26",
-   "hook": "Expectativa: el 26 descansamos de las fiestas",
-   "hipotesis": "Cruce nadie-mi-hijo × visual mira-la-fila: el 26 que iba a ser de descanso, con el grande mirando café en mano."
-  },
-  {
    "id": "2026-12-27-18",
    "title": "Objetos perdidos del patio",
    "hook": "Objetos perdidos del patio",
    "hipotesis": "Idea nueva (cruce motor:cartel × visual abuelo-ni-loco): cartel de objetos perdidos después de un domingo de pileta."
-  },
-  {
-   "id": "2026-12-18-12",
-   "title": "¿Para qué sirve el rociador?",
-   "hook": "¿Para qué sirve el rociador de la Jirafa? A) para regar las plantas de paso, B) para que el más chiquito se moje sin tir",
-   "hipotesis": "Quiz de producto: el rociador como entrada para el más chiquito (tobogán + rociador)."
   },
   {
    "id": "2026-12-22-23",
@@ -725,16 +761,22 @@
    "hipotesis": "Cruce motor:dato × visual curiosidad-2d: la regla de bajar de a uno explicada como curiosidad."
   },
   {
+   "id": "2026-12-24-20",
+   "title": "En mis tiempos, la colonia",
+   "hook": "La abuela dijo: en mis tiempos, el verano era la colonia y nada más",
+   "hipotesis": "Cruce abuela-en-mis-tiempos × visual papa-no-me-meto: la colonia de antes contra la curva del patio."
+  },
+  {
    "id": "2026-12-25-7",
    "title": "Cinco minutos, que caliento las sobras",
    "hook": "Mamá dijo: en cinco minutos salen, que caliento las sobras",
    "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): mamá apaga el horno para mirar la curva; las sobras frías no importan."
   },
   {
-   "id": "2026-12-24-20",
-   "title": "En mis tiempos, la colonia",
-   "hook": "La abuela dijo: en mis tiempos, el verano era la colonia y nada más",
-   "hipotesis": "Cruce abuela-en-mis-tiempos × visual papa-no-me-meto: la colonia de antes contra la curva del patio."
+   "id": "2026-12-28-30",
+   "title": "Madrina, ¿qué le traen los Reyes?",
+   "hook": "¿Qué le pido a los Reyes para Benja? Algo para el patio",
+   "hipotesis": "Chat madrina–mamá para Reyes: el Parque con aro y arco, envío Flex y se infla con cualquier inflador."
   },
   {
    "id": "2026-12-20-22",
@@ -743,10 +785,22 @@
    "hipotesis": "Idea nueva: elegir el modelo según el dibujo de la carta a Papá Noel (lista por modelo)."
   },
   {
+   "id": "2026-12-25-8",
+   "title": "Mirá la fila del 25",
+   "hook": "Mirá",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): la fila del 25 con remate en el tío que decía que con este calor no se metía nadie."
+  },
+  {
    "id": "2026-12-20-9",
    "title": "Nadie: mi hijo el domingo",
    "hook": "Nadie",
    "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el domingo que empieza a las ocho con antiparras puestas."
+  },
+  {
+   "id": "2026-12-24-28",
+   "title": "Etiqueta de un chico de verano",
+   "hook": "Imaginate que los chicos vinieran con etiqueta, como la ropa",
+   "hipotesis": "Idea nueva: el guion como etiqueta de lavado de ropa, aplicada a un chico en verano."
   },
   {
    "id": "2026-12-24-14",
@@ -761,6 +815,12 @@
    "hipotesis": "Cruce papa-no-me-meto × visual curiosidad-2d: papá disfrazado que 'no se mete' termina con el gorro al lado del arco."
   },
   {
+   "id": "2026-12-27-15",
+   "title": "El último domingo, en 20 segundos",
+   "hook": "El último domingo del año, en veinte segundos",
+   "hipotesis": "Laboratorio (ficha enero-en-20): el último domingo del año toma por toma, del humo del asado a la última bajada."
+  },
+  {
    "id": "2026-12-20-14",
    "title": "¿Por qué tiene anillos separados?",
    "hook": "¿Por qué las piletas inflables tienen anillos separados? Hace más de setecientos años, Marco Polo volvió de su viaje con",
@@ -773,42 +833,6 @@
    "hipotesis": "Laboratorio (ficha nadie-mi-hijo): expectativa/realidad de la mañana, con el grande que sale a mirar como remate."
   },
   {
-   "id": "2026-12-24-28",
-   "title": "Etiqueta de un chico de verano",
-   "hook": "Imaginate que los chicos vinieran con etiqueta, como la ropa",
-   "hipotesis": "Idea nueva: el guion como etiqueta de lavado de ropa, aplicada a un chico en verano."
-  },
-  {
-   "id": "2026-12-25-8",
-   "title": "Mirá la fila del 25",
-   "hook": "Mirá",
-   "hipotesis": "Laboratorio (ficha mira-la-fila): la fila del 25 con remate en el tío que decía que con este calor no se metía nadie."
-  },
-  {
-   "id": "2026-12-27-15",
-   "title": "El último domingo, en 20 segundos",
-   "hook": "El último domingo del año, en veinte segundos",
-   "hipotesis": "Laboratorio (ficha enero-en-20): el último domingo del año toma por toma, del humo del asado a la última bajada."
-  },
-  {
-   "id": "2026-12-27-1",
-   "title": "En mis tiempos, pelota de goma",
-   "hook": "La abuela dijo: en mis tiempos, una pelota de goma y la vereda alcanzaban",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): los partidos de vereda contra el arco del Parque; la abuela ordena de a uno."
-  },
-  {
-   "id": "2026-12-18-24",
-   "title": "Reglamento para las visitas",
-   "hook": "Reglamento de la pileta para las visitas de las fiestas",
-   "hipotesis": "Idea nueva: cartel de reglas para las visitas de las fiestas (cruce motor:cartel × visual papa-no-me-meto)."
-  },
-  {
-   "id": "2026-12-22-18",
-   "title": "Una más: ¿chapuzón o gol?",
-   "hook": "Papá dice una más, pero ¿una más de qué? En la Ballena, una más es un chapuzón tranquilo bajo el rociador, para el más c",
-   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: qué significa 'una más' en cada modelo."
-  },
-  {
    "id": "2026-12-26-18",
    "title": "Se busca guardavidas de sábado",
    "hook": "Se busca guardavidas de sábado",
@@ -819,6 +843,18 @@
    "title": "El día después, en 20 segundos",
    "hook": "El día después, en veinte segundos",
    "hipotesis": "Laboratorio (ficha enero-en-20): el 26 toma por toma, del papel de regalo al primer gol."
+  },
+  {
+   "id": "2026-12-27-1",
+   "title": "En mis tiempos, pelota de goma",
+   "hook": "La abuela dijo: en mis tiempos, una pelota de goma y la vereda alcanzaban",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): los partidos de vereda contra el arco del Parque; la abuela ordena de a uno."
+  },
+  {
+   "id": "2026-12-22-18",
+   "title": "Una más: ¿chapuzón o gol?",
+   "hook": "Papá dice una más, pero ¿una más de qué? En la Ballena, una más es un chapuzón tranquilo bajo el rociador, para el más c",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: qué significa 'una más' en cada modelo."
   },
   {
    "id": "2026-12-21-25",
@@ -887,6 +923,30 @@
    "hipotesis": "Cruce abuelo-ni-loco × visual mama-cinco-minutitos: la sobremesa del 25 se muda al borde de la curva."
   },
   {
+   "id": "2026-12-26-17",
+   "title": "Nadie: mi hijo cuando ve la manguera",
+   "hook": "Nadie",
+   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): la manguera como señal de pileta; la regla es esperar a que un grande se siente a mirar."
+  },
+  {
+   "id": "2026-12-26-8",
+   "title": "Yo riego las plantas",
+   "hook": "POV: papá dijo, yo riego las plantas y no me meto",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto) como POV: la manguera de papá pierde contra el rociador de la Jirafa."
+  },
+  {
+   "id": "2026-12-27-26",
+   "title": "Mitos de dos hermanos en la pileta",
+   "hook": "Mito: el hermano grande puede cuidar al chico",
+   "hipotesis": "Mito/verdad de hermanos: cuidar es de un adulto, turnos de a uno en el tobogán."
+  },
+  {
+   "id": "2026-12-27-7",
+   "title": "Yo cebo mate y nada más",
+   "hook": "Imaginate: papá dijo, yo cebo mate y nada más, no me meto",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): la reposera del mate viaja hasta el borde del Parque."
+  },
+  {
    "id": "2026-12-22-27",
    "title": "Faltan 2 días",
    "hook": "Faltan 2 días para Nochebuena",
@@ -903,24 +963,6 @@
    "title": "Ma, ¿venís a mirar?",
    "hook": "Ma, ¿venís a mirar un rato? ¿No ibas a cerrar la pileta? Una más y cerramos",
    "hipotesis": "Idea nueva (ficha papa-una-mas-noche) como chat papá-abuela: pedir relevo para mirar mientras se cocina."
-  },
-  {
-   "id": "2026-12-26-8",
-   "title": "Yo riego las plantas",
-   "hook": "POV: papá dijo, yo riego las plantas y no me meto",
-   "hipotesis": "Laboratorio (ficha papa-no-me-meto) como POV: la manguera de papá pierde contra el rociador de la Jirafa."
-  },
-  {
-   "id": "2026-12-20-11",
-   "title": "5 formas, 1 curva",
-   "hook": "5 formas tiene una tarde en la Rip Curve",
-   "hipotesis": "Laboratorio (ficha cinco-formas): la Rip Curve contada en formas, con el adulto como última."
-  },
-  {
-   "id": "2026-12-21-19",
-   "title": "La última del primer día",
-   "hook": "Último momento: la última bajada del primer día de verano",
-   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada del primer día de verano, como último momento."
   },
   {
    "id": "2026-12-25-13",
@@ -941,16 +983,16 @@
    "hipotesis": "Idea nueva (cruce motor:ranking × visual tres-antes-de-inflar): cómo sale el pelo después de la curva, con papá en el puesto dos."
   },
   {
-   "id": "2026-12-27-26",
-   "title": "Mitos de dos hermanos en la pileta",
-   "hook": "Mito: el hermano grande puede cuidar al chico",
-   "hipotesis": "Mito/verdad de hermanos: cuidar es de un adulto, turnos de a uno en el tobogán."
+   "id": "2026-12-20-11",
+   "title": "5 formas, 1 curva",
+   "hook": "5 formas tiene una tarde en la Rip Curve",
+   "hipotesis": "Laboratorio (ficha cinco-formas): la Rip Curve contada en formas, con el adulto como última."
   },
   {
-   "id": "2026-12-18-19",
-   "title": "Nadie: el dedo en el agua",
-   "hook": "Nadie",
-   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el ritual eterno de probar el agua con un dedo."
+   "id": "2026-12-21-19",
+   "title": "La última del primer día",
+   "hook": "Último momento: la última bajada del primer día de verano",
+   "hipotesis": "Laboratorio (ficha papa-una-mas-noche): la última bajada del primer día de verano, como último momento."
   },
   {
    "id": "2026-12-21-17",
@@ -965,10 +1007,22 @@
    "hipotesis": "Idea nueva: la tarde de pileta contada en sonidos, con el corte de sonido como señal para mirar."
   },
   {
-   "id": "2026-12-18-30",
-   "title": "¿Mirás o jugás?",
-   "hook": "Vos, en la pileta de los chicos, ¿mirás o jugás? Si mirás desde la silla, la Ballena: el rociador te va a encontrar igua",
-   "hipotesis": "VS por el rol del adulto: mirar con rociador (Ballena) o jugar de arquero desde afuera (Parque)."
+   "id": "2026-12-25-18",
+   "title": "3 cosas antes de la siesta",
+   "hook": "3 cosas antes de que los grandes duerman la siesta",
+   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): qué hacer antes de que los grandes duerman la siesta."
+  },
+  {
+   "id": "2026-12-27-29",
+   "title": "¿Jirafa o Ballena, amiga?",
+   "hook": "¿Qué pileta les pedís a los Reyes? Estoy entre la Jirafa y la Ballena",
+   "hipotesis": "Chat de amigas del jardín eligiendo para Reyes: rociador en las dos, tobogán en la Jirafa, se infla con cualquier inflador."
+  },
+  {
+   "id": "2026-12-28-27",
+   "title": "¿Inocentada o verdad?",
+   "hook": "Día de los inocentes: ¿qué es mito y qué es verdad? Mito: la Ballena trae tobogán",
+   "hipotesis": "Idea nueva: mito o verdad disfrazado de Día de los Inocentes (qué modelo trae qué, y edad siempre con adulto)."
   },
   {
    "id": "2026-12-19-29",
@@ -983,34 +1037,16 @@
    "hipotesis": "Idea nueva (ficha nadie-mi-hijo): la malla abajo del pijama la noche antes de Nochebuena."
   },
   {
-   "id": "2026-12-25-18",
-   "title": "3 cosas antes de la siesta",
-   "hook": "3 cosas antes de que los grandes duerman la siesta",
-   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): qué hacer antes de que los grandes duerman la siesta."
-  },
-  {
    "id": "2026-12-25-27",
    "title": "¿Qué te trajo a vos?",
    "hook": "¿Qué te trajo Papá Noel? Una pelota",
    "hipotesis": "Chat entre primos (mecanismo del top): uno no tuvo pileta en Navidad y la anota para Reyes."
   },
   {
-   "id": "2026-12-26-17",
-   "title": "Nadie: mi hijo cuando ve la manguera",
-   "hook": "Nadie",
-   "hipotesis": "Laboratorio (ficha nadie-mi-hijo): la manguera como señal de pileta; la regla es esperar a que un grande se siente a mirar."
-  },
-  {
    "id": "2026-12-27-2",
    "title": "En mis tiempos, la radio a pilas",
    "hook": "La abuela dijo: en mis tiempos, el domingo era la radio a pilas en el patio",
    "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la abuela baja la radio para escuchar a los chicos; mirar también es escuchar."
-  },
-  {
-   "id": "2026-12-27-7",
-   "title": "Yo cebo mate y nada más",
-   "hook": "Imaginate: papá dijo, yo cebo mate y nada más, no me meto",
-   "hipotesis": "Laboratorio (ficha papa-no-me-meto): la reposera del mate viaja hasta el borde del Parque."
   },
   {
    "id": "2026-12-21-27",
@@ -1031,10 +1067,10 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche): el estreno del 25 a la mañana, con Flex para llegar."
   },
   {
-   "id": "2026-12-18-20",
-   "title": "5 formas, 1 partido",
-   "hook": "5 formas tiene un partido en el agua",
-   "hipotesis": "Laboratorio (ficha cinco-formas): el Parque acuático contado en formas."
+   "id": "2026-12-25-28",
+   "title": "Boletín del verano",
+   "hook": "Imaginate que el verano tuviera boletín",
+   "hipotesis": "Idea nueva: el guion como boletín escolar del verano, con notas por materia de pileta."
   },
   {
    "id": "2026-12-19-24",
@@ -1071,18 +1107,14 @@
    "title": "¿Cuántos partidos es uno más?",
    "hook": "Papá dijo: un partido más y apago la luz del patio",
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como quiz, con cuotas en la web para el regalo."
-  },
+  }
+ ],
+ "abajo": [
   {
    "id": "2026-12-23-20",
    "title": "Así se cuenta una más",
    "hook": "Aviso para pegar en el Parque: así se cuenta una más",
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como cartel: la escalada de revanchas en el Parque."
-  },
-  {
-   "id": "2026-12-25-28",
-   "title": "Boletín del verano",
-   "hook": "Imaginate que el verano tuviera boletín",
-   "hipotesis": "Idea nueva: el guion como boletín escolar del verano, con notas por materia de pileta."
   },
   {
    "id": "2026-12-26-25",
@@ -1091,42 +1123,34 @@
    "hipotesis": "Ranking de modelos según qué le gusta al chico (solo con lo que trae cada uno), para Reyes."
   },
   {
-   "id": "2026-12-23-29",
-   "title": "¿Tobogán o partido?",
-   "hook": "Soak N Splash o Parque, ¿cuál va con tu casa? La Soak N Splash tiene un tobogán recto, para tirarse de panza",
-   "hipotesis": "VS por cómo juega la casa: Soak N Splash (recto, de panza) contra Parque (aro y arco)."
-  }
- ],
- "abajo": [
-  {
    "id": "2026-12-25-25",
    "title": "Mitos del día después",
    "hook": "Mito: el 25 están todos cansados, se cuidan solos",
    "hipotesis": "Mito/verdad del cansancio del 25: el día que más cuesta mirar."
   },
   {
-   "id": "2026-12-27-29",
-   "title": "¿Jirafa o Ballena, amiga?",
-   "hook": "¿Qué pileta les pedís a los Reyes? Estoy entre la Jirafa y la Ballena",
-   "hipotesis": "Chat de amigas del jardín eligiendo para Reyes: rociador en las dos, tobogán en la Jirafa, se infla con cualquier inflador."
+   "id": "2026-12-26-21",
+   "title": "Ranking de lugares para mirar",
+   "hook": "Ranking de lugares para mirar a los chicos en la pileta",
+   "hipotesis": "Idea nueva (cruce motor:ranking × visual tres-antes-de-inflar): ranking de dónde se para el que cuida, de peor a mejor."
   },
   {
-   "id": "2026-12-18-1",
-   "title": "¿Pijamada con pileta?",
-   "hook": "¿Hacemos pijamada mañana? Dale, pero en mi casa",
-   "hipotesis": "Idea nueva: chat entre dos chicos (mecanismo top) armando una pijamada con el Parque y el grande que mira."
+   "id": "2026-12-28-29",
+   "title": "¿Qué hace el grande?",
+   "hook": "Mientras los chicos juegan en la pileta, ¿qué hace el grande? A) mira el celular, B) prepara el mate de espaldas, C) mir",
+   "hipotesis": "Quiz de cuidado: la única respuesta es mirar el agua sin distraerse, desde los dos años y aunque haya poca agua."
   },
   {
-   "id": "2026-12-18-9",
-   "title": "¿Agua de ayer?",
-   "hook": "¿Se puede usar el agua de ayer? A) sí, total nadie se da cuenta, B) mejor vaciarla al final del día y llenarla de nuevo,",
-   "hipotesis": "Quiz de cuidado: vaciar al final del día (agua quieta y mosquitos) con respuesta simple."
+   "id": "2026-12-28-10",
+   "title": "Yo arreglo la persiana",
+   "hook": "Imaginate: papá dijo, yo arreglo la persiana, no me meto",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): la persiana se arregla para ver mejor el patio; papá termina sin celular al lado del Parque."
   },
   {
-   "id": "2026-12-18-3",
-   "title": "¿Y el regalo del nene?",
-   "hook": "Amor, ¿y el regalo del nene? Pensaba una pileta",
-   "hipotesis": "Chat de pareja a 6 días de Navidad: la decisión de regalo resuelta con el tobogán que dobla."
+   "id": "2026-12-23-29",
+   "title": "¿Tobogán o partido?",
+   "hook": "Soak N Splash o Parque, ¿cuál va con tu casa? La Soak N Splash tiene un tobogán recto, para tirarse de panza",
+   "hipotesis": "VS por cómo juega la casa: Soak N Splash (recto, de panza) contra Parque (aro y arco)."
   },
   {
    "id": "2026-12-23-22",
@@ -1141,10 +1165,10 @@
    "hipotesis": "Laboratorio (ficha nadie-mi-hijo): el chico despierto antes que todos espera a un grande para meterse."
   },
   {
-   "id": "2026-12-26-21",
-   "title": "Ranking de lugares para mirar",
-   "hook": "Ranking de lugares para mirar a los chicos en la pileta",
-   "hipotesis": "Idea nueva (cruce motor:ranking × visual tres-antes-de-inflar): ranking de dónde se para el que cuida, de peor a mejor."
+   "id": "2026-12-28-22",
+   "title": "En mis tiempos, el aljibe",
+   "hook": "La abuela dijo: en mis tiempos, el agua fresca salía del aljibe",
+   "hipotesis": "Cruce abuela-en-mis-tiempos × visual curiosidad-2d: el agua fresca del aljibe contra el agua limpia de hoy; la abuela no se distrae."
   },
   {
    "id": "2026-12-19-8",
@@ -1189,16 +1213,22 @@
    "hipotesis": "Laboratorio (ficha papa-no-me-meto): los saludos por teléfono del 24 contra el que mira; el celular queda guardado."
   },
   {
-   "id": "2026-12-18-26",
-   "title": "Dedos de sirena",
-   "hook": "Imaginate: tu hija sale de la Ballena y te muestra los dedos",
-   "hipotesis": "Idea nueva: la pregunta de curiosidad de un chico (dedos arrugados) como historia, con pausa de toalla (cruce motor:historia × visual curiosidad-2d)."
+   "id": "2026-12-26-28",
+   "title": "Carta a los Reyes, check",
+   "hook": "Carta a los Reyes, check",
+   "hipotesis": "Checklist de Reyes que mezcla la carta con lo práctico (pedido, envío, lugar, quién mira)."
   },
   {
-   "id": "2026-12-18-8",
-   "title": "¿Y si suena el celular?",
-   "hook": "Están en la pileta y suena tu celular",
-   "hipotesis": "Quiz de seguridad (mecanismo top 'hermano grande'): pasar la mirada en voz alta."
+   "id": "2026-12-26-19",
+   "title": "3 cosas antes del rociador",
+   "hook": "3 cosas antes de prender el rociador de la Jirafa",
+   "hipotesis": "Cruce tres-antes-de-inflar × visual papa-no-me-meto: lo que se resuelve antes de prender el rociador de la Jirafa."
+  },
+  {
+   "id": "2026-12-28-28",
+   "title": "¿Jirafa o Rip Curve?",
+   "hook": "¿Jirafa o Rip Curve? Depende de qué le guste a tu hijo",
+   "hipotesis": "VS para elegir modelo: rociador y tobogán de la Jirafa contra el tobogán con curva de la Rip Curve."
   },
   {
    "id": "2026-12-20-6",
@@ -1219,22 +1249,16 @@
    "hipotesis": "Idea nueva: los propósitos de Año Nuevo contados como los diría un chico, con la regla del grande adentro."
   },
   {
-   "id": "2026-12-26-28",
-   "title": "Carta a los Reyes, check",
-   "hook": "Carta a los Reyes, check",
-   "hipotesis": "Checklist de Reyes que mezcla la carta con lo práctico (pedido, envío, lugar, quién mira)."
-  },
-  {
    "id": "2026-12-27-14",
    "title": "5 formas de un domingo",
    "hook": "5 formas de un domingo de verano",
    "hipotesis": "Laboratorio (ficha cinco-formas): el domingo de asado en cinco formas, con la curva en el medio."
   },
   {
-   "id": "2026-12-18-5",
-   "title": "Ni loco atajo penales",
-   "hook": "Ni loco atajo penales",
-   "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo que termina de arquero al lado del arco del Parque."
+   "id": "2026-12-27-4",
+   "title": "En mis tiempos, lo de la tía",
+   "hook": "La abuela dijo: en mis tiempos, para tener pileta había que ir a lo de la tía",
+   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: antes la pileta era viajar a lo de la tía; hoy, la Ballena con Flex."
   },
   {
    "id": "2026-12-22-25",
@@ -1243,16 +1267,22 @@
    "hipotesis": "Cruce motor:ranking × visual mira-la-fila: cinco formas de entrar al agua, con el grande que da el ok como número uno."
   },
   {
-   "id": "2026-12-18-27",
-   "title": "¿Primos de grito o de chapoteo?",
-   "hook": "En Navidad, ¿tus primos gritan o chapotean? Si se tiran de panza y gritan, Soak N Splash: tobogán recto, para bajar de p",
-   "hipotesis": "VS para Navidad según cómo juegan los primos: tobogán recto de panza contra rociador."
+   "id": "2026-12-28-26",
+   "title": "Ranking de ruidos del patio",
+   "hook": "Ranking de ruidos del patio en verano",
+   "hipotesis": "Idea nueva (cruce motor:ranking × visual mama-cinco-minutitos): los ruidos de un día de pileta, con el silencio en el puesto uno como recordatorio de mirar."
   },
   {
-   "id": "2026-12-18-28",
-   "title": "Regalo sin salir, check",
-   "hook": "Regalo de Navidad sin salir de casa",
-   "hipotesis": "Checklist de compra navideña desde el celular, paso por paso."
+   "id": "2026-12-28-21",
+   "title": "Un gol más y bañamos al perro",
+   "hook": "Papá dijo: un gol más y bañamos al perro",
+   "hipotesis": "Cruce papa-una-mas-noche × visual motor: el baño del perro que se posterga gol a gol en el arco del Parque."
+  },
+  {
+   "id": "2026-12-25-22",
+   "title": "POV: todos hablan, vos mirás",
+   "hook": "POV: todos hablan y vos mirás el agua",
+   "hipotesis": "Idea nueva (cruce motor:pov × visual tres-antes-de-inflar): el adulto que no se distrae en medio del ruido de la familia."
   },
   {
    "id": "2026-12-25-30",
@@ -1261,10 +1291,10 @@
    "hipotesis": "Cuenta regresiva a Reyes con guía de modelos por lo que traen, sin inventar datos."
   },
   {
-   "id": "2026-12-27-4",
-   "title": "En mis tiempos, lo de la tía",
-   "hook": "La abuela dijo: en mis tiempos, para tener pileta había que ir a lo de la tía",
-   "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: antes la pileta era viajar a lo de la tía; hoy, la Ballena con Flex."
+   "id": "2026-12-28-19",
+   "title": "Mirá quién trajo la reposera",
+   "hook": "Mirá quién trajo la reposera",
+   "hipotesis": "Laboratorio (ficha mira-la-fila): el grande que 'viene a leer' y acerca la reposera de a poco a la Ballena."
   },
   {
    "id": "2026-12-19-19",
@@ -1315,10 +1345,10 @@
    "hipotesis": "VS por lo que traen: Jirafa (tobogán y rociador) contra Ballena (rociador), pensando en Reyes."
   },
   {
-   "id": "2026-12-26-19",
-   "title": "3 cosas antes del rociador",
-   "hook": "3 cosas antes de prender el rociador de la Jirafa",
-   "hipotesis": "Cruce tres-antes-de-inflar × visual papa-no-me-meto: lo que se resuelve antes de prender el rociador de la Jirafa."
+   "id": "2026-12-28-9",
+   "title": "Yo contesto los mails",
+   "hook": "Imaginate: papá dijo, yo contesto los mails del lunes, no me meto",
+   "hipotesis": "Laboratorio (ficha papa-no-me-meto): el lunes de mails pierde contra los panzazos; papá termina midiendo quién llega más lejos."
   },
   {
    "id": "2026-12-19-1",
@@ -1351,10 +1381,10 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como VS: 'una más' en la Jirafa contra la Ballena."
   },
   {
-   "id": "2026-12-25-22",
-   "title": "POV: todos hablan, vos mirás",
-   "hook": "POV: todos hablan y vos mirás el agua",
-   "hipotesis": "Idea nueva (cruce motor:pov × visual tres-antes-de-inflar): el adulto que no se distrae en medio del ruido de la familia."
+   "id": "2026-12-25-19",
+   "title": "Año Nuevo en casa, check",
+   "hook": "Año Nuevo en casa, check",
+   "hipotesis": "Cruce motor:checklist × visual abuelo-ni-loco: el 31 en el patio, con la Ballena en la lista."
   },
   {
    "id": "2026-12-21-26",
@@ -1367,18 +1397,6 @@
    "title": "¿Chapoteo o curva?",
    "hook": "Ballena o Rip Curve, ¿cuál es para el tuyo? Para el que recién se anima, la Ballena: rociador y chapoteo tranquilo",
    "hipotesis": "VS por etapa del chico: Ballena (rociador, chapoteo) contra Rip Curve (tobogán con curva), siempre con adulto."
-  },
-  {
-   "id": "2026-12-25-19",
-   "title": "Año Nuevo en casa, check",
-   "hook": "Año Nuevo en casa, check",
-   "hipotesis": "Cruce motor:checklist × visual abuelo-ni-loco: el 31 en el patio, con la Ballena en la lista."
-  },
-  {
-   "id": "2026-12-18-2",
-   "title": "¿Te los dejo el sábado?",
-   "hook": "¿Te puedo dejar a los chicos el sábado? Obvio",
-   "hipotesis": "Chat de hermanas (mecanismo 'abuela de guardavidas'): las reglas que se pasan con los chicos."
   },
   {
    "id": "2026-12-22-30",
@@ -1435,6 +1453,12 @@
    "hipotesis": "Laboratorio (ficha cinco-formas): las formas del arbolito encontradas en la Jirafa, el 24."
   },
   {
+   "id": "2026-12-26-13",
+   "title": "3 cosas antes de vaciarla",
+   "hook": "3 cosas antes de vaciar la pileta al final del día",
+   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): el cierre del día también es cuidado (todos afuera, juguetes afuera, sin charcos)."
+  },
+  {
    "id": "2026-12-19-15",
    "title": "3 cosas antes de un partido en el agua",
    "hook": "Tres cosas antes de jugar un partido en la pileta",
@@ -1445,6 +1469,12 @@
    "title": "POV: el último en irse a cambiar",
    "hook": "POV: sos el último en irse a cambiar para la cena",
    "hipotesis": "Idea nueva (cruce motor:pov × visual tres-antes-de-inflar): el adulto que se cambia último porque mira hasta que sale el último chico."
+  },
+  {
+   "id": "2026-12-27-30",
+   "title": "Tío, ¿venís el domingo?",
+   "hook": "Tío, ¿venís el domingo? Voy al asado",
+   "hipotesis": "Chat sobrino-tío: el tío que no se iba a meter termina con el turno de mirar y el arco."
   },
   {
    "id": "2026-12-19-11",
@@ -1465,28 +1495,10 @@
    "hipotesis": "Idea nueva (cruce motor:ranking × visual papa-una-mas-noche): ranking de lo que termina mojado en Nochebuena, sin que nadie lo planee."
   },
   {
-   "id": "2026-12-26-13",
-   "title": "3 cosas antes de vaciarla",
-   "hook": "3 cosas antes de vaciar la pileta al final del día",
-   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): el cierre del día también es cuidado (todos afuera, juguetes afuera, sin charcos)."
-  },
-  {
-   "id": "2026-12-18-10",
-   "title": "¿Qué hace con la caja?",
-   "hook": "Llega la pileta a casa",
-   "hipotesis": "Idea nueva: quiz de humor sobre la caja como primer juguete, antes del tobogán."
-  },
-  {
-   "id": "2026-12-18-7",
-   "title": "Un gol más y cenamos",
-   "hook": "Un gol más y cenamos",
-   "hipotesis": "Cruce papa-una-mas-noche × visual enero-en-20: escalada de 'uno más' que cierra con toallas y pileta vacía."
-  },
-  {
-   "id": "2026-12-18-25",
-   "title": "Último momento: habló la abuela",
-   "hook": "Último momento: la abuela habló",
-   "hipotesis": "Cruce motor:noticia × visual abuela-en-mis-tiempos: nostalgia de manguera y palangana en tono de noticiero."
+   "id": "2026-12-28-23",
+   "title": "Abuela que cuida, check",
+   "hook": "Abuela que cuida, checklist",
+   "hipotesis": "Cruce motor:checklist × visual papa-no-me-meto: lo que tiene listo la abuela que se queda a cargo de la pileta."
   },
   {
    "id": "2026-12-22-20",
@@ -1495,10 +1507,16 @@
    "hipotesis": "Laboratorio (ficha papa-una-mas-noche) como cartel de reglas: hasta papá tiene prohibido pedir otra."
   },
   {
-   "id": "2026-12-27-30",
-   "title": "Tío, ¿venís el domingo?",
-   "hook": "Tío, ¿venís el domingo? Voy al asado",
-   "hipotesis": "Chat sobrino-tío: el tío que no se iba a meter termina con el turno de mirar y el arco."
+   "id": "2026-12-28-24",
+   "title": "Horario de atención del patio",
+   "hook": "Horario de atención del patio",
+   "hipotesis": "Idea nueva (cruce motor:cartel × visual tres-antes-de-inflar): el cartel de horarios del patio, con las reglas de cuidado como si fuera un comercio."
+  },
+  {
+   "id": "2026-12-28-25",
+   "title": "5 formas del 28",
+   "hook": "5 formas arman el 28 de diciembre",
+   "hipotesis": "Cruce cinco-formas × visual enero-en-20: las formas del 28 de diciembre (con inocentada) sobre tomas reales de la Jirafa."
   },
   {
    "id": "2026-12-19-3",
@@ -1561,6 +1579,12 @@
    "hipotesis": "Cruce motor:checklist × visual abuelo-ni-loco: checklist corto para los Reyes, pedido incluido."
   },
   {
+   "id": "2026-12-28-17",
+   "title": "5 formas de un lunes",
+   "hook": "5 formas arman un lunes de vacaciones",
+   "hipotesis": "Laboratorio (ficha cinco-formas): el lunes de vacaciones armado con las formas del Parque (aro, arco) y el grande que mira."
+  },
+  {
    "id": "2026-12-22-28",
    "title": "Mitos del tío del 24",
    "hook": "Mito: el tío solo viene a comer",
@@ -1571,6 +1595,12 @@
    "title": "El estreno, en 20 segundos",
    "hook": "El estreno, en veinte segundos",
    "hipotesis": "Cruce enero-en-20 × visual cinco-formas: el estreno del regalo contado toma por toma."
+  },
+  {
+   "id": "2026-12-27-27",
+   "title": "¿Panza o rociador?",
+   "hook": "Soak N Splash o Jirafa, ¿cuál va con tu hijo? La Soak N Splash tiene tobogán recto: para el que se tira de panza una y o",
+   "hipotesis": "VS por cómo juega el chico: Soak N Splash (tobogán recto, de panza) contra Jirafa (tobogán y rociador)."
   },
   {
    "id": "2026-12-19-7",
@@ -1615,12 +1645,6 @@
    "hipotesis": "Quiz de identificación del primer día de verano (mecanismo top quiz para comentar la letra)."
   },
   {
-   "id": "2026-12-27-27",
-   "title": "¿Panza o rociador?",
-   "hook": "Soak N Splash o Jirafa, ¿cuál va con tu hijo? La Soak N Splash tiene tobogán recto: para el que se tira de panza una y o",
-   "hipotesis": "VS por cómo juega el chico: Soak N Splash (tobogán recto, de panza) contra Jirafa (tobogán y rociador)."
-  },
-  {
    "id": "2026-12-21-20",
    "title": "Mirá antes de la primera bajada",
    "hook": "Mirá antes de bajar",
@@ -1637,18 +1661,6 @@
    "title": "3 cosas antes de estrenarla el 25",
    "hook": "Tres cosas antes de estrenar la pileta el 25",
    "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): lugar, protector y quién mira, antes del estreno de Navidad."
-  },
-  {
-   "id": "2026-12-18-21",
-   "title": "Viernes, en 20 segundos",
-   "hook": "Viernes, en 20 segundos",
-   "hipotesis": "Laboratorio (ficha enero-en-20): la tarde del viernes narrada en presente."
-  },
-  {
-   "id": "2026-12-18-15",
-   "title": "3 cosas antes de invitar amiguitos",
-   "hook": "Tres cosas antes de invitar amiguitos a la pileta",
-   "hipotesis": "Laboratorio (ficha tres-antes-de-inflar): la previa de una tarde con invitados."
   }
  ]
 }
