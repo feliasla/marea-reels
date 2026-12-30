@@ -398,13 +398,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "animate-pixel",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
    "visual": null,
    "variant": {},
    "caption": "¿El 31 lo pasan en lo de los abuelos? 👵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #abuelos #regalo #pileta #marea",
-   "status": "pending"
+   "status": "posted",
+   "herramienta_fallo": "animate-pixel",
+   "media_id": "17881592448581904",
+   "posted_at": "2026-12-30T18:17-03:00"
   },
   {
    "time": "18:20",
