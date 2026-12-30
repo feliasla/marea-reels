@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-30-30",
+ "title": "Vecino, ¿me prestás el inflador?",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "VECINO, ¿ME PRESTÁS EL INFLADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat de vecinos que resuelve la duda del inflador sin decirlo como publicidad.",
+ "voice_text": "Vecino, ¿me prestás el inflador? ¿Para qué, para la bici? Para la pileta de los chicos. ¿Ese sirve? Sirve cualquier inflador, tiene válvulas comunes. Te lo dejo en la reja. Gracias, después te invito a los chicos. Trato hecho, pero con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tenés un vecino así? 🏡\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #consejos #pileta #marea"
+ ],
+ "chat_nombres": [
+  "Yo",
+  "Vecino"
+ ],
+ "chat_grupo": "Vecinos de la cuadra",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vecinos de la cuadra",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "VECINO, ¿ME",
+     "y": 209,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PRESTÁS EL",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Vecino, ¿me prestás el inflador?",
+     "side": "left",
+     "name": "Yo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "¿Para qué, para la bici?",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.41
+    },
+    {
+     "type": "bubble",
+     "text": "Para la pileta de los chicos.",
+     "side": "left",
+     "name": "Yo",
+     "y": 1030,
+     "at": 4.12
+    },
+    {
+     "type": "bubble",
+     "text": "¿Ese sirve?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.83
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Sirve cualquier inflador, tiene válvulas comunes.",
+     "side": "left",
+     "name": "Yo",
+     "y": 600,
+     "at": 6.64
+    },
+    {
+     "type": "bubble",
+     "text": "Te lo dejo en la reja.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 10.16
+    },
+    {
+     "type": "bubble",
+     "text": "Gracias, después te invito a los chicos.",
+     "side": "left",
+     "name": "Yo",
+     "y": 1040,
+     "at": 11.49
+    },
+    {
+     "type": "bubble",
+     "text": "Trato hecho, pero con un grande mirando.",
+     "side": "right",
+     "name": "",
+     "y": 1290,
+     "at": 14.66
+    }
+   ],
+   "at": 6.64
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.41
+  }
+ ]
+}

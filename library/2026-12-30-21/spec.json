@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-30-21",
+ "title": "Diccionario del patio",
+ "formato": "cartel",
+ "producto": "todos",
+ "gancho": "DICCIONARIO DEL PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (idea de cero, visual mira-la-fila): definiciones de diccionario para las palabras del verano en casa.",
+ "voice_text": "Diccionario del patio. Panzazo: dícese del ruido que se escucha desde la cocina. Cinco minutos: unidad de tiempo que dura toda la tarde. Rociador: lluvia que nadie quiere que pare. Turno: lo que se respeta en el tobogán. Adulto: el que mira desde el borde, siempre. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué palabra le agregarías al diccionario del patio? 📖\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #verano #familia #pileta #marea"
+ ],
+ "visual": "mira-la-fila",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "DICCIONARIO",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DEL PATIO",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PANZAZO:",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DÍCESE DEL",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RUIDO QUE SE",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 1.19
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "CINCO",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MINUTOS:",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "UNIDAD DE",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 5.13
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "ROCIADOR:",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLUVIA QUE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NADIE QUIERE",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤫",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 9.9
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "TURNO: LO QUE",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SE RESPETA EN",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL…",
+     "y": 768,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.93
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "ADULTO: EL",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE MIRA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESDE EL",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 17.26
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.59
+  }
+ ]
+}

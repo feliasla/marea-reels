@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-8",
+ "title": "En mis tiempos, el bolso con milanesas",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "EN MIS TIEMPOS, LAS MILANESAS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce abuela-en-mis-tiempos × visual tres-antes-de-inflar: el viaje a la costa con milanesas contra la costa en el patio.",
+ "voice_text": "La abuela dijo: en mis tiempos, a la costa se iba con un bolso lleno de milanesas. Mirá cuánto le duró. Minuto uno: cuenta las horas de viaje. Minuto cinco: ve a los nietos en la Ballena, en el patio. Minuto diez: dice que este año la costa queda en casa. Minuto quince: la pide con envío Flex y se sienta al borde a mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ibas a la costa con milanesas en el bolso? 🥪\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #vacaciones #pileta #ballena"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "visual": "tres-antes-de-inflar",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-30-13",
+ "title": "Imaginate: la última toalla seca",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "IMAGINATE: LA ÚLTIMA TOALLA SECA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:historia × visual mira-la-fila: un objeto del patio narra la tarde en segunda persona.",
+ "voice_text": "Imaginate que sos la última toalla seca del patio. Todas tus amigas ya están mojadas, colgadas al sol. Vos esperás en la silla. Ves a los chicos salir del rociador de la Ballena. Uno te mira. Otro también. Pero vuelven al agua. Y el grande que mira desde el borde te usa para secarse las manos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa también sobra una toalla seca? 🏖️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #verano #patio #pileta #ballena"
+ ],
+ "visual": "mira-la-fila",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.08",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE: LA",
+     "y": 392,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ÚLTIMA TOALLA",
+     "y": 520,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SECA",
+     "y": 648,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.61",
+   "items": [
+    {
+     "type": "text",
+     "text": "Todas tus amigas ya",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Están mojadas,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Colgadas al sol.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 3.27
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.53",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos esperás en la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Silla.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.44
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.17",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ves a los chicos",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Salir del rociador",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De la ballena.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.05
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.78",
+   "items": [
+    {
+     "type": "text",
+     "text": "Uno te mira.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.4
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "Otro también.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.33
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.44",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vuelven al agua.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.43
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.74",
+   "items": [
+    {
+     "type": "text",
+     "text": "El grande que mira",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Desde el borde te",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Usa para…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 14.98
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.3",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.65
+  }
+ ]
+}

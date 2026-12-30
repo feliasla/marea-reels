@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-30-22",
+ "title": "¿Desde qué edad?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿DESDE QUÉ EDAD?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:quiz × visual papa-una-mas-noche: la duda de edad más común, respondida con la regla de siempre.",
+ "voice_text": "¿Desde qué edad se recomienda una pileta inflable con tobogán? A) desde el año, B) desde los dos años, C) desde los ocho. Pensalo. La respuesta correcta es la B. Desde los dos años, y siempre con un adulto mirando, aunque haya poca agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Sabías la respuesta? Contame en los comentarios 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #quiz #chicos #pileta #marea"
+ ],
+ "visual": "papa-una-mas-noche",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿DESDE QUÉ",
+     "y": 524,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EDAD?",
+     "y": 675,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) desde el año",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "desde"
+    },
+    {
+     "type": "pill",
+     "text": "B) desde los dos años",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "desde"
+    },
+    {
+     "type": "pill",
+     "text": "C) desde los ocho",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "desde"
+    }
+   ],
+   "at": 3.41
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 7.88
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.05
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESDE LOS DOS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "AÑOS, Y",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE CON…",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.29
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.26",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 18.4
+  }
+ ]
+}

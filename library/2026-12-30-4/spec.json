@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-30-4",
+ "title": "En mis tiempos, la libreta del almacén",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "EN MIS TIEMPOS, LA LIBRETA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: la libreta que anotaba fiado termina anotando MAREA.",
+ "voice_text": "La abuela dijo: en mis tiempos, todo se anotaba en la libreta del almacén. Mirá cuánto le duró. Minuto uno: saca la libreta para anotar las bajadas. Minuto cinco: los nietos toman la curva de la Rip Curve. Minuto diez: pregunta dónde se consigue. Minuto quince: anota MAREA, con envío Flex, para su patio. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu barrio había libreta del almacén? 📒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #ripcurve #pileta #regalo"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

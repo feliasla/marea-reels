@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-30-27",
+ "title": "¿Curva o de panza?",
+ "formato": "vs",
+ "producto": "rip",
+ "gancho": "¿CURVA O DE PANZA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS de los dos toboganes: elegir por cómo se tira el chico.",
+ "voice_text": "¿Rip Curve o Soak N Splash? Mirá cómo baja tu hijo. Si le gusta tomar la curva, la Rip Curve trae tobogán con curva. Si vive tirándose de panza, el Soak N Splash trae tobogán recto. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo es de curva o de panza? 🌀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#ripcurve #soaknsplash #regalo #pileta #marea"
+ ],
+ "vs": [
+  "rip",
+  "soak"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Soak N Splash"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CURVA O DE PANZA?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "soak_cut.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Soak N Splash"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mirá cómo baja tu hijo.",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 2.67
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI LE GUSTA",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "TOMAR LA",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CURVA, LA…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 4.14
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.25",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si vive tirándose de panza, el…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 8.11
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS SE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLAN CON",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 12.02
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@0.61",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 15.59
+  }
+ ]
+}

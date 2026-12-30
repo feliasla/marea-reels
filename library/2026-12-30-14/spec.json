@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-14",
+ "title": "Cinco minutos, y el vitel toné",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "CINCO MINUTOS, Y EL VITEL TONÉ",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la cocina de fin de año se muda al borde de la pileta.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que preparo el vitel toné. Mirá cuánto le duró. Minuto uno: corta la carne mirando por la ventana. Minuto cinco: se lleva la tabla afuera, al lado del Parque. Minuto diez: una pelota casi cae en la salsa. Minuto quince: mamá al borde, con el vitel toné a medias, mirando el partido. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa el vitel toné es fijo? 🍽️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #añonuevo #humor #pileta #parqueacuatico"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

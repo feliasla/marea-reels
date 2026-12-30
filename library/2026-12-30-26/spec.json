@@ -1,0 +1,276 @@
+{
+ "id": "2026-12-30-26",
+ "title": "Mitos del inflador",
+ "formato": "mito",
+ "producto": "todos",
+ "gancho": "MITOS DEL INFLADOR",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Mito sobre dudas de compra: inflador, edad y adulto mirando.",
+ "voice_text": "Mitos de inflar una pileta en casa. Mito: hace falta un inflador especial. Verdad: se infla con cualquier inflador, tiene válvulas comunes. Mito: si es inflable, no hace falta mirar. Verdad: siempre un adulto mirando. Mito: es para chicos de cualquier edad. Verdad, a medias: se recomienda desde los dos años, con un grande al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál te creías? 🤔\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mitos #cuidado #consejos #pileta #marea"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "MITOS DEL",
+     "y": 524,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLADOR",
+     "y": 675,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "stamp",
+     "text": "¿MITO?",
+     "color": "red",
+     "y": 1080,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: HACE",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FALTA UN",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLADOR",
+     "y": 1101,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 4.07
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD: SE",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLA CON",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 1101,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.84
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: SI ES",
+     "y": 813,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLABLE, NO",
+     "y": 950,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HACE FALTA…",
+     "y": 1087,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 11.99
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD:",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE UN",
+     "y": 950,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ADULTO",
+     "y": 1101,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 17.44
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "MITO",
+     "color": "red",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "MITO: ES PARA",
+     "y": 822,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHICOS DE",
+     "y": 950,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 1078,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 21.43
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "VERDAD",
+     "color": "green",
+     "y": 420,
+     "size": 150
+    },
+    {
+     "type": "text",
+     "text": "VERDAD, A",
+     "y": 799,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MEDIAS: SE",
+     "y": 950,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RECOMIENDA",
+     "y": 1101,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 24.24
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-02.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 30.27
+  }
+ ]
+}

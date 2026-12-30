@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-7",
+ "title": "En mis tiempos, la vereda regada",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "EN MIS TIEMPOS, LA VEREDA REGADA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: de regar la vereda a elegir la pileta de Reyes con los nietos.",
+ "voice_text": "La abuela dijo: en mis tiempos, contra el calor, se regaba la vereda a la tarde. Mirá cuánto le duró. Minuto uno: agarra la manguera para regar. Minuto cinco: los nietos le piden una pileta para Reyes. Minuto diez: elige con ellos entre tobogán, rociador o aro. Minuto quince: ya la pidió en Marea, y eligió su silla para mirar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu cuadra también regaban la vereda? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #reyesmagos #regalo #pileta #marea"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

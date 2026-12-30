@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-19",
+ "title": "El 30, en 20 segundos",
+ "formato": "noticia",
+ "producto": "jirafa",
+ "gancho": "EL 30, EN 20 SEGUNDOS",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha enero-en-20): el penúltimo día del año contado en planos cortos.",
+ "voice_text": "El 30 de diciembre, en 20 segundos. Persianas que se abren. La manguera llena la pileta. Alguien sube al tobogán de la Jirafa. Baja. El rociador salpica. Otro espera su turno. Un grande mira desde el borde. Una toalla al sol. Otra bajada. Y otra. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cómo arranca tu 30 de diciembre? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#verano #añonuevo #patio #pileta #jirafa"
+ ],
+ "ficha": "enero-en-20",
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "familia": "broll",
+ "herramienta": "ffmpeg"
+}

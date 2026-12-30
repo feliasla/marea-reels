@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-30-23",
+ "title": "¿Cuál es para ir de panza?",
+ "formato": "quiz",
+ "producto": "soak",
+ "gancho": "¿CUÁL ES PARA IR DE PANZA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Quiz de producto (mecanismo de '¿Cuál tiene la curva?'): ordenar el catálogo por cómo juega el chico.",
+ "voice_text": "¿Cuál de las piletas de Marea tiene el tobogán recto para tirarse de panza? A) la Jirafa, B) el Parque acuático, C) el Soak N Splash. Pensalo. La respuesta correcta es la C. El Soak N Splash tiene tobogán recto, de panza. Si buscás aro y arco, es el Parque. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #soaknsplash #regalo #pileta #marea"
+ ],
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL ES PARA",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "IR DE PANZA?",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la Jirafa",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) el Parque acuático",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) el Soak N Splash",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    }
+   ],
+   "at": 4.53
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 10.32
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 10.85
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL SOAK N",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SPLASH TIENE",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 12.95
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.12",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si buscás aro y arco, es…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 16.92
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.08",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.23
+  }
+ ]
+}

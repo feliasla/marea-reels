@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-30-24",
+ "title": "7 días para Reyes",
+ "formato": "dato",
+ "producto": "todos",
+ "gancho": "7 DÍAS PARA REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:dato × visual mama-cinco-minutitos: cuenta regresiva a Reyes con guía rápida de modelo.",
+ "voice_text": "Faltan 7 días para Reyes. Si piden tobogán, mirá la Jirafa, o la Rip Curve, que tiene curva. Si piden rociador, la Ballena. Si piden partido, el Parque acuático, con aro y arco. Si piden panzazos, el Soak N Splash. Pedila con envío Flex. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le piden tus hijos a los Reyes? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #chicos #pileta #marea"
+ ],
+ "visual": "mama-cinco-minutitos",
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "7",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "7 DÍAS PARA",
+     "y": 1044,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REYES",
+     "y": 1195,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-00.mp4@0.51",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si piden tobogán, mirá la jirafa…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 3.17
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI PIDEN",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ROCIADOR, LA",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "BALLENA.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.7
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.2",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si piden partido, el parque…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 9.75
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI PIDEN",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANZAZOS, EL",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOAK N",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 13.2
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.62",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Pedila con envío flex.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.95
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@0.38",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.4
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-30-28",
+ "title": "Excusas para no salir",
+ "formato": "ranking",
+ "producto": "parque",
+ "gancho": "EXCUSAS PARA NO SALIR",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: ranking de excusas de los chicos para no salir del agua (identificación).",
+ "voice_text": "Ranking de excusas para no salir de la pileta. Puesto cinco: todavía no me arrugué. Puesto cuatro: el agua está tibia. Puesto tres: falta el desempate en el arco. Puesto dos: mi primo recién llegó. Puesto uno: una más y salgo, te lo juro. Y el grande que mira ya sabe cómo termina. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál es la excusa favorita en tu casa? 😂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#humor #chicos #verano #pileta #parqueacuatico"
+ ],
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EXCUSAS PARA",
+     "y": 231,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "NO SALIR",
+     "y": 368,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: todavía no me…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 2.69
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO: EL",
+     "y": 640,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "AGUA ESTÁ",
+     "y": 791,
+     "size": 124,
+     "color": "navy"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 5.04
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO TRES:",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FALTA EL",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "PARQUE ACUÁTICO",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 8.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MI PRIMO",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "RECIÉN LLEGÓ.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 13.5
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "zoom"
+    },
+    {
+     "type": "pill",
+     "text": "Puesto uno: una más y salgo…",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 18.51
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL GRANDE QUE",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRA YA SABE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CÓMO…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 23.48
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.07
+  }
+ ]
+}

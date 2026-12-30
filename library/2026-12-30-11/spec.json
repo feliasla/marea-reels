@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-30-11",
+ "title": "Yo hago las compras del 31",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "YO HAGO LAS COMPRAS DEL 31",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto) con conversión: la lista de compras del 31 que suma la pileta con Flex.",
+ "voice_text": "Imaginate: papá dijo, yo hago las compras del 31, no me meto. Mirá cuánto le duró. Minuto uno: arma la lista en la heladera. Minuto cinco: anota pan dulce, sidra y una pileta Marea con envío Flex. Minuto diez: ya está pensando dónde ponerla. Minuto quince: papá en el patio, eligiendo el lugar más parejo, con la lista sin terminar. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué no puede faltar en tu lista del 31? 📝\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #papá #humor #pileta #marea"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-30-9",
+ "title": "Ni loco suelto el diario",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "NI LOCO SUELTO EL DIARIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el diario que no se suelta termina de guante de arquero.",
+ "voice_text": "El abuelo dijo: ni loco suelto el diario, que estoy con los avisos. Mirá cuánto le duró. Minuto uno: lee bajo la sombra. Minuto cinco: espía por arriba del diario el arco del Parque. Minuto diez: dobla el diario y lo usa de guante de arquero. Minuto quince: el abuelo al borde, sin diario, mirando cada tiro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu abuelo también lee el diario entero? 📰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #humor #familia #pileta #parqueacuatico"
+ ],
+ "ficha": "abuelo-ni-loco",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}
