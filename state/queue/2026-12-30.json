@@ -159,13 +159,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "animacion",
    "ficha": "papa-no-me-meto",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Qué no puede faltar en tu lista del 31? 📝\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #papá #humor #pileta #marea",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "papa-no-me-meto",
+   "error": "render"
   },
   {
    "time": "11:40",
