@@ -712,5 +712,177 @@
     "e": "cta"
    }
   ]
+ },
+ {
+  "id": "p14",
+  "titulo": "El ventilador apunta a vos",
+  "formato": "culpa-siesta",
+  "perro": "caramelo",
+  "porque": "(a)+(e) escena que el dueño ya vivió + culpa tierna: el tipo que mejor anduvo (Lola 1721 y Tito 1549, los dos con ventilador). Situación nueva: siesta de domingo, ventilador para vos y el perro en el piso. Sin patitas; remate humor.",
+  "caption": "Domingo, siesta, ventilador para vos… ¿y él? 😅 ¿Te pasó?\n\n#perros #siesta #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Domingo de siesta. El ventilador apuntando a vos, y tu perro en el piso.",
+    "e": "ventilador"
+   },
+   {
+    "t": "A vos el aire te seca la cara, y te dormís enseguida.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro jadea, con la lengua afuera, mirándote.",
+    "e": "jadea"
+   },
+   {
+    "t": "Se levanta, da una vuelta, y se tira en otra baldosa.",
+    "e": "mudanza"
+   },
+   {
+    "t": "No es que no quiera dormir con vos: tiene calor.",
+    "e": "senal",
+    "p": {
+     "n": 3
+    }
+   },
+   {
+    "t": "Esta vez, la siesta también es para él: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La apoyás al lado del sillón, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y cierra los ojos.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y el ventilador, por fin, es todo tuyo.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p15",
+  "titulo": "Te recibe jadeando en el pasillo",
+  "formato": "culpa-llegada",
+  "perro": "chocolate",
+  "porque": "(a)+(e) escena reconocible + culpa tierna (el tipo ganador), otra situación: volver del trabajo y encontrarlo tirado en el pasillo (eco de Pancho y el oasis del pasillo, 1281). Remate tierno con vuelta al gancho.",
+  "caption": "Llegás y te recibe así 🥵 ¿El tuyo también te espera en el pasillo?\n\n#perros #mascotas #calor #perrosargentina",
+  "lineas": [
+   {
+    "t": "Llegás del trabajo, y tu perro te recibe jadeando en el pasillo.",
+    "e": "jadea"
+   },
+   {
+    "t": "Pasó toda la tarde solo, con la casa hirviendo.",
+    "e": "termica"
+   },
+   {
+    "t": "Vos abrís la ventana, y te sacás las zapatillas.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro no se puede sacar nada, y casi no transpira.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "Solo por las patitas, y no le alcanza.",
+    "e": "patitas"
+   },
+   {
+    "t": "Por eso lo encontrás tirado en la baldosa del pasillo.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Que mañana te espere arriba de su manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La dejás en su rincón antes de salir, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta arriba, y te espera más tranquilo.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y la próxima vez, te recibe con la cola, no con la lengua.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p16",
+  "titulo": "Carta de tu perro desde el baño",
+  "formato": "carta-del-perro",
+  "perro": "negro",
+  "porque": "(c)+(e) idea nueva: habla el perro en primera persona, una carta con humor tierno. Arranca con escena (el piso del baño) y no con explicación. Sin patitas; cierre con posdata.",
+  "caption": "Te llegó una carta de tu perro 💌🐶 Mandásela a quien la necesite.\n\n#perros #humor #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Querido humano: te escribo desde el piso del baño.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Ya probé la cocina, el pasillo, y abajo de tu cama.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Todo se calienta apenas me acuesto.",
+    "e": "dato",
+    "p": {
+     "texto": "Todo se calienta"
+    }
+   },
+   {
+    "t": "Vos tenés ventilador. Yo tengo un abrigo de pelo que no me saco.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "No me quejo, eh. Solo jadeo un poquito.",
+    "e": "jadea"
+   },
+   {
+    "t": "Te dejo una idea: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel. No hay excusa.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La ponés en mi rincón, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Me acuesto, siento la tela fresca, y te devuelvo el baño.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Firma: tu perro, que te quiere aunque haga calor.",
+    "e": "siesta"
+   },
+   {
+    "t": "Posdata: comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
  }
 ]
