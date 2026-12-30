@@ -143,9 +143,11 @@
    "visual": "motor",
    "variant": {},
    "caption": "¿Qué más lleva la mochila de tu casa? 🎒\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#checklist #cuidado #verano #pileta #marea",
-   "status": "retry",
+   "status": "posted",
    "ficha_fallo": "enero-en-20",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134452744920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134452744920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "17926048827241382",
+   "posted_at": "2026-12-30T11:03-03:00"
   },
   {
    "time": "11:00",
