@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-01-27",
+ "title": "¿Hermano chico o hermano grande?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿HERMANO CHICO O GRANDE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por perfil de hijo: rociador para el que ama mojarse, aro y arco para el que patea; combo si hay dos.",
+ "voice_text": "¿Hermano chico o hermano grande? Si el más chico ama que lo mojen desde arriba, Ballena: tiene rociador. Si el más grande no para de patear, Parque acuático: arco y aro de básquet. ¿Y si tenés los dos? Combo, y que el chico festeje los goles del grande. Y siempre, un adulto al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál le toca a cada uno de tus hijos? 👦👧\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #regalo #reyesmagos #pileta #marea"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "valid_until": "2027-01-05"
+}

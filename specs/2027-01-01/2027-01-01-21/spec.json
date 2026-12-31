@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-01-21",
+ "title": "La vez que Tito espió por la medianera",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "LA VEZ DE LA MEDIANERA",
+ "rol": "alcance",
+ "cta": "compartir",
+ "ficcion": true,
+ "hipotesis": "Idea nueva (ficha historia-3d-maqueta, tema vecino, ficción marcada): misterio del otro lado de la pared y giro en el patio propio con un grande mirando.",
+ "voice_text": "La vez que Tito espió por la medianera. Un barrio del conurbano, una tarde de enero. Hace un calor que derrite las veredas. Tito, con su piluso amarillo, busca sombra y no encuentra. Del otro lado de la medianera se escuchan gritos, chapuzones y una pelota que pega en un aro. Tito se asoma por un agujerito de la pared, pero solo ve un pedazo de cielo. Pasa la tarde entera imaginando qué hay del otro lado. A la mañana siguiente, el giro: los gritos se escuchan en su propio patio. Su papá infla un Parque acuático y se sienta al borde a mirar. Tito ya no espía: juega. Mandáselo a alguien que también espiaba al vecino.",
+ "post": [
+  "La vez que Tito espió por la medianera 👀\nUna tarde de enero, del otro lado de la pared se escuchaban chapuzones y una pelota contra un aro.\nAl otro día, los gritos salían de su propio patio. (Ficción)\n\nEnviáselo a ese amigo que no lo sabía 📩\n#historias #verano #conurbano #infancia"
+ ],
+ "ficha": "historia-3d-maqueta",
+ "tema": "vecino",
+ "portada": [
+  "LA MEDIANERA",
+  "¿QUÉ HAY?"
+ ],
+ "lugar": "UN BARRIO DEL CONURBANO · enero",
+ "remate": "Los gritos ahora salen de su propio patio.",
+ "escenas": [
+  "portada",
+  "ciudad_manana",
+  "calle_calor",
+  "sombra",
+  "real",
+  "sombra",
+  "ciudad_manana",
+  "ciudad_manana",
+  "real",
+  "real"
+ ]
+}

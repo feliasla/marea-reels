@@ -1,0 +1,34 @@
+{
+ "id": "2027-01-01-20",
+ "title": "¿Por qué amanece más blanda?",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "¿POR QUÉ AMANECE MÁS BLANDA?",
+ "rol": "alcance",
+ "cta": "compartir",
+ "hipotesis": "Laboratorio (ficha curiosidad-2d, tema noche) × visual enero-en-20: la ley de Charles explica por qué el inflable amanece blando sin estar pinchado.",
+ "voice_text": "¿Por qué el inflable amanece más blando, aunque no tenga agujero? En mil setecientos ochenta y tres, en París, Jacques Charles hizo volar el primer globo de hidrógeno. Años después, describió algo que hoy lleva su nombre: un gas, cuando se enfría, ocupa menos lugar. Con la pileta pasa lo mismo. De noche, el aire de adentro se enfría, ocupa menos y la pileta se ablanda. Al sol, vuelve a estar firme. No está pinchada: es física. Mandáselo a alguien que no lo sabía.",
+ "post": [
+  "¿Por qué el inflable amanece más blando, aunque no tenga agujero? 🤔\n\nEn 1783 Jacques Charles hizo volar en París el primer globo de hidrógeno.\nDespués describió que un gas ocupa menos lugar cuando se enfría: de noche, el aire de la pileta se achica.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #ciencia #física"
+ ],
+ "ficha": "curiosidad-2d",
+ "visual": "enero-en-20",
+ "tema": "noche",
+ "pregunta": "¿Por qué el inflable amanece más blando, aunque no tenga agujero?",
+ "remate": "De noche el aire se enfría y ocupa menos: no está pinchada.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "PARÍS · 1783: el primer globo de hidrógeno"
+  },
+  {
+   "e": "aire_frio",
+   "rotulo": "LEY DE CHARLES"
+  },
+  "real",
+  "aire_frio",
+  "aire_calor",
+  "real"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-25",
+ "title": "Vecina, perdón por los gritos",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿QUÉ SON ESOS GRITOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de vecinos (mecanismo del top de chats): el ruido del estreno lleva a preguntar cuál es y dónde se consigue.",
+ "voice_text": "¿Qué son esos gritos desde temprano? Perdón, estrenamos el Soak N Splash. ¿El tobogán de panza? Ese, el recto. ¿Y los chicos solos? No, yo estoy al lado, mirando. ¿Y dónde se consigue? Buscala como Marea. Mañana te mando a los míos, entonces. Traé protector. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu vecina ya escuchó los gritos? 😅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #verano #pileta #soaknsplash"
+ ],
+ "chat_nombres": [
+  "Vecina",
+  "Yo"
+ ],
+ "chat_grupo": "Vecinos del pasaje"
+}

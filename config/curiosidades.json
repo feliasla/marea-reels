@@ -99,7 +99,7 @@
    ],
    "producto": "ballena",
    "ojo": "reserva: el 30/11 ya salió 'No está pinchada: es física' (mismo ángulo). Usar después de que pase un mes.",
-   "usado": null
+   "usado": "2027-01-01"
   }
  ],
  "historias": {
@@ -204,7 +204,7 @@
      "calle_calor",
      "sombra"
     ],
-    "usado": null,
+    "usado": "2027-01-01",
     "reserva": "faltan escenas propias (medianera, patio): se suman cuando salga"
    }
   ]

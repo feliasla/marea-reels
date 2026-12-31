@@ -1,0 +1,20 @@
+{
+ "id": "2027-01-02-25",
+ "title": "Primo, ¿qué le pediste a los Reyes?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "PRIMO, ¿QUÉ LE PEDISTE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de primos (mecanismo del top '¿El 31 dónde lo pasamos?'): los primos se reparten Rip Curve y Parque para Reyes.",
+ "voice_text": "Primo, ¿qué le pediste a los Reyes? Una pileta, como la tuya. ¿La Jirafa? No, la de la curva, el Rip Curve. ¿Y tu mamá sabe? Le mandé foto: buscá Marea. Yo hice lo mismo con el Parque. Entonces este verano hacemos torneo. Con un grande mirando, eso sí. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron tus hijos a los Reyes? 🐫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #reyesmagos #regalo #pileta #ripcurve"
+ ],
+ "chat_nombres": [
+  "Primo",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🐫",
+ "valid_until": "2027-01-05"
+}
