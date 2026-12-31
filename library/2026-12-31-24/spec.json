@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-31-24",
+ "title": "1 regla para el año nuevo",
+ "formato": "dato",
+ "producto": "todos",
+ "gancho": "1 REGLA PARA EL AÑO NUEVO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:dato × visual mama-cinco-minutitos: el número es una sola regla, la del adulto mirando.",
+ "voice_text": "1 regla para empezar el año en la pileta: siempre un grande mirando. No importa si hay poca agua. No importa si el primo es grande. No importa si es la fiesta. Uno mira, los demás festejan, y se van turnando. Con esa regla, el verano rinde. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién hace el primer turno en tu casa? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #añonuevo #chicos #pileta #marea"
+ ],
+ "visual": "mama-cinco-minutitos",
+ "valid_until": "2027-01-01",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "1",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "1 REGLA PARA",
+     "y": 1051,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL AÑO NUEVO",
+     "y": 1188,
+     "size": 113,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No importa si hay poca agua.",
+     "y": 1300,
+     "size": 54,
+     "icon": "💧"
+    }
+   ],
+   "at": 3.75
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO IMPORTA SI",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL PRIMO ES",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "✅",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 5.4
+  },
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.1",
+   "items": [
+    {
+     "type": "pill",
+     "text": "No importa si es la fiesta.",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 7.27
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "UNO MIRA, LOS",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DEMÁS",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FESTEJAN, Y",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 9.8
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.75",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Con esa regla, el verano rinde.",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 14.73
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-02.mp4@0.0",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.86
+  }
+ ]
+}

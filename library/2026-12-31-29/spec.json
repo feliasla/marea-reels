@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-31-29",
+ "title": "¿Quién trae malla el 1?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "¿QUIÉN TRAE MALLA EL 1?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de primos (mecanismo del top '¿El 31 dónde lo pasamos?'): el plan del 1 de enero con turnos de mirar.",
+ "voice_text": "¿Mañana hay pileta en tu casa? Sí, desde temprano. ¿Cuál tienen? La del tobogán con curva, la Rip Curve. ¿Llevo malla? Malla, toalla y protector. ¿Y quién mira? Mi papá a la mañana, el tuyo a la tarde. Buenísimo, ¿dónde la consiguieron? Buscala como Marea. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El 1 de enero hay pileta en tu casa? 🩱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #añonuevo #ripcurve #pileta #marea"
+ ],
+ "chat_nombres": [
+  "Prima",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🎉",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🎉",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUIÉN TRAE",
+     "y": 284,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MALLA EL 1?",
+     "y": 435,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Mañana hay pileta en tu casa?",
+     "side": "left",
+     "name": "Prima",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, desde temprano.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 3.35
+    },
+    {
+     "type": "bubble",
+     "text": "¿Cuál tienen?",
+     "side": "left",
+     "name": "Prima",
+     "y": 1030,
+     "at": 4.91
+    },
+    {
+     "type": "bubble",
+     "text": "La del tobogán con curva, la Rip Curve.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 5.96
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Llevo malla?",
+     "side": "left",
+     "name": "Prima",
+     "y": 600,
+     "at": 8.95
+    },
+    {
+     "type": "bubble",
+     "text": "Malla, toalla y protector.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.76
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y quién mira?",
+     "side": "left",
+     "name": "Prima",
+     "y": 980,
+     "at": 11.86
+    },
+    {
+     "type": "bubble",
+     "text": "Mi papá a la mañana, el tuyo a la tarde.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 12.45
+    }
+   ],
+   "at": 8.95
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Buenísimo, ¿dónde la consiguieron?",
+     "side": "left",
+     "name": "Prima",
+     "y": 600,
+     "at": 15.11
+    },
+    {
+     "type": "bubble",
+     "text": "Buscala como Marea.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 19.32
+    }
+   ],
+   "at": 15.11
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.41",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.45
+  }
+ ]
+}

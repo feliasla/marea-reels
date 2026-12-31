@@ -1,0 +1,229 @@
+{
+ "id": "2026-12-31-13",
+ "title": "Imaginate: el último chapuzón del año",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "EL ÚLTIMO CHAPUZÓN DEL AÑO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:historia × visual mira-la-fila): el último chapuzón del año narrado como personaje.",
+ "voice_text": "Imaginate que sos el último chapuzón del año. Llevás todo el día esperando en la fila. Ves bajar al de la gorra, a la de las antiparras, al más chico. Arriba del tobogán de la Jirafa, alguien grita: el último. Abajo, un grande mira desde el borde. Y cuando por fin llegás, salpicás a todos. Feliz año. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién se tira el último chapuzón del año en tu casa? 💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #verano #chicos #pileta #jirafa"
+ ],
+ "visual": "mira-la-fila",
+ "valid_until": "2026-12-31",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.46",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "EL ÚLTIMO",
+     "y": 383,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CHAPUZÓN DEL",
+     "y": 520,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AÑO",
+     "y": 657,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.21",
+   "items": [
+    {
+     "type": "text",
+     "text": "Llevás todo el día",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Esperando en la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Fila.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.27
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.77",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ves bajar al de la",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Gorra, a la de las…",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.62
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.78",
+   "items": [
+    {
+     "type": "text",
+     "text": "Arriba del tobogán",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De la jirafa,",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Alguien grita: el",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.33
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.4",
+   "items": [
+    {
+     "type": "text",
+     "text": "Abajo, un grande",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Mira desde el borde.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 15.9
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.58",
+   "items": [
+    {
+     "type": "text",
+     "text": "Cuando por fin",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Llegás, salpicás a",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Todos.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.87
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.01",
+   "items": [
+    {
+     "type": "text",
+     "text": "Feliz año.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 25.36
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.31",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 26.16
+  }
+ ]
+}

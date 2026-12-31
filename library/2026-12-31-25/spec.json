@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-31-25",
+ "title": "Pedido para Reyes, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "PEDIDO PARA REYES, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (cruce motor:checklist × visual enero-en-20): la guía de modelos como checklist de pedido para Reyes.",
+ "voice_text": "Pedido para Reyes, check. Edad: desde dos años. Tobogán: Jirafa o Rip Curve. Rociador: Ballena. Aro y arco: Parque. Panzazos: Soak N Splash. Inflador: cualquiera. Envío: Flex. Lugar: parejo. Grande: mirando. Zapatos: en la ventana. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya tenés el pedido de Reyes? 👑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #regalo #checklist #pileta #marea"
+ ],
+ "visual": "enero-en-20",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PEDIDO PARA",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "REYES, CHECK",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "PEDIDO PARA REYES, C",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Edad: desde dos años.",
+     "y": 580,
+     "keep": true,
+     "at": 2.07
+    },
+    {
+     "type": "check",
+     "text": "Tobogán: jirafa o rip…",
+     "y": 740,
+     "keep": true,
+     "at": 3.84
+    },
+    {
+     "type": "check",
+     "text": "Rociador: ballena.",
+     "y": 900,
+     "keep": true,
+     "at": 6.39
+    },
+    {
+     "type": "check",
+     "text": "Aro y arco: parque.",
+     "y": 1060,
+     "keep": true,
+     "at": 7.85
+    },
+    {
+     "type": "check",
+     "text": "Panzazos: soak n splas",
+     "y": 1220,
+     "keep": true,
+     "at": 9.88
+    },
+    {
+     "type": "check",
+     "text": "Inflador: cualquiera.",
+     "y": 1380,
+     "keep": true,
+     "at": 12.67
+    },
+    {
+     "type": "check",
+     "text": "Envío: flex.",
+     "y": 580,
+     "keep": true,
+     "at": 14.55
+    },
+    {
+     "type": "check",
+     "text": "Lugar: parejo.",
+     "y": 740,
+     "keep": true,
+     "at": 15.94
+    },
+    {
+     "type": "check",
+     "text": "Grande: mirando.",
+     "y": 900,
+     "keep": true,
+     "at": 17.17
+    },
+    {
+     "type": "check",
+     "text": "Zapatos: en la ventana",
+     "y": 1060,
+     "keep": true,
+     "at": 18.75
+    }
+   ],
+   "at": 2.07
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@0.13",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.76
+  }
+ ]
+}

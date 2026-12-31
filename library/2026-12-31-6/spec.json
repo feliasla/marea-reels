@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-31-6",
+ "title": "En mis tiempos, la quinta del tío",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "EN MIS TIEMPOS, LA QUINTA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos) con conversión: la quinta de antes es el patio de hoy; la abuela quiere una en su casa.",
+ "voice_text": "La abuela dijo: en mis tiempos, en verano nos íbamos a la quinta del tío. Mirá cuánto le duró. Minuto uno: cuenta del árbol de higos. Minuto cinco: los nietos arman su quinta en el patio, con la pileta. Minuto diez: ella reparte los turnos del tobogán. Minuto quince: pide una igual para su casa, para cuando la visiten. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Había una quinta en tu familia? 🌳\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #nostalgia #vacaciones #pileta #marea"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

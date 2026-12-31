@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-31-14",
+ "title": "Cinco minutos, que me peino",
+ "formato": "pov",
+ "producto": "soak",
+ "gancho": "CINCO MINUTOS, QUE ME PEINO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): el peinado del 31 que no sobrevive al primer panzazo.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que me peino para la noche. Mirá cuánto le duró. Minuto uno: cepillo en la mano, la mirada en la ventana. Minuto cinco: se peina en el patio, al lado del Soak N Splash. Minuto diez: un panzazo le moja el flequillo. Minuto quince: mamá al borde, despeinada, mirando a los chicos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Llegás peinada al brindis? 💇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #añonuevo #humor #pileta #soaknsplash"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

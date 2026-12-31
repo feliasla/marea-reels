@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-31-30",
+ "title": "Pa, ¿puedo pedir un deseo?",
+ "formato": "chat",
+ "producto": "parque",
+ "gancho": "PA, ¿PUEDO PEDIR UN DESEO?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat padre-hijo: el deseo de las doce se vuelve carta de Reyes.",
+ "voice_text": "Pa, ¿a las doce puedo pedir un deseo? Sí, el que quieras. ¿Puede ser una pileta para Reyes? Puede ser, ¿cuál querés? La que tiene aro y arco. El Parque acuático. ¿Y cómo se pide? En la carta, con nombre y todo. ¿Y vos me mirás cuando juegue? Siempre, desde el borde. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué deseo pide tu hijo a las doce? 🌟\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #reyesmagos #regalo #pileta #parqueacuatico"
+ ],
+ "chat_nombres": [
+  "Hijo",
+  "Papá"
+ ],
+ "chat_grupo": "Papá 💙",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Papá 💙",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PA, ¿PUEDO",
+     "y": 209,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PEDIR UN",
+     "y": 360,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "Pa, ¿a las doce puedo pedir un deseo?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Sí, el que quieras.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.19
+    },
+    {
+     "type": "bubble",
+     "text": "¿Puede ser una pileta para Reyes?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 1030,
+     "at": 3.6
+    },
+    {
+     "type": "bubble",
+     "text": "Puede ser, ¿cuál querés?",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 5.57
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "La que tiene aro y arco.",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 7.06
+    },
+    {
+     "type": "bubble",
+     "text": "El Parque acuático.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 8.77
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y cómo se pide?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 980,
+     "at": 9.79
+    },
+    {
+     "type": "bubble",
+     "text": "En la carta, con nombre y todo.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 11.02
+    }
+   ],
+   "at": 7.06
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y vos me mirás cuando juegue?",
+     "side": "left",
+     "name": "Hijo",
+     "y": 600,
+     "at": 13.01
+    },
+    {
+     "type": "bubble",
+     "text": "Siempre, desde el borde.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 14.56
+    }
+   ],
+   "at": 13.01
+  },
+  {
+   "bg": "photo:par_box.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.83
+  }
+ ]
+}

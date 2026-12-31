@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-31-22",
+ "title": "¿Cuál te moja desde arriba?",
+ "formato": "quiz",
+ "producto": "ballena",
+ "gancho": "¿CUÁL TE MOJA DESDE ARRIBA?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:quiz × visual papa-una-mas-noche: quiz de producto por el rociador.",
+ "voice_text": "¿Cuál de estas piletas de Marea trae rociador? A) la Rip Curve, B) el Soak N Splash, C) la Ballena. Pensalo. La respuesta correcta es la C. La Ballena trae rociador, igual que la Jirafa. Si tu hijo vive bajo la manguera, empezá por ahí. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Acertaste? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #ballena #regalo #pileta #marea"
+ ],
+ "visual": "papa-una-mas-noche",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CUÁL TE MOJA",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "DESDE ARRIBA?",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) la Rip Curve",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    },
+    {
+     "type": "pill",
+     "text": "B) el Soak N Splash",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "el"
+    },
+    {
+     "type": "pill",
+     "text": "C) la Ballena",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "la"
+    }
+   ],
+   "at": 2.37
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "PENSALO.",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 6.76
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "bal2.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.2
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LA BALLENA",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TRAE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ROCIADOR,",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 9.03
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.44",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si tu hijo vive bajo la…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 11.96
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.58",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.99
+  }
+ ]
+}

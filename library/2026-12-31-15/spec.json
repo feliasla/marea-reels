@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-31-15",
+ "title": "Cinco minutos, y los saludos",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "CINCO MINUTOS, Y LOS SALUDOS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos) con conversión: el saludo de año nuevo que termina en '¿dónde la consiguieron?'.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que mando los saludos de año nuevo. Mirá cuánto le duró. Minuto uno: deja el celular en la mesa, lejos del agua. Minuto cinco: graba un saludo corto desde el borde del Parque. Minuto diez: en el audio se escucha un gol en el arco. Minuto quince: todos le preguntan dónde se consigue, y ella sigue mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Mandás audio o mensaje para año nuevo? 🎙️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #añonuevo #regalo #pileta #parqueacuatico"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2026-12-31",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

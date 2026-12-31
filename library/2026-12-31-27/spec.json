@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-31-27",
+ "title": "¿Bajar o embocar?",
+ "formato": "vs",
+ "producto": "jirafa",
+ "gancho": "¿BAJAR O EMBOCAR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por tipo de juego: tobogán y rociador contra aro y arco.",
+ "voice_text": "¿Jirafa o Parque acuático? Mirá qué pide tu hijo cuando llega al patio. Si pide tobogán y agua que cae, la Jirafa trae tobogán y rociador. Si pide pelota, el Parque trae aro de básquet y arco. Las dos se inflan con cualquier inflador, y siempre con un grande mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿El tuyo baja o emboca? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#jirafa #parqueacuatico #regalo #pileta #marea"
+ ],
+ "vs": [
+  "jirafa",
+  "parque"
+ ],
+ "vs_labels": [
+  "Jirafa",
+  "Parque"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿BAJAR O EMBOCAR?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "jir.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Jirafa",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.26",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Mirá qué pide tu hijo cuando…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🧒"
+    }
+   ],
+   "at": 3.49
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI PIDE",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN Y",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AGUA QUE CAE…",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 5.64
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.26",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si pide pelota, el parque trae…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🏀"
+    }
+   ],
+   "at": 9.75
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LAS DOS SE",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "INFLAN CON",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUALQUIER",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🎈",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.36
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.75",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.03
+  }
+ ]
+}

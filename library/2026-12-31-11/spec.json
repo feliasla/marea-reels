@@ -1,0 +1,19 @@
+{
+ "id": "2026-12-31-11",
+ "title": "Yo armo la mesa del 31",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "YO ARMO LA MESA DEL 31",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): la mesa del 31 se arma de cara al tobogán.",
+ "voice_text": "Imaginate: papá dijo, yo armo la mesa del 31, no me meto. Mirá cuánto le duró. Minuto uno: saca los caballetes al patio. Minuto cinco: pone la mesa mirando a la curva. Minuto diez: deja las sillas a medias para ver mejor. Minuto quince: papá al lado de la Rip Curve, con una silla en la mano, contando bajadas. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién arma la mesa del 31 en tu casa? 🎉\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papá #añonuevo #humor #pileta #ripcurve"
+ ],
+ "ficha": "papa-no-me-meto",
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

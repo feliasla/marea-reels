@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-31-28",
+ "title": "Deseos para el año nuevo, desde el agua",
+ "formato": "ranking",
+ "producto": "todos",
+ "gancho": "DESEOS DESDE EL AGUA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: ranking de deseos de año nuevo dichos por los chicos desde el agua.",
+ "voice_text": "Ranking de deseos para el año nuevo, pedidos desde la pileta. Puesto cinco: que no se termine el verano. Puesto cuatro: ganarle al primo en el arco. Puesto tres: que el tobogán no tenga fila. Puesto dos: que la abuela se meta. Puesto uno: una más, y otra, y otra. Y el deseo del grande que mira: que todos estén bien. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué deseo pidió el tuyo? ✨\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#añonuevo #deseos #chicos #pileta #marea"
+ ],
+ "valid_until": "2026-12-31",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "DESEOS DESDE",
+     "y": 231,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EL AGUA",
+     "y": 368,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "slot",
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.77",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto cinco: que no se termine…",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 3.65
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO",
+     "y": 269,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CUATRO:",
+     "y": 420,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "PARQUE ACUÁTICO",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 7.28
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO TRES:",
+     "y": 283,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "QUE EL",
+     "y": 420,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "soak_cut.png",
+     "cy": 1050,
+     "h": 440,
+     "panel_h": 540
+    },
+    {
+     "type": "pill",
+     "text": "SOAK N SPLASH",
+     "y": 1360,
+     "size": 56
+    }
+   ],
+   "at": 9.81
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "PUESTO DOS:",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE LA ABUELA",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SE META.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 13.16
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.18",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Puesto uno: una más, y otra…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 15.61
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL DESEO DEL",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE QUE",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MIRA: QUE…",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 18.86
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-00.mp4@1.31",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 21.87
+  }
+ ]
+}

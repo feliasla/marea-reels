@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-31-21",
+ "title": "Horóscopo del patio 2027",
+ "formato": "cartel",
+ "producto": "todos",
+ "gancho": "HORÓSCOPO DEL PATIO 2027",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva (idea de cero, visual cinco-formas): horóscopo de fin de año según cómo juega cada chico.",
+ "voice_text": "Horóscopo del patio para el año que viene. Los del tobogán: año de bajadas rápidas, respetando el turno. Los del rociador: mucha agua, poca toalla. Los del arco: se viene el desempate. Los de panza: salpicaduras en el amor. Los grandes: siempre mirando desde el borde. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿De qué signo del patio es tu hijo? 🔮\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#horoscopo #añonuevo #humor #pileta #marea"
+ ],
+ "visual": "cinco-formas",
+ "valid_until": "2026-12-31",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "HORÓSCOPO DEL",
+     "y": 536,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PATIO 2027",
+     "y": 664,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DEL",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "TOBOGÁN: AÑO",
+     "y": 640,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "DE BAJADAS",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🛝",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 3.99
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DEL",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ROCIADOR:",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MUCHA AGUA,",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💧",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 7.84
+  },
+  {
+   "bg": "yellow",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DEL ARCO:",
+     "y": 512,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "SE VIENE EL",
+     "y": 640,
+     "size": 105,
+     "color": "navy"
+    },
+    {
+     "type": "text",
+     "text": "DESEMPATE.",
+     "y": 768,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🏀",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 10.65
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS DE PANZA:",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SALPICADURAS",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "EN EL AMOR.",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "💦",
+     "y": 1140,
+     "size": 220,
+     "bounce": true
+    }
+   ],
+   "at": 13.14
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "LOS GRANDES:",
+     "y": 512,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SIEMPRE",
+     "y": 640,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "MIRANDO DESDE",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 15.65
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.47",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.32
+  }
+ ]
+}
