@@ -304,7 +304,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿El tuyo baja o emboca? 🏀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#jirafa #parqueacuatico #regalo #pileta #marea",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134694025920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "15:40",
