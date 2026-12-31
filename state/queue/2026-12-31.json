@@ -449,9 +449,11 @@
    "visual": null,
    "variant": {},
    "caption": "¿A qué hora se levantan los tuyos el 1? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mitos #añonuevo #cuidado #pileta #marea",
-   "status": "retry",
+   "status": "posted",
    "herramienta_fallo": "hyperframes",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134737948920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134737948920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "18045679877892655",
+   "posted_at": "2026-12-31T19:22-03:00"
   },
   {
    "time": "19:40",
