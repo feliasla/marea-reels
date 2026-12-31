@@ -223,7 +223,8 @@
    "visual": null,
    "variant": {},
    "caption": "¿Vos por dónde empezás? 👇\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #cuidado #consejos #pileta #ripcurve",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134664547920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
    "time": "13:20",
