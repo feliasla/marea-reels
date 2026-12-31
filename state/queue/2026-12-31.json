@@ -155,13 +155,16 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "motor",
    "ficha": "motor",
-   "visual": "mama-cinco-minutitos",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Quién hace el primer turno en tu casa? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#cuidado #añonuevo #chicos #pileta #marea",
-   "status": "pending"
+   "status": "posted",
+   "ficha_fallo": "mama-cinco-minutitos",
+   "media_id": "18123459919791355",
+   "posted_at": "2026-12-31T11:12-03:00"
   },
   {
    "time": "11:40",
