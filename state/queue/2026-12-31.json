@@ -346,8 +346,10 @@
    "visual": null,
    "variant": {},
    "caption": "¿El 1 de enero hay pileta en tu casa? 🩱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #añonuevo #ripcurve #pileta #marea",
-   "status": "retry",
-   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134715733920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "status": "posted",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134715733920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "media_id": "17888103168535372",
+   "posted_at": "2026-12-31T16:45-03:00"
   },
   {
    "time": "16:40",
