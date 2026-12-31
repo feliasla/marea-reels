@@ -884,5 +884,194 @@
     "e": "cta"
    }
   ]
+ },
+ {
+  "id": "p17",
+  "titulo": "Noche de asado y tu perro abajo de la mesa",
+  "formato": "culpa-asado",
+  "perro": "gris",
+  "porque": "(a)+(e) escena que el dueño ya vivió + culpa tierna, el tipo ganador (Lola 1727, Tito 1555, Oso 1255). Situación nueva: noche de asado, todos afuera y el perro tirado abajo de la mesa cerca de la parrilla. Con patitas; remate humor (la achura).",
+  "caption": "Noche de asado 🔥 todos felices… ¿y él abajo de la mesa? 🥵 ¿El tuyo también?\n\n#perros #asado #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Noche de asado. Todos afuera, y tu perro tirado abajo de la mesa.",
+    "e": "noche",
+    "p": {
+     "hora": "22:30"
+    }
+   },
+   {
+    "t": "Vos tenés una bebida fría en la mano.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Tu perro tiene la parrilla cerca, y un abrigo de pelo puesto.",
+    "e": "asi_vive"
+   },
+   {
+    "t": "Jadea, y nadie lo mira: están todos con el vacío.",
+    "e": "jadea"
+   },
+   {
+    "t": "Casi no transpira. Solo por las patitas.",
+    "e": "patitas"
+   },
+   {
+    "t": "Se va al pasto, vuelve, y se tira en otra baldosa.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Que el asado también sea para él: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La tirás abajo de la mesa, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y se queda tranquilo.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y vos comés en paz… hasta que huela la achura.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p18",
+  "titulo": "Te robó el lugar en la cama",
+  "formato": "culpa-cama",
+  "perro": "blanco",
+  "porque": "(a)+(e) escena reconocible + culpa tierna (el tipo ganador), otra situación: te levantás un minuto y el perro te roba el lugar porque estaba más fresco; después pasa la noche de la cama al piso. Sin patitas; remate humor con vuelta al gancho.",
+  "caption": "Te levantaste un minuto y… 😅 ¿A vos también te roba el lugar?\n\n#perros #humor #calor #perrosargentina",
+  "lineas": [
+   {
+    "t": "Te levantás un minuto, y tu perro ya te robó el lugar en la cama.",
+    "e": "mudanza"
+   },
+   {
+    "t": "No es amor: tu lado estaba un poquito más fresco.",
+    "e": "dato",
+    "p": {
+     "texto": "Tu lado, más fresco"
+    }
+   },
+   {
+    "t": "Apenas lo calienta, se baja, y se va al piso.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Jadea, y termina tirado en la baldosa.",
+    "e": "jadea_y_piso"
+   },
+   {
+    "t": "Toda la noche así: cama, piso, cama, piso.",
+    "e": "senal",
+    "p": {
+     "n": 3
+    }
+   },
+   {
+    "t": "Vos tampoco dormís, y tu perro menos.",
+    "e": "vos_transpiras"
+   },
+   {
+    "t": "Dale un lugar que sea solo suyo: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La ponés al pie de la cama, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y se queda ahí.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Y tu lado de la cama vuelve a ser tuyo. Casi siempre.",
+    "e": "siesta"
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
+ },
+ {
+  "id": "p19",
+  "titulo": "Guardalo: dónde conviene que duerma con calor",
+  "formato": "guardalo-lugares",
+  "perro": "caramelo",
+  "porque": "(f) idea nueva para peluche: dato útil para guardar o mandar, como 'Golpe de calor: qué hacer (guardalo)' que llegó a 1209 en otro motor. Lista corta de lugares de la casa, la manta entra como 'el cuarto lugar'. Sin patitas; remate de alivio y consejo prudente.",
+  "caption": "Guardalo para enero 📌 y mandáselo a quien tenga perro 🐶\n\n#perros #consejos #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Guardá este video: dónde le conviene dormir a tu perro con calor.",
+    "e": "dato",
+    "p": {
+     "texto": "Guardalo para enero"
+    }
+   },
+   {
+    "t": "Uno: lejos de la ventana donde pega el sol de la tarde.",
+    "e": "termica"
+   },
+   {
+    "t": "Dos: en la baldosa, no en la alfombra ni en la cucha acolchada.",
+    "e": "busca_piso"
+   },
+   {
+    "t": "Tres: con su agua fresca cerca, siempre.",
+    "e": "dato",
+    "p": {
+     "texto": "Agua cerca",
+     "frio": true
+    }
+   },
+   {
+    "t": "Pero la baldosa se calienta apenas se acuesta, y se muda.",
+    "e": "mudanza"
+   },
+   {
+    "t": "Por eso hay un cuarto lugar: la manta Fresco.",
+    "e": "manta"
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin"
+   },
+   {
+    "t": "La llevás al rincón más fresco de la casa, y listo.",
+    "e": "apoyala"
+   },
+   {
+    "t": "Se acuesta, y siente la tela fresca.",
+    "e": "se_acuesta"
+   },
+   {
+    "t": "Si lo ves muy agitado, ante la duda, tu veterinario.",
+    "e": "senal",
+    "p": {
+     "n": 1
+    }
+   },
+   {
+    "t": "Mandáselo a quien tenga perro. Comentá quiero, y te mando el link.",
+    "e": "cta"
+   }
+  ]
  }
 ]

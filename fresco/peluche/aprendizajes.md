@@ -23,3 +23,14 @@
 - Conclusión: no alcanza con "culpa"; tiene que haber **un lugar de la casa reconocible** en la línea 1 (ventilador, pasillo, baldosa).
 - Nuevos: p14 siesta de domingo con el ventilador apuntando al dueño y p15 te recibe jadeando en el pasillo (culpa + escena, el tipo ganador);
   p16 prueba algo nuevo: carta del perro en primera persona desde el piso del baño (humor tierno).
+
+## 31/12/2026 · tercera medición
+- Peluche: p03–p07 salieron el 29/12 (todavía < 3 días) y no tienen `_vistas`; p02, p08, p09 el 30/12; p01, p10, p11 hoy. Se miden desde el 01/01.
+  Corrida `fresco-peluche` del 31/12: OK, ningún guion con "error" en `usados.json`. `dm_por_reel.json` sigue vacío.
+- Otros motores (`_vistas` al 31/12), primeras mediciones del 27/12: **Manchas (gato que habla) 1.307**, **Oso y el agua que no alcanza
+  (rojo-culpa) 1.255**, **Golpe de calor: qué hacer, guardalo (educativo) 1.209**. Arriba sigue Lola 1.727 y Tito 1.555.
+- Por qué: Oso confirma escena + culpa ("vos tenés X, él no"). Manchas y Simón (1.413) confirman el animal que habla en primera persona
+  (p16 va por ahí). Tomate es la sorpresa: un dato **útil para guardar** también pega, aunque no tenga escena; el "guardalo" invita a guardar/mandar.
+- Abajo del promedio: Nina (claymation sin culpa) 490 y los explicativos sueltos (88–215).
+- Nuevos: p17 noche de asado (perro abajo de la mesa) y p18 te robó el lugar en la cama (escena + culpa, el tipo ganador);
+  p19 prueba en peluche el formato "guardalo" (dónde conviene que duerma con calor, la manta como cuarto lugar, cierre prudente con el veterinario).
