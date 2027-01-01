@@ -183,7 +183,7 @@
    "visual": null,
    "variant": {},
    "caption": "¿A qué hora se despertaron hoy en tu casa? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#gotita #serie #primerodeenero #pileta #jirafa",
-   "status": "pending"
+   "status": "skipped"
   },
   {
    "time": "12:20",
@@ -201,7 +201,9 @@
    "visual": null,
    "variant": {},
    "caption": "¿Tu vecina ya escuchó los gritos? 😅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #verano #pileta #soaknsplash",
-   "status": "pending"
+   "status": "posted",
+   "media_id": "18097205222220025",
+   "posted_at": "2027-01-01T13:04-03:00"
   },
   {
    "time": "12:40",
