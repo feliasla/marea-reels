@@ -682,5 +682,15 @@
    "facebook": "1486316086418717",
    "instagram": "18130680256712944"
   }
+ },
+ {
+  "id": "20270101-p12",
+  "titulo": "FRESCO - La vuelta de la plaza",
+  "formato": "peluche/culpa-plaza",
+  "fecha": "2027-01-01T12:06:04+00:00",
+  "redes": {
+   "facebook": "1163994519595424",
+   "instagram": "error: directa1: 877926403676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | url:  {'id': '17877926463676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'} | directa2: 877927435676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | direct"
+  }
  }
 ]
