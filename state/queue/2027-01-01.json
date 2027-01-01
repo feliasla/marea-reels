@@ -75,13 +75,15 @@
    "producto": "ballena",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "ffmpeg",
+   "herramienta": "motor",
    "familia": "curiosidad",
    "ficha": "curiosidad-2d",
-   "visual": "enero-en-20",
+   "visual": "motor",
    "variant": {},
    "caption": "¿Por qué el inflable amanece más blando, aunque no tenga agujero? 🤔\n\nEn 1783 Jacques Charles hizo volar en París el primer globo de hidrógeno.\nDespués describió que un gas ocupa menos lugar cuando se enfría: de noche, el aire de la pileta se achica.\n\nEnviáselo a ese amigo que no lo sabía 📩\n#sabíasque #curiosidades #ciencia #física",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "enero-en-20",
+   "error": "render"
   },
   {
    "time": "09:20",
