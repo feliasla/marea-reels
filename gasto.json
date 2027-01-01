@@ -1,0 +1,87 @@
+{
+ "ia01": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ },
+ "ia02": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ],
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ },
+ "ia03": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ],
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ },
+ "ia04": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ],
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ },
+ "ia05": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ],
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ },
+ "ia06": {
+  "error": "TypeError(\"Client.__init__() got an unexpected keyword argument 'hf_token'\")",
+  "por_paso": [
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ],
+   [
+    "imagen",
+    0.0,
+    "Client.__init__() got an unexpected keyword argument 'hf_token'"
+   ]
+  ]
+ }
+}
