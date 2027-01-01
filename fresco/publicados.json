@@ -692,5 +692,15 @@
    "facebook": "1163994519595424",
    "instagram": "error: directa1: 877926403676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | url:  {'id': '17877926463676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'} | directa2: 877927435676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | direct"
   }
+ },
+ {
+  "id": "20270101-p13",
+  "titulo": "FRESCO - Vos contra tu perro: quién la pasa peor",
+  "formato": "peluche/competencia-puntaje",
+  "fecha": "2027-01-01T14:06:04+00:00",
+  "redes": {
+   "facebook": "2528039678004709",
+   "instagram": "18128972506936224"
+  }
  }
 ]
