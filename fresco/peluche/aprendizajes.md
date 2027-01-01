@@ -34,3 +34,15 @@
 - Abajo del promedio: Nina (claymation sin culpa) 490 y los explicativos sueltos (88–215).
 - Nuevos: p17 noche de asado (perro abajo de la mesa) y p18 te robó el lugar en la cama (escena + culpa, el tipo ganador);
   p19 prueba en peluche el formato "guardalo" (dónde conviene que duerma con calor, la manta como cuarto lugar, cierre prudente con el veterinario).
+
+## 01/01/2027 · cuarta medición
+- Peluche: p03–p07 salieron el 29/12 entre las 12 y las 20 UTC; a la hora de medir (10 UTC) todavía no cumplen 3 días y no tienen `_vistas`
+  (la última medición, 01/01 09:30, llega hasta los del 28/12). Se miden en la próxima corrida. Corridas `fresco-peluche` del 31/12 y 01/01: OK,
+  ningún guion con "error" en `usados.json`. `dm_por_reel.json` sigue vacío (sin QUIERO por reel).
+- Otros motores (`_vistas` al 01/01): arriba sigue **Lola y el ventilador 1.728** y **Tito 1.556** (rojo-culpa con ventilador). Primeras del 28/12:
+  **Lima y el enchufe que no existe 1.181** (arriba del promedio ≈ 470), Ramón noticiero 228 y Rayo y el abrigo de piel 228.
+- Por qué: Rayo es culpa pero con **analogía del abrigo**, sin lugar de la casa → segunda vez abajo del promedio (antes m-24-2, 40): se deja la
+  analogía del abrigo como gancho (queda solo como línea del medio). Noticiero mixto (Toto 1.029, Ramón 228): no se repite por ahora.
+  Lima sorprende: el "sin enchufe" como gancho curioso funciona; se anota para probarlo en peluche más adelante (sin sacar la manta antes de la mitad).
+- Nuevos: p20 llovió y no refrescó (ventilador en la línea uno, con patitas) y p21 la visita que no se va (perro jadeando atrás del sillón):
+  escena + culpa, el tipo ganador. p22 prueba algo nuevo: ternura con el perro viejito, cierre prudente con el veterinario.

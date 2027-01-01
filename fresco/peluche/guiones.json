@@ -1073,5 +1073,293 @@
     "e": "cta"
    }
   ]
+ },
+ {
+  "id": "p20",
+  "titulo": "Llovió y no refrescó",
+  "formato": "culpa-lluvia",
+  "perro": "chocolate",
+  "porque": "(a)+(e) escena que el dueño ya vivió + culpa tierna, con el ventilador en la línea uno: el tipo ganador (Lola 1728, Tito 1556). Situación nueva: día de lluvia pegajoso, la casa húmeda y el perro jadeando frente al ventilador. Con patitas; remate de alivio.",
+  "caption": "Llovió y no refrescó nada 🌧️🥵 ¿El tuyo también está así?\n\n#perros #lluvia #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Llovió toda la tarde, y la casa sigue pegajosa, con el ventilador a full.",
+    "e": "ventilador",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Vos decís: por lo menos bajó un poco.",
+    "e": "vos_transpiras",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Tu perro está tirado frente al ventilador, y no para de jadear.",
+    "e": "jadea",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Casi no transpira: solo por las patitas.",
+    "e": "patitas",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Y el aire que le llega sigue tibio.",
+    "e": "termica",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Se va a la baldosa del lavadero, y tampoco.",
+    "e": "busca_piso",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Lo que le falta es dónde apoyar la panza: la manta Fresco.",
+    "e": "manta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "La apoyás al lado del ventilador, y listo.",
+    "e": "apoyala",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y por fin afloja.",
+    "e": "se_acuesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Que llueva lo que quiera: ahora duerme tranquilo.",
+    "e": "siesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta",
+    "p": [
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p21",
+  "titulo": "La visita que no se va",
+  "formato": "culpa-visita",
+  "perro": "negro",
+  "porque": "(a)+(e) escena reconocible + culpa tierna (el tipo ganador), otra situación de la lista: la visita que no se quiere ir, el living lleno y el perro jadeando atrás del sillón. Sin patitas; remate humor.",
+  "caption": "La visita charlando y él atrás del sillón así 🥵😅 ¿Te pasó?\n\n#perros #humor #calor #perrosargentina",
+  "lineas": [
+   {
+    "t": "Tenés visitas en el living, y tu perro jadeando atrás del sillón.",
+    "e": "jadea",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Vos te abanicás con una servilleta.",
+    "e": "vos_transpiras",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Tu perro ya probó la cocina, el pasillo y la puerta del baño.",
+    "e": "mudanza",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "No está enojado con la visita: tiene calor.",
+    "e": "dato",
+    "p": [
+     {
+      "texto": "No es la visita"
+     }
+    ]
+   },
+   {
+    "t": "Con tanta gente, el living hierve.",
+    "e": "termica",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Y tu perro no se puede sacar ese abrigo de pelo.",
+    "e": "asi_vive",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Dale su rincón para esperar: la manta Fresco.",
+    "e": "manta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "La ponés en el pasillo, y listo.",
+    "e": "apoyala",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Se acuesta, siente la tela fresca, y se duerme.",
+    "e": "se_acuesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "La visita se fue tardísimo. Tu perro ni se enteró.",
+    "e": "siesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta",
+    "p": [
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p22",
+  "titulo": "Tu perro viejito y el verano",
+  "formato": "ternura-viejito",
+  "perro": "gris",
+  "porque": "(e) idea nueva: ternura con el perro mayor (situación de la lista sin probar). Arranca con escena (antes te esperaba en la puerta, ahora ni se levanta), no con explicación. Sin patitas; cierre prudente con el veterinario y remate de ternura.",
+  "caption": "Para los viejitos de la casa 🐾💛 Mandáselo a quien tenga uno.\n\n#perros #perrosviejitos #verano #perrosargentina",
+  "lineas": [
+   {
+    "t": "Antes te esperaba en la puerta. Ahora, con este calor, ni se levanta.",
+    "e": "busca_piso",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Tu perro viejito ya tiene muchos veranos encima.",
+    "e": "asi_vive",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "A un perro mayor, el calor le pesa más, y se nota.",
+    "e": "jadea",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Camina despacio, buscando dónde tirarse.",
+    "e": "mudanza",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Y le cuesta levantarse para cambiar de lugar.",
+    "e": "senal",
+    "p": [
+     {
+      "n": 2
+     }
+    ]
+   },
+   {
+    "t": "Dale un lugar fresco que no tenga que buscar: la manta Fresco.",
+    "e": "manta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Sin enchufe, sin agua y sin gel.",
+    "e": "sin_sin_sin",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "La ponés donde ya duerme, y listo.",
+    "e": "apoyala",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Se acuesta despacito, siente la tela fresca, y suspira.",
+    "e": "se_acuesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "Si lo ves muy agitado, ante la duda, tu veterinario.",
+    "e": "senal",
+    "p": [
+     {
+      "n": 1
+     }
+    ]
+   },
+   {
+    "t": "Se merece un verano tranquilo, a tu lado.",
+    "e": "siesta",
+    "p": [
+     null
+    ]
+   },
+   {
+    "t": "¿Querés una? Comentá quiero, y te mando el link.",
+    "e": "cta",
+    "p": [
+     null
+    ]
+   }
+  ]
  }
 ]
