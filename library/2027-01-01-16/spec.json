@@ -1,0 +1,52 @@
+{
+ "id": "2027-01-01-16",
+ "title": "El 1 de enero, en 20 segundos",
+ "formato": "noticia",
+ "producto": "soak",
+ "gancho": "EL 1 DE ENERO, EN 20",
+ "rol": "alcance",
+ "cta": "venta",
+ "hipotesis": "Cruce enero-en-20 × visual curiosidad-2d: el primer día del año contado toma a toma.",
+ "voice_text": "El primero de enero, en veinte segundos. El patio todavía en silencio. Se abre la canilla. El plástico brilla al sol. Llega el primero, en malla. Bajada de panza. Grito. Llega el segundo. Se arma la fila. Un adulto en la reposera, mirando. Cae el sol. ¿Quién se anima a la última? Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Así arrancó tu 2027? 🌞\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primerodeenero #verano #patio #pileta #soaknsplash"
+ ],
+ "ficha": "enero-en-20",
+ "visual": "curiosidad-2d",
+ "valid_until": "2027-01-01",
+ "voz": "hombre-A",
+ "familia": "broll",
+ "herramienta": "hyperframes",
+ "pregunta": "El primero de enero, en veinte segundos.",
+ "escenas": [
+  "pregunta",
+  {
+   "e": "dato",
+   "texto": "EL PATIO TODAVÍA EN SILENCIO"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "EL PLÁSTICO BRILLA AL SOL"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "BAJADA DE PANZA"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "LLEGA EL SEGUNDO"
+  },
+  "real",
+  {
+   "e": "dato",
+   "texto": "UN ADULTO EN LA REPOSERA MIRANDO"
+  },
+  "real",
+  "real"
+ ],
+ "remate": "¿Quién se anima a la última?",
+ "estilo_lab": "curiosidad-2D"
+}

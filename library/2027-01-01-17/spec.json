@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-17",
+ "title": "Mirá quién se despertó primero",
+ "formato": "cartel",
+ "producto": "ballena",
+ "gancho": "MIRÁ QUIÉN SE DESPERTÓ PRIMERO 👀",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mira-la-fila): el madrugador del 1 de enero y el grande que ya está mirando.",
+ "voice_text": "Mirá quién se despertó primero el uno de enero. Mirá: ya está en malla. Mirá cómo espera que la pileta esté lista. Mirá el rociador de la Ballena, prendido. Mirá la fila que se arma detrás. Y mirá al grande en la reposera, que no les saca los ojos de encima. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa quién se despierta primero? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primerodeenero #chicos #verano #pileta #ballena"
+ ],
+ "ficha": "mira-la-fila",
+ "valid_until": "2027-01-01",
+ "voz": "hombre-C",
+ "familia": "ugc",
+ "herramienta": "ffmpeg"
+}

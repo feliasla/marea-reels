@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-11",
+ "title": "Cinco minutos, y el pan dulce",
+ "formato": "pov",
+ "producto": "ballena",
+ "gancho": "CINCO MINUTOS, Y EL PAN DULCE",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): el pan dulce que sobró se come en la reposera mirando, y aparece Reyes en cinco días.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que guardo el pan dulce que sobró. Mirá cuánto le duró. Minuto uno: papel film y tupper. Minuto cinco: una porción para ella, en la reposera. Minuto diez: el rociador de la Ballena le moja el pan dulce. Minuto quince: mamá mirando y pensando qué traen los Reyes. Faltan cinco días. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Todavía te queda pan dulce? 🍞 ¿Qué traen los Reyes este año?\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #reyesmagos #pandulce #pileta #ballena"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2027-01-01",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

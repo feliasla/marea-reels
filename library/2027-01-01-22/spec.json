@@ -1,0 +1,268 @@
+{
+ "id": "2027-01-01-22",
+ "title": "Imaginate: sos la reposera de la abuela",
+ "formato": "historia",
+ "producto": "todos",
+ "gancho": "IMAGINATE: SOS LA REPOSERA",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:historia × visual cinco-formas: un objeto del patio narra el 1 de enero (mecanismo de 'la última toalla seca').",
+ "voice_text": "Imaginate que sos la reposera de la abuela. Pasaste todo el 31 guardada en el galpón. Hoy, primero de enero, te sacan al patio. Te abren al lado de la pileta. Te mojan con el rociador, te llenan de toallas, te usan de arco. Y a la tarde, la abuela se sienta en vos, al borde, y no se levanta hasta que salen todos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Si tu reposera hablara, ¿qué contaría? 🪑\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#imaginate #abuela #primerodeenero #pileta #verano"
+ ],
+ "visual": "cinco-formas",
+ "valid_until": "2027-01-01",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:3-soak-3593a3-03.mp4@0.26",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE:",
+     "y": 369,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS LA",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "REPOSERA",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.76",
+   "items": [
+    {
+     "type": "text",
+     "text": "Pasaste todo el 31",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Guardada en el",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Galpón.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.41
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.63",
+   "items": [
+    {
+     "type": "text",
+     "text": "Hoy, primero de",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Enero, te sacan al",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Patio.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.3
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.47",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te abren al lado de",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "La pileta.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.17
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-02.mp4@0.74",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te mojan con el",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Rociador, te llenan",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "De toallas, te…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 12.98
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.1",
+   "items": [
+    {
+     "type": "text",
+     "text": "A la tarde,",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.39
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-00.mp4@1.26",
+   "items": [
+    {
+     "type": "text",
+     "text": "La abuela se sienta",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "En vos,",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.43
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.01",
+   "items": [
+    {
+     "type": "text",
+     "text": "Al borde,",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 20.2
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@1.01",
+   "items": [
+    {
+     "type": "text",
+     "text": "No se levanta hasta",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Que salen todos.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 21.22
+  },
+  {
+   "bg": "clip:3-soak-3593a3-00.mp4@1.02",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 24.47
+  }
+ ]
+}

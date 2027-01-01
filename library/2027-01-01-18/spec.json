@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-18",
+ "title": "5 formas del 1 de enero",
+ "formato": "cartel",
+ "producto": "todos",
+ "gancho": "5 FORMAS DEL 1 DE ENERO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha cinco-formas): las formas de cada juguete del catálogo arman el primer día del año.",
+ "voice_text": "Cinco formas arman el primero de enero. La última es la mejor. Un círculo: el aro. Un rectángulo: el arco. Una curva: el tobogán. Una gota: el rociador. Y una sonrisa: la del que baja primero en el año. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Con cuál de las cinco formas te quedás? ⭕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#5formas #primerodeenero #verano #pileta #marea"
+ ],
+ "ficha": "cinco-formas",
+ "valid_until": "2027-01-01",
+ "voz": "hombre-A",
+ "familia": "tipografia",
+ "herramienta": "hyperframes"
+}

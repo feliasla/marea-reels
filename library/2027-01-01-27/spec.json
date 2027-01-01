@@ -1,0 +1,170 @@
+{
+ "id": "2027-01-01-27",
+ "title": "¿Hermano chico o hermano grande?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿HERMANO CHICO O GRANDE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por perfil de hijo: rociador para el que ama mojarse, aro y arco para el que patea; combo si hay dos.",
+ "voice_text": "¿Hermano chico o hermano grande? Si el más chico ama que lo mojen desde arriba, Ballena: tiene rociador. Si el más grande no para de patear, Parque acuático: arco y aro de básquet. ¿Y si tenés los dos? Combo, y que el chico festeje los goles del grande. Y siempre, un adulto al lado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuál le toca a cada uno de tus hijos? 👦👧\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#hermanos #regalo #reyesmagos #pileta #marea"
+ ],
+ "vs": [
+  "ballena",
+  "parque"
+ ],
+ "vs_labels": [
+  "Ballena",
+  "Parque"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿HERMANO CHICO O GRAND",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "bal.png",
+      "par_front.png"
+     ],
+     "labels": [
+      "Ballena",
+      "Parque"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.52",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si el más chico ama que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🐳"
+    }
+   ],
+   "at": 1.97
+  },
+  {
+   "bg": "red",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI EL MÁS",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE NO",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "PARA DE…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "par_front.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.36
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.54",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si tenés los dos?",
+     "y": 1300,
+     "size": 54,
+     "icon": "✅"
+    }
+   ],
+   "at": 12.41
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "COMBO, Y QUE",
+     "y": 503,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "EL CHICO",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "FESTEJE LOS…",
+     "y": 777,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 13.72
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@0.95",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre, un adulto al lado.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 19.65
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-00.mp4@0.79",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.42
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "2027-01-01-29",
+ "title": "365 días nuevos",
+ "formato": "dato",
+ "producto": "todos",
+ "gancho": "365 DÍAS NUEVOS",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: dato de calendario (2027 tiene 365 días) como gancho emocional de verano en el patio.",
+ "voice_text": "365 días nuevos arrancan hoy. Muchos van a ser de calor. Algunos, de lluvia. Y unos cuantos, de patio, manguera y fila para el tobogán. No hace falta contarlos: hace falta estar ahí, al borde, mirando cómo se tiran. Que el primero de esos días empiece hoy. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué querés que tenga tu 2027? ☀️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#2027 #añonuevo #verano #pileta #familia"
+ ],
+ "valid_until": "2027-01-01",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "365",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "365 DÍAS",
+     "y": 1044,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "NUEVOS",
+     "y": 1195,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-02.mp4@0.54",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Muchos van a ser de calor.",
+     "y": 1300,
+     "size": 54,
+     "icon": "☀️"
+    }
+   ],
+   "at": 3.53
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "ALGUNOS, DE",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "LLUVIA.",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 5.04
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-02.mp4@0.83",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Unos cuantos, de patio, manguera…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 6.53
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "NO HACE FALTA",
+     "y": 512,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CONTARLOS:",
+     "y": 640,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "HACE FALTA",
+     "y": 768,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 11.65
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.74",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El primero de esos días empiece…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 17.22
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-01.mp4@0.32",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 19.63
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "2027-01-01-4",
+ "title": "Gotita, capítulo 23",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "GOTITA, CAPÍTULO 23",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha gotita-serie, cap. 23): el primer día del año nadie se despierta hasta que suena el rociador.",
+ "voice_text": "Hoy es el primer día del año y nadie se despierta. Soy Gotita, y quiero estrenar el año con un chapuzón. Problema: todos duermen hasta tarde. Pruebo con una corneta: nada. Pruebo con el despertador: nada. Hasta que suena el rociador de la Jirafa y aparecen todos en malla. En el capítulo veinticuatro, el primer sábado del año. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿A qué hora se despertaron hoy en tu casa? ⏰\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#gotita #serie #primerodeenero #pileta #jirafa"
+ ],
+ "ficha": "gotita-serie",
+ "capitulo": 23,
+ "valid_until": "2027-01-01",
+ "voz": "hombre-A",
+ "familia": "personajes",
+ "herramienta": "blender-personaje"
+}

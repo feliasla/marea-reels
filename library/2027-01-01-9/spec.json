@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-9",
+ "title": "Cinco minutos, que contesto los audios",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "CINCO MINUTOS, Y LOS AUDIOS",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): los audios de feliz año esperan: el celular boca abajo y la mirada en la pileta.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que contesto los audios de feliz año. Mirá cuánto le duró. Minuto uno: un montón de mensajes sin leer. Minuto cinco: graba un audio y se escucha un panzazo. Minuto diez: deja el celular boca abajo. Minuto quince: mamá al borde del Soak N Splash, mirando, y los audios que esperen. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya contestaste todos los audios de feliz año? 📱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #humor #primerodeenero #pileta #soaknsplash"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2027-01-01",
+ "voz": "mujer-E",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

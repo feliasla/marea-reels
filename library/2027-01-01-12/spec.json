@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-01-12",
+ "title": "Cinco minutos, que hago la lista",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "CINCO MINUTOS, QUE HAGO LA LISTA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la lista del súper incluye un aro… que el Parque acuático ya trae.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que hago la lista del súper. Mirá cuánto le duró. Minuto uno: pan, leche, frutas. Minuto cinco: anota hielo y protector. Minuto diez: anota aro de básquet, y mira el Parque acuático: ya trae aro y arco. Minuto quince: mamá al borde, mirando, con la lista mojada. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué no puede faltar en tu lista de verano? 📝\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #humor #verano #pileta #parqueacuatico"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

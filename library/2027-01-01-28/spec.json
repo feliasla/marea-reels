@@ -1,0 +1,163 @@
+{
+ "id": "2027-01-01-28",
+ "title": "¿Qué se les deja a los camellos?",
+ "formato": "quiz",
+ "producto": "jirafa",
+ "gancho": "¿QUÉ COMEN LOS CAMELLOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: quiz de la tradición de Reyes (pasto y agua para los camellos) que remata en la Jirafa como regalo.",
+ "voice_text": "¿Qué se les deja a los camellos la noche de Reyes? A) Pan dulce, B) Pasto y agua, C) Un tobogán. La respuesta correcta es la B: pasto y agua. Pero si el tobogán es el de la Jirafa, que lo traigan ellos, que para eso vienen cargados. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Vos qué les dejás a los camellos? 🐫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #quiz #tradiciones #pileta #jirafa"
+ ],
+ "visual": "papa-no-me-meto",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUÉ COMEN",
+     "y": 536,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LOS CAMELLOS?",
+     "y": 664,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) Pan dulce",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "Pan"
+    },
+    {
+     "type": "pill",
+     "text": "B) Pasto y agua",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "Pasto"
+    },
+    {
+     "type": "pill",
+     "text": "C) Un tobogán",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "Un"
+    }
+   ],
+   "at": 2.33
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 7.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.57",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si el tobogán es el de…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🦒"
+    }
+   ],
+   "at": 10.99
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "LO TRAIGAN",
+     "y": 564,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "ELLOS,",
+     "y": 715,
+     "size": 124,
+     "color": "white"
+    }
+   ],
+   "at": 13.27
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.07",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Para eso vienen cargados.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 14.32
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.68",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 16.22
+  }
+ ]
+}

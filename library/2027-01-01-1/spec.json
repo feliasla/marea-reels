@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-1",
+ "title": "En mis tiempos, la siesta del 1",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "EN MIS TIEMPOS, SIESTA DEL 1",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuela-en-mis-tiempos): la siesta sagrada del 1 de enero pierde contra el aro; la abuela termina al borde.",
+ "voice_text": "La abuela dijo: en mis tiempos, el primero de enero se dormía la siesta y nadie hacía ruido. Mirá cuánto le duró. Minuto uno: persiana baja, ojos cerrados. Minuto cinco: los gritos del aro del Parque acuático. Minuto diez: corre la silla hasta el borde. Minuto quince: la abuela mira cada tiro, sin pestañear. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa el 1 se duerme la siesta o se juega? 😴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuela #enmistiempos #primerodeenero #pileta #parqueacuatico"
+ ],
+ "ficha": "abuela-en-mis-tiempos",
+ "valid_until": "2027-01-01",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

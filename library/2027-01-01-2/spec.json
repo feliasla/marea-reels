@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-01-2",
+ "title": "Ni loco me levanto temprano",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "NI LOCO ME LEVANTO TEMPRANO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el abuelo del 1 de enero que se despierta con el primer panzazo.",
+ "voice_text": "El abuelo dijo: ni loco me levanto temprano el primero de enero. Mirá cuánto le duró. Minuto uno: tapado hasta la nariz. Minuto cinco: escucha el primer panzazo en el Soak N Splash. Minuto diez: en pantuflas, en la puerta del patio. Minuto quince: sentado al borde, mirando y contando bajadas. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién es el último en levantarse el 1? 🛌\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #niloco #primerodeenero #pileta #soaknsplash"
+ ],
+ "ficha": "abuelo-ni-loco",
+ "valid_until": "2027-01-01",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

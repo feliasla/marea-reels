@@ -1,0 +1,162 @@
+{
+ "id": "2027-01-01-25",
+ "title": "Vecina, perdón por los gritos",
+ "formato": "chat",
+ "producto": "soak",
+ "gancho": "¿QUÉ SON ESOS GRITOS?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de vecinos (mecanismo del top de chats): el ruido del estreno lleva a preguntar cuál es y dónde se consigue.",
+ "voice_text": "¿Qué son esos gritos desde temprano? Perdón, estrenamos el Soak N Splash. ¿El tobogán de panza? Ese, el recto. ¿Y los chicos solos? No, yo estoy al lado, mirando. ¿Y dónde se consigue? Buscala como Marea. Mañana te mando a los míos, entonces. Traé protector. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu vecina ya escuchó los gritos? 😅\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#vecinos #humor #verano #pileta #soaknsplash"
+ ],
+ "chat_nombres": [
+  "Vecina",
+  "Yo"
+ ],
+ "chat_grupo": "Vecinos del pasaje",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Vecinos del pasaje",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "¿QUÉ SON ESOS",
+     "y": 296,
+     "size": 105,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "GRITOS?",
+     "y": 424,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "¿Qué son esos gritos desde temprano?",
+     "side": "left",
+     "name": "Vecina",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Perdón, estrenamos el Soak N Splash.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.95
+    },
+    {
+     "type": "bubble",
+     "text": "¿El tobogán de panza?",
+     "side": "left",
+     "name": "Vecina",
+     "y": 1090,
+     "at": 4.92
+    },
+    {
+     "type": "bubble",
+     "text": "Ese, el recto.",
+     "side": "right",
+     "name": "",
+     "y": 1280,
+     "at": 6.39
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y los chicos solos?",
+     "side": "left",
+     "name": "Vecina",
+     "y": 600,
+     "at": 7.71
+    },
+    {
+     "type": "bubble",
+     "text": "No, yo estoy al lado, mirando.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 9.44
+    },
+    {
+     "type": "bubble",
+     "text": "¿Y dónde se consigue?",
+     "side": "left",
+     "name": "Vecina",
+     "y": 1040,
+     "at": 11.65
+    },
+    {
+     "type": "bubble",
+     "text": "Buscala como Marea.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 13.02
+    }
+   ],
+   "at": 7.71
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Mañana te mando a los míos, entonces.",
+     "side": "left",
+     "name": "Vecina",
+     "y": 600,
+     "at": 14.29
+    },
+    {
+     "type": "bubble",
+     "text": "Traé protector.",
+     "side": "right",
+     "name": "",
+     "y": 850,
+     "at": 16.93
+    }
+   ],
+   "at": 14.29
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.04",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 17.77
+  }
+ ]
+}
