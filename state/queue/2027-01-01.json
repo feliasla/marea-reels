@@ -378,13 +378,15 @@
    "producto": "todos",
    "apertura": null,
    "ritmo": null,
-   "herramienta": "hyperframes",
+   "herramienta": "motor",
    "familia": "tipografia",
    "ficha": "cinco-formas",
-   "visual": null,
+   "visual": "motor",
    "variant": {},
    "caption": "¿Con cuál de las cinco formas te quedás? ⭕\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#5formas #primerodeenero #verano #pileta #marea",
-   "status": "pending"
+   "status": "error",
+   "ficha_fallo": "cinco-formas",
+   "error": "render"
   },
   {
    "time": "18:00",
