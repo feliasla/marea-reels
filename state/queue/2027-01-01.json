@@ -609,7 +609,8 @@
     "speed": 1.13
    },
    "caption": "¿Ya contestaste todos los audios de feliz año? 📱\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #humor #primerodeenero #pileta #soaknsplash",
-   "status": "pending"
+   "status": "retry",
+   "error": "400 https://rupload.facebook.com/ig-api-upload/v25.0/18134983840920283: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  ]
 }
