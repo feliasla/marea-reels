@@ -1,0 +1,155 @@
+{
+ "id": "2027-01-02-25",
+ "title": "Primo, ¿qué le pediste a los Reyes?",
+ "formato": "chat",
+ "producto": "rip",
+ "gancho": "PRIMO, ¿QUÉ LE PEDISTE?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Chat de primos (mecanismo del top '¿El 31 dónde lo pasamos?'): los primos se reparten Rip Curve y Parque para Reyes.",
+ "voice_text": "Primo, ¿qué le pediste a los Reyes? Una pileta, como la tuya. ¿La Jirafa? No, la de la curva, el Rip Curve. ¿Y tu mamá sabe? Le mandé foto: buscá Marea. Yo hice lo mismo con el Parque. Entonces este verano hacemos torneo. Con un grande mirando, eso sí. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué le pidieron tus hijos a los Reyes? 🐫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#primos #reyesmagos #regalo #pileta #ripcurve"
+ ],
+ "chat_nombres": [
+  "Primo",
+  "Yo"
+ ],
+ "chat_grupo": "Primos 🐫",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Primos 🐫",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "PRIMO, ¿QUÉ",
+     "y": 284,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LE PEDISTE?",
+     "y": 435,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "bubble",
+     "text": "Primo, ¿qué le pediste a los Reyes?",
+     "side": "left",
+     "name": "Primo",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Una pileta, como la tuya.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 2.19
+    },
+    {
+     "type": "bubble",
+     "text": "¿La Jirafa?",
+     "side": "left",
+     "name": "Primo",
+     "y": 1030,
+     "at": 5.68
+    },
+    {
+     "type": "bubble",
+     "text": "No, la de la curva, el Rip Curve.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 6.66
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "¿Y tu mamá sabe?",
+     "side": "left",
+     "name": "Primo",
+     "y": 600,
+     "at": 9.79
+    },
+    {
+     "type": "bubble",
+     "text": "Le mandé foto: buscá Marea.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 11.06
+    },
+    {
+     "type": "bubble",
+     "text": "Yo hice lo mismo con el Parque.",
+     "side": "left",
+     "name": "Primo",
+     "y": 980,
+     "at": 13.15
+    },
+    {
+     "type": "bubble",
+     "text": "Entonces este verano hacemos torneo.",
+     "side": "right",
+     "name": "",
+     "y": 1230,
+     "at": 14.8
+    }
+   ],
+   "at": 9.79
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Con un grande mirando, eso sí.",
+     "side": "left",
+     "name": "Primo",
+     "y": 600,
+     "at": 18.31
+    }
+   ],
+   "at": 18.31
+  },
+  {
+   "bg": "clip:4-rip-curve-3f299a-01.mp4@0.09",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.44
+  }
+ ]
+}

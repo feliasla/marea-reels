@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-02-10",
+ "title": "Cinco minutos, que termino el libro",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "CINCO MINUTOS, QUE TERMINO EL LIBRO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): el libro del verano no pasa de la misma página porque mamá mira cada bajada.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que termino el libro. Mirá cuánto le duró. Minuto uno: anteojos puestos, página nueve. Minuto cinco: levanta la vista en cada bajada de la Jirafa. Minuto diez: sigue en la página nueve. Minuto quince: el libro cerrado sobre la falda, y mamá al borde, mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En qué página quedó tu libro del verano? 📖\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #humor #verano #pileta #jirafa"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "voz": "mujer",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

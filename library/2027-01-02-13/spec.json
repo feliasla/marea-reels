@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-02-13",
+ "title": "Cinco minutos, y lo de Reyes",
+ "formato": "pov",
+ "producto": "parque",
+ "gancho": "CINCO MINUTOS, Y LO DE REYES",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): mamá resuelve Reyes desde el borde, sin dejar de mirar el partido.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que resuelvo lo de Reyes. Mirá cuánto le duró. Minuto uno: celular en la mano, buscando regalo. Minuto cinco: la llaman para atajar un penal en el Parque acuático. Minuto diez: ataja con una mano y con la otra busca Marea. Minuto quince: celular guardado, mamá al borde, mirando. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Ya resolviste lo de Reyes? 🎁 Faltan 4 días\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #mamá #regalo #pileta #parqueacuatico"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

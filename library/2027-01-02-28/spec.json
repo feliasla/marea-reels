@@ -1,0 +1,189 @@
+{
+ "id": "2027-01-02-28",
+ "title": "¿Quién tiene que mirar?",
+ "formato": "quiz",
+ "producto": "todos",
+ "gancho": "¿QUIÉN TIENE QUE MIRAR?",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Quiz de seguridad con humor: la respuesta es siempre un adulto.",
+ "voice_text": "¿Quién tiene que mirar a los chicos en la pileta? A) El hermano más grande, B) El perro, C) Un adulto. La respuesta correcta es la C: siempre un adulto, al lado, sin el celular en la mano. El hermano grande ayuda. El perro, no tanto. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Quién mira en tu casa? 👀\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#quiz #seguridad #verano #pileta #cuidado"
+ ],
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "blender",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿QUIÉN TIENE",
+     "y": 531,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE MIRAR?",
+     "y": 668,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "emoji",
+     "char": "🤔",
+     "y": 1120,
+     "size": 230,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "pill",
+     "text": "A) El hermano más grande",
+     "y": 560,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "El"
+    },
+    {
+     "type": "pill",
+     "text": "B) El perro",
+     "y": 760,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "El"
+    },
+    {
+     "type": "pill",
+     "text": "C) Un adulto",
+     "y": 960,
+     "size": 58,
+     "fg": "navy",
+     "bg": "white",
+     "at": "Un"
+    }
+   ],
+   "at": 2.15
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "stamp",
+     "text": "¡CORRECTA!",
+     "color": "green",
+     "y": 500,
+     "size": 120
+    },
+    {
+     "type": "cutout",
+     "img": "jir_top.png",
+     "cy": 1060,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.2
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.16",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Siempre un adulto,",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 7.67
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "AL LADO,",
+     "y": 640,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 8.58
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.18",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Sin el celular en la mano.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 9.09
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL HERMANO",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "GRANDE AYUDA.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 10.67
+  },
+  {
+   "bg": "clip:5-combo-jirafa-soak-2eb5ac-03.mp4@0.63",
+   "items": [
+    {
+     "type": "pill",
+     "text": "El perro, no tanto.",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.92
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-02.mp4@1.24",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 14.39
+  }
+ ]
+}

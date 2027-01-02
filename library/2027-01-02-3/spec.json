@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-02-3",
+ "title": "Yo cambio la lamparita y listo",
+ "formato": "historia",
+ "producto": "soak",
+ "gancho": "YO CAMBIO LA LAMPARITA Y LISTO",
+ "rol": "confianza",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha papa-no-me-meto): desde la escalera no se mira bien; papá baja y se queda al lado del tobogán.",
+ "voice_text": "Imaginate: papá dijo, yo cambio la lamparita del patio y no me meto. Mirá cuánto le duró. Minuto uno: escalera, lamparita nueva. Minuto cinco: desde arriba ve el primer panzazo en el Soak N Splash. Minuto diez: baja, porque desde ahí no se mira bien. Minuto quince: papá al lado del tobogán, mirando, y la lamparita para mañana. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántos arreglos quedaron para mañana en tu casa? 💡\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#papá #humor #sábado #pileta #soaknsplash"
+ ],
+ "ficha": "papa-no-me-meto",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

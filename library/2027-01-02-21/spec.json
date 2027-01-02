@@ -1,0 +1,239 @@
+{
+ "id": "2027-01-02-21",
+ "title": "Imaginate: sos la ojota flotando",
+ "formato": "historia",
+ "producto": "ballena",
+ "gancho": "IMAGINATE: SOS LA OJOTA",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:historia × visual cinco-formas: un objeto perdido narra la tarde (mecanismo de 'la última toalla seca').",
+ "voice_text": "Imaginate que sos la ojota que alguien dejó flotando en la pileta. Nadie te busca. Pasás debajo del rociador de la Ballena. Te usan de barquito. Te esquivan en cada chapuzón. A la tarde, el grande que mira desde el borde te rescata y te deja al sol, al lado de la otra. Y mañana, de nuevo al agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas ojotas perdidas hay en tu patio? 🩴\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#imaginate #humor #verano #pileta #ballena"
+ ],
+ "visual": "cinco-formas",
+ "voz": "mujer",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.48",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE:",
+     "y": 451,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS LA OJOTA",
+     "y": 588,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.3",
+   "items": [
+    {
+     "type": "text",
+     "text": "Nadie te busca.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 4.55
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.58",
+   "items": [
+    {
+     "type": "text",
+     "text": "Pasás debajo del",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Rociador de la",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Ballena.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.43
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.19",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te usan de barquito.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 8.24
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.36",
+   "items": [
+    {
+     "type": "text",
+     "text": "Te esquivan en cada",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Chapuzón.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 11.47
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.49",
+   "items": [
+    {
+     "type": "text",
+     "text": "A la tarde,",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.14
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-02.mp4@0.31",
+   "items": [
+    {
+     "type": "text",
+     "text": "El grande que mira",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Desde el borde te",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Rescata y…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.89
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.41",
+   "items": [
+    {
+     "type": "text",
+     "text": "Al lado de la otra.",
+     "y": 1280,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 17.69
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-01.mp4@0.53",
+   "items": [
+    {
+     "type": "text",
+     "text": "Mañana, de nuevo al",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Agua.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 19.18
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-00.mp4@0.6",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 22.75
+  }
+ ]
+}

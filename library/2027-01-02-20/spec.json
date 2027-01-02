@@ -1,0 +1,220 @@
+{
+ "id": "2027-01-02-20",
+ "title": "Imaginate: sos un camello de Reyes",
+ "formato": "historia",
+ "producto": "jirafa",
+ "gancho": "IMAGINATE: SOS UN CAMELLO",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: un camello de Reyes narra en segunda persona y quiere un chapuzón (continúa el gancho de Gotita cap. 25).",
+ "voice_text": "Imaginate que sos un camello de Reyes. Faltan cuatro días y ya estás practicando el recorrido. Hace un calor que no se aguanta. Ves un patio con una Jirafa inflable, con tobogán y rociador. Los chicos se tiran, un grande mira desde el borde. Y vos pensás: este año, en vez de pasto, voy a pedir un chapuzón. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "Si fueras un camello de Reyes, ¿qué pedirías? 🐫\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#reyesmagos #imaginate #humor #pileta #jirafa"
+ ],
+ "visual": "mira-la-fila",
+ "valid_until": "2027-01-02",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "ffmpeg",
+ "scenes": [
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.47",
+   "at": 0,
+   "items": [
+    {
+     "type": "pill",
+     "text": "STORYTIME",
+     "y": 260,
+     "size": 46,
+     "fg": "white",
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "text": "IMAGINATE:",
+     "y": 369,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "SOS UN",
+     "y": 520,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "CAMELLO",
+     "y": 671,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "bars",
+     "keep": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.78",
+   "items": [
+    {
+     "type": "text",
+     "text": "Faltan cuatro días y",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Ya estás practicando",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El recorrido.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 2.25
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.58",
+   "items": [
+    {
+     "type": "text",
+     "text": "Hace un calor que no",
+     "y": 1200,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Se aguanta.",
+     "y": 1292,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 5.08
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-01.mp4@0.45",
+   "items": [
+    {
+     "type": "text",
+     "text": "Ves un patio con una",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Jirafa inflable, con",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Tobogán y…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 6.79
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.23",
+   "items": [
+    {
+     "type": "text",
+     "text": "Los chicos se tiran,",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Un grande mira desde",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "El borde.",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 10.46
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.08",
+   "items": [
+    {
+     "type": "text",
+     "text": "Vos pensás: este",
+     "y": 1120,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Año, en vez de",
+     "y": 1212,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "Pasto, voy a…",
+     "y": 1304,
+     "size": 70,
+     "color": "white"
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 13.51
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.61",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    },
+    {
+     "type": "bars"
+    }
+   ],
+   "at": 18.16
+  }
+ ]
+}

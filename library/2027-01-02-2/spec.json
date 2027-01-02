@@ -1,0 +1,18 @@
+{
+ "id": "2027-01-02-2",
+ "title": "Ni loco me despeino",
+ "formato": "historia",
+ "producto": "parque",
+ "gancho": "NI LOCO ME DESPEINO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha abuelo-ni-loco): el jopo recién peinado del abuelo contra el aro del Parque.",
+ "voice_text": "El abuelo dijo: ni loco me despeino, que vengo de la peluquería. Mirá cuánto le duró. Minuto uno: peine en el bolsillo. Minuto cinco: se sienta lejos, a la sombra. Minuto diez: un tiro al aro del Parque acuático le salpica el jopo. Minuto quince: despeinado y al borde, mirando y aplaudiendo cada tiro. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu abuelo también cuida el peinado? 💈\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#abuelo #niloco #humor #pileta #parqueacuatico"
+ ],
+ "ficha": "abuelo-ni-loco",
+ "voz": "hombre-C",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

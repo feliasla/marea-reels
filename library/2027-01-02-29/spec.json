@@ -1,0 +1,183 @@
+{
+ "id": "2027-01-02-29",
+ "title": "2 deportes en 1 pileta",
+ "formato": "dato",
+ "producto": "parque",
+ "gancho": "2 DEPORTES EN 1 PILETA",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Dato del producto (aro y arco del Parque acuático) para elegir regalo según el juego.",
+ "voice_text": "2 deportes en una sola pileta: básquet y fútbol. El Parque acuático de Marea trae aro de básquet y arco. El que tira al aro, tira. El que ataja, ataja. Y el que no sabe qué elegir, juega a los dos. Desde los dos años, con un grande mirando desde el borde. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿En tu casa son de básquet o de fútbol? 🏀⚽\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#parqueacuatico #regalo #reyesmagos #pileta #marea"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "big_reveal",
+     "text": "2",
+     "size": 360,
+     "y": 640
+    },
+    {
+     "type": "text",
+     "text": "2 DEPORTES EN",
+     "y": 1056,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "1 PILETA",
+     "y": 1184,
+     "size": 105,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "bg": "cover:clips/fotos/ad12-782a3b-04.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad12-782a3b-04.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "zoom"
+    },
+    {
+     "type": "pill",
+     "text": "El parque acuático de marea trae…",
+     "y": 1340,
+     "size": 50,
+     "icon": "🏀"
+    }
+   ],
+   "at": 3.47
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL QUE TIRA",
+     "y": 576,
+     "size": 105,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "AL ARO, TIRA.",
+     "y": 704,
+     "size": 105,
+     "color": "white"
+    }
+   ],
+   "at": 8.76
+  },
+  {
+   "bg": "cover:par_box.jpg",
+   "crop": [
+    225,
+    120,
+    630,
+    330
+   ],
+   "items": [
+    {
+     "type": "photo",
+     "img": "par_box.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right",
+     "crop": [
+      225,
+      120,
+      630,
+      330
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "El que ataja, ataja.",
+     "y": 1340,
+     "size": 50,
+     "icon": null
+    }
+   ],
+   "at": 12.77
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "EL QUE NO",
+     "y": 489,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "SABE QUÉ",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "ELEGIR,",
+     "y": 791,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    }
+   ],
+   "at": 14.6
+  },
+  {
+   "bg": "cover:clips/fotos/ad3-182395-01.jpg",
+   "items": [
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad3-182395-01.jpg",
+     "cy": 760,
+     "h": 820,
+     "from": "right"
+    },
+    {
+     "type": "pill",
+     "text": "Desde los dos años, con un…",
+     "y": 1340,
+     "size": 50,
+     "icon": "⏳"
+    }
+   ],
+   "at": 17.81
+  },
+  {
+   "bg": "photo:clips/fotos/ad3-182395-00.jpg",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 23.36
+  }
+ ]
+}

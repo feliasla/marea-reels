@@ -1,0 +1,188 @@
+{
+ "id": "2027-01-02-30",
+ "title": "Sábado sin pantallas, check",
+ "formato": "checklist",
+ "producto": "todos",
+ "gancho": "SÁBADO SIN PANTALLAS, CHECK",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Cruce motor:checklist × visual abuela-en-mis-tiempos: el sábado sin pantallas, con Reyes anotado.",
+ "voice_text": "Sábado sin pantallas. Tablet, apagada. Tele, apagada. Malla puesta. Protector, check. Pileta llena. Tobogán listo. Primer chapuzón. Gritos, muchos. Fila armada. Abuela al borde. Celular, guardado. Toallas al sol. Merienda en la toalla. Nadie pidió la tablet. Reyes, anotado. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuánto aguantan tus hijos sin pantallas? 📵\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#checklist #sinpantallas #sábado #pileta #verano"
+ ],
+ "visual": "abuela-en-mis-tiempos",
+ "valid_until": "2027-01-02",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SÁBADO SIN",
+     "y": 449,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PANTALLAS,",
+     "y": 600,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "CHECK",
+     "y": 751,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "bal.png",
+     "cy": 1140,
+     "h": 400,
+     "panel_h": 540
+    }
+   ]
+  },
+  {
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "SÁBADO SIN PANTALLAS",
+     "y": 320,
+     "size": 68,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "check",
+     "text": "Tablet, apagada.",
+     "y": 580,
+     "keep": true,
+     "at": 1.51
+    },
+    {
+     "type": "check",
+     "text": "Tele, apagada.",
+     "y": 740,
+     "keep": true,
+     "at": 3.33
+    },
+    {
+     "type": "check",
+     "text": "Malla puesta.",
+     "y": 900,
+     "keep": true,
+     "at": 4.56
+    },
+    {
+     "type": "check",
+     "text": "Protector, check.",
+     "y": 1060,
+     "keep": true,
+     "at": 5.64
+    },
+    {
+     "type": "check",
+     "text": "Pileta llena.",
+     "y": 1220,
+     "keep": true,
+     "at": 7.25
+    },
+    {
+     "type": "check",
+     "text": "Tobogán listo.",
+     "y": 1380,
+     "keep": true,
+     "at": 9.31
+    },
+    {
+     "type": "check",
+     "text": "Primer chapuzón.",
+     "y": 580,
+     "keep": true,
+     "at": 11.21
+    },
+    {
+     "type": "check",
+     "text": "Gritos, muchos.",
+     "y": 740,
+     "keep": true,
+     "at": 13.46
+    },
+    {
+     "type": "check",
+     "text": "Fila armada.",
+     "y": 900,
+     "keep": true,
+     "at": 14.35
+    },
+    {
+     "type": "check",
+     "text": "Abuela al borde.",
+     "y": 1060,
+     "keep": true,
+     "at": 15.65
+    },
+    {
+     "type": "check",
+     "text": "Celular, guardado.",
+     "y": 1220,
+     "keep": true,
+     "at": 17.68
+    },
+    {
+     "type": "check",
+     "text": "Toallas al sol.",
+     "y": 1380,
+     "keep": true,
+     "at": 20.3
+    },
+    {
+     "type": "check",
+     "text": "Merienda en la toalla.",
+     "y": 580,
+     "keep": true,
+     "at": 21.13
+    },
+    {
+     "type": "check",
+     "text": "Nadie pidió la tablet.",
+     "y": 740,
+     "keep": true,
+     "at": 22.93
+    },
+    {
+     "type": "check",
+     "text": "Reyes, anotado.",
+     "y": 900,
+     "keep": true,
+     "at": 24.56
+    }
+   ],
+   "at": 1.51
+  },
+  {
+   "bg": "clip:2-ballena-ff6d62-03.mp4@0.77",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.19
+  }
+ ]
+}

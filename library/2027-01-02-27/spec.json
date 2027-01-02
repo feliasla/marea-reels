@@ -1,0 +1,170 @@
+{
+ "id": "2027-01-02-27",
+ "title": "¿Curva o rociador?",
+ "formato": "vs",
+ "producto": "todos",
+ "gancho": "¿CURVA O ROCIADOR?",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "VS por personalidad: el que busca velocidad (Rip Curve) contra el que ama que le llueva agua (Jirafa).",
+ "voice_text": "¿Curva o rociador? Si en casa hay uno que vive buscando velocidad, Rip Curve: el tobogán con curva. Si hay uno que ama que le llueva agua encima, Jirafa: tobogán y rociador. ¿No te decidís? Fijate a qué juega en la plaza. Y elijas la que elijas, un adulto al lado, siempre. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Tu hijo es de curva o de rociador? 🌀💦\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#regalo #reyesmagos #pileta #ripcurve #jirafa"
+ ],
+ "vs": [
+  "rip",
+  "jirafa"
+ ],
+ "vs_labels": [
+  "Rip Curve",
+  "Jirafa"
+ ],
+ "valid_until": "2027-01-05",
+ "voz": "hombre-C",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "navy",
+   "items": [
+    {
+     "type": "text",
+     "text": "¿CURVA O ROCIADOR?",
+     "y": 330,
+     "size": 88,
+     "color": "navy",
+     "box": true
+    },
+    {
+     "type": "vs",
+     "imgs": [
+      "rip_life.jpg",
+      "jir.png"
+     ],
+     "labels": [
+      "Rip Curve",
+      "Jirafa"
+     ],
+     "y": 900
+    }
+   ]
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-03.mp4@0.81",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Si en casa hay uno que…",
+     "y": 1300,
+     "size": 54,
+     "icon": "🛝"
+    }
+   ],
+   "at": 0.99
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "text",
+     "text": "SI HAY UNO",
+     "y": 489,
+     "size": 124,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "QUE AMA QUE",
+     "y": 640,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "LE…",
+     "y": 791,
+     "size": 124,
+     "color": "white"
+    },
+    {
+     "type": "cutout",
+     "img": "jir.png",
+     "cy": 1100,
+     "h": 380,
+     "panel_h": 540
+    }
+   ],
+   "at": 6.15
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-03.mp4@0.19",
+   "items": [
+    {
+     "type": "pill",
+     "text": "¿no te decidís?",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 12.16
+  },
+  {
+   "bg": "plum",
+   "items": [
+    {
+     "type": "text",
+     "text": "FIJATE A QUÉ",
+     "y": 503,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "JUEGA EN LA",
+     "y": 640,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "text",
+     "text": "PLAZA.",
+     "y": 777,
+     "size": 113,
+     "color": "white"
+    }
+   ],
+   "at": 13.42
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-00.mp4@0.67",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Elijas la que elijas, un adulto…",
+     "y": 1300,
+     "size": 54,
+     "icon": null
+    }
+   ],
+   "at": 16.53
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.2",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 20.42
+  }
+ ]
+}

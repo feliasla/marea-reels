@@ -1,0 +1,19 @@
+{
+ "id": "2027-01-02-9",
+ "title": "Cinco minutos, que doblo las toallas",
+ "formato": "historia",
+ "producto": "rip",
+ "gancho": "CINCO MINUTOS, QUE DOBLO TOALLAS",
+ "rol": "conversion",
+ "cta": "ml",
+ "hipotesis": "Laboratorio (ficha mama-cinco-minutitos): la foto de la curva termina en el grupo de la familia como pedido de Reyes.",
+ "voice_text": "Mamá dijo: en cinco minutos salen, que doblo las toallas. Mirá cuánto le duró. Minuto uno: pila de toallas secas. Minuto cinco: una bajada por la curva del Rip Curve la moja entera. Minuto diez: las toallas vuelven a estar mojadas. Minuto quince: mamá al borde, mirando, y manda una foto al grupo de la familia: para Reyes, el de la curva. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Cuántas toallas usan tus hijos por tarde? 🏖️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #reyesmagos #humor #pileta #ripcurve"
+ ],
+ "ficha": "mama-cinco-minutitos",
+ "valid_until": "2027-01-05",
+ "voz": "hombre-A",
+ "familia": "animacion",
+ "herramienta": "hyperframes"
+}

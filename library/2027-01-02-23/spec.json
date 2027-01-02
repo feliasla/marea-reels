@@ -1,0 +1,144 @@
+{
+ "id": "2027-01-02-23",
+ "title": "Pronóstico extendido del patio",
+ "formato": "noticia",
+ "producto": "todos",
+ "gancho": "PRONÓSTICO DEL PATIO",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: noticia con forma de pronóstico del tiempo para el patio un sábado.",
+ "voice_text": "Pronóstico extendido del patio para este sábado. A la mañana: chapuzones aislados. Al mediodía: tormenta de panzazos en el sector tobogán. A la tarde: ráfagas de rociador y fila de chicos. Visibilidad: excelente para el grande que mira desde el borde. Alerta naranja: nadie quiere salir del agua. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué pronóstico tiene tu patio hoy? 🌦️\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#pronóstico #humor #sábado #pileta #verano"
+ ],
+ "valid_until": "2027-01-02",
+ "voz": "mujer-E",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "hyperframes",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "red",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "Pronóstico extendido del patio",
+     "keep": true
+    },
+    {
+     "type": "headline",
+     "text": "PRONÓSTICO DEL PATIO",
+     "y": 640,
+     "size": 80
+    },
+    {
+     "type": "emoji",
+     "char": "🚨",
+     "y": 1000,
+     "size": 220,
+     "bounce": true
+    }
+   ]
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.1",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "A LA MAÑANA: CHAPUZONES AISLADOS."
+    },
+    {
+     "type": "headline",
+     "text": "A LA MAÑANA: CHAPUZO",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 5.71
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "AL MEDIODÍA: TORMENTA DE PANZAZOS EN…"
+    },
+    {
+     "type": "photo",
+     "img": "clips/fotos/ad9cor-17368c-00.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "zoom"
+    }
+   ],
+   "at": 8.18
+  },
+  {
+   "bg": "clip:7-combo-2-soak-65995c-03.mp4@0.0",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "A LA TARDE: RÁFAGAS DE ROCIADOR…"
+    },
+    {
+     "type": "headline",
+     "text": "A LA TARDE: RÁFAGAS…",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 13.95
+  },
+  {
+   "bg": "dark",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "VISIBILIDAD: EXCELENTE PARA EL GRANDE QUE…"
+    },
+    {
+     "type": "photo",
+     "img": "soak_life.jpg",
+     "cy": 820,
+     "h": 820,
+     "from": "right"
+    }
+   ],
+   "at": 17.26
+  },
+  {
+   "bg": "clip:1-jirafa-f206c3-02.mp4@0.26",
+   "items": [
+    {
+     "type": "ticker",
+     "y": 240,
+     "text": "ALERTA NARANJA: NADIE QUIERE SALIR DEL…"
+    },
+    {
+     "type": "headline",
+     "text": "ALERTA NARANJA: NADI",
+     "y": 1300,
+     "size": 60
+    }
+   ],
+   "at": 21.15
+  },
+  {
+   "bg": "clip:6-combo-ballena-rip-curve-854454-01.mp4@0.28",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 26.4
+  }
+ ]
+}

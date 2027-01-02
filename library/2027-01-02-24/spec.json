@@ -1,0 +1,162 @@
+{
+ "id": "2027-01-02-24",
+ "title": "Traductor de mamá",
+ "formato": "chat",
+ "producto": "todos",
+ "gancho": "TRADUCTOR DE MAMÁ",
+ "rol": "alcance",
+ "cta": "ml",
+ "hipotesis": "Idea nueva: chat 'lo que mamá dice / lo que significa' en la pileta.",
+ "voice_text": "En cinco minutos salen. Salen en una hora. No corran. Ya los vi, y estoy acá. Una más y basta. Van a ser tres. ¿Se pusieron protector? Vengan, que no me muevo de acá. Qué lindo día. No pienso entrar a lavar los platos. Encontralo en Mercado Libre como Marea, o en la web.",
+ "post": [
+  "¿Qué frase de mamá falta traducir? 😂\n\n🛒 Encontralo en Mercado Libre (MAREA) o en la web: link en el perfil\n#mamá #humor #traductor #pileta #verano"
+ ],
+ "chat_nombres": [
+  "Mamá dice",
+  "Significa"
+ ],
+ "chat_grupo": "Traductor de mamá",
+ "voz": "hombre-A",
+ "estilo": "clasico",
+ "ficha": "motor",
+ "familia": "motor",
+ "herramienta": "motor",
+ "scenes": [
+  {
+   "at": 0,
+   "bg": "teal",
+   "items": [
+    {
+     "type": "pill",
+     "text": "Traductor de mamá",
+     "icon": "💬",
+     "y": 170,
+     "size": 46,
+     "fg": "white",
+     "bg": [
+      7,
+      94,
+      84
+     ]
+    },
+    {
+     "type": "text",
+     "text": "TRADUCTOR DE",
+     "y": 291,
+     "size": 113,
+     "color": "navy",
+     "box": true,
+     "boxcolor": "yellow"
+    },
+    {
+     "type": "text",
+     "text": "MAMÁ",
+     "y": 428,
+     "size": 113,
+     "color": "white"
+    },
+    {
+     "type": "bubble",
+     "text": "En cinco minutos salen.",
+     "side": "left",
+     "name": "Mamá dice",
+     "y": 640
+    },
+    {
+     "type": "bubble",
+     "text": "Salen en una hora.",
+     "side": "right",
+     "name": "",
+     "y": 840,
+     "at": 1.61
+    },
+    {
+     "type": "bubble",
+     "text": "No corran.",
+     "side": "left",
+     "name": "Mamá dice",
+     "y": 1030,
+     "at": 2.86
+    },
+    {
+     "type": "bubble",
+     "text": "Ya los vi, y estoy acá.",
+     "side": "right",
+     "name": "",
+     "y": 1220,
+     "at": 3.45
+    }
+   ]
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Una más y basta.",
+     "side": "left",
+     "name": "Mamá dice",
+     "y": 600,
+     "at": 5.51
+    },
+    {
+     "type": "bubble",
+     "text": "Van a ser tres.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 7.04
+    },
+    {
+     "type": "bubble",
+     "text": "¿Se pusieron protector?",
+     "side": "left",
+     "name": "Mamá dice",
+     "y": 980,
+     "at": 8.23
+    },
+    {
+     "type": "bubble",
+     "text": "Vengan, que no me muevo de acá.",
+     "side": "right",
+     "name": "",
+     "y": 1170,
+     "at": 9.34
+    }
+   ],
+   "at": 5.51
+  },
+  {
+   "bg": "teal",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "Qué lindo día.",
+     "side": "left",
+     "name": "Mamá dice",
+     "y": 600,
+     "at": 11.38
+    },
+    {
+     "type": "bubble",
+     "text": "No pienso entrar a lavar los platos.",
+     "side": "right",
+     "name": "",
+     "y": 790,
+     "at": 11.95
+    }
+   ],
+   "at": 11.38
+  },
+  {
+   "bg": "clip:3-soak-3593a3-01.mp4@0.06",
+   "items": [
+    {
+     "type": "mlweb",
+     "y": 560
+    }
+   ],
+   "at": 13.87
+  }
+ ]
+}
