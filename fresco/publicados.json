@@ -751,5 +751,15 @@
    "facebook": "1224277446777353",
    "instagram": "18117033209196657"
   }
+ },
+ {
+  "id": "zz-recic-20261229-p03-1",
+  "titulo": "FRESCO - Las tres y cuarto de la mañana (reciclado 1)",
+  "formato": "peluche/noche / reciclado",
+  "fecha": "2027-01-02T14:06:11+00:00",
+  "redes": {
+   "facebook": "4870633809832896",
+   "instagram": "error: directa1: 878244331676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | url:  {'id': '17878244412676584', 'status': 'Error: Media upload has failed with error code 2207076', 'status_code': 'ERROR'} | directa2: 878245672676584: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} | direct"
+  }
  }
 ]
